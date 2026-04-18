@@ -1,0 +1,46 @@
+Arkadaşlar şimdi şöden de arama yapmak için buradaki search kısmını kullanıyoruz ve
+search yapabilmek için bu hesabınızın olması gerekiyor.
+Daha doğrusu yine herhangi bir şekilde search yapabiliyorsunuz hesap olmadan da bazı
+filtre elemeleri vesaire yapmak için hesabınızın olması gerekiyor.
+Çünkü birazdan filtre elemeleri nasıl yapıldığını da göstereceğim size ilk başta en popüler
+en çok gelen soru olan web cam'lerden arayarak başlayalım isterseniz buraya gelip web cam's
+yazarsanız şu şekilde web cam's şeklinde ve arama tuşuna basarsanız arkadaşlar şöden
+kendi veri tabanında o anda aktif bulunan web cam'lerin listesini size çıkartacaktır.
+Bakın çıktı gördüğünüz gibi 249 tane web cam buldu ve size bir çok şurada ip veriyor.
+Sol tarafta da arkadaşlar bazı ülkelerin isimleri işte bazı kategorileri vesaire veriyor.
+Şimdi önce bir şunu zoomlamaya çalışayım ki siz biraz daha iyi görün.
+Evet gördüğünüz gibi arkadaşlar burada ip'leri görüyoruz şu yan tarafında gördüğünüz oka tıklarsanız
+eğer direkt sizi web cam servisine götürmeye çalışır şurayı tıklarsanız yine şöden içerisinde
+arayarak ekstra bilgileri görebilirsiniz. Aşağı doğru indikçe bakın farklı ip adresleri var
+farklı ülkeler var işte Amerika'da gördüğünüz gibi çoğu nedense Almanya'da var vesaire mesela bir
+tanesinin üstüne tıklayalım şimdi yandakine değil de ip'nin üstüne tıklıyorum arkadaşlar şimdi
+ip'e tıkladıktan sonra herhangi bir ip'e tıklarsanız o ip de size hangi ülkede olduğunu hangi
+organizasyona ait olduğunu yerini ve çalıştırdığı portları verir. Şimdi çalıştırdığı portları
+aldıktan sonra eğer html üstünden ulaşabileceğiniz portlar ise direk bu ip adresini alıp örneğin
+kopyalayıp buraya gelip kendi browser'ınıza yapıştırıp üstüne şuradaki çalıştırılan portlardan
+bir deneyebilirsiniz. Örneğin 9000 portu için buraya gelip 2 nokta üst üste koyduktan sonra
+9000 yazıp enter'a basabilirsiniz. Bu sizi gördüğünüz gibi web cam'ın servisine götürecektir
+ve burada mesela bu herhalde bir tane markanın kendi yaptığı bir html site burada stream kısmına
+versek arkadaşlar direk gördüğünüz gibi web cam'ın şu anki görüntüsüne ulaşabiliyoruz.
+Gördüğünüz gibi hiç güvenli bir şey değil nedeni ona uygulama yapmamışlar. Biz direkt buraya
+sadece ip adresini yazarak web cam'ın görüntüsüne ulaşmayı başardık. Bu bu arada hepsi için
+geçerli değil yani belki burada çalışmayabilir. Mesela şuna tıklayalım direk şeyi açmaya çalışsın
+arkadaşlar gördüğünüz gibi bazıları açılmıyor bazıları açılıyor şifre istiyor bazıları direk
+tıkladığınızda açılıp bize göstermeye başlıyor. Demin bulduğumuz gibi bunu birkaç tane yer
+içinde diyebilirsiniz. Bu tamamen dediğim gibi açık bir şey olduğu için şu an bunu yapmakta çok
+bir sakınca görmüyorum. Mesela bunun streamine basalım ve burada gördüğünüz gibi birinin evi
+bu. O yüzden çıkıyorum çok da kurcalamayalım. Ama birazdan bazı örnekler yapacağız. Hani gerçekten
+size bir vulnerability verecek size bir açık verecek o açık kullanarak ekleme yapabileceksiniz ama
+onu yapmayacağız. Tabii ki dediğim gibi legal manada yasal manada kalabilmek için gördüğünüz
+gibi birçok farklı sonuç alıyoruz ve birçok farklı sonucu burada gelip deneyip çalışıyor mu
+görebilirsiniz arkadaşlar. Burada tabii ki bazıları çalışacaktır bazıları sizden şifre
+isteyecektir. Buraya gelip teklendi ise büyük ihtimalle şifresi de çok güvenli değildir. Yani admin
+password yazarak girebilirsiniz birçoğuna ama bazıları da gerçekten burada çıkmasına rağmen
+da size sonuç vermeyecek şeyler de web cam'larda olabilir. Şöyle sadece web cam için değil
+birazdan gördüğünüz gibi farklı sonuçları da aratacağız. Bakın ücretsiz kullandığımız için diyor ki
+siz sadece iki sayfa sonuca ulaşabilirsiniz sonrasına gidemezsiniz diyor. Şu an bizim için çok
+önemli değil ama özellikle şirketlerde vesaire çalışırken şirketlerin şöden hesabı olabilir
+ve şirketlerin şirketleri şirketlerine bakabilirsiniz. Normalde bunun bir fiyatı var arkadaşlar aylık 40-50
+dolar rağı satıyorlar. Bunları genelde şirketlere ya da profesyonel kullanıcılara bizim şu an onu
+almamıza gerek yok. Biz tamamen test amaçlı öğrenmek amaçlı burada bazı sorgular yapacağız.
+Genel olarak şöden nasıl çalıştığını anladık. Burada duralım diğer örneklerle bir sonraki dersimizde devam edelim.

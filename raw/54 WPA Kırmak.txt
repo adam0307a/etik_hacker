@@ -1,0 +1,57 @@
+Arkadaşlar merhaba. Şimdi artık Hand Check dosyamız var. Bizim bir Word List oluşturmamız gerekiyor.
+Word List oluştururken kullanmamız gereken bazı araçlar var ya da direkt hazır Word Listleri de kullanabiliyoruz.
+Ne demek istiyorum ya? Word List ne demek? İçerisinde paralı olabileceğini düşündüğümüz kelimeler var.
+Deneyeceğiz yani. Ama bunun da bir mantığı olması lazım. Rastgele deneyemeyiz.
+Yani burada tabii ki tahmin de yürütebiliriz. Eğer gerçekten kendimize çok güveniyorsak.
+Ne bileyim işte bir tane restoranın Wi-Fi paralısını kırmaya çalışıyorsun.
+Restoranın adı Mahmut Restoran. Şimdi Mahmut kelimesinin içerisinde geçtiğinden kesin emin olabilirsin.
+Mahmut 1, 2, 3, Mahmut 3, 2, 1, Mahmut Restoran. Hani gerçekten yazıp 20-30 taneyi de deneyebilirsin.
+Ama zaten 20-30 taneyi deneyecek olsan açıp telefondan da denersin.
+Bu kadar handshake yakalayayım bilmem ne bunlarla uğraşmaya gerek kalmaz.
+Burada gerçekten de başka araçlarla ya da hazır Word Listlerle denemeler yapmak gerekiyor ki çabamıza değsin ve hakikaten paralı olabilelim.
+Şimdi bunun için Crunch dediğimiz bir araç var. Şöyle göstereyim.
+Öncelikle internetten bunu size Google'a girelim. Sizin yapmanıza gerek yok. Crunch GitHub diye aratayım bakayım çıkacak mı.
+Aynen. Sizin buraya girmenize gerek yok bu arada kalide direkt yüklü geliyor ama yine de hani ne olduğunu göstermek için açtım size.
+Crunch diye bir araç var arkadaşlar. Bu tamamen şey açık kaynaklı işte si ile yazılmış bir tane araç ve bunun amacı işte Word List oluşturmak.
+Burada kodları görebiliyor muyuz aynen görebiliyoruz.
+Word List oluştururken de işte şey gibi bir şey diyebiliyorsunuz.
+Yani şu kadar karakter içerisin sadece şu harfleri içerisin şu patternları şu işte şablonları içerisin vesaire gibi şeyleri söyleyebiliyorsunuz.
+Bunun doğru düzgün bir dökümantasyonu var mı bakayım.
+Şuralarda bir yerlerde yani sizin yapmanıza gerek yok dediğim gibi yine ben sadece hani nasıl gösteriliyor nasıl kullanılıyor bir göstermek istedim zaten birazdan kullanacağız ama.
+Kalinin içerisinde de çıktı. Evet burada mesela Kali Linux'ün kendi web sitesinde bir örnek var.
+İşte Crunch demiş 6-6 demiş 6 haneli bir parola oluşturuyor.
+İçersinde 0 1 2 3 4 5 6 7 8 9 ve abcdef harfleri oluşsun sadece demiş ve işte şöyle bir dosyaya yaz bunu demiş.
+Ne yapıyor Crunch biliyor musunuz işte şu harfleri kullanarak 6 haneli bütün oluşabilecek ne kadar kelime varsa bütün o kombinasyonları bir dosyaya yazdırıyor bizim için.
+Tabii güzel bir şey yani bir yandan ama bir yandan da zor bir şey şimdi 6 haneli olduğunu nereden bileceğiz şifre niye 12 haneli ise.
+Mesela bizim durumumuza bakalım açayım şimdi ben Handshake file'ın burada zaten biliyorum o güvende onu sallayalım oraya geri döneceğiz.
+Ben geleyim burada kendi wordlistimle şey yapayım oyalanayım.
+Örneğin Crunch dedim.
+Crunch şu şekilde yazılıyor Entra basarsanız burada nasıl kullanılacağı zaten gösteriliyor işte minimum kaç hane maksimum kaç hane olsun diyor.
+Örneğin Crunch dedim minimum 8 maksimum 9 haneli şeyler yap parolalar yap bana dedim.
+Burayı çok geniş tutabilirim yani minimum 8 maksimum 21 haneli yap diyebilirim mesela ama bu sefer o kadar olasılık artar ki terabaytlarca bana dosya çıkartır bu.
+Yani küçük de tutmak lazım mesela 8 9 dedim içinde sadece xyz 1 2 3 olsun dedim mesela hatta xyz'i de karıştırmayalım xy 1 2 3 olsun sadece dedim.
+Tamam mı? Neden böyle diyorum göstereceğim.
+Sonrasında yine Kalilinux'a gördüğüm gibi Tre O koyuyorum bu output demek çıktı demek çıktı olarak ne vereyim diyor.
+Örneğin işte test wordlist diyorum adına sonuna txt koyabiliriz koymayabiliriz fark etmez test wordlist diye bir dosya oluşturuyorum.
+Crunch 8 9 xy 1 2 3 output'u da test wordlist olacak diyorum Entra basıyorum ve bakın diyor ki 21 megabaytlık dosya oluşturdum sana diyor.
+Bakın bu bile 21 megabayt.
+Şimdi LS dersem zaten bunun oluşturulduğunu göreceğim test wordlist diye burada gördüğünüz gibi.
+Mesela bunu okutmak için içerisinde neler var görmek için cat komutunu kullanabilirim cat diyorum ve test wordlist yazıyorum.
+Bu cat'in içerisindekileri buraya yazdıracaktır ve gördüğünüz gibi arkadaşlar xy geçen ve 1 2 3 geçen bütün kombinasyonları yazdırmış içine.
+Hani sonunda 3 3 3 3 te var işte xx 3 3 te var xy 3 3 yani aklınıza gelebilecek bütün kombinasyonları yazdırmış ve bu bile yani sadece xy 1 2 3 vermem bile gördüğünüz gibi 21 megabayt tuttu.
+Gayet güzel 21 megabayt hani çalışabileceğimiz bir şey ama ya ben 8 veya 9 aneli olduğunu nereden biliyordum bilmiyordum ki.
+Ben şu an paralo mu biliyorum xx yy 1 2 3 ona uygun bir şey seçtim ama normalde bilmeyecektim o yüzden bu gerçekten işe yarasa da tamam mı bazen de işleri çok zorlaştırıp imkansız halleri de getirebiliyor.
+Şimdi hem bunu kullanarak göreceğiz hani gerçekten kırmayı sonuçta şu anda öyle ya da böyle benim handshake'imde var test wordlist'imde var.
+Bu ikisini kullanarak gerçekten kırma işlemini gerçekleştirebilirim çünkü biliyorum ki onun içerisinde gerçekten şey var da ne denir ona o parola var.
+İşte dediğim gibi ya şey diyebilirsiniz ya parolayı biliyordun sen ondan xy 1 2 3 dedin 8 9 dedin işte 8 aneli olduğunu da biliyordun ya bilmeseydin ne yapacaktın.
+Evet güzel sorun onu göreceğiz arkadaşlar ama sonuç olarak hakikaten yüzde yüz garantisi olan bir durum değil bu onu da göz önünde bulundurun.
+Birazdan konuşacağız ama şimdilik gerçekten bu ikisini kullanarak kırabiliyor muyuz onu görelim.
+Aircrack ng'yi çalıştırıyorum. Aircrack ng'ye öncelikle handshake file mı veriyorum handshake file 01.cap bunu veriyorum.
+Sonrasında v deyip v deyip wordlist'in v'si bu işte test wordlist'imi veriyorum. Hepsi aynı klasörde olduğu için şu anda aynı klasörde direkt tek komut olarak böyle konumunu belirtmeden böyle çalıştırabilirim.
+Ve bunu çalıştırdığımda arkadaşlar bakın 21 megabaytlık küçük bir dosya olmasına rağmen sadece 8 aneli 9 aneli xy 1 2 3 olmasına rağmen 13 dakika boyunca 14 dakika boyunca hatta süreceğini söylüyor.
+Ve bu böyle gidecek xxxxy hepsini tek tek tek tek bu şeye karşı deneyecek arkadaşa.
+Yani aslında şeyde değil hani yeterli yeriniz var diyelim terabaytlarca dosya oluşturdunuz o da çözüm değil ki çünkü gerçekten onu denemenin de bir süresi var hani belli bir yere kadar beklemeniz gerekiyor.
+Ben şu an çok küçük bir deneme yapmama rağmen 13 dakika boyunca bekleyeceğiz bunun doğru şeyin bulunabilmesi için.
+Ama başka yol var mı çok yok hani başka yollarını konuşacağız bu arada wpa kırmakla alakalı çok da şey değil ne denir ona önemli konular değil başka yolları da göstereceğim merak etmeyin kafanızı buna takmayın yani.
+Ama gördüğünüz gibi o kadar kolay değil da wpa kırmak yani da vip de zaten iki dakikada kırdık yani 3-5 tane iv topladık olduk bitti burada bir ton iş yaptık üstüne bir de bekliyoruz dakikalarca saatlerce belki bekleyeceğiz belki de parola bunun içinde çıkmayacak bir de öyle bir sıkıntı var.
+O sebeple arkadaşlar gördüğünüz gibi o kadar kolay değil bu işler şimdi burada bir duracağım burada gerçekten bir 10 dakika kendi kendine çalıştırsın bakalım parolayı bulsun önümüzdeki dersin başında size onu göstereceğim ondan sonra da başka daha mantıklı yollar var mı hani bu parolayı kırabileceğimiz onu konuşacağız oradan devam ederiz.

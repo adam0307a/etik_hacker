@@ -1,0 +1,91 @@
+Arkadaşlar şimdi beef'te ne yapıyoruz? Karşı tarafı yani hedefin browser'ında bazı javascript kodları çalıştırıyoruz ve gördüğünüz gibi çok güçlü saldırılar yapabiliyoruz.
+Fakat bu karşı tarafın bilgisayarını komple ele geçirebileceğimiz anlamına gelmiyor. Yani javascript ile yapabileceğimizin limitleri var.
+İşte böyle sosyal mühendislikler, işte efendime söyleyeyim screenshot almak, açılabiliyorsa webgamer açmak gibi şeyler yapılabilir.
+Fakat full kontrol ile geçirmek için yine daha önceki derslerde gördüğümüz gibi bir backdoor vs. bir şey kullanmamız gerekiyor.
+Eğer daha önceden oluşturduğunuz bir backdoor veya trojan varsa mesela önceki bölümlerde kullandığımız şimdi onu kullanmanın vakti geldi.
+Bunun için burada bakın yine sosyal mühendisliğin altında fake notification bar diye bir şey var.
+Şu an karşı tarafta Chrome olduğu için Chrome'u seçiyorum ama diğerlerinde de tabi ki denenebilir.
+Bakın şöyle bir mesaj veriyor bunu exeküt edince. Bunun için diyor işte bu siteyi gezebilmek için diyor bazı plugin'leri indirmeniz lazım kurmanız lazım diyor.
+Siz isterseniz şöyle bir şey de diyebilirsiniz. İşte güvenlik güncellemesi geldi indirebilirsiniz gibi bir şey de diyebilirsiniz.
+Veya virüs tespit edildi hemen silmek için tıklayın diyebilirsiniz vs. vs. Artık hangisi inandırıcı olacaksa.
+Ve buraya da hangi dosyanın indirileceğini yazıyoruz. Gayet güzel değil mi?
+Yani karşı taraf bu fake notification barına tıklayınca bu dosya bilgisayarına indirilecek.
+Şimdi bunun için ne yapacağım? Bunun için bir tane bana payload lazım arkadaşlar.
+BedirCAP bir yandan çalışmaya devam etsin. Beef çalışıyor BedirCAP çalışıyor.
+Gelin bir tane de backdoor bir trojan oluşturalım.
+Daha önceki bölümde oluşturduklarımızı da kullanabilirsiniz bu arada.
+Hiç önemli değil çalışan herhangi bir trojan olur.
+Eğer yoksa veya sildiyseniz yine VEEL'a gideceğim arkadaşlar. Tamam mı?
+Nasıl kullanıldığını anlatmıyorum VEEL'ın. Zaten daha önceki bölümlerde gördük.
+O yüzden hızlıca yapacağım. Bir tane trojan oluşturacağım arkadaşlar.
+Daha önce 14'u kullanmıştık çalışmıştı. O yüzden yine 114 diyorum.
+El hostumu ayarlamam lazım. Kendi IP'imi yazıyorum 10.0.2.8.
+Şimdi burada daha önce 8080 kullanmıştık arkadaşlar ama 8080 beef için de kullanılabiliyor.
+O yüzden bir çakışma olabilir. Eğer siz de o hatayı alırsanız siz de arkadaşlar başka şey kullanın.
+El 50'liye 4040 fark etmez. 4040 yapalım mesela. Elport 4040 yaptım.
+Procesör ve slip'i de değiştireyim.
+Şeylere yakalanmamak için antiviruslere.
+Ve bu yeter arkadaşlar. Generate diyelim.
+Ve generate dedikten sonra output'umun adını seçeceğim.
+Mesela install plugin yazdım. Tamam mı? Hani bir plugin vs indirilecek ya.
+O yüzden bu yeterli olacaktır. Install plugin yazdım.
+Ve enter'a bastım. Tabii ki ismi fark etmez. İstediğinizi seçebilirsiniz.
+Ondan sonra arkadaşlar bunu alacağız ve kendi Apache server'ımızın içine koyacağız.
+Bu çıkan şeyi neden? Çünkü karşı tarafta bu saldırıda ne yapıyordu?
+Diyordu ki senin bir eklenti eklemen lazım ve o eklentiyi nereden ekleyeceğini söylememiz lazım.
+Bir adam tıklayacak bu bilgisayarına indirilecek. O yüzden indireceği bir adres olması lazım.
+O yüzden Apache server'ımıza koyacağız.
+Nereye koyulmuş? varlib-wheel-output-compile'da koyulmuş. Çok güzel.
+Wheel'dan çıkalım ve service Apache to start'ı çalıştıralım.
+Şimdi bu çalıştı. Gelelim buraya. Files'a geldim.
+Files'a geldikten sonra arkadaşlar ne yapacağım? Hemen deminki klasöre gideceğim.
+Neydi? Computer var.
+Değil mi?
+Lib. Lib'in içinde wheel olması lazım. Wheel'ı bulalım.
+Wheel, Output, Compiled dedik.
+Install plugin'imiz çıkmış. Sağa tıklayıp Move to diyorum. Başka klasöre taşıyacağım.
+Var içine www'ya HTML'in içerisine koyuyorum. Hatta backdoors'un içine de koyabilirsiniz.
+Fark etmez. Backdoors'a koyalım. Backdoors'un içine koydum. Tamam mı?
+Select diyorum. Sonra buraya koydum.
+Ne yapacağım arkadaşlar? Tabii ki beef'e gidip bu konumu vermem lazım beef'e.
+Ondan önce bir şurada MSF konsolu başlatalım.
+Neydi MSF konsol? Metasploit'i açıyordu. Böylece karşı taraftan gelecek bilgileri, a'ları daha doğrusu bağlantıyı Metasploit içerisinde dinleyebiliyorduk.
+Metasploit çalışa dursun. Ben beef'ime geliyorum.
+Şimdi bakın bizim burada gördüğünüz adresi silip kendi adresimizi yazmamız lazım.
+Nereden indirilecekse onu yazmamız lazım.
+Nereden indirilecek? Silelim. HTTP kalsın arkadaşlar.
+10.0.2.8'de indirecek değil mi? Sizin kalite adresiniz neyse onu yazmanız lazım.
+Sonra bir slush koyuyorum. Backdoors klasörün içine koydum.
+Ve install alt çizgi plugin.exe dedim adına.
+Tam olarak doğru yazmanız önemli. Yoksa saldırı başlasa bile hiçbir manası kalmaz yanlış yazarsınız.
+Şimdi burası süper. Bunu yazdık. Install plugin dedik.
+Şimdi bunu execute diyelim. Bakalım ne olacak?
+Geliyorum buraya ve bakın gördüğünüz gibi işte sahte notifikasyon barımız çıktı.
+Şu anda install missing plugins e basınca aslında dosya bizim için indirilecek.
+Deneyelim. Tıklayalım bakalım.
+Install basıldı ve install plugins indi. Bakın sol alta indi.
+Çalıştırmıyorum da neden? Çünkü daha listener'ımı bağışlatmadım.
+Tabii ki bunu execute etmeden önce sizin de listener'ı çalıştırmanız gerekiyor.
+Nasıl yapıyorduk? Use exploit multi handler diyorduk.
+Bu multi handler'ı kullanarak arkadaşlar gelen bağlantıları dinleyebiliyorduk.
+Payload'umuzu öncelikle söylememiz lazım. Neydi payload'umuz?
+Windows meterpreter reverse HTTP. Tamam mı?
+Tabii ki sizin kullandığınız backdoor başka olabilir. Reverse HTTPS ise HTTPS.
+TCP ise TCP. Neyse onu yazmanız lazım.
+Sonra options diyelim bakalım. Options içinde Lhost'umuzu Kali'nin IPC ile değiştireceğim.
+Lport'umuzu 40 40 yapmıştık herhalde. 40 40 olarak değiştireceğim.
+Ve exploit diyceğim arkadaşlar. Eğer exploit çalışmazsa exploit'tan sonra boşluk bırakıp,
+TREZ'e boşluk TREZ'e de yazabilirsiniz. Bu exploit'u arka planda çalıştıracaktır.
+Şimdi bu indirdiğimi bir çalıştıralım bakalım. Install plugin'i kullanıcı burada gördü.
+Tamamen bir site de çalışıyor. Tamam mı?
+Chrome'un içerisinden gelen bir şey ve burada Run Anyway'e tıkladı.
+Tekrar soruyor açmak istiyor musun? Ne bilmişsin falan diye.
+Açtığımızı varsayıyoruz. Tabii ki kullanıcımız çalıştıracağını varsayıyoruz.
+Çalıştırıyor. Biz bu sırada Kali Linux'e gelirsek gördüğünüz gibi meterpreter session'ımız açıldı.
+Şimdi şu an kullanıcının bilgisayarını aslında ele geçirdik.
+Şimdi arkadaşlar gördüğünüz gibi BIF ile ilgili birçok saldırıyı gördük.
+Kullanıcılarının bilgisayarını ele geçirmekten tutun.
+Diğer burada screenshot'ını almaya, webcam'ini açmaya vs. birçok metod var.
+Benim tavsiyem bu metodları bir burada göz gezdirin. Tabii ki bunların hepsini anlatmaya kalksak ayrı bir kurs yapmamız lazım.
+Gördüğünüz gibi yüzlerce saldırı var. Ama ne kadar kolay olduğunu ve ne kadar güçlü bir framework olduğunu gördünüz.
+BIF sadece A içinde kullanılmıyor. Bundan sonraki bölümlerde A dışında nasıl kullanılır onu da göreceksiniz. Merak etmeyin.

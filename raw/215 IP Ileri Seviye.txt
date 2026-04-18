@@ -1,0 +1,60 @@
+Arkadaşlar bir önceki derste IP adresinin nasıl yazıldığını ve bilgisayarda nasıl algılandığını gördük.
+Şimdi bu işlemleri kullanacağız birazdan o yüzden bunu anlamamız kritikti.
+Bir diğer anlamamız gereken şey IPv4 ve v6 farkı yani v4 ve v6.
+Biraz önce Kali Linux'ümüzde çalıştırdığımızda ifconfig çalıştırdığımızda karşımıza çıkan ilk sonuç IP adresi diye hep kullandığımız şey aslında
+IPv4 adresi ve v4 bir de v6 var.
+Neden böyle bir şey var arkadaşlar?
+Buradaki bütün olasılıkları düşündüğümüzde şu gösterimde yani heksadecimal olmadan yapılan gösterimde
+buradaki gibi şu şekilde 4 bytelık yapılan gösterimde iki üzere 32 tane IP adresi oluşturulabiliyor.
+Tüm olasılıkları dahil ettiğimizde.
+Bu da arkadaşlar bize işte 3 milyar civarı 3 3.5 milyar civarı bir rakam veriyor.
+Tabii ki dünyada artık daha fazla insan var daha fazla bilgisayar var daha fazla IP adresine ihtiyaç var.
+Bir sürü IP kullanı sunucular var da var.
+O yüzden bu bize yetmiyor.
+Tabii ki nasıl devam ediyoruz hayatımıza biraz daha anlatacağım ama sırf buna istinaden IPv6 da ortaya çıktı ve burada iki üzeri 128.
+Yani buradan düşünürseniz buradaki 3 milyarın kendisiyle çarpımı bir daha çarpımı ve bir daha çarpımı gibi çok çok büyük telaffuz edemediğimiz bir rakam kadar farklı IP adresi oluşturabileceğimiz bir teknoloji aslında.
+Fakat gördüğünüz gibi oldukça karmaşık gözüküyor.
+O yüzden şu anda daha çok yaygın kullanılmıyor.
+Belki ileride daha fazla yaygın kullanılabilir IPv6lar.
+Hala hazırda biz IPv4larla hayatımızı idame ettirmeye çalışıyoruz.
+Peki nasıl oluyor da 3 milyar tane IP varsa insanlar birbirini öldürmüyor ve hayatımız devam ediyor.
+Aslında net dediğimiz olay burada işin içerisine giriyor.
+Network Adresi Translation diye bunu çevirebiliyoruz.
+Burada private networklerden gösterdiğim örneği bakacak olursak farklı farklı gösterimler mevcut.
+Örneğin sınıf A sınıf B sınıf C gibi farklı sınıflarımız var.
+Ve burada 10.0.0 172.16 192.168 gibi farklı gösterimleri mevcut.
+Burada önemli olan kısım aslında şuradaki network mask.
+Yani biraz önce burada da görmüştük şu net mask dediği 255.255.255.0.
+Bunlar önemli arkadaşlar yani 10 yerine 12 deseydik çok bir şey değişir miydi hayatımızda değişmezdi.
+Ama network mask hayatımızda çok şey değiştiriyor arkadaşa şimdi buna sabnet de deniyor.
+Yani 6a gibi düşünebilirsiniz.
+Bu 255lerin ne manaya geldiğini ve işte sonda sıfır olursa ne olacağını vesaire şu zamana kadar konuşmamıştık.
+Bu da teorinin önemli yerlerinden biri aslında sabnetle ilgili bilmemiz gereken şey şu.
+Biz buraya 255 yazdıkça buradaki yani IP adresinin daha doğrusu ilgili kısmındaki yeri blokluyoruz gibi düşünebiliriz.
+Ne demek o. Örneğin burada 255 yazıyoruz gerisi sıfır değil mi.
+Demek ki bu sınıf A'dan şurada şurada ve şuradaki farklı yerler farklı bloklar kendi içerisinde değişebilir.
+Yani bu 10 nokta 1 nokta sıfır sıfır 10 nokta 2 nokta sıfır sıfır da olabilir 10 nokta sıfır nokta 2 nokta sıfır da olabilir.
+Ama 10 değişemez burada ise ilk iki rakam değişemez 172 16 gerisi değişebilir manasına geliyor.
+Burada ise bu 3 rakam değişemez sadece bu değişebilir manasına geliyor.
+Ve 1 blok alabildiği en son rakam da 255 neden 255 olduğunu birazdan egzelden kendimiz hesaplayarak göreceğiz.
+Sıfırdan 255'e 256 adet rakam olduğu için 256 tane aslında farklı IP adresi oluşturulabiliyor.
+Yani sadece tek bir yer açık olduğu zaman yani 255 255 255 ve bu 256 IP adresinden sadece 254 tane yani 2 çıkarılmış hali kadar host kullanabiliyor bunu.
+Neden. Çünkü ilk IP adresi modem gidiyor. Gateway gidiyor.
+Son IP adresi de broadcast yani yayın yapmaya gidiyor arkadaşlar.
+Yayın yapma işlemini hani ARP saldırıları kısmında konuşmuştuk.
+Kim bu IP adresi kim MAC adresine sahip diye yapılan broadcast broadcast yayını işte bu yayın yani ondan bahsediyoruz.
+Son IP adresi genelde broadcast ilk IP adresi modem indir ve aradaki geri kalan 254 tane IP adresi de farklı farklı hostlara kullandırılabilir.
+Örneğin evde kullandığımız hostlarda çok çok büyük ihtimalle 255 255 255 net mask'ini görürüz subnetini görürüz.
+Aynı şu anda burada gördüğümüz gibi çünkü evimizde zaten 254'den fazla cihaz genelde olmaz arkadaşlar.
+Ama bir iş yerinde çalışıyorsanız farklı sınıflarda IP adresleri farklı subnetlerde IP adresleri kullandığını görebilirsiniz.
+Çünkü 254'den fazla cihaz olacaktır.
+O sebeple net meskin ne olduğunu bilmek ve hatta ve hatta bunun hesaplamalarını yapabilmek güzel bir size yetenek katacaktır.
+Hesaplamalara gireceğim ama aşırı girmeyeceğim yani CCNP dersine de çevirmeyeceğim burayı Cisco sınavına çevirmeyeceğim ama göstermem de gerekiyor açıkçası teori anlayabilmeniz için.
+Şimdi burada bir subnet maske dediğimiz yer var zaten görüyorsunuz işte 255 255 255 0 255 255 255 ve burada aslında saydır dediğimiz bir gösterim var.
+Slash 32 Slash 31 Slash 30 gibi bunun ne olduğunu birazdan göreceğiz ve karşısında işte binary olarak yazmışlar bunu internetten buldum bu arada.
+Önemli olan burada da gördüğünüz gibi her subnette kaç tane available adres olduğu buradaki adresler tabii ki available yani kullanılması mümkün ama hep iki çıkartıyoruz hostları bulurken.
+Neden dediğim gibi bir tanesi gateway gidiyor yani madem gidiyor bir tanesi broadcast gidiyor.
+Şimdi bu şekilde düşünürsek bizim ev cihazımızda yani 255 255 255 0 gördüğümüzde Slash 24 saydırı var bunun ne olduğunu dediğim gibi göreceğiz ve 254 tane alabileceğimiz farklı IP adresi var.
+Ve burada her bir azalttığımızda şuradaki subnetleri gördüğünüz gibi iki katına çıkıyor uygun olan IP adresleri ve 255 0 0 0 geldiğimizde neredeyse burada kaç oluyor bu 16 milyon tane IP adresi alabilecek kadar arttırıyoruz.
+Aslında biz burayı şimdi dediğim gibi bunun son kez de bir matematiğini göreceğiz bu saydırı nedir vesaire onu göreceğiz binary ile birlikte bunlar nasıl hesaplanabilir biraz bundan konuşacağız.
+Ondan sonra arkadaşlar IP adreslerini bitireceğiz.

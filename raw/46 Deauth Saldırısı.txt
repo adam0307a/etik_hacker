@@ -1,0 +1,132 @@
+Evet arkadaşlar merhaba. Şimdi artık parolaları kırma kısmına geleceğiz. Bir sonraki bölümde de full on ile uğraşacağız.
+Ama oraya geçmeden bir tane saldırı çeşidi görelim. Hackerlar bu saldırıyı deauthentication yani yetkisizlendirme saldırısını
+örneğin bazı clientları bazı işte o modeme bağlı olan cihazları o ağdan atmak için kullanabiliyorlar.
+Burada kullanılan yöntem yine bir ng ile biten bir araç. Airplay ng dediğimiz bir araç.
+Ve kullanacağımız modülün adı deauth. Yani deauthentication. Yani yetkisizlendiriyor onu o ağdan atıyor.
+Bunu yapmak için deauth paketleri yolluyor o ağ.
+Ve kaç tane paket yollamamız gerektiğini yazıyoruz.
+Ve sonrasında hangi ağ saldıracaksak a diyerek.
+Onun Mac adresini yazıyoruz ve sonra ara yüzümüzü yazıyoruz.
+Ve istersek eğer bir adet client belirtebiliyoruz sadece şunu at diye.
+Ne farkı var bu ikisinin? Birinde bütün ağ saldırı yapıyoruz herkes o ağdan düşsün diye.
+Birinde sadece bir adet cihaza saldırı yapıyoruz sadece o cihaz düşsün diye.
+Ama bunu yapmak daha etkili oluyor.
+Yani bütün ağı oradan atmak çok yüzde yüz başarılı olamayabiliyor.
+Bu genelde başarılı oluyor. Direkt ağdan düşürüyor karşımızdaki kişiyi.
+Şimdi bunu görelim beraber bakalım nasıl oluyor gerçekten çalışıyor mu?
+İnceleyelim.
+Birincisi bunun için Kalinux'u zaten açıyorum.
+Bu bilgileri almıştık.
+Hatta şöyle yapalım arkadaşlar.
+İsterseniz bunu bir küçültelim.
+Buradaki terminalimizi bir tane daha terminal açalım.
+Aynı anda ikisini de görebilelim böylece.
+Hatta bunu da kapatabiliriz artık hani biliyoruz hangi ağ saldırı yaptığımızı.
+Sadece burada biraz önce çalıştırdığım şeyi çalıştıracağım.
+AeroDump ng channel 8 işte Mac adresimi yazıyorum ve ara yüzüm VLAN OAMON.
+Yani zaten monitör modda olan şeyi. Bir önceki derste yaptığımız komutu aynısını çalıştırıyorum ki.
+İşte o ağla ilgili bilgileri toplamaya başlayayım. Hangileri bağlı falan onu göreyim.
+Bu bir yandan çalışa dursun şu tarafta.
+Şimdi yeni bir terminal'e geliyorum ve buradan biraz önce gösterdiğim komutu gireceğim size.
+Airplay ng şu şekilde yazılıyor.
+Enter'a basarsanız yine hani onun kullanım kılavuzuyla ilgili şeyleri görebilirsiniz ama
+zaten dediğim gibi beraber göreceğiz. Airplay ng diyorum.
+D-O-T yazıyorum. 2 tane T-Ray ile beraber.
+Kaç tane paket yollayacağımı yazıyorum. Şimdi burada 5 tane de paket yollayabiliriz. Bu çok küçük bir paket sayısıdır.
+Ve böyle karşınızdaki anlamadan
+A'dan düşüp bir daha bağlansın istiyorsanız bunu kullanabilirsiniz mesela.
+Niye öyle bir şey yapalım diyorsanız ilerleyen bölümlerde lazım olacak hakikatten bu.
+Yani çok kısa bir süre kopartıp tekrar bağlanmasını isteyeceğiz.
+A'daki herhangi bir cihazın. O zaman bunu kullanabiliriz. Komple A'dan kopsun.
+Daha da giremesini istiyorsak çok büyük bir sayı ne bileyim. 10 bin tane paket yollayabiliriz mesela.
+Şimdilik harbiden 10 bin tane yollayalım bir koparalım A'dan. İnterneti gitsin adamı.
+Sonra
+Tek T-Ray ile A yazıyorum. Biraz önce modül adını 2 T-Ray ile yazmıştım. Şimdi Tek T-Ray ile A Access Point yani
+erişim noktası manasına geliyor ya modemimizin MAC adresini yazacağız.
+Modern MAC adresi burada var zaten. Bunu kopyalayabiliriz direkt.
+Modern MAC adresini daha önce almıştık. Bunu kopyalayıp yapıştırıyorum.
+Sonrasında
+dediğim gibi eğer ki
+bunlardan bir tanesini yani şu cihazlardan bir tanesini koparmak istiyorsak onu yazacağız.
+İstemiyorsak
+direkt
+VLAN ON MON
+yani işte ara yüzümüz neyse artık adı
+bunu yazabiliriz.
+Bunu çalıştırdığımızda
+şu anda bütün A karşı
+bir yetkisizlendirme saldırısı yapmaya başladı.
+Yani buradaki bütün herkesi koparmaya çalışıyor ama
+bakın yollamama rağmen şu anda bunlar bağlı gözüküyor gördüğünüz gibi.
+Yani bütün A'ı koparmak biraz zor olacaktır. O yüzden de
+her zaman başarılı olmaz dediğim gibi.
+O yüzden CTRL-C yapıyorum.
+Bunu bir durduruyorum.
+Clear diyorum.
+Yine baştan yazacağım.
+Ama VLAN ON MON yazmadan önce
+C deyip
+buradaki cihazlardan bir tanesini seçip yapacağım.
+Buradaki cihazlardan hangisi
+hangi hedef bilmemize şu an için imkan yok yani
+şu an benim mesela ana bilgisayarım bağlı MAC adresi şu olabilir şu olabilir bilmiyorum açıkçası.
+Bir tanesini deneyeceğiz.
+Bunu anlamanın yöntemi var mı?
+Nmap diye bir araç göreceğiz bir ders sonra bir bölüm sonra.
+Onunla belki anlanabilir.
+Ama %100 bir ihtimalimiz yok yani örneğin bir kafedesiniz yanınızdaki adamın telefonu düşürmek istiyorsunuz.
+%100 garantili bir şey yok arkadaşlar. MAC adreslerini denemeniz gerekebilir maalesef.
+Ya da bütün A saldırı yapabilirsiniz dediğim gibi.
+Ama o da her zaman için şey yapmıyor. Nedenir ona garanti olmuyor.
+Şimdi bir tanesini deneyelim şu
+F9 ile bir tanesini kopyaladım sanırsam burayı yapıştırayım.
+Aynen.
+Buna C yazdık client olarak yani oraya bağlı olan cihazlardan biri olarak.
+Ve sonunda bir boşluk koyup
+yine ara yüzümüzü yazdık.
+Şimdi bakın F9 olan bağlı ve başladığımda
+direkt bu arkadaşa karşı bir yetkisizlendirme saldırısı başladı.
+Şu anda F9 kopup bağlanıyor.
+F9'un frame'leri yani şu anda yaptığı işlemler devamlı artıyor.
+Büyük ihtimalle zaten bu ya düştü ya da düşecek şu anda.
+Şu F9'un benim kendi makinem olması gerekiyor. Olabilir bir deneyelim kendi kendi bilgisayarıma geri gidiyorum.
+Ve bakalım internete girebiliyor muyuz? Google Com'a gideyim.
+Gördüğünüz gibi şu anda bağlanamıyor arkadaşlar. Yani internetim olmasına rağmen yani şu anda girmiş
+gözüküyorum.
+Hatta tekrar bağlanayım.
+Bakın komple koptu yani
+şu an Academy Club A'na girmeye çalışıyorum ve şu anda giremiyor gördüğünüz gibi.
+Hiçbir şekilde giremiyor. Buradan kopmuş başka bir yere bağlanmış.
+Parola istiyor. Parolayı vereyim.
+Bağlandığını söylüyor ama bağlanamadı. Bakın Academy Club'a hiçbir şekilde bağlanamıyor.
+Ve gördüğünüz gibi saldırımız çalışıyor şu anda.
+Hani bu şey diyebilirsiniz ya sen kendi MAC adresini biliyordun o yüzden yaptın diyebilirsiniz. Evet.
+Gerçekten de öyle.
+Hani denedim bu arada tam da bilmiyordum kendi şeyimin olduğunu.
+Kendi bilgisayarımın olduğunu.
+Ama dediğim gibi burada maalesef deneme yanılmaya gidebiliriz ya da bütün A saldırı yapabiliriz ilk gördüğümüz gibi.
+Ama bakın ne kadar etkili oluyor hakikaten de.
+Ve kopartıyor. Gördüğünüz gibi devamlı şifreyi istiyor doğru veriyorum ve giremiyor.
+Şu anda mesela bunu durdurayım.
+Ctrl C'ye basarsam burada duracaktır bu saldırı.
+Tabii ki Ctrl C'ye basmak yerine direkt terminali de kapatabilirsiniz.
+Aynı şekilde burada da Ctrl C'ye basarak bu ikisini de durdurabilirsiniz.
+Bu durduktan belli bir süre sonra internetim kendine gelecektir.
+Yani diğer tarafa gittiğimde artık kendi bilgisayarıma döndüğümde.
+Gerçekten normal ama bağlanabilir hale geleceğim.
+Bunu olması 1-2 dakika sürebilir ama gördüğünüz gibi ben de hemen bağlandım.
+Bir sıkıntı olmadan bağlandım.
+Ama biraz önce the authentication saldırısını yaptığımda hiçbir şekilde bağlanamıyordu.
+Bunu illa kendi bilgisayarınızda değil telefonunuzda da deneyebilirsiniz. Başka bağlı olan bir cihazda da deneyebilirsiniz arkadaşlar.
+Gerçekten de çalıştığını göreceksiniz.
+Buna karşı çok bir koruma yöntemi de yok.
+Modemlerin kendisinde D-Od saldırılarına karşı korunma yöntemleri olabiliyor ama çoğu zaman bu saldırı gerçekten işe yarıyor.
+Ve karşınızdaki klienti ya da karşınızdaki cihazı internetten düşürebiliyor.
+Bu da tabi ki sinir bozucu bir durum ama yapacak bir şey yok.
+Hacker'lar saldırılarını bu şekilde yapabiliyor arkadaşlar.
+Şimdi buraya kadar artık bir alıştırma kısmına tamamen geçtik.
+Monitör modu aldık bilgiler topladık falan.
+Ve bilgilerle birlikte,
+Örneğin bunun nasıl parolasını kırarız,
+Neler yapabiliriz onları öğrenmemiz gerekiyor.
+O da bir sonraki bölümde.

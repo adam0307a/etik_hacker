@@ -1,0 +1,79 @@
+Arkadaşlar şimdi hedefimizi artık altıya taktık yani hukktu oldu tamam mı?
+Ve burada 10.0.2.4'ü görüyorum artık beef'imi kullanmaya hazırım.
+Gelelim artık beef'in içeriğini görelim bir saattir beef beef diye konuşuyoruz.
+Bakın burada
+Bazı yeni tabler çıktı.
+İşte efendim logları görebileceğimiz neler olmuş neler bitmiş.
+Burada
+Genel olarak network'ü ağı görebileceğimiz
+Bazı yerler var fakat bizim genelde ilgilendiğimiz yer
+Şurada
+Commands dediğimiz
+Çalıştırabileceğimiz komutları
+Göreceğimiz yer
+Şimdi burada bakın bir sürü komut var.
+Eğer buralara tıklarsanız
+Bazı
+İşte yeşilden kırmızıya doğru farklı farklı
+Yerler görsün farklı farklı komutlar görsünüz
+Genelde şu anlama gelir
+Yeşiller
+Kesin çalışacak
+Kırmızılar
+Hani büyük ihtimalle çalışmaz ama denemeye değer diyor.
+Mesela web gemi açmak gibi
+Veya işte şurada spider eye diye bir şey var
+Screen shot almak gibi
+Şimdi mesela spider eye'a tıklıyorum arkadaşlar.
+Bakın ne diyor spider eye'ın içinde
+Karşı taraftaki sizin kurbanınızın browser'ının
+Screen shot'ını alır diyor.
+Eğer spider eye'ı bir şekilde bulamadıysanız
+Buraya search'e gelip
+Spider
+Ama ile değil
+Y ile yazılıyor
+Enter'a basarsanız şu şekilde çıkacaktır tekrar tıklayıp
+Buraya getirebilirsiniz.
+Mesela şurada execute var
+Execute'a basıyorum
+Bakın şuraya bir tane screenshot aldım.
+Bunun üstüne
+Tıklarsam eğer
+Komut sonuçlarını veriyor bana
+Gördüğünüz gibi
+Karşı tarafın screenshot'ını
+Almayı başardım.
+Şu an ne kadar güçlü bir framework olduğunu gördünüz.
+Daha hiçbir şey yapmadık sadece bir komuta tıkladık
+Ve bunu almayı başardık.
+Hatırlayın arkadaşlar bu A içinde de A dışında da çalışıyor.
+Yani sadece bir linke tıklatarak hacker'lar sizin
+Ekran görüntülerinizi ele geçirebilir
+Hatta çok daha fazlasını yapabilir.
+Birazdan bunları da göreceğiz.
+Sadece bir komuta baktık.
+Tabii ki şöyle slip enter'a basayım bütün komutlar tekrar çıksın.
+Burada yüzlerce komut var.
+Hepsinin üstünden geçmemize imkan yok.
+Ama
+Birkaç tane deneme yapalım. Mesela
+Alert yazalım arkadaşlar.
+Bakın
+Alert yazınca Create Alert Dialog diye bir yer çıkıyor.
+Daha önce ne yapmıştık biz JavaScript enjeksiyonuyla IHack You yazdırmıştık.
+Bu da aslında aynı şey.
+Buraya
+Herhangi bir mesaj yazıp
+Execute'a basarsınız arkadaşlar
+Karşı tarafın bilgisayarında
+Bu çalıştırılacaktır. Gördüğünüz gibi
+Burada mesajımız birebir çıkıyor.
+Şimdi bunun güzelliği
+Bakın unicornitems.com'dayım yani
+Kendi attığım web sitesinde veya lokaldeki A'da değilim. Adam burada gezerken çıkıyor.
+Şu an artık Beef'ten Meef'ten, daha doğrusu BetterCaptain, Man in the Middle'dan vs. çok daha güçlü işler yapmaya başladık.
+Beef
+Sayesinde.
+Şimdi burada duralım arkadaşlar. Bir sonraki bölümde birkaç tane daha güçlü
+Buradaki komutlardan saldırı örneği görmeye devam edelim.

@@ -1,0 +1,6 @@
+Arkadaşlar merhaba. Şimdi web sızma testleri kapsamında bizim SQL enjeksiyonu dediğimiz olayı öğrenmemiz gerekiyor.
+Bunun için de SQL kodlarını komutlarını biraz öğrenmemiz gerekiyor.
+Yani yavaştan artık kodlamaya da giriyoruz. Tam olarak kod değil belki sorgu dili gibi de düşünebilirsiniz.
+Belki komut olarak da düşünebilirsiniz. Ama mutlaka ve mutlaka hem siber güvenlik kariyerinizde hem de yazılımcı olacaksınız
+Bu kariyerde bu SQL karşınıza bir yerde çıkacak. O sebeple bu öğrendiğiniz bilgiler sizin için çok çok faydalı olacak.
+Eğer hazırsanız hemen başlayalım.

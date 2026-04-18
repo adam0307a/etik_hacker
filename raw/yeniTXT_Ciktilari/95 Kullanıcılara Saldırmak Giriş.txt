@@ -1,0 +1,9 @@
+Merhaba arkadaşlar. Bu bölümde yine en çok merak ettiğiniz konulardan biri olan Backdoor yani arka kapı programları nasıl yapılıyor?
+Nasıl bilgisayarlar ele geçiliyor ve kullanıcıların saldırılar yapılıyor Eker'ler tarafından? Bunları göreceğiz.
+Özellikle birden fazla alternatif göreceğimizi unutmayın.
+Ve özellikle de dış A'da çalıştırmayı da ayrı bir bölümde göreceğimizi unutmayın arkadaşlar.
+Bazen ya tam A için çalıştırdık işte net network ile çalıştırdık ama A dışında nasıl yapacağız?
+Ya da bu araç çalışmadı yapamadım neler olacak vs diye arkadaşlarımız daha bölümün başında kendini kötü hissedebiliyor hiç merak etmeyin.
+Hepsini göreceğiz alternatifleri de göreceğiz.
+O yüzden bölümün sonuna kadar izlemenizi ve bir zorlukla karşılaşırsanız önümüzdeki bölümleri de beklemenizi tavsiye ederim.
+Eğer hazırsanız hemen başlayalım.

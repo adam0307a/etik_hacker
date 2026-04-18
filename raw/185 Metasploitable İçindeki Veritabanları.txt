@@ -1,0 +1,100 @@
+Herkese merhaba arkadaşlar. Bir önceki bölümde SQL kodu yazmayı öğrendik. SQL nedir biraz onunla vakit geçirdik.
+Veri tabanları nasıl veri yazılır nasıl veri çekilir bunlara baktık. Şimdi bu bölümde
+veri tabanlarıyla ilgili açıklara bakacağız.
+Usual setup'ın var yani her zaman kullandığım gibi Metasploitable makinam
+çalışıyor ve Kali makinam çalışıyor.
+İkisi de Net Network'da zaten her zaman bunu kullanıyorduk.
+O sebeple Firefox'u açıyorum ve Metasploitable IP'imi yazarak oradaki dashboarda bağlanacağım arkadaşlar.
+Bunu zaten artık nasıl yapıldığını ezbere biliyorsunuz.
+10.0.2.5 benim için bu IP adresi yazıp
+Metasploitable'ın açılmasını
+bekliyorum.
+Bundan sonra ne yapacağım?
+Tabii ki her zamanki gibi yine web sitelerimden birine gideceğim ve orada kendi içimdeki
+açıkları arayacağım. Bu açıkları nasıl sömürebiliriz bakacağım. Fakat ona geçmeden önce SQL'i zaten gördük nasıl kodunu yazarız nasıl
+iletişim kurarız gördük.
+Bir de size MySQL
+komutunu kullanarak SQL'in içine girip
+kendi uğraşacağımız SQL'i göstereceğim arkadaşlar.
+Ne yapıyorum?
+Metasploitable makiname bağlanıyorum. MySQL
+U
+ROOT yani username root.
+Şu da IP'imiz H10.0.2.5 yazıyorum.
+Normalde buna şifre
+sorması lazım.
+Fakat şifre sormayacak. Bu da
+Metasploitable'ın açıklarından biri.
+Bu şekilde sanki Metasploitable'ı hackliyormuş gibi girebiliriz. Fakat
+şu an bunu size hacking yapmak için vs. anlatmıyorum. Tamamen
+veri tabanlarını göstermek için
+anlatıyorum arkadaşlar.
+Daha veri tabanı açığına aramaya ve sömürmeye girmedik.
+Sadece yabancılığımız olmasın
+hangi veri tabanlarıyla çalışacağız vs. onu göstermek için açtım.
+Şimdi show database'ı istiyorum. Yani veri tabanlarını bana göster diyorum.
+Gördüğünüz gibi MySQL'imizin içinde birçok veri tabanı mevcut.
+Bunlar neydi?
+Excel dosyaları gibi düşünüyor. Ayrı ayrı Excel dosyalarımız var.
+İşte DVWA, Metasploit, MySQL, OWASP, TAN gibi değişik, değişik Excel dosyalarımız mevcut.
+Hepsi ayrı bir
+veri tabanı.
+Bunlardan birini kullanıp
+onun içindeki verilere bakabiliriz.
+Örnek olarak seçebiliriz. Ne bileyim? Örneğin
+use diyerek MySQL diyorum.
+MySQL veri tabanını kullanacağım.
+Şimdi bunun içinde
+MySQL'in içinde neler olacak?
+Tables. Show tables diyorum.
+Neydi tables?
+Bir Excel'deki
+dosyanın sheet'i gibi.
+Yani sayfası gibi.
+Şimdi bu dosyamızın içinde, bu Excel dosyamızın içinde bu sayfalar varmış. Örneğin
+bu tables'lar varmış.
+Bu tables'lardan herhangi birini seçerek
+Select everything yani Select yıldız
+from
+Table ismini yazıyorduk hatırlıyorsanız.
+Select yıldız from
+işte buradan bir tane table seçin
+ve onu yazın.
+Ne bilelim işte tables.preview, timezone diyor, user diyor.
+En şey user, user seçelim.
+Enter'a basalım.
+Sonuna
+noktalı virgül koymamız gerekiyordu. Koymamışım.
+Şöyle yapalım.
+Evet.
+Gördüğünüz gibi
+böyle bir şey varmış bu veri tabanımızın içinde.
+Sanırsam burada user verileri var.
+Onlara ulaştık.
+Çok da anlamlı bir veri tabanı değil galiba. Daha doğrusu içinde çok fazla veri olan
+veri tabanı değil. Şurada bir root user var.
+O kadar. Exit diyelim.
+Tekrar girelim arkadaşlar.
+MySQL'imize. Bu sefer başka bir
+veri tabanı kullanalım ki.
+Örneğimizin bir anlamı olsun. Doğru düzgün bir şey göremedik buradan.
+Show database'ı istiyorum.
+Bu sefer başka bir şey kullanalım. Mesela o wasp-teni kullanalım.
+Genelde zaten bunu hacklemeye çalışacağız.
+Show tables diyorum.
+Tables.
+Bakın bu sefer daha mantıklı şeyler çıktı. Örneğin
+credit card'ı çıktı. Select everything from credit card diyeyim.
+Yine noktalı virgül koymayı unuttum. Her zamanki gibi koyuyorum ve gördüğünüz gibi
+credit card'ı bilgilerini görüyoruz.
+Şu anda bir hacking vesaire yapmak için göstermiyorum bunları size.
+Veri tabanlarımız var. Mevcut.
+Metasploitable'ın içinde ve
+bu veri tabanlarının
+bilgilerini ele geçirmeye çalışacağız.
+Ve web sitesindeki
+yanlışlıkları web sitesinin içindeki açıkları
+kullanarak bu verileri ele geçirmeye çalışacağız.
+O yüzden öncesinde
+vi nelerle uğraşacağız size
+göstermek istedim.

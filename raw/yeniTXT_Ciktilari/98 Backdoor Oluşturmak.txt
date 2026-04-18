@@ -1,0 +1,158 @@
+Evet arkadaşlar şimdi bir önceki bölümde konuştuğumuz sebeplerden ötürü şöyle basit bir şey kullanacağım.
+İşte payload seçeceğim arkadaşlar.
+Windows Metaproter Reverse TCP.
+Ama dediğim gibi burayı aynı tutmakla beraber Reverse HTTP, HTTPS, UDP hepsini deneyebiliriz.
+Zaten belki de yapacağım çalışmayacak sonra işte başka birini deneyeceğiz falan.
+Şimdi onları görelim.
+Ama öncelikle tire tire list, tire options diyerek size bunu opsiyonlarını göstermek istiyorum.
+Çünkü aslında sadece bunu yaparak da bitmiyor iş.
+Bakın MSF Venom payload, Windows slash, bende daha önceden yazılmış galiba.
+Windows slash, şöyle yapınca da hepsi yukarıda çıktı şöyle göstereyim.
+Windows slash Metaproter slash Reverse TCP, tire tire list, tire options.
+Şimdi burada bir şeyi yanlış yazarsanız arkadaşlar.
+Mesela Metaproter yanlış yazarsanız, işte Reverse TCP yanlış yazarsanız çalışmayacaktır.
+Bu çok soru geliyor ya bende çalışmadı diye.
+Mutlaka videoyu durdurun.
+Birebir aynı sını mı yazıyorsunuz?
+Bakın arkadaşlar tek bir harf bile çalıştırmayacaktır.
+O yüzden hani boşu boşuna zaman kaybetmeyin soru cevapla.
+Önce bir doğru yazıyor musunuz ona bakın.
+Doğru yazdığınızda emin olduğunuzda enter'a basabilirsiniz arkadaşlar.
+Enter'a bastığınızda bakın bu payload için, seçili payload için neler var, ne gibi seçenekler var onu gösteriyor.
+Şimdi tek bir payload için bile bir sürü bir sürü bir sürü seçeneği değiştirebiliyoruz istersek.
+Bunu gösterme sebebim de şu.
+Şimdi biz bu seçeneklerle çok fazla uğraşmayacağız açıkçası.
+Değiştirmeyeceğiz çoğunu.
+Şimdi daha doğrusu şöyle bir durum var.
+Şimdi bir tane Basic Options diye bir yer var.
+Burada bizim vermemiz gereken, zorunlu olarak vermemiz gereken bazı şeyler var, metrikler var.
+Mesela host gibi port gibi bunlardan birazdan bahsedeceğim.
+Ama alt tarafta arkadaşlar Advanced Options ileri seviye seçeneklerde ise bizim vermemiz zorunlu olmayan ya da required dedikleri zorunlu aslında.
+Bakın şurada required yes yazanlar.
+Ama zorunlu olanların hepsi zaten bizim için bir default değer olarak atanmış şu anda.
+O yüzden aslında değiştirmemiz çok da zorunlu değil.
+Zorunlu olsa da olmasa da bir sürü seçenek var.
+Bu bir sürü seçeneği söylememin sebebi de şu.
+Bazen bu seçenekleri değiştirmek bile, bu seçeneklerde ufak oynamalar yapmak bile bir backdoor'un çalışmasını ya da çalışmamasını ya da antivirusa yakalanıp yakalanmamasını değiştirebiliyor.
+Hani çok basit 975 tane kod yok aslında burada.
+Çok karmaşık bir yapı var gördüğünüz gibi.
+O yüzden mesela benim çok önemli bir araç bizim için bir sürü şey denememize olanak tanıyor.
+Ve bakın tek bir backdoor içerisinde bile birçok şeyi değiştirebiliyoruz.
+Bunlar ne kadar gerekli? Ne gibi şeyler var?
+Mesela bahsedeyim burada.
+Buraya baktığımızda hepsinin açıklaması burada olmakla beraber arkadaşı isminden de bazen anlayabiliyoruz.
+Ne gibi? Mesela handler SSL cert.
+Yani SSL sertifikasıyla ilgili bir, buna bu arada required no o yüzden buraya da bir şey verilmemiş.
+SSL sertifikası vermek, SSL sertifikasıyla ilgili bir işlem yaptırmak istiyorsak bunu verebiliyoruz buraya.
+Veya ne bileyim aşağı doğru inelim arkadaşlar.
+Session retry total.
+Session retry weight.
+Yani diyelim ki işte karşı taraf çift tıkladı ama o anda bağlantı kurulamadı.
+Ne kadar daha bekleyecek? Kaç kere daha deneyecek? Tekrar deneyecek vs.
+Onların hepsini ayarlayabiliyoruz.
+Ama bunların hepsinin bir detaylı zaten daha önceden verilmiş şeyleri var.
+Mesela session retry weight 10 saniye veya session retry total 3600 saniye.
+Yani 10 saniyede bir deniyor arkadaşlar tekrar bağlanmayı.
+Denemezse 3600 saniye sonra bırakıyor vs. vs.
+Yani kısacası bu detayları değiştirmemize gerek yok ama olduğunu bilin diye gösteriyorum.
+Ama bizim değiştirmemiz gereken iki tane şey var.
+El host ve el port.
+El host bu bağlantının nereye yollanacağı.
+Yani bizim IP adresimiz.
+Kalinüksün IP adresi olacak burada.
+Bir de el port var.
+O da işte hangi porttan geleceği bilginin hangi porttan bize aktarılacağı.
+Şimdi onları yapacağız.
+Ve bunlarla ilgili de bizim handbookumuzda bir not var arkadaşlar.
+Tretret payload deyip işte seçtikten sonra el host'unuzu yazıyorsunuz, el port'unuzu yazıyorsunuz.
+Format'ınızı yazıyorsunuz arkadaşlar.
+Ve de tam ismini yazıyorsunuz işte dosyanızın ismi ne olacak diye sizin için oluşturuluyor.
+Peki el host el port'a ne yazacağız?
+Ya da siz ne yazacaksınız?
+Çünkü herkesin farklı olacak burada.
+Birincisi arkadaşlar ifconfig çalıştırırsanız güncel olan IP adresiniz neyse onu yazmanız gerekiyor.
+Şimdi biz tabi ki bunu yer ala da kullanıyoruz.
+Bu arada ben şu anda Mac'teyim.
+Normal bilgisayarımda değilim.
+O yüzden UTM'de kullanıyorum arkadaşlar.
+O yüzden burada IP adresi mesela benim IP adresim 192.168.64.2 olarak gözüküyor.
+Sizde 10.0.2.15 gözükebilir mesela virtualbox'da.
+Fark etmez 10.0.2.4 gözükebilir.
+Önemli olan şu.
+Ben windows'um da var değil mi?
+Windows da aynı anda çalışıyor.
+Windows'a geldiğimde işte cmd diye aratıp komut istemcisini açarsam.
+Komut istemcisinde de ipconfig çalıştırırsam arkadaşlar.
+Bakın 192.168.64.7.
+Bu da burada.
+Öbürü de aynı anda 192.168.64 ile başlıyor bu da.
+Değil mi bakalım aynı.
+Bu .2 o da .7.
+Şunu diyebilirsiniz ya kardeşim bu backdoor değil mi?
+Hani sadece aynı anda olursa mı çalışıyor?
+Bir bilgisayara eklemek için aynı anda olmamız mı lazım?
+Hayır arkadaşlar değil.
+Bunun tabii ki başka yolları da var.
+Dış ağada da çalıştırabiliyoruz.
+Dış ağada çalıştırmak için öncelikle kendi ip address'imize yani el host yerine buradaki ip address'in değil de public ip adresimizi vesaire yazmamız gerekiyor.
+Biz şu anda adım adım ilerliyoruz arkadaşlar.
+Her şeyi bir anda öğrenemeyiz.
+Önce bu aynı ağada çalıştıracağız.
+Sonra antivirus olayına bakacağız.
+İşte sosyal mühendisliği falan filan öğreneceğiz.
+En sonunda da işte dış ağadaki bir bilgisayara hacklerken sadece ip değişecek orada yani.
+Hani adım adım üstüne koyarak gidiyoruz.
+O yüzden kafanızda bazı sorular camlanıyorsa eğitimi izledikçe cevaplanacak arkadaşlar.
+Öyle aklınızda kalsın.
+Şimdi bunu bir clear edelim ve çalıştıralım.
+Payload'umuzu yazıyorum.
+Windows Meter Preter Reverse TCP dediğim.
+Tamam mı?
+Sonrasında arkadaşlar bir el hostumu vereceğim.
+Dediğim gibi el hostuma ifconfig'te ne gözüküyorsa onu vermem lazım.
+ifconfig yazamadım.
+Bende 192.168.64.2 gözüküyor.
+Kalimde sizde ne gözüküyorsa onu yazmanız gerekiyor.
+Yanlış yazarsanız çalışmaz.
+El portumuza ise kullanılmayan herhangi bir portu yazabiliriz.
+Örneğin 8080, 4545.
+Genelde burada 8080 gibi bir port kullanılır.
+Neden?
+Çünkü HTTP bağlantılar arkadaşlar.
+Yani internete yaptığınız bağlantılar vesaire.
+80 portu, 8000 portu, 8080 gibi portlardan yönlendirilir.
+Oradan gider yani bu bilgiler normalde de.
+Böylece hani bir firewall falan varsa biri izliyorsa bilgiler nereden gidiyor falan.
+Hani onlarla aynı porttan gitsin ki şüphe çekmesin gibisinden 8080 kullanabiliriz mesela.
+Ama açıkçası şu anda hangi şeyi kullandığımız çok önemli değil.
+Hatta çalışmazsa ilk olarak portu değiştireceğim.
+Yani 8080 değil de ne bileyim 4242, 1515 falan gibi bir porttan yollamaya çalışacağım.
+Sonrasında da arkadaşlar ne dedik?
+Şeyi hatırlayayım format ve output'u vereceğiz.
+Tretretre format, egze olacak.
+Egze çıktısı olacak ve tretretre out, işte ismini ne koymak istiyorsanız olacak arkadaşlar.
+Tretretre format egze diyorum.
+Tretretre out ismi diyorum.
+İsmini ne derseniz deyin mesela mybackdoor.egze.
+Hani benim backdoorum.egze gibisinden oluşturabilirsiniz.
+Burada enter'a bastığınızda bu şekilde yazdıktan sonra bakın backdoor.egze oluşacaktır.
+Günce olarak ben bunu nerede çalıştırmışım bu arada?
+Homekali içinde çalıştırmışım.
+Orada çalıştırdığım için homekali içinde oluşacaktır arkadaşlar.
+Bakalım bir şey açmaya çalışalım.
+Homekali'yi açmaya çalışalım buradan.
+Aynen bakın burada dosyam oluşmuş.
+mybackdoor.egze bildiğimiz egze dosyası.
+Şimdi bu egze dosyasını tabi ki ne yapmamız lazım?
+Alacağız diğer tarafta.
+Yani bu dosyayı Windows'a yollayacağız.
+Windows'ta çalıştıracağız.
+Ve çalıştırdığımızda buradan acaba gelen bağlantıyı dinleyebiliyor muyuz?
+Ona bakacağız arkadaşlar.
+Eğer dediğim gibi orada bir sorun olursa şu kodluğu değiştirip bu sefer reverse.http, reverse.udp, portu değiştirerek falan.
+Farklı şeyler deneyerek, farklı seçenekler deneyerek oluşturmaya çalışacağız.
+En baştan birkaç tane de oluşturabilirsiniz tabi ki.
+Ama karıştırmaya gerek yok.
+Bir tek bunu denesek şimdilik yeterli diye düşünüyorum.
+O yüzden burada duruyorum arkadaşlar.
+Bir sonraki dersimizde bunu alıp Windows'a aktarmak için farklı yolları deneyelim.

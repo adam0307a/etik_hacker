@@ -1,0 +1,20 @@
+Arkadaşlar merhaba. Bu bölümümüzde Shodan dediğimiz bir araba motoru üstünde konuşacağız ve bununla birlikte ne yapabiliriz, ne işe yarıyor bunun üstünden biraz geçeceğiz.
+Şimdi Shodan ya da Shodan artık nasıl telaffuz etmek istiyorsanız Internet of Things dediğimiz internet kullanım bir servis çalıştıran objelerin,
+Örneğin evimizde kullandığımız elektrik süpürgesi de olabilir bu buzdolabı da olabilir, web cam da olabilir fark etmez bütün IP adreslerinin üstünde çalıştırdığı portları tagleyen ve bunları kategorize eden bir arama motoru aslında.
+Ne işe yarıyor dediğim gibi gidiyor IP'leri tagliyor, IP'ler üstünde çalıştırılan portları buluyor. Hani nmap gibi düşünün fakat nmap kadar detaylı değil ve daha çok internet of things'e odaklanan işte efendime söyleyeyim uyduların servislerini, web cam'lerin servislerini tagleyen bir arama motoru.
+Ve tabi bunu düşünürseniz eğer bütün dünyadaki bu cihazları teklemeye çalışan çok büyük bir veri tabanı oluşturuyor ve bu sayede aslında bu cihazların güvenli olup olmadığını açıklar barındırıp barındırmadığını görebiliyorsunuz ve büyük bir veri tabanına erişiminiz oluyor.
+Şimdi burada dikkat etmemiz gereken şey şu bu bölme kadar devamlı biz yaptığımız bütün uygulamalarda aslında gerçek hacking deneyimleri yaptık ve kendi virtual box'ımız üzerinde sanal bir işlemlerde bunu güvenli bir şekilde yaptık ve yasal olmayan hiçbir şey yapmadık.
+Şimdi burada gerçek IP'lere iş gidiyor o yüzden yasal olmayan bir şey yapmamız için burada hackleme işlemi yapmayacağız arkadaşlar burada tamamen bilgi toplama amaçlığı bu açık kaynak bu daha doğrusu herkesin kullanımına açık olan şödeni kullanarak bir şekilde işlemlerimizi yapacağız.
+Fakat bir adım ileriye gitmeyeceğiz sizin de gitmemeniz gerekiyor tamamen güvenli mi güvensiz mi şu IP'lerde neler var vesaire bunlara bakabiliriz.
+Fakat bir açık bulduğumuzda girip bunu hacklemek yasal olmayacaktır o sebeple hackleme işlemini yapmıyoruz hatta ve hatta şu an gördüğünüz gibi Kali Linux içerisinde bile değilim yani Kali Linux'üm çalışıyor oraya da birazdan gideceğiz orada da birkaç işlem yapacağız.
+Fakat hackleme yapmayacağız dediğim gibi şimdi şöyle girdiniz şodan nokta ayo web adresi veya Google'a şodan yazıp bulabilirsiniz arkadaşlar ve burada gördüğünüz gibi bir hesap kısmı var hesap oluşturmak ücretsiz hesabınızı sadece email ve şifre vererek oluşturabilirsiniz.
+Arkadaşlar buradaki login veya register kısmına tıklayarak yapmak isteyebilirsiniz hatta şöyle yapayım my account'a tıklarsam eğer gördüğünüz gibi şu şekilde bir sayfa açılıyor buradan çıkış yapayım siz daha iyi görürsünüz şu şekilde bir ekrana geliyorsunuz.
+Eğer ki hesabınız yoksa buradan registre tıklarsanız işte kullanacağı da şifre ve email vererek hesabınıza oluşturabilir ve email'inize düşen linke tıklayarak aktif hale getirebilirsiniz.
+Bundan sonra hesabınıza giriş yapmanız gerekiyor.
+Ben mesela atılsam koydum kendi hesabımın ismini bir tane de şifre verdim ve şu şekilde size bir hesap oluşturuyor.
+Bu hesaptı arkadaşlar bir tane API ki veriyor bununla ilgili bir işlem yapmayacağız şu anda kendi payton kodlarınızı vesaire yazıp şodanı öyle kullanmak isterseniz oldukça artık ileri seviye işlemler yapmak isterseniz bunu kullanıyorsunuz.
+Fakat biz onlara girmeyeceğiz. Daha genel olarak şoden ile nasıl biz işte IP'leri aratırız, scan ederiz, web cam'leri buluruz vesaire bunu göreceğiz.
+Bu bölüme ekleme sebebi arkadaşlar bir size genel kültür olması eğer gerçekten ileride siber güvenlik uzmanı olursanız bunu kullanmanız gerekebilir.
+İki bununla ilgili çok talep geldi özellikle Mr. Robot dizisinde sanırsam bu geçti ve bunu izleyen arkadaşların hepsi ya hocam orada web cam'ları hackliyorlardı nasıl yapıyorlar bu şölden nasıl kullanılıyor bize gösterin dediler.
+O sebeple arkadaşlar ben de bu bölüme ekleme gereği duydum.
+Şimdi buraya girdiyse ve hesabınıza oluşturduysanız burada duralım bir sonraki dersimizde hemen web cam'leri artarak mesela işlemlerimize başlayalım.

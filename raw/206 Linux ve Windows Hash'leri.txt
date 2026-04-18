@@ -1,0 +1,57 @@
+Arkadaşlar merhaba şimdi burada bu bölümümüzde Linux hashleri nedir nasıl oluşturulur
+Windows hashleri nedir ne kullanır onun üzerinde biraz konuşacağız ondan sonra hemen zaten
+kırma işlemlerine geçeceğiz dediğim gibi birincisi Linux içerisinde etsi password
+etsi password'e daha önce bakmıştık bazı sızma testleri yaparken ve orada bazı aslında
+dosyalar görmüştük ve etsi shadow içerisinde bunlara nasıl bakılıyor nasıl birleştiriliyor
+vesaire hepsini göstereceğim şu an için sadece bilmeniz gereken Linux'te bir yerde
+şifrelerimiz kaydediliyor ve tabii ki işte hashli bir şekilde kaydediliyor burada Linux'de
+kaç tane algoritma kullanılıyor arkadaşlar MD5'de kullanılabilir, SHA-512'de kullanılabilir,
+SHA-256'de kullanılabilir. Tabii SHA-512 en güvenli olanı oldukça uzun oldukça karmaşık
+bir algoritmadan geçiyor buradaki rakamları oluşturabilmek için burada öncelikle hangi
+algoritmanın kullanıldığını anlamamız gerekiyor. Buraya baktığımızda zaten hani bu kadar
+uzunsa zaten anlıyoruz yani uzunluğundan bile ilk bakışta anlayabilirsiniz fakat anlamanın başka
+yolları da var onun için de buradaki şeyi hash'i okumamız gerekiyor nedir bir ilk başta gösterdiği
+kullanıcı adıdır ve burada bütün farklı kompartımanlar farklı bölümler iki nokta üst üsteyle
+birbirinden ayrılır. Şimdi kullanıcı adını görüyoruz root root iki nokta üst üsteden sonra bir tane
+dolar işareti görüyoruz burada da gördüğünüz gibi dolar işareti görüyoruz. Eğer 1 görüyorsanız burada
+bu MD5'dir 6 görüyorsanız SHA-512'dir arkadaşlar fakat işte 5 ya da 5S görüyorsanız bu SHA-256'dır.
+Şimdi 512 olduğunu buradan 6'ya bakarak anlıyoruz ki zaten o kadar uzun ki yine anlayabilirdik yani
+hiç bakmasak bile bu da o kadar kısa ki MD5 olduğunu ilk bakışta anlayabilirdik. Örneğin bizim
+örneklerimizden yola çıkacak olursak bu gerçekten Kalinüks'ten aldığım bir hash birazdan zaten
+nasıl alındığını ve nasıl yapıldığını göstereceğim. Bu da Metasploitable'dan aldığım bir hash yani
+oldukça gördüğünüz gibi basit bir hash. O yüzden hani güvenlik seviyesine göre daha karmaşık
+SHA-256, SHA-512 gibi farklı algoritmalar bekleyebiliriz. Süper. Peki bu iş bir buradan sonrası ne oluyor?
+Yani dolar işareti var tamam anladık. E dolar işaretinden sonrası zaten işin kendisi. Yani burada buraya
+var yani iki nokta üst üsteye kadar hash'in kendisi arkadaşlar. Sonra işte kullanıcı gruplarını
+vesaire görüyoruz. Ama burada esas önemli olan ilk kullanıcı adı sonra hangi algoritmanın
+kullandığı sonra da hash'in kendisi geldiğini anlamak ve böylece hangi algoritmanın kullanıldığını
+anlamaya çalışmak. Sonra Windows'a gidecek olursak da Windows'ta ise hash'ler daha garip bir şekilde
+kullanılacak. Yani daha garip derken farklı bir algoritmayla kullanılan algoritma LM ve NTLM dediğimiz
+bazı algoritmalar. Şimdi LM ve NTLM'in farkı nedir ve ne iş yaparlar ondan bahsedeceğim. Ama
+başlangıcı yani hash'in başlangıcı Linux'ten çok farkı yok. Kullanıcı adı ve kullanıcı grubuyla
+başlıyor. 500 admin grubu demek bu arada. Aklımızda olsun. En görmek istediğimiz şey çünkü admin
+grubu, mkx ile bir kullanıcının şifresini ele geçirirsek o sistemde istediğimiz birçok şey
+yapabiliriz. Sonrası önemli bir LM var burada LM hash'i var ve iki nokta üst üste var. Sonra
+NTLM hash'i var. Şimdi ikisi de bir algoritma arkadaşlar. NTLM daha güvenli olanı, LM'de daha
+eski olanı. Daha eski derken ne gibi mesela eskiliği var veya niye daha zayıfmış da NTLM
+getirilmiş. LM'de paraloda harf var ise büyük harflere çevriliyor. Yani tabii ki paraloda
+harf olur çünkü herkes ya kimse 1 2 3 4 5 6 gibi basit bir şey koymaz. En azından password 1 2 3 4 5 6
+koyar ama illa bir harf olur. Varsa onu büyük harfe çeviriyor. Yani küçük büyük harf kullanmanızın
+işte bir şey oluşturmadığını, bir farklılık oluşturmadığını görürsünüz. Eğer bir LM şifresi
+oluşturmaya çalışırsanız. Eğer parolonuz 14 karakterden uzunsa onu hiç almaz. Yani 14 karakterden
+sonrasını hiç kullanmaz arkadaşlar. Ondan sonra da tabi bu arada parola ve şifrenin de terimsel olarak
+farklılıkları var. Tabii ki biliyoruz. Hani biraz önce söylediğim gibi brute force ve dikşinereyi
+nasıl günlük konuşmada aynı şey gibi kullanıyoruz. Parola ve şifre de aynı şekilde arkadaşlar. 14
+karakterden uzunsa yine dediğim gibi ilk 14 karakteri alır. Bu da bir güvenlik zafiyeti veya işte
+güvenlik azlığı diyeyim yani. Zafiyet demeyeyim. Bütün bunları düşününce daha da NTLM'e göre bir
+farklı şeyleri var, zayıflıkları var. O yüzden NTLM'i geliştirmişler. Şu anda şifremizde biraz da
+Windows'un eski versiyonlarıyla uyusun diye hem LM halini hem NTLM halini şu şekilde büyük bir hash
+halinde görebiliyoruz arkadaşlar. Bunu da tabii ki yine aynı yöntemlerle crack etme şansımız var.
+Bu paraloları da kırma şansımız var. O sebeple Linux'te nelerle karşılaşacağız gördük. Windows'da
+nelerle karşılaşacağız gördük. Biraz bunların üstünde duralım. En başa dönecek olursak ya hani işte
+zip kırmayı da öğrenecektik. Hydra'dan da konuşacaktık. Yapacağız. Bunları da yapacağız
+arkadaşlar. Bunları da öğreneceğiz. Ama önce bir bu işin gerçekten en çok karşınıza çıkabilecek.
+Siber güvenlik görevlisi uzmanı olduğunuzda en çok karşınızda bulacağınız konuları bir halledelim.
+Ondan sonra oraya da geleceğiz. O sebeple burada duruyorum. Kalinüks'ünüzü açmanızı tavsiye ediyorum.
+Bir sonraki derste yavaştan hash'leri nasıl alıyoruz onu göstereceğim. Ondan sonra da hemen bunları
+kırmaya doğru gideceğiz.

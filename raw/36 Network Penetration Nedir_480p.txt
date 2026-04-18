@@ -1,0 +1,30 @@
+Merhaba arkadaşlar. Şimdi bu bölümümüzde Network Penetration Testing yani network sızma testlerine başlıyoruz.
+Burada daha çok kablosuz A'lara nasıl sızarız? A'lara bağlanmadan önce ayarlarımızı nasıl yaparız?
+Kablosuz A'lar hakkında bilgi nasıl toplarız?
+İşte kablosuz A'lardan kullanıcılar nasıl düşürülüyor? Hackerlar bunları nasıl yapıyor?
+Kablosuz A'ların parolalarını nasıl kırıyorlar?
+Bunlar üstüne konuşacağız ve daha da önemlisi A'a bağlandıktan sonra yapılacak işlemleri göreceğiz.
+Yani önümüzdeki birkaç bölüm boyunca A içi saldırıları işleyeceğiz. Ondan sonra A dışı saldırılara devam edeceğiz.
+Örneğin direkt başka bir ülkede başka bir şehirdeki bir bilgisayarınıza hackleriz, web sitelerini nasıl hackleriz vs.
+Hani hackerlar bunları nasıl yapıyor? Kendimizi bunlara karşı nasıl koruruz?
+Bunlar üstünden devam edeceğiz ama ilk başta A içi başlıyoruz.
+Bunu yapmanın birkaç tane sebebi var. Yani neden bundan başlıyoruz?
+Birincisi network temellerini öğrenmek, A içindeki temellere öğrenmek, işte MAC adresi nedir, ARP nedir, ortadaki adam nedir.
+Bunları öğrenmek bize Sibel güvenlik ile ilgili birçok temeli daha iyi anlamamıza olanak tanıyan şeyler.
+O sebeple buradan başlıyoruz. Aslında bu bölüm oldukça zahmetli bir bölüm.
+Neden? Çünkü örneğin WiFi A'larını kırabilmek için bir tane kablosuz USB WiFi kartına ihtiyacımız olacak.
+Ekstradan bir maliyet. Belki aranızda almak istemeyenler olacak, belki zaten elinde olanlar olacak vs.
+Onu bağlarken vakit kaybedeceksiniz.
+Ama bütün bunları yapma sebebimiz dediğim gibi, sağda solda ücretsiz WiFi'ye girelim diye değil, bütün bunların temellerini öğrenelim.
+Network'un temellerini öğrenelim ve bunları daha keyifli bir şekilde öğrenelim.
+Yoksa sunum üstünden yapardık, açardım başardım. İşte efendim A içi saldırılar nedir, man in the middle nedir, ortadaki adam nedir, ARP nedir, MAC adresi nedir.
+Hani sunumlar üstünden bunları, slide'lar üstünden görürdük ama kimse bir şey anlamazdı çünkü pratik edemezdik.
+Bunları daha keyifli bir hale getirmeye çalışacağız. Ne bileyim kendi evimizdeki modemi hacklemeye çalışacağız.
+Yine hani izinsiz bir şey yapmayacağız. Tamamen yasal sınırlar içerisinde bunları deneyeceğiz.
+Ama tekrar söylüyorum bunu yapmak zahmetli olacak. Yani bir USB WiFi kartı almak zorunda kalacaksınız.
+Bunu kurmak zorunda kalacaksınız, birçok testi yapmak zorunda kalacaksınız ama bütün bunları öğreneceksiniz.
+Birazdan zaten bahsedeceğiz eğer bunları yapmak istemiyorsanız mesela ekstra bir para harcamak istemiyorsanız, böyle bir alet almak istemiyorsanız hiç sorun değil.
+Yani eğitimin geri kalanı için sizin için bir risk oluşturmaz o zaman ne yapılması gerektiğini de anlatacağım merak etmeyin.
+Ama bu bölüm boyunca A içi saldırıları, bu önümüzdeki birkaç bölüm boyunca A içi saldırılara odaklanacağımızı en baştan söyleyeyim dedim.
+Keyifli bölümlerdir arkadaşlar mutlaka izlemenizi, uygulamanızı, not almanızı tavsiye ederim.
+Şimdi burada duralım. Bir sonraki dersimizde neden WiFi kartı almak zorundayız, almazsak ne olur, alırsak hangilerini almalıyız, bunlar üstünden konuşalım.

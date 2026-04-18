@@ -1,0 +1,247 @@
+Evet arkadaşlar burada notlarımızda da göstermek amaçlı size burayı açtım.
+MSF konsolu açtığımızda Use Exploit Multi Handler dediğimiz bir modülü kullanırsak Metasploit'ın içerisinde
+hani nasıl daha önce use deyip işte sistemlerdeki açıklara göre bazı modülleri kullanmıştık.
+Burada da Multi Handler diye bir modül var.
+Bu modül içerisine de işte bağlantı nereden nereye gelecek falan gibi şeyleri yazarak kullanmaya başlayabiliyoruz direkt.
+Nedir hemen göstereyim.
+Gösterence daha kolay olacak ama notlarda da dursun diye yazdım.
+Bakın use, MSF konsol yazıp bunu açmıştık hatırlarsanız.
+Use Exploit Multi Handler tamam mı?
+Şimdi Exploit Multi Handler'ın içine girdik burada clear çalıştırılıyor mu?
+Evet süper.
+Şimdi bir Show Options çalıştıracağım.
+Show Options çalıştırıldığımda benim hangi payload'u kullandığım hangi Elhost, Elport'da dinleme yaptığım vesaire hepsi burada bana gösteriliyor.
+Aynı biz nasıl payload oluştururken yani bir backdoor oluştururken Elhost, Elport yazmıştık.
+Burada da yazmamız gerekiyor.
+Aynılarına arkadaşlar mesela port 44 44 gözüküyor.
+Biz ne yazdık?
+80 80.
+İşte host gözükmüyor kendi IP adresimizi yazacağız.
+Aynı şekilde show payload yazarsak buraya payload yazarsak arkadaşlar.
+Burada yine hani MSF konsol MSF Venom'da payloadları oluştururken olduğu bütün seçenekler bakın burada da var.
+900'ten falan payload çıktı burada tamam mı?
+İlk oluşturduğumuzda bakın Generic Shell Reverse TCP diye bir şey çıkmış.
+Ben bunu değiştirebilirim.
+Çünkü ben bunu kullanmadım değil mi?
+Ben ne kullandım?
+Windows, Metapriter ve Reverse TCP kullandım.
+Büyük ihtimalle bu generic olduğu için yani işte eğer Reverse TCP ise hepsinde çalışacaktır.
+Ama illa ki bunu denemeden önce veya denedikten sonra şey yapabilirsiniz.
+Yani değiştirmek istiyorsanız payloadu arkadaşlar.
+Ki değiştirelim mesela Set payload Windows Metapriter Reverse TCP yapabiliriz.
+Tamam mı?
+Biz ne oluşturduysak mesela Reverse TCP oluşturduk o yüzden böyle yazıyorum.
+Mesela Windows Metapriter Reverse HTTPS oluşturusaydık Set payload Windows Metapriter Reverse HTTPS yazabilirdim.
+Ve bundan sonra Show Options dersen artık bakın TCP kullandığımızı Windows Metapriter Reverse TCP kullanacağı belli.
+Bunu yapmanın da dezavantajı şu dediğim gibi şimdi Reverse TCP çalışmazsa yeni bir backdoor oluşturacağım.
+Reverse HTTPS mesela sallıyorum veya portunu değiştireceğim falan.
+O zaman buradan da gelip yine Set payload deyip o şeyi değiştirmem lazım.
+Ama tekrar Windows Metapriter Reverse HTTPS falan yazmam lazım.
+Kısacası MSF Venom ve MSF Konsol aynı şey olduğu için aynı üreticiden çıktığı için birbiriyle çok senkronize çalışıyorlar.
+Birinde ne kullandıysanız öbüründe de payload olarak aynısını seçip devam edebiliyorsunuz.
+Ama unutmamamız gereken şey bir Set Lhost deyip host Lhost yazmak tamam mı?
+Lhost'umuz neydi? IP adresimizdi yine unuttum hemen ifconfig çalıştırayım bakayım.
+192.168.64.2 sizde neyse onu yazmanız gerekiyor arkadaşlar.
+Mesela 10.0. bilmem neyse Set Lhost deyip onu yazmanız gerekiyor.
+Ve Set Lport dedikten sonra da vektörü oluştururken hangi portu yazdıysanız onu yazmanız gerekiyor arkadaşlar.
+Diğer türlü çalışmaz.
+Ve bu ikisini de verdikten sonra bakın hep aynı şey bu arada yine Set deyip parametre adını deyip değerini yazıyoruz.
+Set deyip parametre adını verip değeri yazıyoruz.
+En son Exploit Tire J Tire Z.
+Şöyle boşluk bakın Exploit boşluk Tire J Tire Z.
+Şöyle ikisini de yazabilirsiniz arkadaşlar.
+Çalıştırırsak Tire J Tire Z şu manaya geliyor.
+Arka planda çalıştırmaya devam ediyor bunu tamam mı?
+Şu anda bu çalışıyor arkada dinliyor.
+Şunu dinliyor 8080 portundan bir bilgi gelirse hemen session açacağım burada diyor.
+Tamam mı?
+Şimdi daha gelmedi ne zaman gelecek?
+Ta ki karşı taraftaki kullanıcı yani kurban olan kullanıcı buraya gelecek.
+Buna çift tıklayacak arkadaşlar.
+Soracak tabii ki ya bak çalıştırıyon da sıkıntı olmasın falan filan diye bize bir şey verecek.
+Ama ben bunu çalıştırırsam eğer gerçekten şu anda Kallinux'a gidecek olursam arkadaşlar.
+Bakın hemen Meterpreter Session birinci açıldı diye bana gösteriyor.
+Yani karşı tarafı hacklemeyi başardık.
+Enter'a basacağım.
+Şimdi Enter'a bastıktan sonra şu anda o session arka planda açık.
+Sessions, session'lar, Tirelle yani session'ları bana listele dersem arkadaşlar.
+Bakın gösteriyor.
+Bir tane Meterpreter Session açık ve Windows'ta atıl diye bir şeyi hackledik diye ve
+192.168.64.2 ile 64.7 arasında bir bağlantı var diye bize gösteriyor arkadaşlar.
+Ve burada bir ID var.
+ID1 diyelim.
+Sessions ID1 diye gösteriyor.
+Sessions Tire1 yazarsam zaten direkt 1 ile etkileşime geçmeye başlıyor.
+Şu an karşı bilgisayara bağlandık.
+Eğer şu dakika itibariyle bu session açıldı ve kapandı diyelim.
+Mesela died derse, öldü falan derse demek ki backdoor'da bir sorun var demektir.
+Orayı anlatacağım.
+Şimdilik durum bir şey yapmayın yani.
+Bir sıkıntı yapmaya gerek yok ama şu şekilde açıldıysa.
+Mesela Meterpreter Session'un içerisindeyiz.
+LS dediğimde ben enter'a bastığımda artık buradaki LS bizim bilgisayarımızda değil.
+Karşı tarafta çalıştırılıyor.
+Bakın C, Users, Atıl, Downloads bu Windows'u gösteriyor bana.
+Bakın Chrome Setup Xe şu an bildiğiniz bu bilgisayarı gezebilirim.
+CD.Nokta çalıştırabilirim.
+Yine LS çalıştırabilirim.
+Ve öyle yaptığımda işte bakın karşı tarafın, karşı bilgisayarın bütün dosyalarını görebiliyorum şu anda.
+Dökümanlarına girebilirim, Downloadlarına girebilirim, Desktop'ına gidebilirim.
+Çok bir şey yok bilgisayarımızda da.
+CD, Desktop deyip LS deyip mesela masa üstünde neler varmış Atıl'ın görebilirim.
+Hiçbir şey olmadığı için.
+Gözükmüyor şu anda da.
+Sizinfo çalıştırabilirim.
+Sizinfo çalıştırdığımda arkadaşlar işte Windows'u hacklediğimi falan görebilirim.
+Tam göremiyor bakın.
+11 hackledim ben 10 gözüküyor falan ama hani Windows olduğunu biliyoruz hemen hemen.
+Hani şu anda ben bunu karşı bilgisayarı hackledim ve bilgisayarın içerisinde gezinebiliyorum.
+Sonrasında ilerleyen bölümlerde işte bu Metapirter Session'la daha neler yapabiliriz.
+İşte nasıl bilgisayara şey yükleyebiliriz falan onları da göreceğiz de basit yani mesela Help yazarsak Metapirter Session'ın içerisinde
+çalıştırabildiğiniz bütün komutları her şeyi gösterir size.
+Örneğin mesela screenshot vs. onları deneyebilirsiniz ya.
+Mouse karşı tarafın mouse'unu ele geçirmek karşı tarafın ekran görüntüsünü almak.
+Mesela şuradan göstereyim.
+Record Mic karşı tarafın mikrofonunu kaydetmek.
+Webcam karşı tarafın webcamini açmak falan gibi bir sürü şey bunun içerisinde bulunuyor.
+Mesela screenshot çalıştıralım.
+Bunların hepsi çalışmak zorunda değil bu arada.
+Ama mesela screenshot diye bir şey çalıştırdım.
+Hemen geleyim buradan open folder diyeyim.
+Nereye? Home, Kali diye bir şeyin altına kaydettim diyor.
+Bakın kaydetmiş karşı tarafın ekran görüntüsünü aldım.
+Yani karşı taraf bilgisayarında şu anda ne yapıyor?
+Onu görebiliyorum. Bayağı hackledim yani.
+Hani dediğim gibi buradaki şeyleri çalıştırarak işte metapirter'ın güzelliği bu.
+Bana her şeyi veriyor.
+Bunu normal netcat'tan yapamazdım.
+Record Mic mesela karşı tarafın şu an bir mikrofonu yok da.
+Record Mic şunu çalıştırsaydım karşı tarafın mikrofonunu kaydederdi.
+İşte webcam chat açsaydım karşı tarafın webcam'ini kaydederdi.
+Büyük ihtimalle webcam falan yok arkadaşlar.
+Bir deneyim webcam list çalıştırayım mesela.
+Gördüğünüz gibi karşı tarafta webcam diye bir şey yok yani şu anda çalışmıyor.
+O yüzden her şeyi yapabilirim.
+Shutdown derim karşı tarafın bilgisayarını kapatırım falan filan.
+Kill derim karşı tarafın çalıştırdığı bir programı öldürebilirim kapatabilirim falan filan.
+Karşı tarafı dediğim gibi bu dakika itibariyle komple hackledim.
+Peki eğer gerçekten bu session açıldığında,
+Matterpreter'de Clear çalıştıramıyorum.
+Background çalıştırabilirim.
+Bu session'i yine arka tarafa alabilirim.
+Clear şimdi çalıştırayım.
+Sessions El dersem yine karşı tarafın session'ı duruyor bakın ben de hazır olarak.
+Şimdi bu diyelim ki açtığınız yani bilgi geldi buraya ama sonra died dedi.
+Öldü bağlantı kapandı.
+Birçok şeyden olabilir arkadaşlar.
+Çok büyük ihtimalle Windows'un defender'ı yakalamıştır bu bağlantıyı ve kapatmıştır silmiştir etmiştir.
+Öyle bir durumda başka backdoor'lar deneyeceğiz.
+En kolay şu anki bilginizle hemen yeni bir backdoor oluşturabilirsiniz.
+Ne gibi yani çok örnek olması amacıyla yapıyorum.
+Sizin yapmanıza gerek yok da.
+Şimdi biz ne oluşturmuştuk?
+MSF Venom, Payload, Windows, Matterpreter, Reverse, TCP.
+Mesela ne bileyim Reverse, HTTPS oluşturabilirim.
+Elhost aynı.
+Portu aynı tutabilirim, değiştirebilirim istersem.
+Değiştireyim mesela 4545 yapayım fark etmez.
+Format egze olsun yine.
+İsmini de değiştireyim.
+My backdoor egze olmasın.
+My HTTPS egze olsun mesela sallıyorum.
+Bunu oluşturduğumda yine bu home kalinin içerisinde My HTTPS egze kayıt olacaktır.
+Yine My HTTPS egzeyi katlayıp.
+Sonra efendim söyleyim yine var www.html backdoor içerisinde gelip yapıştırıp.
+Yine root olarak açmam lazım tabi ki başka türlü yapıştıramam buraya.
+Paste'i buraya yapıştırabilirim.
+E karşı taraf artık bunu da görecektir arkadaşlar.
+Ama şimdi ne yaptım?
+Portu 4545 değiştirdim değil mi?
+Öyle olunca arkadaşlar burada artık bu session meshunu gözden çıkaracağız tabi ki.
+Bunu kapatacağız.
+Exit diyelim mesela buraya.
+Bakın diyor ki şu an birini hackledin diyor.
+Aktif session var çıkmakta emin misin diyor.
+Exit ye çalıştırın diyor çıkmak istiyorsan.
+Çıktım arkadaşlar yapacak bir şey yok hani onu gözden çıkardık artık.
+MSF konsolu çalıştırdım.
+Yine use exploit multi handler'ı kullandım arkadaşlar tamam mı?
+Yine generic shell diyor.
+Olmaz set payload windows meterpreter reverse HTTPS kullandım bu sefer.
+Show options dersem bakın yine elhost elport soracaktır bana.
+Elhost'u güncel şey neyse 192.168.64.2 miydi bizimki?
+Bakalım şuradan ifconfig çalıştıralım.
+192.168.64.2 süper.
+Onu verebilirim.
+Elport'u ne vermiştik arkadaşlar biraz önce oluştururken?
+4545, 4545'i çalıştırabilirim.
+exploit.jz'i yine çalıştırabilirim burada.
+Şimdi bu dinlemeye başlıyor.
+Ne yapacağım?
+Windows'a geleceğim.
+Windows'a geleyim mesela.
+Yine gideyim oraya bu sefer öbürünü indireyim.
+192.168.64.2 backdoor'a gideyim.
+Bu sefer 2 backdoor da gözükecektir arkadaşlar.
+HTTPS.exe'yi indirdim.
+Yine dedim ki indir kardeşim ne yapıyorsan yap indir dedim.
+Yine bana sıkıntılar çıkarttı burası.
+Thread falan buldu indirtmedi.
+Hemen bakalım security kapalı mı çalışıyor mu falan diye.
+Şuradan geleyim.
+Security'lerin kapalı olduğundan emin olalım arkadaşlar.
+Dedim gibi ben şey diyebilirim size yakalanıyor kardeşim bunlar.
+Yakalansın arkadaşlar.
+Dedim gibi yakalanmayanları nasıl yapılıyor?
+Onunla ilgili de konuşacağız birazdan.
+Sıkıntı değil biz şu an deneme amaçlı yapıyoruz.
+Yine indireyim bunu.
+Hatta şunu bile söyleyebilirim size.
+Bunu indirdiniz ya myHTTPS gözüküyor.
+Kesin yakalanmamasından %100 emin olmak için şey bile yapabilirsiniz.
+Mesela bu şeyin içerisinde virus threat protection içerisinde arkadaşlar.
+Exclusions diye bir yer vardır.
+Exclusions'a tıklarsınız.
+Ve add an exclusion deyip mesela myHTTPS'i hiçbir şekilde şey yapma.
+Hani scanlame sıkıntı çıkartma diye bile seçebilirsiniz.
+Çalışıp çalışmadığından emin olmak için yani.
+Test etmek amaçlı.
+Ve bunu seçtiyseniz real time'da kapalıysa.
+Artık yine myHTTPS'e çift tıkladığında kullanıcı bunu çalıştırdığında.
+Karşı tarafın Kali Linux'e yine bakın.
+Metroporitor session açıldı.
+Buraya gelecektir yani.
+Yine sessions TRL'ye çalıştırıp session 1'in açık olduğunu görebilirsiniz.
+Sessions 1 yapıp bu sefer onla etkileşime geçebilirsiniz.
+Ve yine işte screenshot'ını alabilirsiniz.
+LS çalıştırabilirsiniz.
+Hani hackledik o bilgisayarı gördüğünüz gibi.
+Yine bakın screenshot'ı açayım şuradan.
+Bakın yeni bir screenshot alınmış.
+Son halini karşı tarafın neler yaptığını her şeyi görebiliyoruz falan filan.
+Süper bakın işte backdoor dediğimiz bu.
+Karşı tarafa bir dosyayı çalıştırmayı ikna ederseniz.
+Bu şekilde komple bilgisayarını ele geçirecek her şeyini.
+Mikrofonunu, webcamını, screenshot'ını, parolularını vs. her şeyi görebilecek kadar etkin hale getirebiliyorsunuz.
+Ama buradaki zor olan kısmı da gördünüz.
+Aslında zor olan kısım karşı tarafta yani Windows'ta bunu biraz daha çalışabilir bir hale getirmek.
+Yani antivirus'ün görmeyeceği, antivirus açıkken de çalışabileceği bir hale getirmek.
+Onun için de işte mesela Fat-Rat kullanımını göstereceğim.
+Bu MSF Venom'la da farklı alternatifleri deneyerek işte ne bileyim Windows'la,
+Metapriter'i değil de Shell deneyip veya ne bileyim Reverse UDP, HTTPS, HTP vs. hepsini ayrı ayrı deneyip.
+Farklı portlar deneyip daha bilgisayarın yiyebileceği,
+Windows Security Defender'ın algılanmayacağı bir hale getirmeye zaten çalışabilirsiniz yani.
+Ama hani oldu denediniz, hepsini yaptınız, çalışmadı.
+Ne yapacaksınız işte Fat-Rat ile deneyebilirsiniz.
+O daha önce gösterdiğim Veeel ile deneyebilirsiniz falan filan.
+Farklı şeylerle deneyebilirsiniz.
+Bir sonraki bölümde dosyaları mesela JPEG gibi göstermeye ve işte isimlerini değiştirmeye falan filan gibi işleri yaptıkça
+zaten antiviruslerin de yakalması bir tık daha zor oluyor ama yine %100 şey olmuyor.
+Neden? Ona başarı yakalayacağız diye bir şey yok yani.
+Ama bu başarıyı nasıl arttırabiliriz ve nasıl üstünde daha çalışabiliriz?
+Onunla ilgili de konuşacağım arkadaşlar.
+O yüzden burada duruyorum.
+Burayla artık işimiz bitti.
+Yani şöyle yapabiliriz işte exit diyebiliriz.
+Komple bütün session'ları bilmem neleri vesaire kapatabiliriz.
+Buradan çıkabiliriz ve bir sonraki bölümde buluşup diğer işleri nasıl yaparız biraz da ondan konuşalım.

@@ -1,0 +1,104 @@
+Evet arkadaşlar şimdi bilgi toplama konusundaki ilk dersimize başlayalım.
+Ve daha önceden gördüğümüz ve kullandığımız bir aracı kullanalım.
+Bu aracın adı Malt Ego.
+Belki bunu sosyal mühendislik dersinden hatırlıyorsunuz.
+Hatta web sitelerine karşı da kullanmıştık bir örnek olması açısından.
+Şimdi yine aynısını yapacağız.
+Ve bu sefer tabii bulduğumuz sonuçları, bulduğumuz bilgileri...
+ilerleyen bölümlerde hacklemek için kullanacağımızdan ötürü daha mantıklı gelecek size.
+Malt Ego benim için burada yüklü. Daha önceki derslerde de yüklemiştik.
+Oldu da bir şekilde silindiyse veya daha önce yüklemediyseniz...
+apt-get install malt-ego-ce yazarak yükleyebilirsiniz.
+Bu şekilde sizin applications folderınızda ya da bu sol tarafta favorites'ın içinde çıkacaktır.
+Tıklayarak açabilirsiniz arkadaşlar.
+Eğer ilk defa kuruyorsanız ilk defa açıyorsanız...
+açılması belki biraz daha uzun sürebilir.
+Özellikle ilk açılışta sizin kayıt olmanızı isteyebilir.
+Ben zaten daha önce açtım ve daha önce de kayıt oldum.
+O sebeple bende direkt bu şekilde açılacak.
+Siz de belki kayıt olup öyle devam edebilirsiniz.
+Daha önce overview'unu anlattım.
+Yani nerede neler var, nasıl kullanılıyor vs.
+Üstünden uzun uzun geçmiştik malt-ego ile ilgili.
+O yüzden çok fazla detaylara girmeyeceğim.
+Yeni grafiğe tıklayarak sol üst taraftan hemen web sitesi üstünde...
+bir bilgi toplama işine gireceğim.
+Aslında bu yapacağımız işlemi birçok farklı araçla da yapabiliriz.
+Fakat malt-ego biraz daha yapısal, daha grafik.
+Hepsini bir arada bulabileceğimiz güzel bir araç bence.
+O sebeple burada bilgi toplamak işe yarayan güzel bir yöntem.
+Benim bilgi toplayacağım site travelersgifts.com olacak.
+Yani seyahat edenler için, hediyeler için bir web sitesi.
+Bu web sitesine sağa tıklarsam ne yapıyordu?
+Bize yapılabilecek işlemleri gösteriyordu.
+Daha önce görmüştük bunu.
+Transform dediği işlemler.
+Hepsini çalıştır tuşuna basacağım ben.
+Ve travelersgifts.com ile ilgili ne kadar bilgi varsa karşımıza çıkaracaktır.
+Dediğim gibi bu web sitelerine bilgi toplayabilirsiniz.
+Ama bunlarla ilgili bir saldırı yapma hakkınız yok.
+O sebeple lütfen legal koşullarda çalışalım.
+Ve boşu boşuna bu web sitelerine saldırı yapıp trafik yaratmayalım arkadaşlar.
+Bilgi toplama kısmında gördüğünüz gibi şu an bilgileri buldukça hemen ekranımıza getiriyor.
+Neyi buldu şu ana kadar?
+Gördüğünüz üzere IP adresini buldu mesela.
+Zaten IP adresini biz de bulabiliyorduk.
+Ne yapıyorduk?
+Terminalimizi açıp ping travelersgifts.com yazarsak hemen karşımıza çıkıyordu.
+Ama Maltigo çok daha fazla sonuç çıkaracak bize.
+Sadece IP adresiyle kalmayacak birçok kullanılan teknoloji, versiyon vs. gibi hacklemek için kullanılabilecek bilgileri de önümüze serecektir.
+Şu an bitti.
+Bu sağ tarafta overview denilen yerden sağa sola oynama yapabiliyorduk hatırlıyorsanız.
+Birazcık sonuçlara bakalım neler bulmuşuz.
+Şöyle zoomlayabilirsiniz.
+Tabii ki IP adresini bulmuş.
+Burada domain name var.
+Zaten travelersgifts.com.
+Bunda bir sıkıntı yok.
+En üstte ilk başta çalıştırdığımız yer var.
+Entity var.
+Bunların hepsi onunla bağlantılı olduğu için tek tek oklarla bağlantıyı göstermiş.
+Başka web siteleri ekleyip de yine aynı grafik içinde tarama yaparsanız yine bu web siteleriyle bağlantısı varsa kendi içinde oklar çizecektir.
+Eğer yoksa siz kendiniz bu şekilde bağlantılar kurabilir.
+İki tane web sitesinin birbiriyle ortak noktalarını vesaire çıkartabilirsiniz.
+Sonuç olarak burada IP adresini görüyoruz.
+Biz aslında travelersgifts.com yazınca DNS serverleri bu IP ile bu domaini eşleştiriyor ve oraya gidiyor.
+Gördüğünüz gibi Google API ile ilgili kullandığı bazı teknolojiler mevcut.
+Muhtemelen Google'ın birkaç bir şeyini kullanıyor burası.
+Bu web sitesi.
+Bu sonucu buradan çıkartabiliriz.
+Bakıyorum.
+Skirly diye bir uygulama var.
+Bu bir search engine optimization.
+Yani işte arama motorunu arama motorlarında daha iyi yerler elde edinebilmek için kullanılan bir widget kullanılan bir eklenti.
+Bununla ilgili bazı açıklar bulabiliriz belki ileride.
+Görüyorum ki site WordPress kullanıyor.
+Zaten WordPress çok geniş bir framework arkadaşlar.
+Sizin hazır web sitelerinde hazır yazılmış kodları kullanarak web siteleri inşa etmenize modülleri web sitelerinize eklemenize ve tam olarak size bir web sitesi kullanma platformu sağlamanıza yol açar.
+Yol açan daha doğrusu olanak veren bir çok kullanışlı bir araç.
+Bu şu aralar çok popüler ve internetin belki de yüzde ellisinden fazlasında WordPress'e karşınıza çıkacaktır.
+WordPress'i bulacaksınız.
+O sebeple WordPress'in aynı zamanda açık kaynak kodu kullandığını düşünürsek devamlı kendini geliştiren.
+Fakat bir o kadar da her an bir açık çıkabilecek bir sistem.
+Örneğin kullanıcılar eğer WordPress'lerini güncellemezse son versiyonlarını kullanmazsa mutlaka bir açık olacaktır.
+Ve bu WordPress kullanan kişiler de çoğu zaman profesyonel web developer'lar olmak zorunda değil.
+Normal bloglar kişisel web siteleri için vesaire de kullanılan bir teknoloji.
+O sebeple her dakika güncelleme çıkmasına rağmen yapılmıyor.
+Ne yapabiliriz?
+İşte WordPress'in hangi versiyonu kullandığını öğrenmeye çalışabiliriz.
+Hedef web sitemizin.
+Ondan sonra geliriz işte internette WordPress exploit diye ararız.
+WordPress'in bilinen açıklarını bulmaya çalışırız.
+Evet, WordPress ile ilgili gördüğünüz gibi 8.5 milyon sonuç çıktı.
+Çok fazla açık mevcut eski versiyonlarında.
+Devamlı açık bulundukça zaten güncelleniyor.
+İşte exploit database'e girelim burada.
+Mesela bir tane hemen bizi bir exploit'e götürdü.
+Nasıl kullanılacağını anlatıyor.
+Hatta altında da WordPress ile ilgili birçok farklı farklı açığı gösteriyor bize.
+Nasıl kullanıldığını içlerine tıklayarak görebiliriz.
+Bunların üstünden çok geçmeyeceğim.
+Sonuçta bilgi toplama bölümündeyiz şu anda da.
+Hekleme bölümünde zaten birçok örnek yapacağız.
+Fakat bilgi toplama açısından Maltigo kullanıp bulabildiğimiz bilgilerin ne kadar işe yarar olduğu aşikar.
+O yüzden bu bilgileri kaydedip bir tarafa not alıp bunun üstünden bir saldırı stratejisi geliştirmek her zaman işimize yarayacaktır.

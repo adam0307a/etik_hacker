@@ -1,0 +1,277 @@
+Evet arkadaşlar merhaba. Şimdi bu bölümümüzde dediğim gibi sosyal mühendisliğe giriş yapacağız.
+Sosyal mühendislik nedir? Ben çok kısa bir bahsedeyim çünkü çok kolay bir konsept.
+Ama bu bölümde neler yapacağımızı ve ilk nereden başlayacağımızı da göstereceğim.
+İlk yapacağımız işlem çok hoşunuza gidecek arkadaşlar.
+Sadece bir link atarak karşı tarafın, yani işte kurbanımızın, efendim ve söyleyeyim,
+lokasyonla, konumuna nasıl erişebiliriz, kamerasına nasıl erişebiliriz vs.
+Onun üstünde çalışacağız.
+Zararlı bir yazılım olmadan, hani bir backdoor, bir virüs, bir şey yapmadan nasıl erişeceğiz onu konuşacağız.
+Neden bunu konuşuyoruz? Sosyal mühendisliğe nereden giriş yaptık?
+Sosyal mühendislik social engineering diye geçer arkadaşlar.
+Social engineering diye geçer.
+Eğitimimiz boyunca sosyal mühendislik kapsamında bir çok farklı konuyu işleyeceğiz zaten.
+Ama sosyal mühendislik hep mülakatlarda da, iş mülakatlarında da ve sızma testi profesyoneli
+ya da profesyonel bir hacker olursanız karşınıza çıkabilecek bir konudur.
+Bu bölümde öğrendiğimiz hiçbir şeyi yasal düzlemden çıkmamanız gerekiyor arkadaşlar.
+Yani bir izniniz yoksa bu bölümde öğrendiklerinizle gidip bir arkadaşınızı da hackleseniz suçtur bu ve cezası vardır.
+O yüzden de mutlaka ve mutlaka bu bölümde öğrendiklerinizi kendiniz kendi bilgisayarınızda ya da laboratuvarınızda test edebilirsiniz.
+Ama velakin arkadaşınızda, dayınızda, kuzeninizde falan test etmemeniz gerekiyor.
+Tekrar söylüyorum suçtur.
+Peki, sosyal mühendislik nedir?
+Bir önce buna girelim arkadaşlar.
+Şimdi sosyal mühendislik biz bir sisteme erişim sağlamaya çalışıyoruz.
+Bu bir kişinin bilgisayarı olabilir, bir kurumun ağı olabilir, herhangi bir şey olabilir.
+Burada genelde insana saldırı, insanın psikolojik etmenlerinden faydalanarak, insanlar hakkında bilgi toplayarak, açık yönleri bularak bir saldırı yapma.
+Bu saldırı sistemsel bir saldırı değil.
+Sistemsel saldırılarda işte sunucuyu nasıl hackleriz, nasıl enmap yaparız, tarama nasıl yaparız, açıkları nasıl buluruz bunları göreceğiz.
+Burada konuştuğumuz arkadaşlar, bir kişi, örneğin bir kuruma ekleyeceksiniz, Siyosunu inceliyorsunuz.
+Siyosunun işte ne gibi açıkları olabilir?
+Ben bir mail atsam, işte oluşturduğum backdoor'u nasıl kendisine açtırtabilirim?
+İşte mesela bu bölümde şunları yapacağız.
+Attığımız backdoor'u bir pdf gibi ya da jpeg gibi göstermeyi öğreneceğiz.
+İşte o kişiye bunu atarken, en doğru nasıl atabilirim?
+Örneğin karşı taraftaki kullanıcı, işte hacklemeye çalıştığımız kişi, diyelim ki kedileri çok seviyor.
+Bunu sosyal medya hesaplarından öğrendik.
+Kediler üstüne bir mail hazırladık, kedi bağırın abi bilmem ne neyse.
+Ve işte bir tanıtım dosyasında, şirin bir kedi fotoğrafıyla yolluyorsunuz.
+Bunu açma olasılığı daha yüksektir değil mi?
+Sosyal mühendislik budur.
+Ama bunu yapabilmek için tabii ki teknik yeteneğinizin de olması gerekiyor.
+Şimdi dediğim gibi backdoor'larımızı, daha önce oluşturduğumuz backdoor'larımızı, FM'e söyleyeyim nasıl jpeg'e benzetiriz, pdf'e benzetiriz falan göreceğiz.
+Ama bunlar bazen sistemlerde çalışmıyor arkadaşlar.
+Sistemlerinizde sorun çıkartabiliyor.
+Çıkartmasa yapsanız karşı tarafta antivirusa yakalanabiliyor falan.
+O yüzden hani bazen oluyor bazen olmuyor gibi durumlarda,
+başarı şansı düşük olan durumlarda bir alternatif baştan öğrenmek iyi olur.
+Ve öğreneceğimiz alternatif de çok güçlü çünkü dediğim gibi tek bir link atarak sadece,
+yine eğer kaldırabilirsiniz karşı taraf buna ikna olursa,
+yani o linke tıklarsa açarsa falan,
+kişinin konumuna, kamerasına vesaire erişmek gayet mümkün.
+Şimdi o yüzden kullanacağımız bir araç var bunun içinde.
+Kullanacağımız aracın adı arkadaşlar Stormbreaker.
+Stormbreaker GitHub diye Google'da aratırsanız şu şekilde Stormbreaker GitHub diye,
+karşınıza zaten bunun GitHub linki çıkacaktır.
+Şimdi bir eğitim boyunca GitHub'dan birçok kez farklı araçları indireceğiz.
+Ama hani belki direkt bu bölüme gelmişsinizdir ya da ne bileyim işte,
+GitHub daha önce görmemişsinizdir falan.
+Nedir bu konuşalım.
+Git dediğimiz aslında bir versiyon kontrol sistemi.
+Biz yazılım yaparken arkadaşlar, yazılımlarımızı yazarken,
+yazdığımız kodları versiyonlamayı severiz.
+Bir yerde bir checkpoint alırız,
+sonra bir yanlış olursa oraya geri dönebiliriz.
+Ve GitHub aracılığıyla da bu projelerimizi başka insanlara aktarabiliriz.
+Ve bu projelerimizle hem onlar kodlarımızı görebilir,
+hem de katkı yapabilirler.
+Her yazılımcının bir GitHub hesabı olmasını tavsiye ederiz.
+Örneğin github.com slash atılsamancıoğlu benim GitHub hesabım.
+Buraya girip beni takip edebilirsiniz.
+Buradaki paylaştığım kodlara, projelere bakabilirsiniz.
+Ben genelde tabi ki şirket için, şirket harici olan bütün kodlarımı
+GitHub'a koyuyorum.
+Özel kodları da GitHub'a koyuyorum ama siz göremiyorsunuz.
+Yani publik bir şekilde bunları görebilirsiniz.
+Ama şimdi konumuz o değil, konumuz
+github.com slash ultra security slash stormbreaker dediğimiz bir araç.
+Bu araç arkadaşlar ne yapıyor?
+Hemen aşağıya doğru ineyim göstereyim.
+Bu araç bizim için bazı linkler oluşturuyor.
+Bu linkler açıldığında, herhangi bir tarayıcı da açıldığında,
+kullanıcının kamerasına, mikrofonuna, lokasyonuna ulaşan linkler.
+Bu standart bir web sitesi gibi çalışıyor.
+Hani siz bunu tıklatabilirseniz karşı tarafı açtığında.
+Size diyor ki işte mesela mikrofonu kullanmaya ihtiyacı var.
+Ya da kamerayı kullanmaya ihtiyacı var.
+Ve tabi ki bunu konseptleştiriyor.
+Mesela kamera iznini durduk yerde bir browser niye istesin?
+Öyle bir web sitesi yapıyor.
+Diyelim ki işte fotoğrafınızı çekeceğiz.
+Bunu filtreleyeceğiz.
+İşte köpek filtresi, kedi filtresi yapacağız falan gibi.
+Bunların hepsini düşünmüşler.
+Bunların hepsini yapmak tebrik olarak kolay.
+Ama pratikte hepsini bir araya getirmek ve bunu bir admin paneline dönüştürmek zor arkadaşlar.
+Bu arkadaşlar da bunu yapmış sağ olsun.
+Ve güncelliyorlardı devamlı.
+O yüzden şimdi bu aracı kullanacağız.
+Şimdilik sadece bir aracı indirelim.
+Sonra kuracağız.
+Ondan sonra da arkadaşlar hep beraber çalıştırıp nasıl kullanabildiğimizi göreceğiz.
+Bu aracı indirebilmek için kod kısmına gelirseniz.
+Burada size aslında yukarıdaki URL'nin hemen hemen aynısını verir.
+Sadece sonunda nokta git vardır.
+Şöyle göstereyim.
+Nokta git vardır.
+Bunu kopyalamanız gerekiyor.
+Buraya tıklayarak ya da işte seçip kontrol c yapabilirsiniz.
+Sonra bir terminal açalım.
+Şimdi terminalimizde arkadaşlar öncelikle root olarak kullanıyorum.
+Apt update çalıştıracağım.
+Hani bir şey yüklemeler falan yapacağız.
+Güncel olsun.
+Hepiniz aptiniz daha doğrusu.
+Paket yöneticiniz.
+Çünkü bunu indireceğiz.
+Ama indirdikten sonra da kurmamız gerekecek.
+Vesaire vesaire.
+O yüzden bir apt update çalıştırırsanız iyi olur.
+Sonrasında root'um yine söylediğim gibi cd slash opt'ye gidiyorum.
+Genelde daha önce de bahsetmişimdir.
+Opt dediğimiz klasör.
+Opsinal.
+Bu tarz işte mesela.
+Bu opsinal bir, opsiyonel bir araç.
+Yani kayanın içinde gelmiyor.
+Biz kendi isteğimizle yükliyoruz.
+Onları bu klasörü yüklemeyi severiz.
+Ama isterseniz istediğiniz klasörü yükleyebilirsiniz.
+Git'den bir şey indirmek için git klon yazıp.
+Bakın aynen böyle daha önce de çalıştırmışım başka bir şeyde.
+Biraz önce kopyaladığınız adresi yazmanız gerekli.
+Bakın git boşluk klon boşluk adres.
+Enter'a basıyorum.
+Ve bu benim için opt klasörüne.
+Buradaki bütün kodları indirecek.
+İndirdikten sonra da bunun için bir klasör oluşturacak.
+Biz de o klasörün içerisine gidip kullanmaya başlayabileceğiz.
+Ne diyeyim ki bütün kodlar burada.
+Yani girip kodların içerisinde işte ne bileyim modüllerin içerisinde vesaire gezebilirsiniz.
+Python ile yazılmış zaten.
+Benden Python eğitimini de alırsınız.
+Bu kodları da çok rahat anlarsınız.
+Şimdi indikten sonra arkadaşlar LS dersem tabi bende başka şeyler falan da var.
+Ama bakın Stormbreaker klasörü oluşmuş.
+Sidi Storm yazıp tepe basıyorum ve Stormbreaker klasörün içerisine giriyorum.
+Kliğeri yapıyorum tekrar bir LS çalıştırayım.
+Bakın bir install SH var bir bash script var.
+Bir requirement TXT var.
+Büyük ihtimalle bunları yüklememiz gerekecek.
+Ama her zaman gittapta açtığınızda arkadaşlar şöyle aşağıya doğru inerseniz readme kısmında açıklamalarda nasıl yükleme yapacağınız yazar.
+Aslında iyi bir hacker olmak için iyi bir siber güvenlik uzmanı olmak için bunları mutlaka kendiniz okumanız gerekiyor.
+Hani ezbere buradan okuyup birebir aynısını yapmak sizi çok geliştirmez.
+Tabi hepsi İngilizce.
+Onu hep söylüyorum zaten İngilizce'nizi her halükarda geliştirin.
+Bakın burada da git klonuna indirmemizi söylemiş.
+Sonra da klasörün içine girmemizi söylemiş.
+Sonra install SH dediğimiz yükleme dosyasını başlatmamızı istemiş arkadaşlar.
+Sudo kullanıyor ama biz zaten root'uz.
+Hani rootken de yazabilirsiniz sudo diye.
+Suda 5 install SH şeklinde çalıştırabilirsiniz arkadaşlar.
+Bunu çalıştırdığınızda bu yükleme yeri yani yükleme dosyası sizin için gerekli olan dosyaları yükleyecektir.
+İnternetten indirecektir.
+Şu an bakın indiriyor.
+O yüzden app update çalıştırmıştım.
+Ve bakın bir şey yapmanızı isterse yani 283 megabitlik şey indireceğim yes mi no mu diyor.
+Büyük y yazıp enter'a basarak devam ettirebilirim.
+Yani sizden bir izin isterse ekstra bir şey sorarsa bunlara yes diyebilirsiniz arkadaşlar.
+Bu sizin için gerekli olan şeyleri yükleyecektir.
+Bunu söylerken tekrar diyorum.
+Şimdi bu sonuçta devamlı güncellenen bir araç.
+Siz burayı açtığınızda mesela benim yaptığım kodları incelemek yerine buradaki installation'ı kendiniz bakıp buradaki süreci birebir aynı şekilde copy paste yaparak yönetmeniz aslında daha doğru.
+Copy paste'den de öte bir bakıp hani ne anlatıyor diye anlamaya çalışmanız ve tek tek komutları çalıştırmanız daha doğru.
+Mesela şimdi installsh dediğimiz 5 script'i çalıştırıyor.
+O 5 script dediğimizde Linux'de çalıştırılacak komutların birer listesi.
+Tek tek komutları benim için çalıştırıyor.
+Adamlar bize yazmış hani uğraşmayalım diye hazır bir script oluşturmuşlar.
+Biz de onu çalıştırdık.
+İkincisi Python'un çalışabilmesi için şöyle bir kod var.
+Requirements.txt dediğimiz bir dosya vardır arkadaşlar.
+Requirements.txt bu yazılan projenin çalışması için gerekli olan Python kütüphanelerini içerir.
+Şu şekilde Python 3.3.1.1.1 pip install çalıştırdığınızda da o gerekli kütüphaneler bilgisayarınıza yüklenecektir.
+Demek ki sadece işte 5 script'i çalışmak yetmiyor.
+Gerekli Python kütüphanelerinde olduğundan emin olmamız gerekiyor arkadaşa.
+Onu da yapacağız.
+Ondan sonra da zaten direct tool'u, aracı çalıştırabileceğiz.
+Aracı çalıştırmamız da gerekmiyor.
+Daha doğrusu gerekiyor da bununla bitmiyor.
+Daha farklı şeyler de yapmamız gerekecek.
+Çünkü bu dediğim gibi bir web arayuzu açacak.
+Ve bu web arayuzu arkadaşlar bizim bilgisayarımızdaki, KaliNux'un içerisindeki web sunusunda çalıştırılacak.
+Fakat web sunusunda çalıştırdığımızda eğer biz bunu dış ağa açmazsak sadece kendi ağamız içerisindeki bilgisayarlara eriştirebiliriz.
+Ama dış ağa açarsak dünyanın herhangi bir yerini, herhangi bir bilgisayara biraz sonra oluşturacağımız linkleri attığımızda bizim için çalışar hale getirecektir.
+O sebeple onu da yapmayı öğreneceğiz bu şekilde.
+Sadece ağa içi saldırı olarak kalmayacak bu yani ağa dışına çıkacağız.
+Hepsinin birer bedeli var tabii ki.
+Uğraşacağız biraz arkadaşa.
+Ama sonunda güzel bir aracımız olacak.
+Evet hemen bir hata aldık arkadaşlar bakalım.
+Bu hatayı siz de almış olabilirsiniz.
+Hatta herhangi bir yerde bu hatayı alabilirsiniz.
+Şimdi bu hatayı şu diyor ki siz bir yerlerde biraz sonra da zaten bunu çalıştıracağız pip çalıştırıyorsunuz diyor.
+Pip yani pip install.
+Pip arkadaşlar python'ın paket yöneticisi yani python için gerekli olan kütüphaneleri indiren araç aslında.
+Fakat onu çalıştırmamıza izin vermiyor şu anda.
+Bunu çalıştırmamıza izin vermezsen böyle bir problemle karşılaşırsanız bu aracı yüklerken de olabilir.
+Başka bir aracı yüklerken de olabilir.
+Yani şu hatayı alırsanız externally managed environment diye pipi çalıştırırken.
+Şunu yapmanız gerekiyor arkadaşa.
+Örneğin python3 diyelim python3.tremme veya şöyle yazayım daha net gözükür python3.tremme modül manasına gelen.
+v enev boşluk nokta v enev.
+Şimdi bu arkadaşlar enter'a basarsanız şu şekilde sizin için bir virtual environment dediğimiz sanal bir aslında çevre oluşturacak.
+Fakat bunu çalıştırdığımızda şu an bu da yokmuş.
+Bunu çalıştırabilmek için arkadaşlar app install python3.11venv şunu çalıştırın diyor önce ondan sonra bunu yapabilirsiniz diyor.
+Peki bunu da çalıştıralım.
+Yes diyelim zaten çok küçük bir şey olması lazım hemen bunun inmesi gerekiyor arkadaşlar.
+Bunu bir çalıştıralım.
+Bakın sizde de burada ne çalıştırmanız gerekeceği yazacaktır.
+Şu anda ben bunu çekerken güncel versiyon 3.11 sizde başka bir şey yazıyor olabilir.
+Ne yazıyorsa onu çalıştırmanız gerekiyor bunun çalışabilmesi için.
+Ve bakın şu anda indi.
+Süper şimdi clear yapıyorum.
+Yine aynı komutu çalıştırmayı deneyeceğim python3.11venv şeklinde çalıştırıyorum arkadaşlar.
+Ve bunun için şu anda büyük ihtimalle oluşturdu.
+Tamam şimdi bu sanal çevremizi kullanacağız.
+Sanal çevrenin ne demek olduğunu anlatacağım.
+Önce nasıl kullandığını göstereyim.
+Source nokta vanv yazıyorum ve bin activate diyorum şu şekilde.
+Şimdi arkadaşlar bu şu demek.
+Ben artık yeni bir çevre içinde çalışıyorum.
+Buraya indirdiğim paketler buraya indirdiğim kütüphaneler vesaire sadece bu virtual environment ilgilendirir.
+Başka bir sanal çevre oluşturabilirim ve onun için de başka python ayarları yapabilirim.
+Burada yaptığım python ayarları burada yaptığım indirdiğim kütüphaneler vesaire sadece bunun için geçerlidir.
+O yüzden şimdi ben stormbreaker için bunu oluşturdum.
+Ama tekrar diyorum siz herhangi bir araca eğitim boyunca herhangi bir aracı çalıştırırken bu şeyi alırsanız işte external managed environment hatasını alırsanız bu şekilde çözmeye çalışabilirsiniz.
+Bakın şimdi tekrar geri dönüyorum en başa.
+Install ese içi çalıştırmıştık ve yükleyememişti.
+Şimdi tekrar çalıştıracağım.
+Merak etmeyin bu sefer daha hızlı olacak neden çünkü zaten birçok şeyi yüklemişti bizim için.
+Bir ton şeyi yüklemişti.
+Ha gerçi şimdi o yüklediklerini bir de sanal çevremize yükleyecek ayrı mesele ama bakın çoğu şeyi yüklemiş zaten aynen gördüğünüz gibi.
+Apt install kısımları vesaire oldu.
+Peki buraya gelelim şimdi bu arkadaş hala bize aynı şeyi veriyor.
+External managed environment'ı veriyor.
+Büyük ihtimalle pipli ile ilgili problemimiz var.
+El est diyelim.
+Burada bakın requirements txt var.
+Ve buraya baktığımızda bu requirements txt zaten pipli çalıştırmamız gerektiği söyleniyordu bize.
+Bir beraber çalıştıralım bakalım o yüzden mi hata veriyor görmüş oluruz.
+Python 3, trm, pip install, trr, requirements.txt.
+Şu şekilde çalışır.
+Modülümüz pip.
+Onunla yükleyeceğiz.
+Neyi yükleyeceğiz?
+Requirements txt içerisindeki python kütüphanelerini yükleyeceğiz.
+Komut bu anlama geliyor arkadaşlar.
+Python 3 trm pip install trr requirements txt dediğinizde.
+Bakın şu anda pip çalışıyor.
+Bütün kütüphaneleri indirdi.
+Büyük ihtimalle bir problem kalmadı aslında.
+Tekrar garanti olsun diye tekrar sudo 5 install sh'i çalıştıracağım.
+Bakalım bir problem var mı?
+Ekstra bir hata mesajı vesaire veriyor mu?
+Görelim.
+Pip çalışmıyor diye hata mesajı veriyor ama pip çalışıyor aslında gördüğünüz gibi.
+Bir sıkıntı yok yani.
+Zaten şimdi göreceğiz.
+Hala pip çalışmıyor falan filan diyor ama çalıştığını da gördük.
+Zaten süreç bu kadardı arkadaşlar.
+En son bu yükleme tarafına bakacak olursanız st.py dediğimiz yani işte bu stormbreaker'ın ana dosyasını çalıştırın diyor.
+Bir çalıştıralım bakalım st.py'yi.
+Zaten araç çalışıyorsa bir sıkıntı yoktur arkadaşlar.
+Görelim bakalım araç çalışıyor mu çalışmıyor mu?
+Süper evet araç çalışıyor şu anda arkadaşlar.
+Bu ana kadar yaptıklarımızda o hata mesajını alsanız bile gördüğünüz gibi o hata mesajı çok bir şeyimize sıkıntı çıkarmadı.
+Bizim şu anda bu aracı çalıştırdık.
+Aracı konfigüre etmemiz gerekiyor.
+Aracı konfigüre etmek için de engrok dediğimiz bir sisteme girmemiz gerekiyor.
+O yüzden burada duracağım bir sonraki derste engrok'u kuralım.

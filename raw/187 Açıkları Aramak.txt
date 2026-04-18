@@ -1,0 +1,72 @@
+Şimdi gelelim arkadaşlar artık keyifli yerlere.
+Gerçekten SQL ile ilgili bir açık bulabilir miyiz?
+Ona bakacağız.
+SQL Injection yapabilir miyiz?
+Ona bakacağız.
+Burada bir hata kodu görmüştük zaten.
+Ve aslında çalışmak istediğimiz Table'ın ismini öğrenmiştik.
+Aslında çok da gerekli değil ama kodu daha iyi anlamanız için ben hepsini kopyalayacağım.
+Table'ın ismini anlamamız şu dakika için çok kritik bir şey değil.
+Fakat tüm kodu nasıl yazıldığını artık biliyorsunuz.
+Zaten ne işe yerdiğini biliyorsunuz.
+O yüzden daha iyi anlayacaksınız.
+O yüzden bir yandan kodlarımı şöyle aşağıda ayrı bir leaf bedin içine koyuyorum.
+Siz bunu yapmak zorunda değilsiniz.
+Sadece daha kolay takip edebilmeniz için bunu yapıyorum.
+Neydi ismimiz James?
+Şifremizde 11111.
+Girince giriyor.
+Ne yapıyor?
+Select everything from accounts where username is James and password eşittir.
+11111 yapıyor.
+Değil mi?
+Aslında şu an bunu kontrol ediyor.
+Bu doğru ise giriş yapıyor.
+Değilse giriş yapmıyor.
+Biz tabi ki her zaman olduğu gibi bir form bulduğumuzda bunu bozabilir miyiz?
+Bunun hinliğini arayabilir miyiz?
+Bunlar üstünde çalışmalar yapacağız.
+O yüzden kullanıcı adını James bırakayım.
+Ve şuraya kadar kısmı doğru olsun.
+Gerçekten where username is James.
+Buraya kadar doğru.
+Ama şifre kısmında bir hinlik yapalım.
+Ne yapalım?
+Şifre kısmından sonrasında bir kod çalıştırmaya çalışalım.
+Diyelim şifreyi bilmiyoruz.
+Kullanıcı adını da uyduracağız.
+Veya şifreyi biliyor da olabiliriz.
+Bir kullanıcı adımız da olabilir ama admin olmayabilir.
+Biz bundan sonra bir kod çalıştırmaya çalışacağız.
+Aynen command execution'da yaptığımız gibi.
+Şimdi sonunda kendisi bir bir bir koyduktan sonra bir tane şu şekilde tırnak işareti koyarak kodu kapıyor.
+Biz de bu tırnak işareti sonunda gereksiz kalmasın diye kod bittikten sonra bir tane kare işareti koyacağım.
+Kare işareti aynı iki tane slash koymak gibi arkadaşlar.
+Android studio'da bu şekildeydi burada da bu şekilde.
+Kare işaretinden sonra hash işaretinden sonra gelen kodlar çalıştırılmıyor.
+O yüzden ben bir bir bir bir yazdıktan sonra sistem otomatikman şu tırnak işaretini ekleyecek.
+Ben de arasına istediğimi yazacağım.
+En sonuna da hash'i yapıştıracağım.
+Bu şekilde hash'ten sonrası çalıştırılmayacak.
+Eğer hash'i yazmazsam kare'yi koymazsam ne olur?
+Tırnak işaretini sistem yine otomatikman koyar ve benim buraya yazdığım hiçbir kodun anlamı kalmaz.
+Sanki şifrem buymuş gibi işlem yapmış olurum.
+Şifremde yanlış olacağı için giriş miriş yapamam SQL inceksiyon yapamam.
+O yüzden ne yazarsam yazayım kare ile bitireceğim.
+O yüzden bir tane extra kendim şuraya tırnak işareti koyacağım ve end diyeceğim.
+Yine aynı şekilde 1 eşittir 2 diyeceğim.
+Şimdi ne demek 1 eşittir 2 saçma sapan bir kodu yazıyorum.
+1 eşit değildir 2'ye ise yani 1 2'ye eşit değil ise bu kod çalışmayacak arkadaşlar.
+Yani 1 2 eşit mi hayır değil.
+O yüzden eğer ben bu kodu çalıştırabiliyorsam 1 eşittir 2'yi çalıştırabiliyorsam giriş yapmayacak benim için.
+Bu çok kullanılan bir teknik.
+Yani 1 eşittir 1, 1 eşittir 2 aklınızda olsun hep kullanılan bir tekniktir arkadaşlar.
+Şimdi yapıştırıyorum gördüğünüz gibi sadece seçili kısmı aldım ve gördüğünüz gibi girmedim.
+Şifrem 1 1 1 1 olmasına rağmen end 1 eşittir 2 tutmadığı için yani mantıktaki gibi V V koşullarıyla çalışıyoruz.
+Eşitliğin koşulların sol tarafı tutmasına rağmen sağ tarafı tutmadığı için giremedim.
+Şimdi aynısını 1 eşittir 1 ile deneyelim ve giriş yapalım.
+Gördüğünüz gibi girdik.
+Neden? Çünkü 1 1'e zaten eşit.
+Bu şekilde ben şu an neyi anladım.
+Eğer end yazıp herhangi bir kod yazarsam bundan sonra ve sonuna hash koyarsam bu kod çalıştırılacak.
+İşte benim SQL Injection'um burada.

@@ -1,0 +1,92 @@
+Arkadaşlar şimdi bu zamana kadar şöden de arama yapmayı filtreleme yapmayı vesaire gördük.
+Bir de gerçekten işte kötü niyetli hackerlar ne gibi araştırmalar yapabiliyor ona bakalım mesela
+Windows XP kullanan bilgisayarları arayabilir miyiz?
+Biliyorsunuz Windows XP çok öncelerde kaldı ve içinde
+Birçok fazla açık çıktı o açıklar patchlendi bazı kişiler indirdi bazıları indirmedi
+O yüzden hani kolay hacklenebilen sistemlerden bir tanesi olarak tarihe geçti
+Mesela ben buraya gelip
+Aramamı şöyle değiştirsem OS
+Yani Operating System
+Ondan sonra şu şekilde tırnak işareti açıp içerisine Windows XP yazsam
+Bakın orada boşluk falan yok
+OS 2.3.1.
+Tırnak içinde Windows XP diye aratıyorum
+Ve
+Bana Windows XP kullanan bilgisayarları çıkartıyor gördüğünüz gibi 109.900 tane
+Bunların hepsi bakın Windows XP kullanıyor
+Şimdi çok nete girmeyeceğim yine yasal açıda kalmak için ama
+Windows XP'de birçok açık olduğu biliniyor
+Buradan kötü niyetli hackerlar gelip gerçekten Windows XP kullan bilgisayarlarda
+Acaba açıklar patchlendi mi vesaire bakıp tek tek deneyip
+Hacklemeye çalışabilir arkadaşlar
+Gelip buraya işte yine country şeyi koyabilirsiniz
+Efendime söyleyeyim
+Bakalım United States'ın kodu neymiş US
+US'te
+Çalıştırılan
+Amerika'da çalıştırılan Windows XP çalıştıran bilgisayarları IP'leri bul
+Bana getir diyebiliyorsunuz ve 72.000 tane
+Sonuç karşınıza
+Geliyor
+Tabii ki burada kalmıyor
+Bir de şu var
+Yani sadece Operating System değil
+Örneğin
+Biz ne gördük arkadaşlar
+Sistem hackleme kısmında bazı güvensiz sistemlerin direk MetoSploitable
+MetoSploitable kütüphanesi içerisinde hazır exploitleri kullanarak
+Çok rahat bir şekilde ele geçirilebildiğini gördük
+Burada tabii ki biz güvenli olması açısından kendi
+MetoSploitable makinamız içerisinden işlemler yapmıştık ama
+Bu sistemleri kullanan
+Binlerce bilgisayar olabilir
+Örneğin
+Hatırlar mısınız bilmem
+VSFTPD
+diye bir
+Sistemden çalışmıştık şu şekilde
+VSFTP
+FTP servisi arkadaşlar
+VSFTP
+Sonda da D var
+Ve 2.3.4 versiyonuna
+Güvensizlik daha doğrusu güven açığı
+Sekürtü açığı olduğunu
+Bulmuştuk
+Bununla birlikte biz MetoSploitable'ı hacklemiştik
+Şimdi burada mesela VSFTPD kullanan
+2.3.4 versiyonunu çalıştıran
+Servisleri getirdi SM3754 tane karşıma geliyor ve gördüğünüz gibi
+VSFTPD kullanıyorlar
+Bunların hepsi çok rahat bir şekilde hacklenir diye bir şey demiyorum
+Belki kendince güvenlik önlemleri vesaire almış olabilirler
+Fakat
+Açık olduğu bilinen bir servis
+Kullanıyorlar
+O yüzden
+Yüzde yüz güvenli de olmayabilir
+Veya
+Sadece tabii ki bu
+VSFTPD için geçerli değil
+Başka bir şey arıyorsak başka güvensiz bir şey arıyorsak ne bileyim Apache
+Çalıştıran
+Ama işte 2.2.3
+Servisini çalıştıran bir şey arıyorsak
+Onu da arayabiliyoruz
+Şu anda gördüğünüz gibi bana diyor ki kardeşin günlük
+Arama limitini geçtik diyor
+O yüzden biraz bekle sonra aradığı
+Fark etmez arkadaşlar o da birebir bana aynı sonucu çıkarıyor
+Farklı kullanıcı adı açıp onun içerisinde arama yapabilirsiniz veya ipinizi değiştirip hiç
+Bu şeylere girmeden tekrar arama yapabilirsiniz
+Tabii ki ücretsiz kullanmaya devam etmek istiyorsanız
+Şimdi burada duralım zaten
+Çünkü bir sonraki dersimizde Kali Linux içerisinde
+Eğer Terminal'den kullanmak isterseniz bu Shoden'i
+Nasıl yapmanız gerekiyor onu anlatacağım
+Bunu yapmak zorunlu değil arkadaşlar
+Tamamen genel kültür olsun diye anlatacağım
+Olur da ileride gerçekten bir siber güvenlik şirketinde vesaire çalışırsanız ve
+Şoden'i devamlı kullanmanız gerekirse
+O zaman
+Belki sizin için faydalı olabilir

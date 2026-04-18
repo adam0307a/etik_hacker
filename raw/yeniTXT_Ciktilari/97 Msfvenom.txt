@@ -1,0 +1,79 @@
+Evet arkadaşlar şimdi kullanacağımız aracın adı MSF Venom demiştim.
+Bu ne işe yarıyor birazcık buna bakalım şimdi.
+MSF Venom'da Tire Tire List Payloads diye bir komut vardır.
+Ve hemen bunu kullanmaya başlayacağız ve ne olduğunu göstereceğim.
+Kali Linux'ünüz de açıksa zaten hazır yüklü geliyor arkadaşlar.
+Sanırsam root olmamız gerekiyordu hemen.
+Root olayım su dosu çalıştırarak ve parola mı vererek.
+Şöyle açalım bunu da hatta tam ekran yapayım arkadaşlar.
+MSF Venom derseniz şöyle yazarsanız.
+MSF Venom şeklinde zaten enter'a basarsanız size help dokumentasyonunu gösterecektir.
+Ne olduğunu yazacaktır Metasploit Standalone Payload Generator diyecektir.
+Bir kere Metasploit kelimesi bize zaten tanıdık geliyor.
+Nereden tanıdık geliyor Metasploitable'dan.
+Zaten MSF konsolun kullanımını ve Metasploit'un ne kadar geniş kapsamlı bir araç olduğunu daha önceki sistem hekleme denemelerimizde görmüştük arkadaşlar.
+Bu sistem hekleme denemelerinde yaptığımız MSF konsol kullanımlarını birazdan burada da yapacağız aslında.
+Ne için yapacağız?
+Mesela karşı taraf yani kurban taraf bizim oluşturduğumuz bir dosyaya çift tıkladığında bizim bilgisayarımıza bağlantı düşecek dedim ya.
+İşte o düşen bağlantı hakikaten düşecek ama Metasploit kullanarak onu çok daha güzel bir şekilde çok daha profesyonel bir şekilde ele alabiliyoruz.
+Ondan bahsedeceğim ki MSF Venom da zaten Metasploit'un yine geliştirdiği bir araç arkadaşlar.
+O yüzden de zaten kalide yüklü geliyor hani en bilinenlerden bir tanesi ve şöyle clear yapayım hemen size bahsettiğim şeyi göstereyim.
+Tire Tire şurada hani biraz önce yaparken göstermiştim ya Tire Tire List Payload dediğinizde sizin için arkadaşı şeyleri gösterecektir içerisindeki payloadları gösterecektir.
+Payload diyorsak biz şundan bahsediyoruzdur biraz uzun oldu hani çok uzun bir liste getiriyor karşımıza bahsedeceğim şimdi.
+Biz payload diyorsak arkadaşlar aslında bir açığı ya da herhangi bir durumu exploit etmek için sömürmek için yazdığımız kodlar yap yapılan işlemler karşı tarafa yollanılan kod parçacıklarından bahsediyoruz.
+Şimdi MSF Venom Tire Tire List Payload dediğimizde arkadaşlar bakın karşımıza bir sürü 975 tane ben yaparken siz yaparken binden fazla olabilir.
+Çünkü burası da güncelleniyor devamlı.
+Bakın şöyle bir şey çıkıyor karşımıza isimlendirme çıkıyor bakın isimlendirmelerin hepsi 975 tanesinin hepsinde de neredeyse aynı formatı izliyor ve sağ tarafında da açıklamaları var.
+Şimdi çok basit şuraya bakalım mesela Android Tire Slash neyse meterpreter Slash reverse HDTP Android Slash meterpreter Slash reverse HDTPS.
+Şimdi biraz böyle anlıyor olabiliriz ne olduğunu ilk baktığımızda mesela biraz aşağı inelim Apple IOS Slash Arch 64 Slash Shell Reverse TCP biraz daha aşağı inelim arkadaşlar.
+Unix Python Shell Reverse SCP vesaire hemen iniyorum aşağı bakın Windows PowerShell Custom falan diye gidiyor.
+Hemen aynı isimlendirmeyi izleyen bir sürü bir sürü bir sürü bakın Windows Custom Reverse TCP Windows DLL Inject Bind Hidden IP NUC falan filan gibi bir sürü bir sürü bir sürü burada görüyoruz.
+Burada gördüğümüz gibi backdoor oluşturmamıza olanak tanıyan kod parçacığı var.
+İşte biz kendimizi yazmayacağız ama hazır yazılmış 975 tane backdoor dan faydalanabileceğiz.
+Peki bu isimler bize ne anlatıyor önce bir mantığını anlayalım çünkü bu mantık sadece aslında MSF Venom da değil diğer backdoor oluşturma araçlarında çünkü backdoor'un genel olarak yapısında var.
+Hemen çok kısa sunuma yeri döneceğim arkadaşa şimdi mesela bir örnek vardı burada Windows Metaprity Reverse TCP gibisinden.
+Şimdi bu ilk gösterilen yer genelde bu yazılan payload'un platformunu ortasındaki yer tipini en sağındaki yerde protokolünü gösterir.
+Peki bu ne demek tek tek inceleyelim bunları bir iyice mantığını kavrayalım.
+Platform diyorsak arkadaşlar işte platform Windows'da mı çalışacak Linux'de mi çalışacak işte ne bileyim macOS'da mı çalışacak Android için Apple iOS için ayrı ayrı backdoor'ları oluşturabiliyorsunuz.
+Biz tabii ki bu eğitimimizde daha çok Windows'a odaklanacağız şey diye düşünebilirsiniz Android'te de yapamaz miz yapılırız.
+Mesela Android için bizim bir siber güvenlik mobil etik hacker'lık eğitimi var arkadaşlar orada yapıyoruz ama o eğitimde bu tarz basit APK yapıp telefonu hacklemek gibi şeyler çok basit kaçtığı için artık daha tersine mühendisliğe falan giriyoruz.
+Özlem burada da daha çok Windows'a odaklanacağız arkadaşa ama gördüğünüz gibi farklı platformlar için yapılabiliyor.
+Peki şey diye düşünebilirsiniz ya Python Java platform değil ki yani bir o işletim sistemi değil bunlar programlama dili hani bu tarz şeyler niye var diye düşünebilirsiniz doğru bir düşünce o da şey demek arkadaşlar mesela Python çalıştırabilen herhangi bir çevrede çalışıyor.
+Windows'ta da olur Linux'te de olur MacOS'ta da olur eğer Python yüklüyse ve Python interpreter varsa Python'u anlayıp derleyip çalıştırabilen bir şey yüklüyse bu bir sunucu da olabilir bilgisayar da olabilir orada çalışır manasına gelir yapılan işte backdoor'lar aynı şekilde Java için de geçerli ama biz mesela direkt Windows için oluşturacağız platformda kısacası yaptığınız bu kötü zararlı yazılımın hangi işletim sisteminde
+çalışacağını seçiyorsunuz Windows'u seçeceğiz biz mesela sonrasında arkadaşlar ne dedik tip şimdi tip kısmında Shell Metapriter DLL incek P incek VNC incek falan gibi bir sürü farklı seçenek gördük burada da şunu seçiyoruz şimdi tip şu demek ben mesela bir backdoor yapacağım bana geriye bir bağlantı gelecek demedim o bilgisayarla yani işte kurban olan bilgisayar bizim kurban bilgisayarımız Windows.
+Bu bilgisayarımızda bizim Kali Linux bilgisayarımıza bir bağlantı gidecek bu gidecek bağlantının tipi bir çok farklı şekilde olabilir.
+Biz genelde Metapriter kullanacağız. Eğer Metapriter kullanırsak arkadaşlar işte MSF konsolla açıp çok gelişmiş bir bağlantı kullanabiliyoruz.
+Çok gelişmiş bağlantıdan kastım şu MSF konsolun yani işte Metasploit'ın kendi modüllerini kullanabiliyoruz. Ne gibi modüller işte bu bağlantıyı arka planda devam ettirir bu bağlantının detaylarını al vesaire gibi normalde belki oturup işte yüzlerce binlerce satır kod yazmamız gereken birçok şeyi Metasploit ile çok kolay yapabiliyoruz.
+O yüzden en gelişmiş en güzel ve tip olarak Metapriter'ı seçebiliyorsak onu seçmektir arkadaşlar. O yüzden biz bunu yapacağız ama dümdüz mesela Shell dediğimizde bir bağlantı açar.
+Bunu da Netcat gibi farklı araçlarla bağlantıyı alacaksak ve dinleyeceksek kullanabiliriz ama Metapriter'daki modülleri bilmem neleri vesaire kullanamayız dediğim gibi.
+Bu daha gelişmiş bir şey bize sunar ama bu hani amacına göre değişebilir. Şimdi mesela DLL incek, PE incek, VNC incek gibi farklı tipler de var.
+Bunlarda şu işe yarıyor arkadaşlar. Windows'da DLL dosyaları vardır ya o DLL dosyaları sistemde çalışan DLL dosyaların içine kendini enjekte etmeye çalışıyor.
+Onlar gibi davranıp çalışmaya çalışıyor falan gibi hani farklı dosyaları kendini enjekte etmeye çalışan dosyalar olabilir.
+Ne bileyim gerçekten bir sızma testi yapıyorsunuzdur bir şirket için ve bunu yapma izniniz vardır ve hani DLL'lere enjekte etmek istiyorsunuzdur denemek istiyorsunuzdur.
+Onu bile geçtim mesela message box diye bir tip var. Hiç bir bağlantı bile açmıyor sadece hani virüs gibi. Karşı tarafta bir mesaj kutusu göstermenize olanak tanıyor.
+Çok ne işime yarayacak diyebilirsiniz. Belki gerçekten tek amacınız bu. Yani profesyonel bir sızma testi yapıyorsunuz ve ne bileyim karşıdaki şirket dedi ki size Sion'uzu hackleyebilirsin.
+Ve ona işte istediğin saldırı kişisel olarak da yapabilirsin dedi. Siz de Sion'un bilgisayarına işte bir sosyal mühendislik yaptığınız bir dosya yolladınız.
+İşte o kişiye çift tıklattığınız Sion'u çift tıklattığınız bir şekilde ama adamın veya kadının hani bütün bilgilerini ele geçirmek istemiyorsunuz.
+Çünkü ona izniniz yok ve sadece bir mesaj kutusu gösterdiyorsunuz falan test etmek amaçlı. O bile var yani her şey var.
+Kısacası en bize gelişmiş burada işlemleri yapma olana atan yiyen tip Metapartr arkadaşlar. O yüzden dediğim gibi Metasploit ile birlikte kullanabileceğimiz bir sesini açıyor bize.
+O yüzden biz bunu kullanacağız daha çok.
+Son olarak da protokol kısmı var. Protokol kısmı da şu aslında sadece protokol değil iki şey seçiyoruz.
+Bir protokolün nasıl ele alınacağını iki protokolü seçiyoruz. Protokolün nasıl ele alınacağı kısmında da bir reverse bir de bind diye farklı listeler vardı.
+Belki dikkatinizi çekmiştir. Şöyle şuraya gelecek olursak bakın reverse reverse reverse bind bind bind bind bazılarında bind yazıyor bazılarında reverse yazıyor arkadaşlar.
+Bind bağlanmak reverse de ters bağlanmak manasına geliyor. Genelde reverse kullanılır neden bind dediğimiz arkadaşlar şu ben kalilinux'tan bind'i kullanırsam
+Windows'taki adam çift tıklasa bile ben kalilinux'tan Windows'a bir bağlantı yolluyorum. Reverse de ise Windows bana bağlantı yolluyor. Bağlantıyı Windows açıyor aslında.
+Çünkü reverse'ün yakalanma olasılığı daha düşük. Niye? Çünkü siz normalde de bir bilgisayar kullanırken bilgisayarınız devamlı sağa sola bağlantı açar.
+Niye? İşte bir internet sitesine gidersiniz bir oyun açarsınız 150 tane farklı yere istek atar internetten bir sürü şey indirir falan hani devamlı zaten bir iletişim halindesinizdir.
+Ama genelde sizin bilgisayarınıza dışarıdan çok bağlantı gelmez tamam mı? Bir ev bilgisayarı ise özellikle çünkü sunucu değil bir şey değil. Niye gelsin yani?
+O yüzden bind yapınca ben kaliden yani karşı taraf çift tıklasa bile ben buradan oraya bir istek attığımda bunun firewall'lara ya da antiviruslere yakalanması çok daha olasıdır.
+O yüzden genelde bind'i kullanmayız reverse'u kullanırız. Karşı taraftan bize gelsin şey diye bağlantı diye. İşte reverse veya bind dediğimiz o.
+Diğer protokol olayı da işte bunlar. HTTP, HTTPS, TCP ya da UDP gibi farklı seçenekler arkadaşlar.
+HTTP ve HTTPS'i zaten main and middle bölümlerinde görmüştük. TCP, UDP de arkadaşlar protokollerimizdir. Bunları bu eğitimin sonunda network bölümü var.
+Detaylı olarak TCP nedir, UDP nedir, bu katmanlar, network katmanları nelerdir, nasıl çalışır görüyoruz. Şimdi çok sıkıcı olmaması adına bu kadar detayına girmiyorum.
+Kısacası hani herhangi bir işlem yaparken internette ya da iki tane sunucu ve bilgisayar, iki bilgisayar, iki farklı cihaz arasında bağlantı kurarken iki seçeneğimiz var genelde.
+En temel anlamda biri TCP biri UDP. Bu ikisini de kullanabiliyoruz. Kısacası hani şey olarak düşünürsek, mantık olarak düşünürsek genelde biz reverse kullanacağız.
+Burada, burada meterpreter'i, burada da işte hani hangi platformda deniyorsak, Windows'ta denediğimiz için Windows kullanacağız.
+Ama diğerlerinde HTTP, HTTPS, TCP, UDP bu dördünü de kullanabiliriz arkadaşlar. Protokolle reverse HTTP, reverse HTTPS, reverse TCP, reverse UDP hepsini deneyebiliriz.
+Özellikle de ilk yaptığımız ilk oluşturduğumuz backdoor %100 süper mükemmel çalışacak diye bir şey yok. Birden fazla protokolü, birden fazla seçeneği, birden fazla Shelley, TPP vs. denememiz gerekebilir zaten.
+Şimdi bunu tevrik olarak gördük. Pratikte de kullanmak çok kolay arkadaşlar. Şöyle bir kodumuz var. MSF Venum'da işte payload'u seçiyorsunuz ve onun opsyonlarına bakıyorsunuz.
+Sonra da oluşturuyorsunuz. Şimdi bunu yapacağız. Bir sonraki derste yapalım ve denemeye hafiften başlayalım.

@@ -1,0 +1,13 @@
+Arkadaşlar merhaba. Bu bölümümüzde daha önce öğrendiğimiz Bifi kullanarak dış ağlarında bununla ilgili bir oyun sitesi nasıl yaparız bunu göreceğiz.
+Böylece hackerlar istedikleri bir web sitesine insanları çekerek nasıl saldırı yapabilir bunun üstünden de geçmiş olacağız.
+Şunu söylememde fayda var. Bunu yapabilmek için tabi ki bir sunucuya ihtiyacımız olacak. Çünkü hakikaten bir web sitesi yapacağız.
+Bu sunucuyu da normalde kiralayıp ücretini ödememiz gerekiyor.
+Burada Digital Ocean dediğimiz bir servisten faydalanacağız ve bu servis için size belli bir hediye kredi hediye edeceğim ben eğitimi alan herkese.
+Ama kredi kartınızı vermeniz zorunlu oluyor.
+Buralardan daha önce arkadaşlarımızın hesabından 1 dolar gibi paralar çekildiğini gördük. Bunlar geri yatırıldı sonra.
+Ama bu tarz sorunlarla uğraşmak istemiyorsanız kredi kartı bilgilerinizi bu servisle paylaşmak istemiyorsanız bu bölümü not alarak geçebilirsiniz.
+Bu servislerle herhangi bir bağlantım yok. Başka birinden de tabi ki bir sunucunuz varsa aynı işlemleri yapabilirsiniz.
+Bu bölümde öğreneceğimiz şeyler sizin hem linux becerilerinizi hem de siber güvenlikle ilgili bilgilerinizi geliştirecektir.
+Ama dediğim gibi risk almak istemiyorsanız hiç pratik yapmak zorunda değilsiniz.
+Tamamen kağıt kalemle not alarak da izleyebilirsiniz.
+Ama mutlaka izleyin. Hazırsanız başlayalım.

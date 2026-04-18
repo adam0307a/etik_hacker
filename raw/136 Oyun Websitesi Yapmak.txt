@@ -1,0 +1,262 @@
+Evet arkadaşlar şimdi Ubuntu Server'imizi burada oluşturduk.
+Oluşturduğumuz gibi bir seferlik şifreyi seçtiğimiz için mailinize şöyle bir mail
+düşmesi lazım.
+Burada size çok önemli bilgiler veriliyor.
+Birincisi sunucunuzun IP adresi veriliyor arkadaşlar.
+Benim için şu anda mesela 134 ile başlayan bir IP adresi var.
+Bu tabii ki zaten public bir IP adresi, kamuya açık bir IP adresi.
+Direk şu IP adresini browser'ıma yazarak sunucuma ulaşabilirim.
+Gerçi şu anda hani sunucu içerisine daha hiçbir şey koymadık.
+O yüzden yazarsak çok bir anlamı olmaz.
+Birazdan yapacağız onu.
+İkincisi kullanıcı adımızı yazıyor.
+Zaten root kullanıcısı ile başlıyoruz.
+Üçüncüsü de şifremizi yazıyor arkadaşlar.
+Bu mailin düşmesi gerekiyor.
+Olur da düşmezse bir şekilde oluşturduğunuz sunucuya tıklayıp şu şekilde
+dropletinizi açıp buradan kendi bilgilerinizi de görebilirsiniz arkadaşlar.
+Ne gibi?
+Örneğin mesela IP adresi burada da gözüküyor.
+Gördüğünüz gibi tabii ki bunu açtığınızda şifrenizi ve kullanıcı adınızı direkt
+göremiyorsunuz.
+Yani root kullanıcı adı da şifreyi vesaire görmek için ayrı işlemler yapmanız
+gerekebilir.
+Burada şey buradaki opsiyonlar içerisinde bir recovery.
+Kısmı var.
+Bu recovery kısmı aslında şifrenizi recover etmek için değil hard diskinizi recover etmek
+için yani olur da sunucuyu bir şekilde çökertirseniz vesaire o işlemleri yapmak
+için gerekli olan bir yer.
+Burayla bir işiniz yok.
+Onu demek istiyorum.
+Bunu recover etmek için arkadaşlar şu oluşturduğumuz GameWeb Server'a tıklamamız
+gerekiyor.
+Bunun içerisinde ayarlar kısmı var arkadaşlar.
+Ayarlar kısmında konsola akses et derseniz aslında direkt sizin için konsolu da açacaktır.
+Hani buradan da sunucunuza giriş yapıp efendime söyleyeyim komutlar vesaire çalıştırabilirsiniz.
+Ama yine de tam olarak istediğimiz şey bu değil.
+Bizim istediğimiz şey şu arkadaşlar çok uzatmadan göstereyim.
+Burada akses kısmı var.
+Akses içerisinde root şifresini sıfırla diye bir yer var.
+Olur da şifreniz düşmezse buradan işte root şifresini sıfırla basıp bütün işlemi
+baştan başlatabilirsiniz.
+Size tekrar e-mail olarak yollayacaktır.
+Ama büyük ihtimalle zaten bu mail size düşmüştür.
+Şimdi bu mail kullanarak biz artık Kali Linux'ümüze geri dönüş yapabiliriz.
+Neden? Çünkü eğer ki terminalimizi açarsak Kali Linux içerisinde direkt o sunucumuza
+SSH bağlantısı SSH bağlantısı kullanarak bağlanabiliyoruz.
+Tek yapmamız gereken SSH yazıp sonra hangi kullanıcı adıyla bağlanacağımızı yazmak yani
+root.
+Et koyup IP adresini yazmak arkadaşa.
+Şimdi IP adresimiz neydi?
+Benim için 134 falan filan siz de kendi IP adresinizi bulup kopyalayabilirsiniz.
+Buraya yapıştırmanız yeterli olacaktır.
+Şu şekilde.
+Bunu yapıp enter basarsanız eğer ilk bağlantı kurulacaktır.
+Bağlantıya devam etmek istiyor musunuz diyor yes demeniz yeterli.
+Enter'a basacaksınız ve size bir şifre soracak.
+Bu şifreyi tabii ki dediğim gibi buradan alabilirsiniz.
+Yine bunu kopyalıyorum ben ve geliyorum buraya yapıştırıyorum ve yapıştırdıktan sonra
+enter'a basıyorum ve bağlantı kurulacaktır.
+Bakın ilk bağlantı kurulduğu gibi sizden yeni bir şifre istiyor.
+Daha doğrusu öncelikle current diyor.
+Güncel şifrenizi istiyor.
+Değiştirmenizi isteyecek.
+Günceli tekrar yapıştırayım ben buraya.
+Bakın yapıştırdığımda görünmüyor ama aslında tabii ki görünür.
+Yani daha doğrusu içeride ama güvenlik açısından görünmüyor.
+Enter'a basarsanız kabul edecektir.
+Yeni şifrenizi soracaktır.
+Yeni şifrenizi yazın arkadaşlar.
+Ben bir şifre yazıyorum.
+Yine gözükmüyor gördüğünüz gibi ama alıyor enter'a basıyorum.
+Tekrar aynı şifreyi yazıyorum.
+Enter'a basıyorum.
+Evet gördüğünüz gibi çok basit bir şifre seçmişim.
+Bunu kabul etmedi.
+Yeni bir şifre seçeyim.
+Hani ben şu anda örnek yaptığımız için kolay bir şifre seçmiştim ama kabul etmedi.
+Bakın yanlış bir şey yaparsanız bağlantıyı kesiyor.
+Öyle bir durumda tekrar SSH yapmanız gerekli.
+SSH yapıp tekrar şifreyi buraya yapıştırmanız gerekecektir.
+Biraz önceki şifrenizi.
+Yanlış yaptığım şeyde büyük ihtimalle şifreleri ikisini farklı yazdım arkadaşlar.
+O yüzden kabul etmedi.
+Şöyle tekrar şifremi veriyorum.
+Tekrar yeni şifremi giriyorum.
+Şimdi tekrar yeni şifre bu sefer doğru olarak inşallah girersem.
+Evet gördüğünüz gibi beni
+şu anda kabul etti içeriye ve şifremi değiştirdi.
+Şimdi clear yazıp tekrar şu şeyi bir temizleyelim.
+Bakın şu anda ben Kali Linux içerisinde değilim aslında bu terminal için konuşuyorum.
+Bu terminalde ben Ubuntu'yu kontrol ediyorum.
+Yani uzaktaki server mı?
+Mesela ben buraya ifconfig yazdığım dakika bu ifconfig sunucuda çalıştırılacaktır ve sunucunun bilgilerini bana gösterecektir.
+Gördüğünüz gibi ifconfig'te aldığım ip adresi 134 209 205 177.
+Benim Kali Linux ip adresimle hiçbir alakası yok.
+Şöyle hatta file'dan new tab dersem kendi terminalimde bir de Kali'de bir şey açarsam ifconfig yaptığımda arkadaşlar burada.
+Göreceksiniz ki tamamen net network'te çalışıyorum.
+Hani başka bir şeyde bile değilim başka bir ada bile değilim.
+Net network'te çalışıyorum halbuki uzaktan sunucuya bağlayayım.
+Süper hatta ve hatta son bir de you name a çalıştırayım ve göreceğiz ki Linux Ubuntu'da çalışıyorum arkadaşlar falan filan bana Linux'ün detaylarını veriyor.
+Süper peki ne yapacağım ben bu Ubuntu'da Ubuntu'da şunu yapacağım arkadaşlar buraya dediğim gibi her şeyden önce bir web sitesi kuracağım.
+Bu web sitesinin size adresini paylaşmıştım.
+Web sitesi adresi daha doğrusu hani nasıl bir web sitesi yapacağımız bir oyun yapacağız.
+2048 oyunu hani popüler bir oyun zaman geçirmek için kullanılabilen bir oyun.
+Bu şekilde insanları burada yani oluşturacağımız web sitesinde tutmaya çalışabiliriz arkadaşlar.
+Hackerlar da bunu yapıyor zaten.
+O yüzden bunu ben dediğim gibi kendi GitHub'ıma koydum ve başkasından forkladım.
+Yani benim projem değil ama hala hazırda çalışan basit bir web sitesi diyebilirim.
+Olur da kaldırırlar vesaire diye kendi şeylerinden sunucularından ben kendi GitHub'un içerisine de aldım.
+Sonuç olarak bu linki almanız gerekiyor zaten sizle paylaştım.
+Bunu aldıktan sonra arkadaşlar Kalinix içerisinde açabilirsiniz.
+Yani görüntülemek için açma edebilirsiniz.
+Direkt adresi kopyalasınız yeterli aslında.
+O adres bize lazım.
+Neden?
+Çünkü web sitesinin bütün dosyalarını indireceğiz ve o indirdiğimiz dosyaları kendi sunucumuzun içerisine koyacağız.
+Şimdi daha önce Apache sunucularıyla çalışmıştık ve hatta hatırlarsanız var.
+WWW HTML klasörü içerisinde bu Apache sunucularının barındırıldığını daha doğrusu web sitesinin dosyalarının barındırıldığını ve Apache'nin bu klasörü kullanarak aslında site yayınladığını söylemiştim.
+Halbuki şu anda Ubuntu'muz içerisinde bu klasöre gidip bakacak olursanız öyle bir klasör olmadığını göreceksiniz.
+Neden?
+Çünkü aslında Apache 2 yüklü bir şekilde gelmiyor Ubuntu'ya.
+Olur da ileride yüklü bir şekilde getirdikleri bir versiyonu koyarlarsa öyle gelir ama genelde koymazlar.
+Mesela PWD çalıştıralım.
+Rout'un içerisindeyiz.
+CD nokta nokta çalıştırıp bir klasör geri gidebilirim.
+LS çalıştırırsam normal bütün klasörlerimi görebilirim.
+Bakın var klasörüm zaten gözüküyor.
+CD var yapacağım.
+Fakat tekrar LS çalıştırıldığında göreceksiniz ki buranın içerisinde www diye bir klasör yok.
+Çünkü Apache yüklü değil.
+Apache bunu oluşturmadı.
+O yüzden her şeyden önce Apache yüklemem gerekiyor.
+Clear diyeyim ve apt-get install Apache 2'yi burada çalıştırayım ve gördüğünüz gibi bana soru soruyor.
+6 megabaytlı yer kaplayacak.
+Yes diyorum.
+Enter'a basıyorum.
+Şimdi bakın bu yükleme benim kaliteli nüksüme değil sunucuma yapılıyor.
+Yine aynı şekilde çalıştırdığım her komut aslında Ubuntu içerisinde çalıştırılıyor.
+Şu an bakın yükleme bitti.
+Tekrar Clear çalıştırıyorum.
+Şu an hala varın içerisindeyim.
+LS çalıştırırsam bakın www klasörü artık geldi.
+Çünkü gerçekten bir Apache sunucum mevcut.
+Şimdi bunun için cd www çalıştırayım.
+www içine bakalım HTML var.
+CD HTML çalıştırayım.
+LS yapalım.
+Index HTML'i görüyoruz.
+Süper.
+Şimdi service Apache to start çalıştırıyorum.
+Bakalım bir sıkıntı var mı?
+Bir onu test edelim.
+IP adresimiz neydi arkadaşlar?
+If konfig yapıyorum.
+134 209 205 177.
+Şimdi bu IP adresine herhangi bir yerden girelim.
+Hatta ben Mac book'umdan gireceğim.
+Siz de herhangi bir yerden girebilirsiniz arkadaşlar.
+Öncelikle şu IP adresini kopyalayalım.
+Şuraya yapıştıralım.
+Kaliteli nüksüden de açabilirsiniz.
+Tabii ki ben tamamen ayrı bir ağdan görebilir miyiz?
+Onu test etmek için yapıyorum.
+Gördüğünüz gibi çalışıyor arkadaşlar.
+Apache'mi yüklenmiş.
+Normal web sitesine gider gibi IP adresini yazdığımızda
+bu Apache'nin default sayfasını görebiliyoruz.
+Ama tabii ki benim görmek istediğim o değil benim görmek istediğim
+2048'i
+içeriklerini şu oyunu görmek istiyorum.
+O yüzden buradaki bütün klasörleri bütün dosyaları
+alıp benim sunucumuna koymam yeterli.
+Yani şunları aslında download edeceğiz.
+Ve var.
+Www.
+HTML içerisine atacağız.
+O yüzden bu adresi yine kopyalıyorum arkadaşlar.
+Ve burada
+clear çalıştıralım.
+LS yaptığımızda şu an index HTML'i görüyoruz.
+Bir kere RM index HTML çalıştırıp bunu komple sileceğim.
+Sildim şu anda index HTML diye bir şeyim yok.
+Ve buraya git.
+Klon.
+Çalıştırabilirsek klon.
+Çalıştırıp
+bu sayfayı komple
+indirmek istiyorum arkadaşlar.
+Bu indirecektir ve indirdi bile hatta.
+Eğer ki git çalışmazsa
+yani git yüklü geliyor ama apps get install git
+çalıştırıp git
+repozitörlerinde indirebilirsiniz.
+Apache içerisine.
+Ama genelde zaten çalışır gelir.
+Şimdi indirildiğine göre LS yaptığımda bakın 2048 klasörünü görüyorum.
+Şimdi CD 2048 yapalım.
+İçerisine girelim.
+LS çalıştıralım.
+Ve gördüğünüz gibi gerekli bütün klasörler
+ve dosyalar indirilmiş gözüküyor.
+Şimdi tabii ki bunun 2048 klasörü içerisinde değil
+direkt HTML klasörü içerisinde bulunması gerekiyor.
+O sebeple bütün klas bütün burada gördüğünüz
+dosyaları tek tek 2048 içerisine taşıyacağım.
+Yani Mv yani move
+komutunu kullanacağım arkadaşlar.
+Move komutundan sonra dosyanın adını yazıp mesela
+Contributing MD yazıp tab'e basarsanız tamamlayacaktır.
+Nereye taşınmasını istediğimi yazarsam şöyle var
+www.
+HTML içerisine mesela taşı dersem.
+Bakın bunu taşıyacaktır.
+Şu an LS çalıştırırsam mesela Contributing MD'yi burada görmüyoruz.
+Şimdi bunu çok hızlı bir şekilde diğerleri içinde yapacağım.
+Move license diyorum mesela var.
+www.
+HTML diyorum.
+License gitti.
+Reg file diye bir şey varmış.
+Bunu da alalım var.
+www.
+HTML'e taşı diyelim.
+Fav ikonumuzu da taşıyalım arkadaşlar.
+Yine var.
+W HTML.
+Ondan sonra bakalım ne var.
+Index HTML var.
+En önemlisi move'u düzgün yazamamışız.
+Index HTML'i taşıyorum.
+Var.
+W HTML.
+Şimdi klasörlerimizi taşıyacağız.
+Javascript klasörünü taşıyorum arkadaşlar.
+Bunu da yollayalım.
+Meta klasörünü taşıyalım.
+Bu da aynı şekilde buraya gitsin.
+Ve son olarak arkadaşlar Still klasörümüzü de taşıyalım.
+Ve şöyle yapalım.
+Şimdi LS çalıştırırsam bakalım bir tek Read mi kalmış.
+O da önemli değil ama hadi ayıp olmasın onu da taşıyalım.
+Ve burada hiçbir şeyi bırakmayalım.
+Süper.
+Şimdi cd.dat yapıp buraya gelirsem LS çalıştırırsam göreceğim ki artık bütün HTML bütün klasörlerimi dosyalarım.
+HTML içerisinde ve şu anda aslında demin yaptığım işin aynısını yaparsam yani IP adresim neydi benim.
+137 bilmem ne şu muydu.
+Bakın 134 209 255 177 diye gittim kendi IP adresimi ve gördüğünüz gibi.
+Şu anda bizim oyunumuz çalışıyor.
+Hatta ok tuşlarıyla oyunu oynamaya bile gördüğünüz gibi başlayabilirim.
+Şu anda bildiğiniz oyunu oynuyorum.
+Süper.
+Hiç sıkıntı yok.
+Her şey çalışıyor.
+Ve aslında şurada 10 dakika içerisinde kendimize bir web sitesi yapmış olduk.
+Hem de arka planda çalışarak tamamen sunucuyu kullanarak hani öyle WordPress bile kullanmadan.
+Hani Linux kullanmanın ne kadar güzel olduğunu görüyorsunuz.
+Bu tarz işlemleri öğrendikten sonra aslında gerçekten işin mantığını kavrayarak bu yüklemeleri yapabilir hale geliyorsunuz.
+Arkadaşlar ama tabii ki burada kalmayacağız.
+Hackerlar burada nasıl saldırı yapar onu öğreneceğiz.
+O yüzden bifi yükleyeceğiz buraya ve yüklediğimiz bif üzerinden saldırılar yapacağız.
+Şimdi burada duralım.
+Bir sonraki derste devam edelim.

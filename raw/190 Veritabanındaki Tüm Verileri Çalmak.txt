@@ -1,0 +1,47 @@
+Arkadaşlar şimdiye kadar SQL enjeksiyonuyla alakalı bazı çok önemli bilgiler edindik.
+Bu sefer daha da ileriye gideceğiz ve veri tabanında bu table'ın içinde yani
+account table'ın içindeki tüm verileri ele geçireceğiz.
+Hem de belki bu zamana kadar aklınızda oluşabilmiş oluşması muhtemel bazı soruları cevaplayacağız.
+Ne gibi sorular?
+Örneğin biz kullanıcı adını admin olarak tahmin ettik ve giriş yaptık.
+Ya admini hiç bilmeseydik?
+Yani admin diye bir kullanıcı adı olmasaydı?
+Adam Mahmut koysaydı admin kullanıcı adını nasıl yapacaktık?
+Veya diğer bilgileri nasıl ele geçirebiliriz?
+Vesaire vesaire gibi sorular.
+Şimdi bunu göreceğiz arkadaşlar.
+Biz ne yapmıştık?
+Admin demiştik ve sonrasında hash koyarak adminin tüm detaylarını elde etmiştik.
+Tabii ki şimdi kullanacağımız yöntemde admin yerine başka bir kullanıcı adı koysak da
+yine aynı sonuca alacağız.
+Yeter ki o kullanıcı adı veri tabanında olsun.
+Onun için de kendimiz bir kullanıcı adı yaratıp gayet James'i de mesela kullanıp
+bu işlemi gerçekleştirebiliriz.
+O yüzden kullanıcı adını tahmin etmemize de açıkçası gerek yok.
+Kullanacağımız yöntemin adı union.
+Bu bir yöntem değil aslında SQL kodunun içinde olan bir şey.
+Union selek dediğimizde daha doğrusu union dediğimizde ilk baştaki seçimi yapıyor.
+Ondan sonra kodun devamında geri kalan seçimi de yapıyor arkadaşlar.
+Ne yapacak?
+Bakacak.
+Yine admin kullanıcı adı var mı?
+Sonrasında ise select everything from account diyorum ve yıldız koyuyorum yani her şeyi
+seç diyorum.
+Account kullanıcı adında account table neyimindeki.
+O yüzden şuraya şu şekilde adminden sonra bir tırnak işareti koydum union selek de
+everything from account yazdım ve hash'imi koydum.
+Bakalım ne elde ettim?
+Gördüğünüz gibi account table ındaki yani account sheet ındaki Excel örneğinden
+gidersek tüm kullanıcı adını tüm şifreleri ve tüm imzaları elde ettim.
+Şu an bu bizim için çok büyük bir dönüm noktası arkadaşlar.
+Bir web sitesindeki tüm kullanıcıları ele geçirebildim artık zaten daha ne yapayım
+bu web sitesine daha ne kadar hackliyim her şeyini ele geçirdim sayılır.
+Ve bunu kullanarak yine union selek yani union'ı kullanarak bir sonraki kodunuzda
+seçimleri yapabiliyorsunuz.
+Tabii buradan şöyle bir şey aklınıza gelebilir ya çok güzel söyledin admini bilmiyorduk
+tahmin ediyorduk ama accounts'u nereden bileceğiz?
+Sonuçta accounts'u çok detaylı bir hata mesajından görmüştük en başında ve oradan
+çıkmıştık fakat gerçek web sitesi hacklerken her zaman o kadar detaylı bir hata mesajı
+görmemize olanak olmayabilir.
+O yüzden şimdi burada duralım ve bir sonraki dersimizde bunu nasıl elde edebiliriz?
+Daha fazla nasıl derine gidebiliriz onu görelim.

@@ -1,0 +1,155 @@
+Arkadaşlar Merhaba. Şimdi burada nmap sonucumuzu bir kere kaydettik.
+El est dediğimizde nmap sonucunu görüyoruz. Tabi kaydetmemiş de olabilirsiniz.
+Fark etmez ben yanlışlıkla silerim diye kaydettim.
+K et deyip sonucumuzu görebiliyoruz.
+Şimdi bu sonuçların biraz üstünden geçelim.
+Ve bize ne anlatıyor onu görmeye çalışalım arkadaşlar.
+Yukarı doğru çıktıkça bir kere gördüğünüz gibi baya uzun bir şekilde bu sonuçlar karşımıza geliyor.
+Nmap bizim yaptığımız tarama dolayısıyla da bize detaylı bilgiler verdi.
+Daha önce hatırlarsanız sadece nmap yazmıştık mesela.
+A içindeki farklı bilgisayarları net discover ile bulurken bundan da bir bahsetmiştik.
+O zaman çok daha kısa bilgiler vermişti.
+Burada daha detaylı istediğimiz için bize bunları verdi aslında.
+Çünkü burada işte servis taramasını, I'yı koyduk hani birçok farklı işletim sistemini, servisleri ve onların versiyonlarını buluyor.
+Bir de şunu koyduk.
+Tre V. Bu da aslında verboz demek.
+Yani bütün detayları bana yazdır demek.
+Normalde illa Tre V'yi koymak zorunda değilsiniz.
+Daha az yazdırır sizin için.
+Ama Tre V'yi koyarsanız daha detaylı yazdır.
+Ben bile bile koydum ki hani ilk yaptığımız tarama da en azından bütün detayları ile görelim neler oluyor, neler bitiyor diye.
+Şimdi bir kere nmap'i başlattığını söylüyor.
+Sonra yavaş yavaş bütün detaylarını bize gösteriyor.
+Ya mesela daha burada 445, 25, 3306 bu bulduğu portların ne işe yaradığını bile söylemeden önce bulduğunu söylüyor bir kere.
+İşte TCP'leri buldum buldum buldum diyor aşağı doğru iniyor.
+Bu portları tek tek tarıyor, bir istek atıyor cevap geliyor diyor ki ya tamam bak bu port açıkmış hemen bildireyim.
+Sonra aşağı iniyor.
+Başka istekler atmaya devam ediyor.
+Mesela initiating OS detection.
+Yani işletim sistemini anlamaya çalışıyor.
+Bir kaç kere deniyor, beş kere denemiş bakın.
+Bulamayabilir bu arada illa bulacak diye bu taramaların hepsi her detayıyla karşımıza gelecek diye bir durum yok.
+Firewall'lardan sekebilir.
+Efendime söyleyeyim o sırada bağlantı engellenebilir bir şey olabilir.
+Ama burada bayağı bir şey bulmuş gözüküyor bir bakacağız.
+Aşağı doğru iniyoruz.
+Sonra işte bütün detayları bulduğu bütün detayları bize yazdırmaya başlıyor.
+En sonunda diyor ki bak diyor 977 tane close TCP port var diyor.
+Yani muhtemelen işte tab 1000'i taradı burada ve bunun içerisinde 23 tanesini açık buldu.
+977 tanesini kapalı buldu.
+Bu buldukların hepsini de detaylı bir şekilde gösteriyor.
+Sonra geliyor detaylara.
+Mesela diyor ki port 21 açık diyor.
+Bunların yanında servisleri yazar.
+Genelde işte portlarla birlikte servislere hemen hemen biliyor olabiliriz.
+Ama farklı sebepler içinde kullanılıyor olabilir.
+Daha önce çok bilinen portlarda mesela 21'in FTP 22'nin SSH olduğunu falan konuşmuştuk.
+21 FTP 22 SSH 23 Telnet 25 SMTP bunlar standarttır.
+Ama dediğim gibi oradaki adminin ya da işte A yöneticisinin artık devops'un ne diyorsanız adına.
+Ve hani neye karşı yaptığımıza göre de değişir.
+Kendi hani kararı aslında farklı seviyelerde farklı portlar farklı servisler için kullanılabilir.
+Genelde tavsiye edilmez yani FTP kullanacaksan al 21'i kullan kardeşim denir.
+Şimdi burada önemli olan şu tam 21 FTP kullanılıyormuş.
+Bir bunu biliyoruz artık FTP kullanıldığını biliyoruz.
+Şimdi FTP nedir bilmiyor olabilirsiniz.
+Bilmiyor olabilirsiniz tabi ki file transfer protocol.
+Daha önce hiç web geliştirdiğiniz bilmiyorum ama geliştirdiyse web geliştirme ile ilgili bir şey yaptıysanız büyük ihtimalle kullanmışsınızdır.
+Yani bir bu FTP kullanarak bir servisi kullanarak direkt olarak şey yapabiliyorsunuz.
+İşte dosya yükleyebiliyorsunuz mesela sunuculara.
+Yani işte görsel yükleyeceksiniz bir dosya PDF bir şey yükleyeceksiniz FTP ile bağlanarak yükleyebiliyorsunuz bunları.
+Şimdi bu kullanılıyormuş tamam kullanılabilir yani birçok web sitesinde zaten FTP kullanılır.
+Hani FTP'nin açık olması bir problem değil normalde.
+Ama bakın burada bir versiyon var.
+Bir versiyonu görüyoruz.
+Bir de diğer bilgiler var.
+Şimdi bu bilgilere bakarak bir açık bulabilir miyiz?
+Ondan bize bu bilgileri veriyor.
+Mesela VSFTP değil versiyonunu kullanıyor ve 234 diyor.
+Acaba mesela burada bir açık var mı bu versiyonda?
+Belki bir açık bulundu.
+Sonra da bu kişi güncellemedi onu dediğim gibi sunucularda bu hiçbir zaman güncellenmez hep atlanır.
+Ve hep böyle açıklarla gerçekten hacklenebilir sunucula.
+Ve bu şekilde versiyonundan kontrol etmemiz gerekiyor.
+Onu da geçiyorum.
+Şimdi bu arada kontrol edeceğiz ve bakacağız gerçekten hacklemeye çalışacağız.
+Şimdilik hani bütün detayların üstünden geçmeye çalışıyorum.
+Aşağı doğru indikçe yine FTP ile ilgili yani şuraya gelene kadar FTP ile ilgili bir sürü bize farklı şey veriyor.
+Bilgi veriyor.
+Mesela inecek olursak burada diyor ki FTP Enan.
+Yani Enanımız FTP login allowed.
+Şimdi bu Enanımız dediği anonim bir şekilde FTP'ye giriş yapabildiğini söylüyor.
+Yani sizin herhangi bir FTP cihazınız FTP servisiniz aracınız vs. varsa ki Linux içerisinde de var bakarız birazdan.
+Anonymous ile girmeyi deneyebilirsiniz.
+Anonymous dediğimizde şu.
+Yani kullanıcı adı ve parola sorar.
+Şey girerken nedeni FTP'ye girerken genelde anonymous yani şu şekilde yazılan kullanıcı ve parolası burada disable edilir.
+Yani devre dışı bırakılır.
+Böylece güvensiz bir şekilde kalmaz.
+Ama velakin işte unutursanız veya yanlış bir konfigurasyon sonucunda hackerlar bunu da deneyebilir.
+Yani inanımsız bir şekilde bakalım bağlanabiliyor muyuz diye.
+Bunlara bakacağız.
+Şimdilik dediğim gibi üstünden geçiyoruz.
+SSH.
+Şimdi SSH açık.
+SSH'in de açık olması normalde bizim için bir problem değil bütün sunucularda neredeyse SSH açıktır.
+Bu secure shell bağlantısı yani.
+Örneğin ben şu an KaliNux'un içindeyim.
+Benim bir tane sunucum var diyelim internette.
+Web sitemde orada saklı.
+Ki var bir sürü web sitemiz var sonuçta da ve hepimiz kullanıyoruz bir şeyler için.
+Benim var mesela kendi kişisel var.
+İş için kullandığım bir sürü var.
+Bu sunuculara nasıl erişiyorum ben sonuçta sunucu bir yerde duruyor işte Amazon'da Google'da ne bileyim Azure'da bir yerde duruyor.
+Nasıl ulaşacağım SSH ile.
+İşte mesela SSH yapıyorum.
+SSH komutunu kullanıyorum.
+Örneğin kullanıcı adım Atıl olsun.
+İşte SSH Atıl et IP adresini yazıyorum sunucumun.
+Uyduruyorum işte şöyle bir şeyler yazıyorum.
+Ve enter'a basıyorum.
+O bana parola mı vesaire soruyor.
+Yani şu an basarsam tabi uydurma olduğu için bu rakamlar çalışmayacak ama.
+Kontrol C ile durduracağım o yüzden.
+Bu şekilde arkadaşlar direkt oraya bağlanabiliyorum.
+Oraya bağlandığımda da sanki KaliNux içerisinde KaliNux'u değil de o makinayı kullanırmış gibi komut çalıştırabiliyorum.
+SSH bu.
+O yüzden zaten genelde açık olur.
+Önemli olan işte ne bileyim SSH'in de versiyonu şu versiyonu.
+Şu versiyonu mesela güvendi mi güvensiz mi bakılabilir.
+Telnet yine telnet zaten kendisi güvensiz bir protokol.
+O yüzden artık kullanılmıyor SSH kullanılıyor onun yerine.
+Eğer telnet açıksa bir sunucuda direkt hackleyebiliyorsunuz.
+Oldukça kolay bir şekilde o yüzden genelde hani bu gelmez artık.
+Ama bu eğitim amaçlı olduğu için her şey açık.
+Aşağı doğru iniyoruz.
+İnanıyoruz SMTP var.
+Bu mail sunucuları vesaire konfigür etmek için ayarlamak için kullanılabiliyor.
+Önemli olan tabi yine detayları.
+SMTP olması bize bir açık olup olmadığını şey yapmıyor açıkçası.
+Göstermiyor.
+Yani kısacası burada şu.
+Bazı portları ne işe yaradığını bilmek zorunda da değilsiniz.
+Yani örneğin işte 80 açık.
+80 HTTP portudur.
+Yani bir web sitesi kullanıyorsanız bir web sunucu vesaire yapacaksanız.
+Şeyin içerisinde sunucunuzun içerisinde 80 portunu ve 443 portunu açarsınız.
+Genelde burada 443 var mı yok.
+443 HTTPS için 80 de HTTP için açık durur.
+Bakın burada Apache kullanıldığını görüyoruz.
+Apache de web sunucusunu çalıştırdığımız program.
+Bu versiyonda bir şey var mı yok mu bilmiyorum.
+Genelde Apache gayet güvenlidir. Hepimiz kullanırız web sitelerimizde.
+Mesela bu versiyonda bir açık varsa yine hacklenebilir mi deneyebiliriz.
+Aşağı doğru iniyorum değişik şeyler var mı diye.
+Bakın bir sürü port açık.
+Hepsinin ne anlama geldiğimi bilmiyor olabilirsiniz şu anda.
+Hepsini öğrenmekte zaman alacaktır açıkçası.
+Ama genel olarak şu için şu iş için gösteriyorum.
+Mesela burada bakıp MySQL hayatınızda duymadıysanız bir araştırmanızda fayda olabilir.
+Ben hemen söyleyeyim MySQL bizim bu web sitesindeki database'imiz.
+Bu çalıştırılan MySQL versiyonda bir şey var mı bakılabilir.
+MySQL ile ilgili burada verilen bilgilerle ilgili bir şey yapabilir miyiz onlara bakılabilir.
+Genel olarak bu çıkan sonuç bize çok büyük detaylar veriyor.
+Ve bu nmap taramasıyla birlikte bakıp bu versiyonda vesaire bu aldığımız bilgilerle bir hackleme yapılabilir mi deneyebiliyoruz kısacası.
+Şimdi bunun bir üstünden geçmiş olduk.
+Burada duralım bir sonraki dersle hakikaten ilk hacklememizi mesela beraber yapalım.

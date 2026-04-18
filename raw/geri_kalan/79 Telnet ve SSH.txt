@@ -1,0 +1,170 @@
+Evet arkadaşlar şimdi bir önceki dersimizde FTP'yi hacklemeyi başardık.
+Bir kaç örnek daha yapacağız.
+Hemen hemen aynı şeylerin üstünden gideceğiz.
+Fakat geçmeden önce şu konuyu da bir netleştirmek istiyorum.
+Bu mesela mülakatlarda, sınavlarda falan karşınıza çıkabiliyor açıkçası.
+O yüzden burayı bir iyice anlayın.
+Mesela 22 SSH var dedik.
+23 Telnet var dedik.
+Her ikisi de aslında karşı tarafa sunucuya bağlantı kurmamıza olanak tanıyor.
+Bu illa hacklemek için değil dediğim gibi.
+Ben bütün sunucularımda SSH kullanıyorum.
+Çünkü bağlanmam lazım.
+Ne yapacağım?
+Sunucunun içine girip bir şeyler yapmam gerekiyor.
+Telnet kullanmıyorum.
+Niye?
+Güvensiz.
+Neden güvensiz?
+Bir onu görelim.
+Şimdi karşı tarafın sunucusu IPC'ni biliyoruz değil mi?
+Telnet ve SSH zaten direkt kaliteli içerisinde yüklük ediyor.
+Bakın Telnet de komut çalıştırılıyor.
+SSH de komut çalıştırılıyor.
+Biraz önce yaptığımız örnekteki gibi.
+Şimdi biz tabi şu an karşı tarafın login parolasını falan biliyoruz.
+O yüzden deneyebiliriz.
+Hani bu hackleme dersi değil aslında.
+Bu pratik dersi veya teorik dersi bile diyebiliriz.
+Çünkü SSH ve Telnet arasındaki şeyi görmeye çalışıyoruz farkı.
+Öncelikle şunu göstereyim size.
+İnternette hack telnet port 23 diye arattım.
+Şu şekilde.
+Telnet port 23 diye.
+Karşıma birkaç tane site çıktı.
+Bunlar içerisinden de gösteririm dedim.
+Mesela burada da diyor ki temel bilgiler.
+Telnet sizin için hani network içerisinde bağlantı sağlayabilen,
+unsecure, güvensiz bir protokol diyor.
+Her yerde aynısını diyor.
+Mesela buraya da girelim.
+Unsecure, TCP connect falan filan.
+Ama niye unsecure?
+Bunu bir anlamamız lazım.
+Yani bütün sitelere bunu göstermek istedim.
+Nereye baksanız işte unsecure, güvensiz vs. filan diyor.
+Şimdi şöyle göstereyim.
+Hiç o sitelerle uğraşmıyorum.
+Direkt pratikle yapalım.
+Wire şarkı açacağız. Daha önce gördük bunun kullanımını zaten.
+Kendi ağımızı dinleyeceğiz bu sefer.
+Man in the middle vs. değiliz.
+Kendi yaptığımız şeyleri dinleyeceğiz ki dinleyebiliriz yani.
+ETS0'un üstüne çift tıklıyorum.
+Hafiften dinlemeye başlıyor.
+Şu an tabi çok bir şey yok.
+ICMP falan ping ping bir şeyler atmaya çalışıyor.
+Ama bir internete girsem bir sürü şey gelir buradan.
+Mesela hani google.com'a gideyim.
+Burada veya işte Kali Orga gideyim fark etmez.
+Bu paketlerin hepsi bakın burada gözüküyor gördüğünüz gibi.
+Ama benim derdim google.com'a gitmek falan değil.
+Hatta şöyle yapabilirsiniz.
+Yani temiz başlamak için bunu bir kapatıp.
+Ondan sonra tabi kapatırken kaydetmemize gerek yok.
+Tekrar açabilirsiniz ki.
+Hani bin tane paket olmasın içerisinde.
+Şöyle temiz başlayalım.
+Wire şarkı açalım.
+Şimdi ETS0'u dinlemeye başlıyorum dediğim gibi.
+Ama bu sefer şunu yapacağım.
+İnternete gitmek yerine terminal'e geleceğim.
+Ve telnet'i çalıştıracağım.
+Telnet 10.0.2.5 Metasploitable alip değilse onu çalıştırıyorum.
+Enter'a basıyorum.
+Ve bakın Metasploitable'a giriş yapmaya çalışıyor.
+Tabi bunu normalde hackleyemem.
+Çünkü hani kullanıcı adı ve parolasını bilmiyor olmam lazım normalde.
+Bir pentest yaparken karşı tarafım.
+Ama şu an biliyoruz.
+Sırf örnek olması açısından.
+Hani kullanıcı adı MSF admin, parola da MSF admin.
+Yazıp enter'a basıyorum.
+Hani o giriş yapmıyor.
+Yani daha doğrusu göstermiyor ama giriş yapıyor.
+Enter'a basarsanız girebilirsiniz.
+Ve şu an girdim.
+Tekrar diyorum hackleme yapmadık.
+Bunu zaten biliyorduk.
+Bize verilmişti bu bilgi.
+Ama göstermek istediğim şu.
+Şimdi burada gördüğünüz gibi bir sürü telnet ve TCP olmaya başladı.
+Şimdi tek tek aramayacağım.
+Daha kolay bir yolunu göstereceğim.
+En başta herhangi bir telnet yazan protokolde.
+Bir telnet yazan paketlerin üstüne giderseniz.
+Sağ tıklarsanız eğer.
+Bu sağ tıkladığımızda bir sürü seçenek çıkıyor.
+Burada follow.
+Yani takip et diye bir seçenek var.
+Follow TCP stream dediğimizde.
+Buradaki bütün şeyler içerisindeki takibi gerçekleştiriyor.
+Ve bakın.
+Metasploitable login MSF admin.
+Password MSF admin şeklinde.
+Bu bilginin iletildiğini bana gösteriyor.
+Süper.
+Şimdi.
+Zaten hani şunu diyebilirsiniz.
+Ya kardeşim sen kendin girdin zaten bunları burada.
+Bunları burada görmek ne manaya geliyor?
+Niye güvensiz?
+Şu yüzden güvensiz.
+Demek ki başka biri bana ortadaki adam saldırısı yapsaydı.
+O da görecekti.
+Yani benim yolladığım bilgiler falan şifrelenmiyor burada.
+Şimdi aynısını SSH ile yapayım.
+Kapatalım bunu.
+Hemen yani temizlemeye gerek yok.
+Zaten buluruz şeylerin içerisinde.
+SSH diyorum.
+MSF admin kullanıcı adı bu.
+Add 10.0.2.5.
+Enter diyorum.
+Bana diyor ki işte fingerprint alınacak falan filan.
+Yes diyorum buna.
+Ve parolasını soruyor.
+Parolo'ya da MSF admin diyorum.
+Enter'a basıyorum.
+Ve bakın yine girdim.
+Şimdi her iki tarafta da karşı tarafa girmeyi başardım.
+Ama tekrar diyorum bu hackleme değil.
+Bu biliyorduk çünkü kullanıcı adı parolayı.
+Ama bakın fark ne?
+Şimdi geri döneyim.
+Aşağı doğru gittikçe bir kere bunun içerisinde SSH'yi bulmam gerekiyor.
+O yüzden şurada filtreler kalmış.
+Filtreleri kaldırayım.
+TCP stream'i kendisi bir filtre uygulamış follow deyince.
+Aşağı doğru ineyim.
+Bakın SSH'lerden bir tanesini bulayım yine.
+İlk baştakini buldum.
+Sağa tıkladım.
+Follow TCP stream dedim.
+Ve bakın karşıma yine bilgiler geliyor.
+Ama şu anda abuk subuk şekilde geliyor.
+İşte bu abuk subuk şekil encryption.
+Yani şifreleme yapılmış buraya.
+O yüzden kullanıcı adı ve parola aslında burada.
+Ama ben bunu göremiyorum.
+O sebeple de bir kişi benim bağlantıma da girse.
+İşte bir şekilde ortadaki adam da olsa, şu da olsa, bu da olsa.
+Benim SSH ile yolladığım bilgileri göremiyor.
+İşte o yüzden Tennet güvensiz, SSH güvenli gibi şeyler söyleyebiliyoruz.
+O yüzden de mesela bir sızma testi yapıldığında,
+eğer ki bir şekilde bir Tennet'e bir şeye rastlanırsa,
+hemen müşteriye bilgi verilebilir.
+Yani güvensiz bir protokol kullanıyorsun.
+Aman ha sakın diye.
+Bu ikisi arasındaki farkı da öğrendik arkadaşlar.
+O yüzden şimdi bu şeyi kapatıyorum.
+Bunu da kapayabiliriz.
+Şimdi devam edeceğiz.
+Yani buradan çıkabiliriz artık.
+Exit deyip.
+Devam edeceğiz.
+Devam ederken diğer bağlantılar artık,
+diğer açıklara doğru ilerleyeceğiz.
+O sebeple burada duruyorum.
+Bu ikisi arasındaki farkı öğrendiğimize göre gayet iyiyiz.
+Sonraki dersde görüşmek üzere.

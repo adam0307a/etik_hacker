@@ -1,0 +1,91 @@
+Evet arkadaşlar şimdi ilk derste hemen şunu öğreneceğiz.
+Veri tabanına nasıl yeni bir değer yazılır?
+Bundan bahsedeceğiz.
+Şimdi ne demiştik?
+Burada bazı kodlar yazacağız.
+Bu kodların sonuçları çalıştırılacak.
+Yani bu kodlar şuradaki RAM tuşuna basınca çalıştırılacak ve ben de sonuçları burada
+göreceğim.
+Fakat burada senekt everything from demo çalıştırdığımda şu an gördüğünüz
+gibi demo içerisindeki her şeyi zaten görüyorum.
+Yeni bir ekleme çıkarma, güncelleme yapmadığım için her rana bastığımda yukarıdan aynı
+sonucu alacağım zaten.
+Şimdi ben ne yapmak istiyorum?
+Yeni bir şey eklemek istiyorum.
+SQL ne yapıyordu?
+Veri tabanıyla bir iletişim kurmama olanak sağlıyordu.
+O yüzden bu iletişimde ben şu anda yeni bir eleman eklemek isteyeceğim.
+Nasıl ekleniyor?
+Buraya gelelim.
+Şimdi yazılacak konu bu.
+Kod çok kolay arkadaşlar.
+Insert komutunu kullanacağız ve hangi sütunlara ne değerler girmek istediğimizi yazacağız.
+Sütun isimlerini bilmemiz gerekiyor.
+Bakın ID, name ve hint var.
+Bu sütun isimleri bilmemiz gerekiyor.
+Bakın bu sütun isimleri bilmemiz gerekiyor.
+Burada ID, name ve hint sütunlarına şunu şunu yaz diye bir komut yazacağız aslında.
+Oldukça kolay.
+Şimdi insert yazıyorum.
+Ne demek insert?
+Eklemek demek daha doğrusu içine eklemek manasında kullanabiliriz.
+Hatta insert into demo diyorum.
+Demo'nun içine ekle diyorum.
+Hangi kolumlara hangi sütunlara bunu ekleyeceğimi yazmam gerekiyor ve parantez içerisinde
+paranteze açıyorum.
+İlk sütun ID, name, üçüncü sütün de hint kapatıyorum.
+Sonra hangi değerleri buraya yazdıracağım?
+Bunu söylemem gerekiyor arkadaşlar.
+Değerleri belirtmek için bildiğiniz değer anlamına gelen values'u kullanacağım.
+Bakın büyük harfle yazıyorum.
+Ben büyük harfle yazdıkça mora dönüyor.
+Fark ettiyseniz bunlar SQL kodları olduğu için otomatik olarak bu web sitesi bizim
+için bunları sağ olsun algılıyor.
+Insert into demo ID, name, hint values diyorum ve burada values dedikten sonra en
+altta bakalım ID en son 16'da kalmış 17 diyebiliriz.
+Sırayla gitmemize gerek yok.
+Mantık yani sırayla gitsek tabii ki daha iyi ama 18 diyeyim sırayla gitmemizin
+gerek olmadığını size ispat etmiş olayım.
+Şimdi name diyoruz.
+Name aslında bir metin istiyor bizden.
+O yüzden ben bunu iki tane tırnak işareti arasında yazıyorum ve çift tırnak işareti
+fark ettiyseniz 18 sayı istiyordu.
+Name benden metin istiyor.
+Tabii ki bu farkları bilmiyor olabilirsiniz.
+Çünkü programlama dersi yapmıyoruz şu anda.
+ID kolumundaki programlamada integer dediğimiz bir tam sayıya denk gelirken name sütunundaki
+programlamada string dediğimiz bir metne denk geliyor.
+Kısacası buraya metin ID'ye tam sayı yazmamız gerekiyor arkadaşlar.
+Aynı şekilde hint tarafına da gitar yazıyorum.
+Bunlar tabii ki uydurma veriyor.
+İstediğinizi yazabilirsiniz ve parantezi kapatıyorum.
+En sonunda gördüğünüz gibi noktalı virgül koymayı unutmamamız gerekiyor.
+Bunu da koyduktan sonra işlemimiz tamam.
+Şimdi run at bir kere tıkladım ve gördüğünüz gibi bu çalıştırıldı.
+Fakat alt tarafta bu sonucu şu an görmüyorum.
+Neden görmüyorum?
+Çünkü ilk önce bunu çalıştırdım.
+Her şeyi seçip çalıştırdım.
+Her şeyi seçti gösterdi.
+İkinci olarak insert inti çalıştırdım ve bu veriyi ekledim.
+Fakat sonra bir daha select everything from demo çalıştırmadım ki yani her şeyi çek.
+O yüzden bu ekleme işlemini yaptı ama bana göstermedi.
+Şimdi ben bunu keseyim buradan çünkü bir kez daha run atı kılıp bunu bir kez daha çalıştırmayacağım.
+Bakın bir kez daha çalıştırdığımda 18 James ve gitar buraya geldi.
+Eğer ki ben bunu kesmeden tekrar çalıştırsaydım zaten ID 18 name James hint bilmem ne eklemiş olduğum için hata alabilirdim.
+Şimdi istediğim kadar select everything from demo çalıştırayım.
+Ben yine aynı sonuçları alacağım ve bu sonuçları alacağım ve bunu da bir yere kaydedeyim arkadaşlar.
+En iyisi notlara işte sizde not pedale lifpede bir yere kaydedebilirsiniz.
+Neden kaydediyorum?
+Not almak için tamamen kaydetmeme gerek yok.
+Demin kestiğim şeyi buraya yapıştıracağım.
+Sizin yapmanıza da gerek yok.
+Zaten buradan takip edebilirsiniz ama hani not almak istiyorsanız bir yere de alabilirsiniz.
+Çünkü aynı şeyleri bir daha tekrar çalıştırmayacağım arkadaşlar burada hata alabilirim.
+O sebeple buraya not alacağım.
+Şimdi select everything from demo'y da not alalım ve burada duralım.
+Çünkü tek öğreneceğimiz komut bu değil bir veri tabanına verek demek değil.
+Daha başka komutlarda öğreneceğiz.
+Bu arada birebir aynısını yazdığından emin olmanız lazım arkadaşlar.
+Yoksa hata alırsınız burada.
+O yüzden dikkatli yazmaya özen gösterebilirsiniz.

@@ -1,0 +1,138 @@
+Evet arkadaşlar bir önceki bölümümüzde web sitemizdeki açığı bulduk.
+Neydi bu açık?
+Bu ping işlemini yapacak olan form aslında diğer komutları da çalıştırıyormuş.
+Yani noktalı virgül koyduktan sonra ne komutu yazarsam yazayım çalıştıracak.
+O sebeple ben de bir reverse shell komutu yazmak istiyorum.
+Nedir bu reverse shell komutu ve nasıl yazılır kısmında Google reverse shell koment yazmamız yeterli.
+Nedir şimdi burada ilk çıkan sonuca girelim ve ben size ne olduğunu göstereceğim.
+İlk çıkan sonuca bakarsak arkadaşlar pentestmonkey.com'dan çıkıyor ve bir cheat sheet hazırlamış.
+Yani kopyakaat hazırlamış.
+Bunun için de reverse shell komutlarını farklı farklı dillerde nasıl yazabiliriz?
+Onu gösteren bazı dökümanlar mevcut.
+İşte 5'te, pearl'de, phyton'da, php'de nasıl yazılır?
+Peki nedir reverse shell?
+Bildiğimiz ters bağlantı yani diyeceğiz ki terminale bizim bilgisayarımıza bağlantı aç.
+Yani aynen trojanlarda yaptığımız gibi trojan'ı kullanıcıya tıklatarak yapıyorduk.
+Burada da komut yazacağız ve diyeceğiz ki al kardeşim bu komutu çalıştır çalıştırınca da adam gelecek bizim makinemize bağlanacak.
+Bu kadar basit.
+Burada tabi ki bir çok seçeneğimiz mevcut.
+Örneğin netcat, örneğin php, örneğin phyton.
+Biz zaten php kullandığını biliyorduk sanırsam server'ın fakat bunu deneyerek de bulabiliriz arkadaşlar.
+Yani illa ilk denememizde her şeyi yapacağız manasına gelmiyor.
+Örneğin öncelikle bir msf konsolumuzu çalıştıralım.
+Neden?
+Çünkü adam bize bağlanırsa gerçekten server çalışırsa sunucu çalışıp da bize bağlanırsa o gelen bağlantıyı dinleyebilecek konuma gelmemiz lazım.
+Bunun nasıl yapıldığını biliyorsunuz.
+Multi handler'ımızı kullanarak yapabiliriz.
+Aslında bu bölümde size bunun bir yapılma yöntemini daha göstereceğim.
+Fakat öncelikle bildiğimiz yöntemi multi handler'ı kullanarak deneyelim.
+Dediğim gibi bazen her denememiz başarılı olacak anlamına gelmiyor.
+Şimdi payload'umu ayarlayacağım.
+Yine windows meter petris diyeceğim.
+Bu sefer reverse tcp bağlantısı diyeceğim arkadaşlar.
+Ondan sonra show options diyelim ve hangi ayarları yapmamız gerekiyor ona bakalım.
+El host'umuz kendi ip'imiz olması lazım.
+Onu ayarlıyorum.
+El port 4444 gözüküyor.
+Bunu isterseniz değiştirebilirsiniz.
+Çok fark etmez.
+Burada ayarladığınız el port'tan kapıdan bağlantıyı yapmamız gerekecek.
+Çok önemli değil 5050 yapıyorum ben değişiklik olsun diye.
+Sizin için örnek yapacağım.
+Diğer bağlantılar da 5050 kullanacağım arkadaşlar.
+Exploit diyorum ve dinlemeye başlıyorum bana gelecek olan bağlantıları.
+Şimdi burası tamam.
+Diğer konu nedir?
+Burada gördüğümüz komutları alıp diğer tarafta açığı bulduğumuz web sitesinde çalıştıracağız.
+Önce php'den başlayalım.
+Önce normal ip'imi giriyorum pinglemesi için.
+Noktalı virgülü basıyorum ve kopyaladığım komutu buraya yapıştırıyorum.
+Şimdi bu komutun içinde tabi ki değiştirmem gereken iki yer var.
+Birincisi ip adresi buraya kendi ip adresimi yazmam gerekiyor.
+Bana bağlansın diye.
+İkincisi de portu yazmam gerekiyor.
+Burayı basıyorum.
+Bakalım çalışacak mı?
+Evet.
+Şimdi yaptıktan sonra kendimize bağlamaya çalıştık.
+Bakalım burada bir değişiklik var mı?
+Gelen giden mevcut mu?
+Hayır mevcut değil.
+Connection refused dedi.
+Tamam başka bir şey deneyelim başka bir komut deneyelim.
+Bir de çalıştıramadık netcat deneyebiliriz.
+Netcat'i alalım arkadaşlar.
+Kopyalıyorum geliyorum.
+Yine 10.0.2.15 diyorum.
+Ondan sonra noktalı virgülü koyuyorum yapıştırıyorum.
+Tabi ki portumu ve web sitesini değiştirmem gerekiyor.
+Düştüralım.
+50.50 yazdım.
+Submit dedim.
+Bakalım çalışacak mı?
+Evet pingi yaptı.
+Dönelim multi handler'a bakalım.
+Evet bu sefer sanırsam çalıştı.
+Multi handler'da bir meter filter session'ı açmışız.
+Fakat sonra aynı meter filter session kapanmış.
+Yani meter filter session'ımızda bir sorun olabilir.
+Evet gördüğünüz gibi aktif bir session'ımız yok.
+Meter filter'la alamıyor gibi duruyoruz şu anda bunu.
+Tamam bir de şöyle deneyelim isterseniz.
+Meter filter'la ve multi handler'la değil de başka bir yöntem deneyelim.
+Örneğin netcat ile deneyelim.
+Netcat ile bağlantı alabildiğimiz gibi dinleyebiliyoruz.
+Ne biliyoruz da bunu yapmak için netcat yani nc boşluk-vv-ltrp pd port anlamına geliyor.
+Listen edeceğiz.
+Hangi portu listen edeceğiz?
+50.50'i listen edeceğiz arkadaşlar.
+Yani 50.50'den gelen bağlantıları netcat ile dinleyeceğiz.
+İsterseniz yine netcat isterseniz yine php ile deneyebiliriz.
+Bu sefer yine php'den başlıyorum.
+Aslında netcat ile çalıştırdığımız komutu netcat ile dinlemek tabi ki daha mantıklı.
+Fakat denemeye yapıyoruz şu anda denemeye yanılma ile yapıyoruz.
+Netcat ile dinleyelim ama php ile çalıştırmaya çalışalım.
+Öncelikle burayı dinlemeye başlayalım.
+Enter'a bastım 50.50'i dinliyor.
+Sonra da buna submit diyeyim.
+Bakalım çalışacak mı?
+Bir yandan da terminalimi açtım bekliyorum.
+Dediğim gibi php ile bir komut verdim.
+Burada da netcat ile dinliyorum.
+Sanırsam çalıştı.
+İlk bir fail dedi.
+Evet şu an geldi.
+LS dedi ve gördüğünüz gibi listeleyebildim.
+Şu an bağlantılarım var.
+PWD diyeyim.
+Neredeymişiz?
+DVWA klasöründe.
+Exac diye bir klasörün içindeyiz.
+Şu anda burada gezinebiliyor muyuz bakalım?
+CD nokta nokta yapalım.
+LS diyelim.
+Gördüğünüz gibi web sitesinin tüm dosyalarına ulaştık.
+Şu anda web sitemizi hackledik.
+Ve tamamen manuel bir şekilde yaptık gördüğünüz gibi.
+Yani kendimiz manuel bir şekilde açıyı bulduk.
+Manuel bir şekilde nasıl sömürüyeceğini bulduk.
+Ve sömürdük.
+Ne demiştim başta?
+Bunu da şu şekilde bu arada doğruluyor.
+Metasploitable'a gidip buradan PWD derseniz.
+Aynı şekilde burada da gezinip.
+Aynı dosyalara mı bakıyoruz?
+Buradan görebilirsiniz arkadaşlar.
+Var'ın içinde, DVWA'ın içinde miydi?
+Evet, WWW diyorum.
+DVWA diyorum.
+LS diyorum.
+Gördüğünüz gibi buradaki dosyalarla aynı dosyaları sahibiz şu anda.
+Demek ki hackledik.
+İlk başta ne demiştik arkadaşlar?
+Bu kurs boyunca ilerledikçe daha teknik şeyleri öğreneceğiz.
+Daha detaylara gireceğiz.
+Teorilere gireceğiz.
+Şu anda hiçbir framework, hiçbir araç kullanmadan ki.
+Framework hiçbir araç kullanmadan kendimiz manuel bir şekilde bu hacklemeyi başardık.
+Şimdi ilerleyen dönemlerde de yine aynı şekilde devam etmeyi düşünüyoruz.

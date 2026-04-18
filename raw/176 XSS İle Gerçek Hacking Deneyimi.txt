@@ -1,0 +1,81 @@
+Evet arkadaşlar belki önceki dersleri izlerken aranızda bu yöntemi düşünebilen olmuştur.
+Çünkü daha önce buna benzer uygulamalar yapmıştık.
+Neyden bahsediyorum?
+Burada beef framework'ünü kullanacağız.
+Neydi beef?
+Bir JavaScript kodu enjekte etmeye çalışıyorduk.
+Kullanıcıya bir URL'ye tıklatmaya çalışıyorduk.
+Eğer tıklarsa,
+Eğer biz o JavaScript kodunu çalıştırabilirsek,
+Kullanıcının bilgisayarında onu kendi beef programımıza bağlıyorduk.
+Oltalıyorduk ve oltaya takıyorduk.
+Ve bu bize o bilgisayar nezdinde birçok kod çalıştırmamıza olanak sağlıyordu.
+Şimdi beef'i çalıştıralım.
+Daha önce beef bölümünü izlemeyeniz varsa lütfen geri dönüp bu bölüme bir bakarsınız.
+Bu çok kullanışlı, çok kapsamlı bir araç kendisi.
+Ne yapıyorduk arkadaşlar?
+Bu hook.javascript kodunu insanlarda çalıştırmaya çalışıyorduk.
+Zaten gördüğünüz gibi burada bir örnek hook kodu da vardı.
+Daha önce bunu URL'lere dökmeye çalıştık.
+Arkadaşlara bunu yedirmeye çalıştık.
+Sosyal mühendislik yaptık vs.
+Şimdi beef ve beef diyerek tekrar login olalım.
+Ve burada gördüğünüz gibi offline browserlarda daha önce yaptığımız örnekleri görebilirsiniz.
+Şimdi hook kodunu alıyorum.
+Script source diyor.
+Şu aşağıdaki örnek kodu alacağım.
+Şu şekilde kopyalayalım arkadaşlar.
+Örnek kodla yukarıdaki bir farkı yok bu arada.
+Örnekte sadece IP yerine localhost yazıyor onu değiştireceğiz.
+Yapıştırıyorum ve gördüğünüz gibi küçük bir sorunumuz var.
+Burada bir karakter sınırlaması var.
+Ve scriptin sonunu kapatamıyoruz.
+Yani pt ve ters parantez yapacağım alt tarafı.
+İşim bitecek ama şu anda maalesef onu yapamıyorum.
+Çünkü karakter sınırlaması var.
+Böyle bir durumla karşılaşırsanız şu yöntemi deneyebilirsiniz.
+Sağa klikliyorum ve inspect element diyorum arkadaşlar.
+Unutmayın firefox için değilim.
+Sizde kalide firefox kullanmak zorundasınız bunu yapmak için.
+Şimdi şu message box özelliklerini arayacağım.
+Ve bunların bu message box özelliği içinde maksimum length dediğimiz, maksimum uzunluk dediğimiz bir özelliği bulacağım.
+Gördüğünüz gibi kodların üstüne geldikçe burada bir sayfanın kodları var.
+Hangi objede olduğumu bana dikdörtgen içine alarak gösteriyor.
+Ben de o objeyi message box'a gidene kadar üstüne tıklaya tıklaya buluyorum.
+Yani çok burada bu kodların ne işe yaradığını bildiğimden değil.
+Tamamen şu şekilde görsel bir şekilde buluyorum.
+Ve istediğim yere geldiğimde duracağım.
+Max length yani maksimum uzunluğa geldim.
+50 karakter olarak ayarlanmış.
+Şimdi bunu istiyorsanız 500 yapın istiyorsanız 250 yapın ve enter'a basın.
+Böylece maksimum length'i şu anda değiştirdik.
+Bunu da kapatalım.
+Gördüğünüz gibi şu an scriptimi tamamladım.
+Ters parantezimi de yaptım.
+Ne yapacağım?
+Buradaki ipimi kendi kali ipimle değiştireceğim.
+Portum 3000 olarak kalabilir.
+İsmi değiştirelim yine bir isim verelim bir hata almayalım.
+Yine mesela James olsun ve sign guestbook diyeceğim.
+Dediğim gibi tabii ki bu IHack U'da kaldı burada daha önceki derste yaptığımız için.
+Dediğim gibi bu kayıt oldu.
+Artık ben şu beef control panel'dan kayıtlarıma huk ettiğim browserlara ulaşabilirim.
+Bu web sitesine giren herkes bu kodu eğer browserında çalıştırılsa huk edecek.
+Hatta gördüğünüz gibi kendi kendimi hackledim şu anda.
+Tabii ki ana amacım kendimi hacklemek değildi.
+Başkalarını hacklemekte ama şu anda bunu kendimi hackleyerek en azından çalıştığını gösterdim.
+Şimdi Windows makinama giriyorum arkadaşlar.
+Windows makine üstünde 10.0.2.5'e girdim ve deminki web sitesine girdim.
+Girdiğim gibi IHack U mesajı çıkmış oldu.
+Okey diyorum ve böyle bir web sitesine geliyorum.
+Mesajlar var daha önce kayıt edilmiş mesajları vesaire görebiliyoruz.
+Fakat şimdi Kali makineme geri dönersem gördüğünüz gibi Windows makini hacklemiş bulunuyorum.
+Burada artık kendi komutlarımı çalıştırabilirim.
+Biliyorsunuz bu komutların çok sınırı yok.
+Çok güzel komutlar var.
+Bu noktadan sonra birçok şeyi yapabilirsiniz.
+Ben bir alert yine yayınlayacağım çalıştığını göstermek için.
+Eğer beef sectionını izlediyseniz biliyorsunuz ki bu dakikadan sonra baya hackleyip her şeyini ele geçirebilirsiniz.
+Ben sırf çalıştığını göstermek için bir mesaj yayınladım.
+Gördüğünüz gibi mesaj görüntülendi.
+Bu şekilde XSS'i kullanarak insanları beef'e almanız ve onların bilgisayarına erişim sağlamanız çok kolay.

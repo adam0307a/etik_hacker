@@ -1,0 +1,247 @@
+Evet arkadaşlar şimdi chatgpid'in yardımını alarak böyle bir açık olduğunu bulmuştuk.
+Ama şimdi açıkla ilgili bir dosya indirdi bize ama onun içinde ne var muhtemelen işte
+sensitive data dediği böyle özel datalar var ama ne olduğunu daha bulmadık.
+O yüzden ne yapacağız bu pcap dosyasını açacağız.
+Pcap dosyasını tıkladığında arkadaşlar zaten wire shark'tan açar tamam mı?
+Eğer wire shark'tan açmazsa sağ tıklayıp wire sharkla aç diyebilirsiniz.
+Wire shark'ın ne olduğu ile ilgili konuşmuştuk bu network taraflarıyla ilgili çalışmaları yaparken.
+Sizin network'ünüzde gelen giden dataları işte bütün istekleri vesaire gözlemleyebildiğiniz çok güzel bir araç.
+Şimdi bu aracın içerisinde neler varmış bakalım TCP protokolü, HTTP protokolü, FTP protokolü.
+Bu kadar zaten çok az data var bakın 70 satır bir şey var bunun içerisinde.
+Şimdi bize ipucu olarak şunu soruyordu diyor ki bu protokol seviyelerinden birinde bir açık var diyordu.
+Protokola tıklayıp protokola göre dizebilirim arkadaşlar.
+Şimdi zaten iki tane üç tane servis çalışıyor bir HTTP servisi bir FTP bir de SSH çalışıyor tamam mı?
+Yani buradan baktığında açın FTP de olacağı bariz ama hani çok da şey değil zaten 70 tane şey var.
+Eğer gerekirse tek tek şöyle üstüne tıklayarak içeriklerine bakabiliriz.
+Ama FTP'den başlıyor.
+Şimdi bakın bir VSFTPT 303 kullanıyormuş biz VSFTPT'nin başka açıklarını da görmüştük.
+Bu da bir açık var mı yok mu bilmiyorum ama bakın zaten şuradan çok bariz gözüküyor.
+Request atılmış user diye ama ve user kullanıcı adı Nathanmış.
+Nathan şöyle gözüküyor.
+Sonra parola sorulmuş.
+Parola gördüğünüz gibi enkript edilmeden yollanmış.
+Şöyle bucket head form mu neyse artık nasıl bir şeyse bu.
+Bakın parolasını görüyoruz adamın.
+Bucket head form falan gibi bir şey parolası.
+Sonra login successful olmuş.
+Gördüğünüz bütün şeyleri görüyoruz.
+Burada bir node TXT falan filan bir şeyler yine gitmiş bineliler.
+Ama zaten adamın parolasını gördük.
+Ve FTP'ye artık Nathan kullanıcısıyla bağlanabiliriz.
+Şimdi öncelikle deneyelim bakalım şuraya gelelim.
+Diyor ki hani hangi şey içerisinde buldun diyor.
+Ne içinde buldun diyor.
+FTP yazalım bakalım doğru yolda mıyız onu görelim.
+Aynen doğru diyor.
+Şimdi bakın diyor ki Nathan'ın FTP parolasını aldı.
+Başka sizce hangi serviste çalışır diyor.
+Yani zaten bunu TXT sormaya gerek yok.
+Niye?
+Şimdi dediğim gibi üç tane servis var arkadaşlar.
+Biri HTTP, biri SSH, biri de FTP.
+Şimdi FTP parolasını buldun diyor ki.
+Git bunu başka bir serviste daha denediyor.
+İpucu veriyor bize.
+Çok mantıklı.
+Zaten bir kullanıcının burada FTP parolası şeyse.
+Varsa işte SSH parolası da öyledir.
+Büyük ihtimalle.
+Ve onu bulduk.
+Şimdi bir gelelim deneyelim.
+Diyelim ki o kadar bilmiyorum ki şu anda.
+Bunu kopyalamaya çalışayım.
+Nerede bunun şeyi?
+Şöyle kopyalayabilir miyiz acaba?
+Şurası aynen.
+Şurayı şöyle bir kopyalamaya çalışayım arkadaşlar.
+Bütün şeyi kopyaladayım.
+Bakalım kopyalayabildik mi?
+Şuraya gelip bir yapıştırayım bunu da.
+Doğru şeyi aldığımızdan emin olalım.
+Bu değil.
+Şöyle gelelim.
+Paste clipboard mu diyeceğiz?
+Şurayı almak istiyorum ben.
+Şurası.
+Şurayı bir kopyalayayım arkadaşlar.
+Burayı bir kopyalayayım.
+Adam parolası dursun bende.
+Tamam mı?
+Parolayı aldık.
+Şimdi şunların hepsini sileyim.
+Şöyle clear yapayım.
+Şimdi SSH ile bağlanmak çok kolay.
+Diyelim ki unuttunuz.
+Nasıl SSH nasıl kullanılıyor veya hiç bilmiyorsunuz.
+Geleyim chat GPT'ye sorayım.
+Diyelim ki.
+I found a user's SSH password.
+Yani FTP passwordi ama SSH ile çalışacağını düşünüyorum.
+Şimdi gelip de bütün hayattaki derdimi anlatmayayım.
+SSH passwordini buldum diyeyim.
+Tamam mı?
+User name is Nathan.
+IP zaten biliyor.
+How can I try to SSH into server?
+Tamam çok basit yazıyorum.
+Nasıl bağlanabilirim diyorum.
+Bakın bana veriyor komutu gördünüz mü?
+SSH Nathan at 10 10 10 245 yazın diyor.
+Geleyim hemen deneyeyim.
+Bakalım doğru mu vermiş.
+Buraya geliyorum.
+SSH bakın şurada zaten çıkıyor.
+SSH Nathan at 10 10 10 245.
+Bu zaten bizim genel SSH komutumuzdur arkadaşlar.
+Mesela root kullanıcısıyla bağlanıyor olsaydık.
+SSH root at.
+Parolayı bilmediği yani parola şeyi de olsaydı mesela dosyası falan olsaydı.
+Tire iyi deyip mesela o dosyayı verebilirdik falan.
+Şimdi öyle bir şey yok.
+Ne var ama parola var.
+Enter'a bastığımızda artık burada.
+Bizden parola isteyecek.
+Parolayı da gelip buraya paste deyip enter'a basarsanız hop hackledik.
+Bakın gördünüz mü?
+Nathan olarak bağlandık buraya.
+Clear diyorum şu an Nathan olarak bağlayız.
+LS deyip bakalım neler var.
+Bakın User Txt diye bir şey çıktı.
+Biraz yavaş çalıştırıyor ama Huemi çalıştıracağım.
+ID'yi çalıştıracağım.
+Gördüğünüz gibi Nathan olarak cap makinasını hackledik.
+Şimdi mesela burada User Txt de çıkıyor ya.
+Cat User Txt derseniz arkadaşlar onu yazdırabilirsiniz.
+Bize burada bir şey verecek.
+Bakın işte Flag dediği bu.
+Gördünüz mü?
+Bunu alıp kanıt olarak hani ben de hackledim makinayı diye gelip buraya mesela hop diyor ki işte user flag'i ver diyor.
+Verdiniz hop hackledik.
+Şimdi hackledik.
+Peki başka ne kaldı?
+Makineyi hackledik zaten.
+Bir de şu var arkadaşlar.
+Zaten chat GPT de bize söylemişti.
+Şey de bize söylemişti.
+İşte genel olarak pen testing kurallarında da bunu görmüştük.
+Bizim arkadaşlar izlediğimiz belli bir şey var.
+Şöyle yukarı doğru çıkayım.
+İşte Network Scan yani pasif bilgi toplamak aktif bilgi toplamak vs.
+Bunları yaptıktan sonra işte servislere bakmak.
+Wonderbuilt'leri yani açıkları bulmak ve makineyi hacklemek tamam mı?
+Ama makineyi hackledikten sonra en önemli kısımlardan biri Privilege Escalation.
+Yani yetki yükseltmeye.
+Yetki yükseltme ne demek?
+Bakın burada nasıl yapacağımızı soruyor ama şimdi ben bir daha soracağım.
+Daha detaylı öğrenmeye çalışacağım.
+Yetki yükseltme işte bu.
+Yani ben şu anda burada hackledim makineyi de Nathan olarak hackledim değil mi?
+Ben burada şey çalıştırabilir miyim işte?
+Sudo su çalıştırabilir miyim?
+Çalıştırabilirim de Sudo su çalıştırsam Nathan şifresini isteyecek.
+O da bir öncekiyle aynı ise Paste Deep Route olabilirim.
+Tamam mı?
+Tamam mı?
+Ama aynı olmayabilir.
+Sonuçta bakın vermiyor yani.
+Şey yapmıyor.
+Control C deyip buradan çıkmaya çalışacağım.
+Vermiyor çünkü şöyle yani sistem parolasıyla SSH parolası FTP parolası bilmem ne farklı olabilir.
+Gördüğünüz gibi ben Route olamadım burada.
+Route olursam makineyi komple eklemiş her şeyini ele geçirmiş oluyorum.
+Genelde CTF'lerde öyle olur.
+Yani iki tane şey olur.
+Gerçek hayatta da böyle olur.
+Yani hacklediğinizde bir yetki yükseltebiliyor musunuz açıklara bakarsınız.
+Şimdi yetki yükseltme burada 10 dakikada geçilecek bir konu değil.
+Yetki yükseltme için ayrı eğitimim var.
+Yani yetki yükseltme bu şey demiştim ya ileri seviye sızma testleri diye bir şeyimiz var.
+Eğitimimiz var arkadaşlar.
+Orada yetki yükseltme konusunu böyle saatlerce boyunca görüyoruz.
+Bir ton şeyi var.
+Ama özellikle CTF'lerde şu anda oturup 10 saat eğitim almak istemiyorsak hızlı bir şekilde şeyi sorabilirim.
+Okey.
+I connected as Nathan.
+Now I want to become Route.
+Tamam Route olmak istiyorum.
+What should I do next? Bir sonraki adımım ne olmalı diye soruyorum arkadaşa.
+Diyor ki bak diyor önce diyor.
+Su dosuğu çalıştırıp işte parolayı verip falan filan deneyebilirsin vesaire diyor.
+Ondan sonra yetki yükseltme için gerekli olan yani bakmamız gereken bir ton şeyi söylüyor bize.
+İşte öncelikle o işletim sisteminin versiyonuna bak diyor.
+Orada bir sıkıntı olabilir diyor.
+On diye ilgili bir açık varsa onu bulursun diyor.
+SUID binary'lerine bak diyor.
+Bunların SUID binary'ler var arkadaşlar.
+Bunları kullanarak yine yetki yükseltmesi yapabiliyoruz.
+Hangi işte dosyalara klasörlere erişimin var onların hepsine bakabilirsin diyor.
+Ama biz şunu yapacağız arkadaşlar dördü yapacağız.
+Tamam mı?
+Diyor ki automated enumeration scriptler vardır diyor.
+Bunu bol bol kullanırız hakikaten.
+Bu automated enumeration script de şudur arkadaşlar.
+İnternette gider.
+İnternette indirdiğiniz bir scripttir.
+Bir batch scripttir.
+Bu batch script alır.
+Sizin bütün işte sisteminizdeki yani şu an Nathan ile girdiğimiz cap makinasındaki bütün yetki yükseltme ile ilgili açıkların hepsini tarar.
+Ama hepsini tarar ve size şey verir.
+Nedenir ona?
+Sonucu verir.
+İşte diyor ki mesela limpy'zi çalıştırabilirsin diyor.
+Şimdi burada ipucu vermiş mi ona da bakalım.
+Gelelim buraya.
+Şurada da ipucu vermiş mi ona bakalım.
+Bakın bu arada ipucu vermese bile şurada ipucu kısımları var.
+Hint kısımları var.
+Buraya baktığınızda bakın bu da diyor limpy'zi çalıştırın diyor.
+Ama limpy'zi'nin şeyine de tıklarsak keşke böyle tıklamayadık.
+Şöyle yapayım tekrar geri dönmeye çalışayım buraya.
+Bozulmamış bari.
+Limpy'zi'nin kitabına da göstereyim arkadaşlar.
+Şöyle gidelim.
+Limpy'zi diye aratabilirsiniz direkt.
+Şöyle limpy'zi, sh diye aratabilirsiniz mesela.
+Limpy'zi kitabında duran mis gibi bir şey.
+Bir bash script arkadaşlar.
+sh ile çalıştırabildiğimiz.
+Ve işte çalıştırdığınızda gelip sizin bütün sisteminizi tarıyor, ediyor ve işte bir yetki yükseltme için bir açık varsa bize ipucu veriyor.
+Ve çalıştırması da çok kolay.
+Bakın diyor ki işte şunu çalıştırarak gitaptan yapabilirsin diyor.
+Curl, L, HTTPS, Gitap bilmem ne falan filan.
+Direkt bunu kopyalayayım.
+Zaten HektiBox zamanı ipucu olarak bunu verdi.
+Chip iti de git bunu çalıştır dedi.
+Geleyim bunu çalıştırayım.
+Geldim buraya yapıştırdım.
+Kopyaladığım şeyi.
+Tamam mı? Ama nedense çok az bir kısmı yapıştı.
+Bakayım.
+Aynen. Niyeyse şey herhalde bağlantıda bir problem var arkadaşlar.
+Yani çok normal bir şey değil.
+Bu böyle olması bir daha deneyelim.
+Şimdi oldu.
+Enter'a basayım mesela.
+Enter'a bastım.
+İndirmeye çalışıyor şu anda arkadaşlar.
+Nathan'ın içerisine.
+Heklediğimiz makinanın içerisine.
+Ve bakalım zaman geçiyor. Hekleyemiyor gibi.
+İndiremiyor gibi.
+Ve bakın çalışmadı.
+Niye çalışmadı?
+Sonuç bana şunu dedi.
+GitHub.com'u çözümleyemiyorum ben dedi.
+GitHub.com'da bir sıkıntı var mı?
+Yok biz girebiliyoruz.
+Ama makina giremiyor ama.
+Ben bunu kendi makinamda çalıştırmıyorum değil mi bu komutu?
+Bunu kendi makinamda çalıştırsam bu komutu bir kere çalışır.
+Ama kendi makinamda çalıştırmıyorum.
+Bu makinada çalıştırıyorum.
+Hekleyeceğim makinanı.
+Hekleyeceğim makine GitHub'dan bir şey indiremiyor.
+Bu başımıza çok gelebilecek konulardan bir tanesi arkadaşlar.
+Bu gibi durumlarda ne yapmalıyız?
+Burada duralım.
+Bir sonraki derste onday öğretelim.

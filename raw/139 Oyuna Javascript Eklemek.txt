@@ -1,0 +1,80 @@
+Arkadaşlar şimdi dediğim gibi bana verilen hook.js'i kendi web sitemizin içerisine de koymam gerekiyor.
+O sebeple bu hook.js tarafını bir kere öncelikle buradan kopyalıyorum.
+Sonrasında arkadaşlar web sitemizi editlememiz gerekiyor. Web sitemizi değiştirmemiz gerekiyor.
+Onun için yine Ubuntu'da bir işlem yapacağım.
+Fakat Ubuntu'da başka bir şu anda şeyim yok, terminalim yok onu açacağım arkadaşlar.
+Yeni bir tab açıp ssh yapmamız yine yeterli olacaktır.
+Tabii ki bu route'u yani ip adresini tekrar bakmamız gerekiyor.
+134.209.205.177 benim için.
+134.209.205.177 şeklinde yazıp ssh'i yapıyorum ve şifremi buraya giriyorum.
+Süper bana bir terminal daha açıldı.
+Şimdi nereye koymuştuk arkadaşlar web sitemizi?
+Var www.html içerisine gidiyorum bir kere.
+Sonra ls diye arattığımda index.html dosyamı burada görüyorum.
+Şimdi bu index.html'i nano ile değiştireceğim tekrar.
+Nano index.html yazıp index.html'i editleyebileceğim herhangi bir aslında şeyde açıyorum.
+Text editor'da açıyorum.
+Aşağı doğru inerseniz arkadaşlar bunlar bizim html kodlarımız.
+Görüyorsunuz oyunumuzla ilgili kodlar var.
+En aşağıda genelde çalıştırılacak scriptler yazılır.
+Şu şekilde şimdi ben de bizim cook scriptimizin burada çalıştırılmasını istiyorum.
+O yüzden burada ne görüyorsam aynısını yazacağım.
+Yani boşluk bırakıyorum.
+Şu şekilde iki tane ve buraya geliyorum.
+Sors yani src eşittir diyorum.
+Bir tane şey açıyorum tırnak işareti.
+Biraz önce kopyaladığım şeyi alıp buraya yapıştırıyorum arkadaşlar.
+Ve yapıştırdıktan sonra yine tırnak işaretini koyuyorum.
+Tegi kapatıyorum.
+Tegi açıyorum.
+Kapatma script kodunu şu şekilde yazıyorum ve tegi kapatıyorum.
+Gördüğünüz gibi burada ne gördüysem aynısını yazdım.
+Fakat bu sefer çalıştırılacak kod benim hook.js kodumu olarak buraya yazıldı.
+Kontrol o yapıyorum.
+Entra basıyorum.
+Kontrol x yapıyorum arkadaşlar.
+Şu anda gördüğünüz gibi web sitemi değiştirdim.
+Süper.
+Şimdi ne yapalım?
+Şimdi test edelim.
+Şimdi bir kere kendi makinama döneceğim.
+Tabii ki bunun için Windows vesaire de açabilirsiniz arkadaşlar.
+Test etmek için ya da telefonunuzdan vesaire de test edebilirsiniz.
+Ama şu anda yani herhangi bir makinadan ben tamamen bir public IP adresine girerek çalışıyor mu çalışmıyor mu test ediyorum.
+Bunu farklı browserlarda da test edebilirsiniz.
+Belki öncesinde historiden hani clear yapıp şeyinizi silmeniz gerekebilir.
+Historinizi silmeniz gerekebilir.
+Ama şu anda benim için çalışıyor.
+Şöyle tekrar yenileyim bakalım.
+Yenilediğinden emin olmak istiyorum.
+İnternetin çalıştığından.
+Çünkü şimdi HTML İndeksi vesaire değiştirdik ya hani yenilikler uygulansın istiyorum.
+Keşten girsin istemiyorum arkadaşlar.
+Garanti olsun burada yaptığımız işlem o yüzden.
+Evet en azından birkaç kere yeniledik.
+Bir deneyelim bakalım şimdi Kalinix'e geri dönüyorum.
+Bir kontrol panelime girersem bakın gördüğünüz gibi burada benim public IP adresim de çıkıyor.
+Artık huka taktım.
+Hedefimi şu şekilde huka takmayı başarttım.
+Hemen komutlara geleyim.
+Mesela Predy Teft komutunu uygulamaya çalışalım arkadaşlar.
+Predy diye aratıp daha önce gördüğümüz sosyal mühendislik yöntemini kullanabiliriz.
+Mesela Facebook şifresini çalmaya çalışalım.
+Karşı tarafın.
+Bunu exeküt ettim.
+Kendi bilgisayarıma dönüyorum ve gördüğünüz gibi diyor ki Facebook şifrenin ve kullanıcı adını ver.
+Çünkü işte Facebook time out oldu diyor.
+Mesela verelim test.gmail.com yazacağım.
+Tam yazamadım ama fark etmez.
+1 2 3 4 5 6 hani şifre vereyim login yapayım.
+Şimdi Kalidinüks'e geri dönelim.
+Komutun üstüne tıklarsam gördüğünüz gibi yazılmış komutlar çıkan şifreler her şey gözüküyor.
+Süper demek ki şu anda sistemimiz çalışıyor.
+Tabii bir de şu soru gelebilir aklımıza.
+Şu anda bu IP adresi şeklinde tamam hosting yaptık.
+Ama sırf bunun için hackerlar gidip domain mi alıyor?
+Yani örneğin işte free game ücretsiz oyun beleş oyun nokta komu alıp bu hostinge bağlıyor da öyle mi saldırıyor insanlara.
+Aslında profesyonel hackerlar gerçekten bunu yapabiliyor.
+Fakat daha aslında ucuz veya ücretsiz olarak buradaki kendi domainimizi değiştirmemiz de mümkün.
+Bunun için de no IP dediğimiz bir sistemi genelde hackerlar kullanıyor.
+Arkadaşlar nasıl yaptıklarını onu da görelim ve artık zaten onu da yaptıktan sonra bu bölümümüzü bitirmiş olacağız.

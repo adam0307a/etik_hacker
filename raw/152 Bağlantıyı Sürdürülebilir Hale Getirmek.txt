@@ -1,0 +1,175 @@
+Evet şimdi bilgisayarımızı daha doğrusu hedef bilgisayarımızı hackledik.
+İçinde öncelikle güvenli olması açısından bir tane servis bulup oraya göçümüzü tamamladık.
+Ondan sonra içerideki tüm dosyaları karıştırdık.
+İşimize yarayanları indirdik.
+Ve aslında bilgisayarla ilgili işlemlerimiz bitti. Bu sırada istersek web gemi açtık.
+İstersek screenshotları aldık.
+Tüm işlemlerimizi bitirdik.
+Fakat bir şekilde bu bilgisayarda her zaman erişimimizin olmasını istiyorsak ne yapmalıyız sorusu geliyor.
+Tabii ki
+Bir kişi bir dosyayı açmaya bir kere kandırabilirsiniz.
+Ama muhtemelen ondan sonra onu silecektir.
+Ve eğer şüphelenirse o sistemi öldürecektir.
+Bilgisayarını baştan başlatacaktır ve bağlantımızı kaybedeceğiz.
+Bunun olmaması da istiyorsak ne yapmamız lazım.
+Öncelikle background diyorum ve multi handler'a geri dönüyorum arkadaşlar.
+Yeni size bir handler göstereceğim.
+Yeni bir modül göreceğiz.
+Bunun adı local persistence.
+Şöyle giriyoruz exploit windows local persistence.
+Show options diyeceğim.
+Şimdi burada ne yapacağız?
+Burada yapmak istediğimiz şey bizim backdoor'umuzu bizim Trojan'ımızı
+hacklediğimiz bilgisayara
+servis olarak enjekte edeceğiz.
+Yani ilk bölümde başka bir servise gizlemiştik fakat bu sefer servis olarak
+enjekte etmek istiyoruz.
+Ve hacklediğimiz kişi bilgisayarını her çalıştırdığında bize
+belli bir süre geçtikten sonra bağlansın.
+Ve biz hiçbir zaman bu bağlantımızı kaybetmeyelim istiyoruz.
+En başta gördüğümüz delay dediğimiz rakam da
+10'a işaret ediyor aslında.
+Bu 10 dediği 10 saniye geçtikten sonra
+enjekte ettiğimiz servis bize bağlanmaya çalışacak.
+Ve burada yapmamız gereken ayarları yaptıktan sonra
+açık olan session'ı kullanarak
+bu backdoor'umuzu
+içeriye enjekte edebileceğiz.
+O yüzden zaten bu local persistence'ı kullanabilmek için açık bir session'ımızın
+olması
+gerekiyor.
+Şimdi exe name'e gelelim.
+Bu exe name nedir? Biz bunu servis olarak enjekte ettiğimizde
+servis listesinde gözükecek isimdir.
+Olabildiğince
+şüphe çekmeyen bir isim
+bulmamız gerekiyor.
+Bunu sallayabilirsiniz. İşte win-explore.exe
+gibi bir şey söylüyorum ben.
+Öyle gözüksün diye.
+Olabildiğince şüphe çekmeyen bir isimle
+buraya yazabilirsiniz. Hatta yazmayabilirsiniz ama
+tabi ki yazmanızı tavsiye ederim.
+Pet
+olduğu gibi bırakıyorum.
+Session önemli.
+Hem de required yani bunu yapmak zaten zorundasınız.
+Ne demiştik? Session'u kullanarak
+enjekte yapacak.
+O yüzden hali hazırda hangi session'ı
+hacklemek istiyorsak onu yazacağız. Hangi session'ı enjekte edeceksek bizimki 1.
+Onu yazıyorum.
+Şu ana kadar aslında bütün
+işlemlerimizi yaptık. Şu an exploit diyebiliriz ama
+ben bir tane opsyonel işlem daha yapacağım.
+O yapacağım işlemde
+backdoor mu specify etmek. Onun için show advance diyorum.
+Neden böyle bir şey yapıyorum?
+Eğer kendi backdoor'umu, kendi yarattığım trojanımı kullanmak istiyorsam
+burada
+exe custom dediği yeri
+değiştirmemiz gerekiyor arkadaşlar.
+Eğer bunu yapmaksak kendi trojanını
+ekleyecek sistem.
+O yüzden set-exe 2. üst üste custom yazıyorum burada gördüğünüz gibi.
+Ve
+buna
+assign etmek istediğim trojanı buluyorum
+ve buraya yazıyorum.
+Neredeydi bizim trojanımız?
+Tabii ki web server'ımızın içinde sakladığımızdan
+örneğini alabiliriz.
+Onun adresi neydi?
+var
+www
+slash html
+slash backdoor diyorum.
+Bunun içinde tam olarak
+isterseniz açıp bakabilirsiniz.
+Körgni payload.exe idi bizimki.
+Onu tekrar kopyalıyorum.
+Bu şekilde artık tüm ayarlarımı yaptım. Show advanced'i tekrar dersem
+burada current setting içinde çıkmış olacak.
+Şu anda exploit demeye hazırım.
+Diyeceğim.
+Ve ne yapacak bu arkadaşlar?
+Dediğim gibi session 1'imize
+bu belirlediğim payloadu
+bir servis olarak
+enjekte edecek.
+Gördüğünüz gibi
+etti.
+Ve şu anda
+hazırız aslında.
+Neye hazırız?
+Şu anda zaten session'ımız var.
+Hedef bilgisayarımızda. Zaten hack'lemiş durumdayız.
+Fakat
+bir deneme yapmaya hazırız.
+O yüzden exploit multi handler'a giriyorum.
+Ve
+deneyeceğim şey şu.
+Payload'umu ve opsyonlarını ayarladıktan sonra Windows'u kapatıp baştan çalıştıracağım ve
+bakalım
+bağlantı elde edebilecek miyim? Hiçbir şey yapmadan onu göreceğim.
+Öncelikle payloadumu reverse HTTP'ye
+ayarlayayım.
+Show options diyelim arkadaşlar.
+Burada
+Lhost'um hazır. Lport'um da hazır.
+Exploit
+dersem zaten bağlanır çünkü şu anda hali hazırdı. Trojan'ımız çalışıyor.
+Hatta session'ımız bile var.
+Ama ben demeyeceğim.
+Gideceğim Windows makinama.
+Şu anda hedef makinama.
+Ve
+onu baştan başlatacağım.
+Tekrar baştan başlattığımda
+hiçbir şekilde şeyi açmayacağım. Yani buraya gelip tıklamayacağım.
+Trojan'larıma.
+Öyle duracağım.
+Ve bakalım çalışacak mı? Hatta istiyorsanız silelim.
+Bunu da sildik. Hiçbir şekilde bu Trojan dosyası barınmasın bile bilgisayarımda.
+Ve tamamen güvenli bir bilgisayarım olduğunu zannedeyim ben.
+Gelelim restart da diyebilirsiniz. Shutdown da diyebilirsiniz.
+Restart diyelim.
+Ve baştan başlatalım.
+Bu çok tabi olası bir senaryo.
+Kullanıcı eğer hacklendiğini anlarsa ne yapacak? Dosyasını silecek.
+Ve bilgisayarını baştan başlatacak.
+Çok da başka bir şey yapacağını sanmıyorum.
+Evet açalım.
+Şifremizi girelim.
+Ve Windows'umuza bağlanalım.
+Dediğim gibi bağlandıktan sonra şu anda hiçbir şey yapmayacağım arkadaşlar. Sadece internet bağlantım var mı? Var.
+Kali maşinime dönüyorum ve exploit diyorum.
+Windows'ta hiçbir şey yapmadım.
+Exploit dedim.
+Hiçbir şey olmadı. Tekrar deneyelim.
+Evet sanırsam şu anda oldu.
+Ama bağlantımız daha gelmedi bekliyorum.
+Muhtemelen 10 saniye sonra gelecektir.
+Hatırlayın 10 saniye...
+...ya ayarlamıştık.
+Oradaki ayarları ve gördüğünüz gibi şu anda yaklaşık 10 saniye sonra meter priter açıldı.
+Şu anda session'ıma bağlanmak istersem...
+Sessions 2'ye çalışmadı.
+Sessions listesini çekelim. Sessions L diyelim.
+Burada açabildiğimizi görüyoruz.
+Sessions 1'den girmeye çalışalım.
+Evet 2 ile birlikte interact etti ve açıldı.
+Şu anda meter priter session'ımızı tekrar açtık.
+PwD dersek nerede olduğumuzu görürüz.
+Gördüğünüz gibi hiçbir şey yapmadan...
+...sadece Windows makinanın açılmasıyla birlikte...
+...biz tekrar...
+...aksesimizi tekrar erişimimizi...
+...kazandık ve bundan sonra her Windows...
+...internete bağlı bir şekilde açılınca...
+...bu erişimi kazanacağız.
+Ta ki şurada bana söylediği...
+...şu Rc ile biten dosyayı görüyorsunuz.
+Bu dosyayı gelip bunu silerseniz kurtulursanız...
+...tekrar bu...
+...aksesi elde etmeyi bırakırsınız.

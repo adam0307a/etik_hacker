@@ -1,0 +1,150 @@
+Evet arkadaşlar şimdi dvd web sitemizin içinde başka bir açığa başka bir
+Valorability'ye doğru gidelim.
+Burada yine web sitesini geziyorum.
+File inclusion diye bir taba geldim.
+Ve URL'e de fark ettim ki şöyle bir yer var.
+Soru işareti diyor page diyor.
+Eşitir include nokta PHP.
+Ne demek bu?
+Include nokta PHP diye bir sayfayı
+Yüklemeye çalışan bir
+Kod var şu anda burada.
+Bu zaten birçok web sitesinde görürsünüz karşınıza çıkar.
+Bu bir açık olduğu anlamına gelmiyor.
+Ama tabi ki
+Biz
+Burada açık var mı yok mu deneyebiliriz.
+Ne yapacağız onu anlatayım.
+Bu sefer file inclusion dediğimiz
+Yani dosyanın
+Barındırılması dediğimiz
+Bir açık üstüne oynayacağız.
+Bu açık eğer var ise
+Biz
+URL kısmına
+Aradığımız dosya isimlerini yazarak
+Hiçbir aksesimiz hiçbir erişimimiz olmasına rağmen olmamasına rağmen o web server'daki
+Kayıtlı dosyaları
+Görmeye çalışabiliriz.
+Görebiliriz.
+Bu tabi ki bir açık normalde admin erişimimizin olması lazım bu dosyaları
+Görebilmek için.
+O sebeple
+Burada bazı denemeler yapacağız.
+Şu an mesela include nokta php nerede onu bulacağız ve oradan yola çıkarak
+Başka dosyalara gidebilir miyiz onu göreceğiz.
+Bunun için
+Soru işareti ve page kısmını siliyorum arkadaşlar.
+Sadece include nokta php bırakıyorum ve enter basıyorum.
+Gördüğünüz gibi ne diyor.
+Bu dosyada
+15. satırda bir hata var diyor.
+Ama ben şu an neyi öğrendim.
+Gerçekten böyle bir dosya var.
+Bu klesörün
+İçinde saklı.
+Şu anda
+URLM'de bunu koyarak
+Tam pet'i aldım.
+Sadece bir hata alarak.
+Gördüğünüz gibi tam
+Yolunu
+Nerede kayıtlı olduğunu gördüm varın içinde kopyalıyorum bunu.
+Gelip buraya
+Page Eşittir include nokta php demek yerine
+Bütün pet'i yapıştırıyorum.
+Yapıştırın ve enter basın arkadaşlar.
+Bakalım ne değişti gördüğünüz gibi
+Hiçbir şey değişmedi.
+Neden hiçbir şey değişmedi.
+Zaten
+Burada
+Bu kodun yapmaya çalıştığı olay buydu.
+var www.dvwa.vunerabilities.fi
+include.php getir.
+Bunu yapmaya çalışıyordu.
+Sadece
+Biz
+include nokta php öncesini göremiyorduk.
+Örneğin include nokta php'yi silelim.
+ve
+Enter'a basalım.
+Ne yapmaya çalıştım şu anda? Fi klesörünü yüklemeye çalıştım.
+Ve gördüğünüz gibi bazı
+Geri dönüşlerde elde ettim.
+Bu şekilde
+Örneğin geri giderek örneğin vulnerable it easy
+Açmaya çalışarak
+İşte dvwa'yı açmaya çalışarak
+Klesörler içinde bir hata alıyor muyuz veya o klesörler içinde
+Bir dosya var mı
+Görmeye çalışabiliriz.
+Eğer
+Bir şey elde edemezsek
+Hali hazırda olduğunu bildiğimiz bazı dosyaları arayabiliriz.
+Ne gibi?
+Biz bu web sitesi hakkında bilgi topladık ve Linux olduğunu biliyoruz.
+Linux'in içinde
+ETC'ye gelirseniz daha önce girdik buralara user gibi
+ETC'nin içinde ETC denediğimiz
+Klesörün içinde
+Kullanıcı isimlerini ve şifrelerini
+Sakladığımız bir
+Dosya mevcut.
+ETC zaten tüm neredeyse Linux Distribution'larında, Linux versiyonlarında bulunur.
+Örneğin burada password dediğimiz
+Passwd dediğimiz bir dosya var.
+Örneğin bunu ele geçirmeye çalışabiliriz.
+Şimdi
+Biz tam peti biliyorduk var www
+İşte dvwa falan filan
+O zaman sileyim ben bunu
+ETC
+Password'a gitmeye çalışayım
+ETC yazayım password yazayım
+Pass
+Wf değil Passwd
+Gördüğünüz gibi en üstte
+Şu anda bana password'ün
+İçeriklerini
+Gösterdi
+Ben
+Şu an olduğunu bildiğim bir dosyaya erişebildim
+Hiçbir erişimim yok admin değilim bir şifre yapmadım hacking bile yapmadım yani
+Oraya bir erişim sağlamadım bağlantı yapmadım
+Ama
+File inclusion açığı sayesinde
+Ben
+Dosyaları
+Gezebilir hale geldim
+Bunu kullanarak
+Hali hazırda linux da olduğunu bildiğiniz dosyalara bakabilirsiniz
+Klesörlere
+Girip açmayı deneyebilirsiniz işte
+Admin nokta php yazabilirsiniz bu tarz dosyaları bulmaya çalışabilirsiniz
+Bunun diğer bir yöntemi
+Belki bu şekilde çalıştıramadığınız durumlarda
+Adreslerde
+Silmek istediğiniz klesörlere
+Nokta nokta
+Koymaktır arkadaşlar
+Ne gibi şu an neredeydik en başta include nokta php'deydik değil mi
+Ben şimdi fi
+Include nokta php zaten siliyorum
+Fi
+Silmek istiyorum nokta nokta koyuyorum
+Bu nokta nokta nedir CD nokta nokta yapmakla aynı şey
+Yani diyorum ki
+Geri gel
+Geri gel
+Geri gel
+En son var da durabilirim veya burada da geri gel
+Diyebilirim
+Ondan sonra
+etc diyip ondan sonra password
+Değip
+Enter'a basabilirim
+Bu yine bana aynı sonucu
+Verecektir gördüğünüz gibi
+Bu şekilde deneyip
+Sizde file inclusion açıklarını sömürebilirsiniz

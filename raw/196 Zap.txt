@@ -1,0 +1,61 @@
+Evet arkadaşlar şimdi gelelim yine hazır bir yazılım kullanarak web sitesindeki açıkları nasıl ortaya çıkarabiliriz.
+Ona bakalım. Bu sefer Zap dediğimiz Zap diye yazılan bir yazılım üstünde duracağız.
+SQL Map'te hep SQL enjeksiyonuna odaklanmıştık.
+Zap'te SQL enjeksiyonu da var ama diğer genel açıkları da bulabileceğimiz bir tool aslında bu.
+Şu şekilde application'ı Zap yazarsanız şu Ovasp Zap dediği aradığımız yazılım tam olarak da bu.
+İlk açtığınızda bu şekilde lisansı kabul etmenizi isteyecek.
+Accept diyerek edebilirsiniz. Ondan sonra kısa bir yükleme periyodu geçecek bu şekilde.
+Ondan sonra açılacaktır. Bu genel görünümümüz arkadaşlar Ovasp Zap ile ilgili.
+Burada size bir Do you want to persist the Zap session diyor.
+Biz No diyoruz. Yeni bir session'ımızla başlayacağız. Start diyorum.
+Bu şekilde büyütüyorum ekranı ve genel görünümü çıkarıyorum ortaya.
+Çok kısaca bahsedeyim. Hatta tam ekran yapalım tam olsun.
+Burada bir saldırı yerimiz var arkadaşlar. Gördüğünüz gibi bir URL vermemiz gerekiyor.
+Sol tarafta URL'yi verdikten sonra ortaya çıkacak bazı detaylarımız mevcut.
+Buraya saldıracağımız web sitesinin URL'sini kopyalayacağız.
+Burada detayları göreceğiz. Alt tarafta da logumuzu ve hangi sürecin neresindeyiz onu göreceğiz arkadaşlar.
+Aslında çok detaylı bir araçtan bahsediyoruz. Ben kısaca iki ders de bunu bitirip geçeceğim.
+Ama siz biraz zaman geçirmek isteyebilirsiniz.
+Örneğin şurada ayarlar kısmı var.
+Sırf buraya bakarak bile ne kadar detaylı işlem yapabileceğinizi görebilirsiniz.
+Burada birçok seçeneğiniz mevcut. Hepsi üstünden tek tek geçmeyeceğim.
+Ayrı bir ders yapmak gerekir bunları yapmak için. Bir çoğunda bu arada basit seçenekler.
+Kendiniz çok rahat karıştırarak anlayabilirsiniz.
+Ama burada anlatmak istediğim şey eğer gerçekten bir müşteri için çalışacaksanız bu yaptığınız web sitesi penetration testlerinin çok daha detaylı olması çok daha güzel raporlar sunmanız vesaire gerekecek.
+O yüzden buradaki birçok şeye hakim olmanız sizin için iyi olacaktır.
+Ben şimdi size nasıl kullanılacağını göstereceğim.
+Burada artı tuşuna basarak yeni bir tarama başlatabiliyoruz.
+Örneğin şurada active scan var.
+Onu ekleyerek ayarlarını vesaire de değiştirebiliyoruz.
+Şurada mesela taramanın polisi menajeri var.
+Nedir bu polisi menajeri?
+Buradan taramayla ilgili seçeneklerinizi değiştirebiliyorsunuz.
+Burada şu an bir tane default polisimiz var.
+Bu default polisiyi değiştirebilirsiniz. Modifiye edebilirsiniz.
+Veya kendiniz farklı farklı polisiler ekleyebilirsiniz.
+Ed derseniz burada çıkacaktır.
+Burada gördüğünüz gibi cross site scripting yani XSS üzerine bazı seçenekler var.
+Mesela onu off yapıp SQL injection'ı high yapabilirsiniz.
+Bu ne zaman olur?
+Dersiniz ki bu site de XSS yoktur. Öyle bir site değildir.
+Ama SQL injection olabileceğini düşünüyorum.
+O zaman işte SQL injection'a odaklansın bu taramam.
+Cross site scripting'e odaklanmasın gibi öncelikleriniz varsa değiştirebilirsiniz.
+Eğer o site ile ilgili hiçbir şey bilmiyorsanız direkt bu şekilde default da bırakabilirsiniz.
+Şu an ben web sitemle ilgili yeni bir şey bilmediğimi tahmin ediyorum.
+Yani ilk defa girecekmişim gibi işlem yapacağım.
+Nedir benim web sitem? Her zaman girdiğimiz Matlide web sitesi.
+Metasploitable'ımızın kendi web sitesi.
+Şu şekilde alıyorum arkadaşlar.
+URM'i kopyalıyorum.
+Bunu aşağıya indiriyorum ve OWASP zepime dönüyorum.
+Buraya URL kısmına bunu yapıştırıyorum.
+2 tane HTTP oldu. Birini silelim ve attack tuşuna basıyorum.
+Bastığım gibi gördüğünüz gibi aşağıda bu tarama devam etmeye başladı.
+Daha doğrusu başladı ve devam ediyor.
+Şu an hızlı gibi görünüyor ama bu sadece bir kısmı.
+Bittikçe baştan başlayacak bir sürü tarama var.
+Biraz uzun sürebilir.
+O yüzden ben şimdi burada videoyu durduracağım.
+Siz de başlattıktan sonra sonuçlanınca bir sonraki videoda buluşun.
+Orada devam edelim.

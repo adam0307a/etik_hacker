@@ -1,0 +1,183 @@
+Arkadaşlar şimdi geldik artık gerçekten hashleri kırma kısmına.
+Clear diyorum.
+Hemen bizim
+isterseniz
+Kalidem başlayalım.
+Kalide benim şifremle de deniyor olabilirsiniz.
+Kendi şifrenizle de deniyor olabilirsiniz.
+Tabii ki burada önemli olan şey şu.
+Mesela kendi şifrenizle mi deniyorsunuz?
+O zaman denediğiniz
+işte
+wordlist neyse
+Dikşineri neyse sözlük neyse
+Onun içerisinde
+Sizin şifrenizin de olması gerekiyor.
+Eğer yoksa kıramayız zaten.
+Ona yapacak bir şey yok.
+Mesela cat
+User
+Share
+wordlist
+fasttrack
+.txt dersek eğer
+fasttrack'in içerisini görebiliriz değil mi?
+Enter'a basıyorum.
+Bakın burada bir sürü şifre çıkıyor.
+Bir sürü derken 250-300 tane çıkıyor.
+Denememiz de kolay olacak o yüzden.
+Eğer ki kalidem şifreniz bunlardan biri ise başarılı olursunuz.
+Değilse olamazsınız.
+Olamadığınız durumu da görmek isteyebilirsiniz.
+Ben ikisini de göstereceğim.
+Ama başarılı olduğumuz durumu da görelim ki nasıl çalışacağımızı bilelim.
+O yüzden hani isterseniz fasttrack'i açıp eklemeler, çıkarmalar yapabilirsiniz.
+Şimdi öncelikle bir dökümantısının içine gidiyorum çünkü benim koyduğum
+dosyalar orada.
+Yani dosyalarımın olduğu klasöre gidiyorum.
+Neyi kıracaktık?
+İşte mylinux hash, mykali hash,
+bir de mywindows hash.txt'i.
+Öncelikle mykali hash.txt'den başlayacağız dediğim gibi.
+O yüzden şöyle yazıyorum.
+hashcat
+me diyorum.
+Ve yine
+hashcat
+help'i açıyorum.
+Me dediğimizde arkadaşlar kaç olacağını yazacaktık.
+Şöyle şu help çok uzun olduğu için şöyle bir şey yapacağım.
+Bir tane pipe işareti yapacağım alt ve tire tuşuna daha doğrusu
+Mac'teyse option tire
+Windows'taysanız alt tire tuşuna basarak yazabilirsiniz.
+Bu buradan gelecek girdiği başka bir tarafa yolluyor.
+Orada diyeceğim ki
+burada input alıyoruz.
+Veriyoruz ya da burada çıktığını değerlendiriyoruz. Bu tarafı input gibi alıyoruz burada.
+Ne demek istiyorum mesela grab.
+Yani içerisinden bul yazıp
+256 veya 512
+yazarsan buraya.
+İçerisinde sadece 512 geçen
+şeyleri gösterecektir bana satırları gösterecektir.
+Neden 512 dedim?
+Şimdi ben kalemin şeyini biliyorum değil mi?
+sh 512
+ve Operating System olması lazım.
+Yani şurası.
+1800'müş benim numaram.
+1800'ü gördüm.
+Grab 512 ve arada piping yani borulama işareti dediğimiz işaret var arkadaşlar.
+Bunu çok kafanıza takmanıza gerek yok dediğim gibi bunun çıktısını alıyor bir girdi olarak kullanıyor sağ tarafta.
+Sağ tarafta da bunun girdisinden
+Grab ile süzme işareti yapıyoruz yani süzme işlemi yapıyoruz ve içinde sadece 512 geçenleri bana getir diyoruz.
+O yüzden 1800'ü kullanacağım.
+Mod olarak.
+Burada M 1800 diyeceğim.
+Bunu dedikten sonra arkadaşlar neyi kıracağım?
+My Kali
+H.TXT
+Hangi sözlüğü kullanacağım?
+User
+Share
+Wordlist
+Fast Track .TXT
+Enter'a basıyorum.
+Evet arkadaşlar şimdi burada bir gördüğünüz gibi
+sıkıntı verdi.
+Evet şu yüzden sıkıntı verdi arkadaşlar.
+Bu da aklımızda olsun iyi oldu bu hatayı aldığımız siz büyük ihtimalle bu hatayı almamışsınızdır.
+Pathfile diye bir şey var.
+Pathfile diye bir
+dosya var arkadaşlar.
+Bu dosya içerisinde
+eğer ki daha önceden aynı dosyayı ya da işte benzer isimli farklı bir dosyayı
+ya da aynı hash'i
+kırdıysanız
+orada
+bunlar kayıt oluyor yani kayıt oluyor.
+Önce hashket 50 kere aynı şifreyi kırmakla uğraşmıyor.
+Size diyor ki ya zaten ben bu hash'i daha önce gördüm.
+Sil sil yani direkt girip içerisinden bakabilirsin diyor.
+Baştan bunu şey yapacaksak
+baştan yapacaksak onu sil diyor.
+Şimdi o yüzden ben daha önce aynı hash'i kırmışım ki Kali şifrem olduğu için kırmışımdır.
+O sebeple de arkadaşlar
+onun içerisinde göremiyoruz.
+Burada sonuçlarını göremiyoruz belki siz de şu anda çıkmıştır.
+Ama siz de testlerinizde böyle bir sorunla karşılaşırsanız
+onu nasıl kıracağınızı
+bilmeniz gerekiyor.
+Aslında çözüm burada bize gösteriliyor.
+Yani sonuna
+dash dash show yani tire tire show koyarak
+gösterebilirsiniz diyor.
+Bir deneyelim bakalım buraya koysak olur mu tire tire show diyoruz.
+Ve gördüğünüz gibi
+sonucu bana burada gösteriyor arkadaşlar.
+Şimdi
+sonucu nasıl görüyoruz?
+Sonucu şu şekilde görüyoruz.
+Sonuçta
+1 2 3 4 5 6 olarak bana
+buradaki
+hash'imin sonunda
+gösteriliyor açıkçası.
+Fakat tam olarak buradaki ekranda da nasıl gösterildiğini de
+görmeniz gerekiyor.
+O sebeple şimdi
+şu şekilde deneyeceğiz.
+Pod dosyasını bulacağız arkadaşlar.
+Pod dosyasını bulup
+onu silip
+onun üstünden
+işlem yapacağız.
+Onu da nasıl yapalım bakalım.
+Ya da şöyle deneyebiliriz.
+Show demek yerine pod file disable.
+Direk şu şekilde pod file'ı
+pod dosyasını
+disable'ı tabi şöyle yazarsak
+etkin olmaktan çıkart
+deyip deneyebiliriz.
+Evet bu sefer deyip çalıştı arkadaşlar. Sizde de bu ekran görünüyor olması lazım.
+Pod file disable demeden de.
+Bu şekilde başlıyor işte sizin
+hangi işlemciyle işlem yaptığınızı falan gösteriyor. İşte i9
+ile işlem yapıyormuşum ben falan filan.
+Ondan sonra
+aşağıda
+başlatıyor. Initializing diyor ve bekliyoruz.
+Ne kadar bekleyeceğiz?
+Ne kadar bekleyeceğimiz gerçekten değişir. İşte kullandığınız
+farklı şeye göre
+word list'e göre,
+şifrenin karmaşıklığına göre,
+birçok şeye göre değişecektir arkadaşlar.
+Şöyle aşağıya doğru scroll ederseniz
+gelişmeyi de birazcık takip edebilirsiniz.
+Bizim olayımız kolay olduğu için
+hızlı bir şekilde buldu
+ve gördüğünüz gibi yine burada hash'im çıktı
+ve sonunda 2.0 üst üste ile şifrem gösteriliyor.
+Benim Kali Linux şifrem 1, 2, 3, 4, 5, 6 imiş.
+Sizde bunu kendi şifrenizle de deneyebilirsiniz.
+Ve bunu bir kere denedikten sonra aynı hash'le denerseniz, benimle yine aynı hatayı alabilirsiniz.
+Orada da
+Pod file disable deyip deneyebilirsiniz arkadaşlar. Bu geçici olarak
+devre dışı bırakır o dosyayı.
+Sonra tekrar devreye girecektir.
+Ve
+işte ne kullanıldı?
+FastTrack kullanıldı. Hash neydi?
+Hangi algoritma vardı?
+Sonuç ne? Crack diyorsa tamam kırdım diyor.
+Başka bir şey diyorsa kıramamıştır arkadaşlar.
+Sonucunu burada görebiliyorsunuz.
+Süper.
+Şimdi Kali Linux şifremizi veya parolomuzu kırmayı başardık.
+Ama daha yapmamız gereken işlemler var.
+Hem Linux'ün yani diğer Metasploitable'ın
+şifresi var.
+Hem de Windows'un NTLM, LM hash'leri var arkadaşlar.
+İsterseniz burada duralım. Bir sonraki dersde de onları nasıl yapacağımızı görelim.

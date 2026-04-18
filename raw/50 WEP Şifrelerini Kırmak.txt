@@ -1,0 +1,187 @@
+Arkadaşlar merhaba. Şimdi kalinüksümün içerisindeyim. Öncelikle cihazlara bakalım.
+Cihazlardan da USB WiFi kartımı her zamanki gibi takalım.
+Hatta EW config çalıştırırsam eğer.
+VLAN 0'u görüyorum burada.
+Manage modda olduğunu görüyorum.
+Büyük ihtimalle bağlı değil şu anda. IF config çalıştırayım.
+Aynen herhangi bir IP adresi vesairesi yok.
+Ve Bridge adapter'da yani köprü bağdaştırıcısı modunda kullanıyorum şu anda VirtualBox'ı.
+Net network'da kullansam bir şey fark eder mi etmez ama dediğim gibi ikisinden biri de çalışabilir çalışmayabilir.
+O yüzden denemeniz gerekebilir.
+Sonuç olarak şu anda VLAN 0'un bağlı değil.
+Yani bilgisayara bağlı ama herhangi bir A bağlı değil.
+İstersen buradan bağlanabilirim.
+Heklemeye çalıştığım şey academic lab ama parolasını bilmiyorum.
+Şimdi böyle bir durumda ne yapacağız?
+Bir zaten daha önce yaptığımız gibi Airmon, ng, start, VLAN 0 diyerek bunu şey moduna, monitör moduna alacağız ama yanlış yazmışım.
+Şöyle bir daha yazayım.
+Monitör moduna alıyorum.
+Daha önce bunu yapmıştık.
+Şimdi IW config çalıştırırsam eğer.
+Monitör modunda olduğunu bunun görüyorum.
+Süper.
+Clear diyorum.
+Sonrasında arkadaşlar ne yapacağım?
+Aerodump çalıştıracağım.
+Yine Aerodump, ng ve bakalım ne oldu bu arada şeyimizin adı.
+VLAN 0 Mon oldu.
+Sizde de böyle olduysa birebir aynısını yazabilirsiniz.
+Başka bir şeyse sıkıntı yok.
+Onu yazmanız lazım.
+Aerodump, ng çalıştıracağım ve ara yüzümün adını yazacağım.
+Ben de bu olduğu için bunu yazıyorum.
+Sizde başka bir şey gözüküyorsa onu yazabilirsiniz.
+Entra bastığımda benim için artık gördüğünüz gibi burada aramaları yapıyor.
+Bütün şeyleri etrafımızdaki aslında ara yüzleri etrafımızdaki bütün modemleri alıyordu.
+Hatırlarsanız ve burada dikkat edeceğimiz şey şu bizim hedefimiz neydi?
+Akademi Club'ı eklemek.
+Akademi Club'ın bu sefer artık enkripti'na baktığımızda web olduğunu görüyoruz.
+Süper.
+Bir kere bu tarz bir tabloda vebi görürseniz tam zaten onu rahatlıkla ekleyebilirsiniz.
+Manasına geliyor.
+Onu gönül rahatlığıyla söyleyebilirim.
+Bunu yaptıktan sonra arkadaşlar.
+Bu arada burada bir tane bakın mesela o pn diye bir şey var.
+O pn de open yani zaten bir şifresi mifresi yok.
+Direkt bağlanabilirsiniz.
+Manasına geliyor.
+Bunu kırmaya bile gerek yok.
+Şu an istesem şuna bağlarım ve gördüğünüz gibi bir extender bu büyük ihtimalle biri etrafımızda şey kurmuş.
+İşte evi çok büyük olduğu için extender kurmuş.
+Wi-Fi anı işte başka bir yere yansıtmış ama ona paralo koymayı unutmuş.
+Oldukça güvensiz bir şekilde kullanıyor.
+Neyse konumuz o değil.
+Kontrol C ile bunu durduruyorum.
+Neden bunu durdurdum?
+Çünkü ihtiyacım olan şeyleri aldım zaten.
+Bakın bssid'i almamız lazım.
+Onu alıyoruz.
+Geri kalanına da ihtiyacımız yok.
+Web olduğunu da gördük burada.
+Süper.
+Şimdi bunu alma sebebim ne?
+Bunu alma sebebim şu.
+Yine bu A'a özel bir şekilde AeroDumpNG'i başlatacağım.
+Ve sonuçları yine bir CAP dosyasına yazdıracağım.
+Daha önce bunu yapmıştık hatırlarsanız.
+Ben nereye kaydetmiştim?
+Bakayım siz de başka bir yere kaydetmiş olabilirsiniz.
+Ama ben de direkt root klasörüne şöyle AeroDumpTest diye kaydetmiştim hatırlarsanız.
+Bunları hepsini sileceğim ben.
+Silmenize de gerek yok ama bu işime yaramayacak.
+Boşu boşuna eğer kaplamasın diye siliyorum.
+Yine çünkü buraya kaydedeceğim dosyaları.
+Ve karışmasın diye böyle yaptım.
+Başka bir isim verirsiniz.
+En kötü karışmaz.
+Yani ne yazacağız buraya?
+AeroDump yazalım.
+Hatta isterseniz burası hep açık kalsın deyip başka bir tebe de yazabilirsiniz bunu.
+AeroDumpNG diyorum.
+Birincisi bssid yazmamız gerekiyor.
+BSSID'imiz yani MAC adresimiz neydi?
+Şurada gördüğünüz gibi MAC adresimi alıyorum.
+Kopyalıyorum.
+Bu tarafa getiriyorum ve yapıştırıyorum.
+Ondan sonra arkadaşlar.
+Channel yazmamız gerekiyordu.
+Channel kaçmış bakalım 2.
+Channel 2 de şu anda oper ediyormuş.
+Siz de kendiniz artık channelınız kaçsa onu yazabilirsiniz.
+Sonrasında write diyorum.
+Yazılacak dosyanın adını söyleyeceğim.
+Örneğin ne bileyim Webcrack.
+Tamam dosyada önemli değil.
+Dostya da önemli değil.
+İstediğiniz şekilde bunu yazabilirsiniz.
+En sonunda da VLAN 0.
+Mon yazıp benim ara yüzü adımı yazıyorum.
+Siz de kendi ara yüzü adınızı yazabilirsiniz.
+Bunu çalıştırdığımda sadece bu ağa özel bir şekilde çalışacaktır.
+Ve işte oraya bağlı olduğu şeyleri, stationları bilmem neleri vs. görebilir hale geleceğiz.
+Bunu zaten daha önce görmüştük.
+Peki bunu niye yapıyoruz?
+Hani zaten bunu yapmıştık değil mi?
+Ama bunu yapma sebebimiz şu.
+Birincisi bunu dosya olarak kaydetmek istiyoruz.
+Hani CAP dosyası olarak.
+Çünkü birazdan Aircrack dediğimiz.
+Biraz önce size söylediğim Webcrack'ı kırarken kullanacağımız aracı.
+Bu CAP dosyasına özel bir şekilde çalıştırmamız gerekiyor.
+Bu CAP dosyasına özel bir şekilde çalıştırınca arkadaşlar.
+Buradaki bilgileri kullanarak kendisi kırmaya çalışacak.
+Bütün bu işlemi zaten.
+Şimdi bunu nasıl yapacağız?
+Çok kolay.
+Başka bir terminal açalım.
+Şöyle yan yana vs. de görebiliriz.
+Nasıl işlediğini görmek için.
+Şunu kapatıyorum.
+Bir terminal daha açıyorum.
+Yine yan yana yapalım ki aynı anda yaptığımızı görün.
+Şimdi burada işlerimiz dönüyor.
+Kullanacağımız aracın adı dediğim gibi Aircrack NG.
+Yani şu şekilde Aircrack NG.
+Ve buraya sadece yapmamız gereken bu zaten Crack aracı.
+Hani neyi kırması gerektiğini biliyor.
+Yapmamız gereken şey o CAP dosyasının adını yazmak.
+LS diyerek görebilirsiniz zaten.
+Webcrack 01.CAP'mış.
+Bunu yazmak.
+Şunu kopyalayabilirsiniz.
+Ama diğer şeyleri değil, dosyaları değil.
+CSV, MSV, böyle egzel şeylerin değil.
+Biz CAP dosyasını istiyoruz.
+Aircrack NG.
+Ve kopyaladığım dosyanın adını yapıştırıyorum.
+Bunu tabii ki koyduğum dosyayla aynı klasörde yapmam lazım.
+Ben root altına koymuştum.
+Yine root içindeyim.
+Olur da mesela document altında çalıştırdıysanız bunu da document altında çalıştırmanız gerekiyor.
+Enter'a basıyorum.
+Ve bakın hemen anahtarı buldu benim için.
+Hemen anahtarı buldu.
+Ve A1B2C olduğunu gösterdi.
+Neden bu arada bu kadar hızlı buldu?
+Ne demiştim ben?
+Hani IV'leri toplayacak, işte o paketleri toplayacak, şöyle olacak, böyle olacak vs. diye.
+Nasıl bu kadar hızlı topladı da buldu?
+Çünkü şu anda gördüğünüz gibi bu A'nın içerisinde bir veri akışı var.
+Yani zaten bir şeyler dönüyor.
+İşte benim telefonum bağlı, diğer bilgisayarlarım bağlı falan şu anda bu A.
+Onlar içinde bir şeyler yapıyor muhtemelen.
+İstek yapıyor, şey yapıyor falan.
+O yüzden devamlı o IV'ler oluşturuluyor.
+Ve çok hızlı bir şekilde bunu bulduk.
+Eğer ki A'da bir trafik olmasaydı o zaman bu kadar kolay olmazdı bu arada.
+Trafik olmasaydı ne yapmamız gerekiyordu birazdan onu da göreceğiz.
+Ama bu kadar hızlı çalışmasın ve bu kadar hızlı bulunmasının sebebi de buydu arkadaşlar.
+Bu arada şöyle bir şey de var.
+Zaten şifrenin A1B2C olduğunu görmüştük.
+Yani istersem bunu alıp şu anda bağlanabilirim.
+Ama şöyle de bir şey var. Bazen şifre böyle gelmiyor.
+A1B2C diye gelmiyor da şurada gördüğünüz gibi geliyor.
+61 31 62 32 63.
+Mesela bunu alıp yapıştırıp şuraya paste dedim.
+Arasındaki şeyleri silerseniz iki noktaları silerseniz arkadaşlar.
+Bunu da kullanabilirsiniz parola olarak.
+Yine aynı şeyi verecektir, aynı sonucu verecektir bize.
+O sebeple aklınızda olsun.
+Yani eğer askia olarak bu gelmiyorsa karşınızda bunu da direkt alıp paral olarak verip bağlanabilirsiniz.
+Ben şu an zaten bağlı olduğum için denemeyeceğim.
+Ama birazdan trafik oluşturmayı da göreceğiz burada.
+Fake bir trafik atmayı da göreceğiz.
+Ve ondan sonra yine aynı anahtarı elde edebilirsiniz.
+Bu sefer arkadaşlar nasıl işte aynı anahtarı kalide deneyip gireceğim.
+Ama zaten doğru olduğunu en baştan göstermiştim size.
+İşte bakın web kırmak bu kadar kolay.
+O yüzden zaten güvensiz.
+WPA geçince göreceksiniz ki onu kırmak işte bu kadar kolay olmayacak.
+O sebeple şimdilik burada duruyorum.
+Burayı da kontrol C ile durdurabilirsiniz bu arada.
+Hani daha fazla çalışmasına bir şey yok.
+Ama bunları hiç kapatmayın.
+Çünkü hemen yine kaldığımız yerden devam edeceğiz.
+Ve eğer ki bağlı olmayan bir şey olsaydı veya işte o anda trafik yapmasalardı.
+İşte internete girmeseydi buradaki cihazlar.
+Ne yapmamız gerekiyordu onu konuşacağız.

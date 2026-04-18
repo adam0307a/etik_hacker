@@ -1,0 +1,53 @@
+Evet arkadaşlar şimdi artık bu web sitesinde bir SQL açığı olduğunu fark ettik ve bunu kanıtladık.
+Kodumuzu çalıştırabildik.
+Ne yapalım?
+Tabii ki hemen buradan aklımıza farklı farklı yöntemler gelebilir.
+Örneğin öncelikle daha çok post metodu olarak geçen ve admin kullanıcısıyla bağlanmayı
+deneyeceğimiz bir metod kullanacağız.
+Ne yapmaya çalışacağım?
+Bir admin hesabıyla bağlanmaya çalışacağım.
+Şifreye ise herhangi bir değer vereceğim ve verdiğim değer hiç fark etmeyecek.
+Çünkü ben SQL kodu yazmayı biliyorum.
+En diğerine başka bir şey söyleyerek başka bir imlet kurarak kullanarak bir eşittir bir
+diyeceğim ve göreceksiniz ki bu şekilde bağlantımı sağlayabileceğim.
+Şimdi ne yapacağımı şurada kodla göstereyim size.
+Kullanıcı adına admin diyeceğim.
+Şifrem herhangi bir şey olabilir.
+Hiç fark etmez.
+İstiyorsanız biri yapın istiyorsanız abc yapın herhangi bir şey olabilir.
+Çünkü admin kullanıcısının şifresini bilmiyoruz.
+Fakat burada and değil or diyeceğim.
+Yani ve değil veya diyeceğim.
+Bu ne demek?
+Git kullanıcı adına bak admin mi?
+Sonrasında ise ya şifreye bak yani admini buldun şifreye bak.
+Eğer şifre birse beni girdirt ya da şifre bir değilse ama bir eşittir bir ise beni
+içeri sok demek.
+Bir eşittir bir olduğunu bildiğimize göre bununla birlikte bağlanabiliriz.
+Şimdi kopi diyorum ve kodun gerekli kısmını şifre yapıştırıyorum.
+Kullanıcı adına da admin diyorum.
+Bakalım login olabilecek miyiz arkadaşlar bununla birlikte tıklıyorum ve gördüğünüz
+gibi bağlanabildim.
+Şu an artık bu siteye admin kullanıcısı ile giriş yaptığıma göre istediğimi yapabilirim.
+Yani admin sorumluluklarına admin yetkilerinin hepsine sahibim.
+Logat olalım başka bir şekilde deneyelim.
+Daha da ileri gidiyorum.
+Bu sefer şifreyi belirtmeyeceğim bile yani daha doğrusu şöyle yapacağım.
+Kopyalayayım tekrar yapıştırayım ve size daha basit bir şekilde göstereyim.
+Kodla yazınca ne yaptığım daha ortaya çıkıyor.
+Ne yapmıştık?
+Şifre ne olduğundan bağımsız bir eşittir bir ise beni al içeri koy demiştik.
+Eğer bir de buraya hash koyarsam bundan sonra yazacağım hiçbir kodun manası yok aslında.
+Yani istersem şifre böyle yazayım istersem ne istiyorsam yazayım bir eşittir bir dememe
+de gerek yok.
+Sadece bu kısmını çalıştırsam eğer admin kullanıcı adı varsa beni içeri sokuacaktır demek.
+Tabii ki iki yöntemi de deneyebilirsiniz.
+Bir SQL Vulnerability yani SQL açığı bulduysanız o yüzden şimdi ikisini de deniyorum.
+Bu örneğimizde iki yöntemde çalışacaktır.
+Şimdi herhangi bir şey yazdım şifre gördüğünüz gibi yine admin kullanıcı adıyla içeri
+girebildim.
+Bu tabii ki keşfettikten sonra yani SQL açığı olduğunu ve SQL enjeksiyonu yapabileceğimizi
+keşfettikten sonra ilk denememiz gereken yöntemlerden biri eğer bununla birlikte bir
+kullanıcı adıyla bağlantıyı sağlayabilirsek admin yetkilerini kendimizde bulabilirsek
+ne ala şimdi burada duralım bir sonraki dersimizde başka yöntemler görelim yine SQL enjeksiyonu
+ile alakalı.

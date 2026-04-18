@@ -1,0 +1,85 @@
+Arkadaşlar merhaba. Şimdi çok küçük bir bilgilendirme bölümü yapacağız.
+Bu bölümde zararlı yazılımları konuşuyoruz.
+Mesela backdoor vs yaptık ama farklı tipte yazılımlar farklı isimlendirilebiliyor.
+Bunlar da mülakatlarda falan karşınıza çıkabiliyor.
+Siber güvenlik uzmanı olucakken ya da ne bileyim böyle certified ethical hacker gibi sertifikalara başvururken.
+O yüzden en azından termleri de öğrenmemiz gerekiyor diye düşünüyorum.
+Şimdi biz biraz önce yaptığımız yani bir önceki bölümde yaptığımız backdoorlar aslında ne yapıyordu?
+İşte karşı taraftan bize bir bağlantı kuruyordu.
+Bunların hepsine genel olarak virüslere, backdoorlara vesaire zararlı yazılım diyebiliyoruz.
+Malware dediğimiz zararlı yazılım hani genel kapsam gibi düşünülebilir.
+Zararlı yazılımlar sonuçta bunlar.
+Bunların da tipleri olabiliyor.
+Yani burada ben kısacası Malware types diye arattım mesela.
+Bir sürü gördüğünüz gibi farklı farklı terimler çıktı.
+Şunlar en çok kullanılanlar arkadaşlar.
+Ransomware dediğimiz fidye virüsü demektir.
+Bunların hepsi aslında yaptığımız backdoorlar gibi bilgisayarınıza geldiğinde ne yaptığı değişiyor sadece.
+Mesela ransomware dediğimiz bilgisayarınızda bazı dosyaları şifreliyor.
+Yani hepsini neredeyse şifreliyor.
+Uzantısını falan değiştiriyor.
+Giremiyorsunuz içeri.
+Sadece bir anahtar var.
+O anahtarı girerseniz açılıyor.
+O anahtarı da hacker işte fidye almak için kullanıyor sizden.
+Diyor ki bana bir şey ver bitcoin yolla ben de sana anahtarı yollayayım kendi bilgisayarını aç diyor mesela.
+Bunlara fidye yazılımı diyoruz.
+Bununla ilgili Python eğitimi var.
+Cyber güvenlik için Python eğitim benim.
+Orada küçük bir ransomware yapıyoruz.
+Nasıl çalıştığını göstermek amaçlı.
+Spyware.
+Ne demek spyware?
+Casus yazılımı aslında.
+Casus yazılımlarda yine aynı mantıklarla sizin bilgisayarınıza bir şekilde bulaşıyor.
+Nasıl bulaşıyor? İşte çift tıklıyorsunuz bir şey yapıyorsunuz.
+Bulaşıyor ve aynı backdoordaki gibi yani bulaştıktan sonra genelde çaktırmadan çalışıyor.
+Öyle hani sizin bilgilerinizi mesela parolalarınızı vs alıp hackera yollamaya çalışıyor ama çaktırmıyor.
+Sistemde bir şey silmiyor.
+Bir dosya oluşturmuyor.
+Size bir uyarı vs vermiyor.
+Hep arka planla çalışmaya devam etmeye çalışıyor kendince.
+Adware'lerde reklam zararlı yazılımları size devamlı reklam göstermeye çalışıyor arkadaşlar.
+Hani bir reklam içermeyen bir web sitesine girseniz bile reklam göstermeye çalışıyor.
+Daha çok böyle illegal sitelerin ne bileyim kumarbay istelerinin falan kullandığı yöntemle.
+Worm dediğimiz solucan türü zararlı yazılımlar şöyle ayrılıyor virüslerden ya da diğer zararlı yazılımlarda.
+Bu sizin avınıza yayılmaya çalışan başka bilgisayarlara kendi içinde yayılmaya çalışan aslında zararlı yazılım tipleri arkadaşlar.
+Şu anda günümüzde çok fazla bulunmuyor çünkü daha kolay engellenebiliyor.
+Daha eski zamanlarda internetin hepsine bir yanda yayılan ya da kapalı alarda şirket içinde bütün bilgisayarlara yayılan Worm'ların olduğunu solucanların olduğunu çok fazla gördük.
+Mesela mülakat da sorulur solucanla virüs arasındaki fark nedir?
+Solucan kendi başına ağada yayılmaya çalışan bir zararlı yazılımdır.
+Virüste öyle yayılma diye bir şey yok kullanacağına etkileşimi gerekiyor.
+Bilgisayarda bir zarar verebilmesi için.
+Şimdi bir de botnet'i bahsedeyim. Trojan'dan en son konuşacağım.
+Botnetlerde arkadaşlar genelde yine bilgisayarınızda arka planda çalışan bilgisayarınızda çalıştığını anlamadığınız ama zamanı geldiğinde hacker'ın bir yanda böyle binlerce bilgisayarı ele geçirdiği ve onlar üstünden farklı işlemler yaptığı mesela dos saldırıları gibi ya da bir yanda işte bir ağ çökerttiği vesaire saldırı isimlerine verilen isimler.
+Bunları termo olarak öğreniyoruz dediğim gibi.
+Bazıları günümüzde çok geçerli bazıları değil hani birazdan bunların hepsini göreceğiz yapacağız falan diye anlatmıyorum.
+O sebeple termo olarak veriyorum hani karşınıza mülakatlar da falan çıkabilir diye.
+Trojan'larda arkadaşlar şimdi göreceğimiz şeyler Trojan aslında.
+Bazen hani backdoor arka kapı yazılımlarını ve Trojan'ları aynı şeyde kullanırız aynı anlamda kullanırız konuşurken.
+Trojan atmışlar deriz veya backdoor atmışlar deriz.
+Trojan aslında hani farklı bir şekilde kendini göstermeye çalışan dosyalara isim veririz.
+Yani bir backdoor var bir virüs var içinde ama kendini pdf dosyası gibi gösteriyor.
+Şimdi bunları göreceğiz bu birazdan ve aynı zamanda yine sosyal mühendislikle ilgili bir iki alternatif çalışma yapacağız.
+Mesela işte diyelim ki Atıl Samancıoğlu ekleyeceğiz Atıl Samancıoğlu'nun bilgilerini toplamaya çalışacağız falan.
+Bunları yaparken arkadaşlar bölümü boyunca aklınızda olsun diye söylüyorum.
+İşte Maltigo diye bir aracın kullanımını göreceğiz.
+İşte yine bir araç indireceğiz bir kod indireceğiz.
+O kodla mesela jpeg dosyası ile daha önce oluşturduğumuz bir backdoor birleştirmeye çalışacağız falan.
+Bunların hiçbirini yapmak zorunda değilsiniz.
+Hatta kesinlikle kullanmayın yapsanız bile kesinlikle kullanmayın arkadaşlar.
+Sibel güvenlik uzmanı olmak istiyorsanız güzel firmalarda güzel maaşlarda çalışmak istiyorsanız ya da kendi firmanızı kurmak istiyorsanız bunları bilmeniz gerekiyor.
+Ama şu anda kesinlikle işte hem biraz önce gördüklerimizi hem de birazdan göreceklerimizi işte deneyip de dostuma, eşime, sana sola yolladım gibi şeylere girmeyin.
+Teknik olarak da bazı sıkıntılarla karşılaşabilirsiniz.
+Hiç önemli değil.
+Bu bölümde bilgiler çok önemlidir.
+Pratik eksik kalsa da olur arkadaşlar dediğim gibi.
+O yüzden bölümü izlemeye devam.
+Eğer bir problemle karşılaşırsanız bölüm boyunca dediğim gibi teknik problemle zaten çözümlerini vesaire anlatıyoruz.
+Ama mesela Maltigo dediğimiz araç birazdan da göreceksiniz.
+Sadece bilgileri toplayıp not tutmak için kullandığımız bir ara yüz gibi düşünebilirsiniz.
+Bazı hackerlar der ki ya ben defterden not tutuyorum hani bilgilerimi başka yerden alıyorum falan diye.
+Doğrudur o yüzden bu bölümde kullandığımız araçlar yapma yollarımız vesaire önemli değil.
+Konsepler ama çok önemli.
+O yüzden burada duruyoruz.
+Bir sonraki dersimizde hemen sosyal mühendisliği ve Maltigo'yu ne olduğunu bir daha konuşmaya devam edelim.

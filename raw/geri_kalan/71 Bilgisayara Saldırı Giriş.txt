@@ -1,0 +1,8 @@
+Arkadaşlar herkese merhaba. Bu bölümde bilgisayarlara da sunuculara, hackerlar nasıl saldırı yapar, nasıl açık arar
+ve bunları nasıl sömürerek kendilerine bir erişim izni alırlar. Bunun üstünden gideceğiz.
+Aslında sızma testi dediğimiz, pen testi dediğimiz olgunun, bu sektörün en çok yaptığı, en çok kullandığı örnekler bu bölümde kullanacağımız örnekler.
+Burada biraz daha temellen alacağız. Bu işe nasıl giriş yaparız bunu öğreneceğiz.
+Ondan sonra tabii ki üstüne bir ton farklı bilgi öğreneceğiz ve sizinle çok farklı kaynaklar paylaşacağım.
+Bu konuda ilerlemek isteyenler için. Bu bölümü, sızma testlerini bir giriş gibi görebilirsiniz.
+Gerçekten çok çok önemli bir bölüm. Bu bölümde mutlaka yapılanlara uygulamanızı ve aynı anda sizinle test etmenizi tavsiye ederim.
+Eğer hazırsanız hemen başlayalım.

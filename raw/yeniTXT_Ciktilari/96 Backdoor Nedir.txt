@@ -1,0 +1,157 @@
+Evet arkadaşlar şimdi bu zamana kadar bir çok farklı konuyu işledik eğitiminizde.
+En çok merak edilen konulardan bir tanesine geçeceğiz.
+Bu bölümde kullanıcılara saldırmak.
+Yani diyelim ki işte sistemde bir açık yok.
+Efendime söyleyeyim bütün sunucular bilmem neler vesaireler herhangi bir sıkıntı yok.
+Ama velakin tabi ki kullanıcılarda her zaman açık olabilir.
+Açık derken hani dümdüz bir ev bilgisayarı düşünün arkadaşlar.
+Yani içinde bir servis çalışmıyor.
+Efendime söyleyeyim mesela Linux tarafında nmap ile yaptığımız taramaları falan düşün.
+Hani o tarz kullanılan servisler işte yok.
+Tarihi geçmiş o yüzden açıklar kapanmamış veya yanlış kurulmuş falan filan gibi durumlar yok.
+Dümdüz ev bilgisayarı mesela.
+Bunu da tabi ki hacklemenin yolları var.
+Ama burada kullanıcıların kendi kullandığı bilgisayarlarda bu tarz farklı durumlar olmamasından ötürü.
+Genelde sosyal mühendislik dediğimiz bir sonraki bölümde aslında işleyeceğimiz kullanıcıların zafiyetlerini bulmak ve onları kandırmak aslında.
+Hani bir dosya yüklemeye ikna etmek,
+efendime söyleyeyim bir şey yapmaya bir yere tıklamaya ikna etmek üzerine farklı farklı işler yapabiliyoruz.
+Bu konuya sonrasında da fazlasıyla değineceğiz sosyal mühendislik konusuna.
+Özellikle şeyleri de göreceğiz.
+Mesela şu an zor işi yapıyoruz aslında.
+Sonraki bölümlerde ne bileyim sadece bir tane link oluşturarak o linke tıklayarak kullanıcının işte konumunu bulmayı, kamerasını açmayı vesaire.
+O tarz şeyleri yapmayı da göreceğiz arkadaşlar.
+Ama sadece bunlar kullanıcıların kamerasını bilmem nesini ele geçirelim diye değil,
+siber güvenlik uzmanı olmaya çalıştığınız zaman bir yere işe girmeye, mülakata vesaire girdiğiniz zaman
+karşınıza çıkacak konular.
+O yüzden backdoor dediğimiz, arka kapı dediğimiz yöntemi önce öğrenerek başlayacağız.
+Backdoor dediğimiz yöntem nedir?
+Biraz bundan konuşacağız.
+Kendi backdoor'umuzu yapıp,
+kendi laboratuarımızdaki Windows bilgisayarı hackleyerek başlayacağız mesela.
+Ve sonrasında bir tık daha ileri seviye yani ne bileyim antiviruslere yakalanmadan bunu nasıl yapabiliriz falan onlardan biraz konuşmaya başlayacağız.
+Sonrasında da arkadaşlar sosyal mühendislik konularına yavaş yavaş gireceğiz.
+Örneğin arka kapı gibi yaptığımız o egze dosyalarını,
+ne bileyim nasıl JPEG gibi gösteririz falan hani onlara bakmaya başlayacağız.
+Bütün bunların amacı dediğim gibi, bunları öğrenmek,
+özellikle bunu bu bölümlerde gördüklerimizi arkadaşlarınızla şaka bile olarak yapmamanız gerekiyor.
+Profesyonel anlamda bir Red Team'de kırmızı takımda siber güvenlik uzmanı olarak çalışırsanız,
+bunları yapmaya izninizin olduğu durumlar olabilir.
+O zaman tabii ki yaparsınız.
+Daha profesyonel araçlarla yaparsınız büyük ihtimalle.
+Onlardan da bahsedeceğim.
+Ama şu anda bizim burada yapacağımız işlemler,
+bunların temellerini öğrenmek ve gerçekten çalıştığını ve çalışma mantığını aslında size göstermek.
+Şimdi buraya, burada bu bölümde kullanacağımız bazı araçlar var.
+Mesela MSF Venom gibi bunlardan bahsedeceğim arkadaşlar.
+O yüzden şu anda ben de Kali Linux açık.
+Şöyle hemen göstereyim size.
+Kali Linux açık, IP adresime falan bakmıştım en son.
+Onlardan da bahsedeceğim ama şu an için Kali Linux içerisindeki farklı araçların kullanımını,
+Kali Linux içinde olmasa da hangi araçlar var,
+bu arka kapı dediğimiz şey ne yapıyor, ne işe yarıyor ve nasıl oluşturabiliyoruz,
+biraz bunlardan bahsedeceğim size.
+Evet şimdi gelelim bir internete gireyim.
+Sizden birkaç farklı konudan bahsetmek istiyorum.
+Bir Google'a gideceğim arkadaşlar.
+Öncelikle backdoor dediğimiz konudan bahsedeyim.
+Backdoor dediğimiz konuyu sizin için şöyle bir görsellikle anlatmaya çalışırsam,
+arkadaşlar görsellere bakıyorum neler var neler yok vesaire diye.
+Backdoor dediğimiz arka kapı manasına geliyor.
+Bakın herkes kapı görselleriyle falan anlatmaya çalışmış gerçekten de.
+Arka kapıdan kastı şu.
+Hani siz bir program yapıyorsunuz eninde sonunda.
+Bir EGZ dosyası olur bu.
+Yani çift tıkladığınızda çalışa.
+Herhangi bir program yapıyorsunuz aslında.
+Bu programı karşıdaki kurban bilgisayar çalıştırınca,
+sizin bilgisayarınıza, Kali Linux'ünüze mesela bir bağlantı düşüyor.
+Ve bu düşen bağlantıyla beraber siz işte o bilgisayardaki dosyaları görebiliyorsunuz,
+bir şey yükleyebiliyorsunuz, bir şey indirebiliyorsunuz.
+Kısacası hackleyebiliyorsunuz karşıdaki bilgisayarın.
+Bu karşıdaki bilgisayarın işte Linux olması, Windows olması veya Mac olması veya telefon olması,
+bakın buradaki görsellerde telefonlar falan var.
+Bir şey fark ettirmiyor bizim için yani.
+Eğer o bilgisayarda çalışabilecek bir backdoor yazdıysanız,
+sizin için tabii ki bu bütün hepsi mümkün hale geliyor.
+Şimdi bunu oturup baştan kendinizle yazabilirsiniz.
+Ki mesela benim Python'la Siber güvenlikle ilgili bir eğitim var.
+Orada yazıyoruz kendimiz backdoor'u nasıl çalıştığını iyice görüyoruz.
+Ya da hazır araçlardan faydalanabilirsiniz.
+Şimdi mesela daha önce biz eğitimimizde,
+Wheel dediğimiz, Wheel şu şekilde yazılıyor.
+Wheel dediğimiz bir aracı kullanıyorduk arkadaşlar.
+Şu Wheel'ı şöyle aratırsak daha iyi olur.
+Sizin aratmanıza gerek yok bu arada.
+Ben sadece bir şey göstermek için şu an açıyorum.
+Wheel GitHub diye aratacağım arkadaşlar.
+Şimdi bakın mesela Wheel Framework, Wheel diye bir dosya vardı.
+Şimdi bu çok güzel içerisinde bir sürü backdoor olan.
+Efendime söyleyeyim işte Linux için yapabildiğiniz,
+Macos için, Windows için yapabildiğiniz,
+farklı programlama dilleriyle oluşturabildiğiniz çok güzel bir araç aslında arkadaşlar.
+Ama biz bunu kullanmayacağız. Neden?
+Çünkü Wheel'ı yazan yazılımcılar dediler ki,
+2024 itibariyle biz artık bu dosyayı, bu projeyi,
+bu yaptığımız projeyi ilerletmeyeceğiz.
+Hani güncellemiyoruz artık dediler.
+E şimdi güncellenmeyince de arkadaşlar,
+belli bir süre sonra çalışmamaya başlıyor.
+Efendim söyleyeyim çalışsa da zaten onların backdoorları çok bir işe yaramaya başlamıyor.
+Hani ne bileyim antiviruslerin hepsi yakalıyor,
+door düzgün çalışmıyor, bağlantı kayboluyor falan.
+Bir sene dayanır, iki sene dayanır sonunda güncelliğini kaybeder.
+O yüzden 2024 başında bunlar tamamen bırakınca arkadaşlar güncellemeyi,
+biz de eğitimde ana olarak kullandığımız aracı Wheel olmaktan çıkarıp başka bir araç kullanmaya başladık.
+Neden bunu gösteriyorum peki?
+İki sebebi var. Bir, şimdi backdoor oluşturmanın mantığını göreceğiz arkadaşlar.
+Oluşturacağız ve hackleyeceğiz de karşıdaki bilgisayara.
+Hani onda sıkıntı yok.
+Ama ve lakin backdoor oluşturmak için dediğim gibi bir sürü seçenek var.
+Kendimiz yazabiliriz, işte bu tarz farklı programları kullanabiliriz.
+Biz hazır bir program kullanacağız ve alternatif bir iki tane de program göstereceğim.
+İkinci söyleme sebebim de bu tarz durumlar olunca ben eğitimi sıfırdan tekrar baştan çekiyorum ilgili bölümlere arkadaşlar.
+Zira ben bu eğitimi ilk 2016'da falan koydum yani Udemy'ye.
+Sonrasında devamlı her sene bir sürü yerini baştan çektik diyebilirim yani.
+O yüzden de bazen de hani şey mesela Wheel ile ilgili bütün bölümleri şu an ben baştan çekiyorum.
+Sonra arada bir derste bir yerde şey demişim mesela,
+işte geçen bölümlerden birinde Wheel ile backdoor oluşturduk diye.
+Hani ya Wheel nedir, nereden çıktı öyle bir şey yapmamıştık diye aklınızda kalmasın diye söyleyeyim dedim.
+Zaten tek araç da o değil.
+Mesela bu bölümün sonunda Fat Rat dediğimiz bir aracı da göreceğiz.
+Şu an girmenize gerek yok.
+Sadece hani bilgi olsun genel amaçlı backdoor nedir onlardan bahsetmek için bunları gösteriyorum.
+Fat Rat dediğimiz araç da arkadaşlar Rat Remote Access'tan geliyor.
+Remote Access Tool yani uzaktan erişim aracı.
+Remote Access Tool'larda bunu yapıyoruz işte.
+Bir karşıdaki kişi çift tıklayınca biz erişebiliyoruz aslında.
+Remote Access araç aslında sadece kötü amaçlı kullanılan bir yazılım değil.
+Yani normalde kullandığınız en iyi desktop ve benzeri belki araçları olmuştur.
+Mesela bir arkadaşınıza ya da teknik servise erişim veriyorsun.
+Sizin bilgisayarınıza girip her şeyi yapabiliyor.
+O tarz şeyler için de kullanılır tabii ki de.
+Bizim bu siber güvenlik eğitimi olduğu için tabii kötü amaçlı kullanımları daha çok görüyoruz.
+Ki kendimizi ona göre koruyabilelim.
+Fat Rat'ta bu araçlardan bir tanesi mesela bunu da göreceğiz.
+Ve burada galiba hemen göstereyim.
+Alt tarafta bakın şöyle bir yer vardır.
+Diyor ki mesela işte backdoor oluşturmak için arkadaşlar en iyi araçlar nelerdir diye.
+Fat Rat kendisi haricindeki araçları gösteriyor.
+Bakın o da wheel'ı koymuş muhtemelen yakında kaldırırlar.
+İşte Unicorn'dur, MSF Venom'dur falan filan.
+Bunların hepsini zamanında eğitimde gördük arkadaşlar.
+Güncel olmayanları çıkarıyorum ben.
+Mesela şimdi biz MSF Venom dediğimiz aracı göreceğiz.
+Sonra da Fat Rat'i göreceğiz.
+Yani kısacası backdoor dediğimiz karşıdaki arkadaşla kendi bilgisayarımız arasında iletişim kurdurabilen bir araç.
+Ve bunu yapmak için birçok yontem var.
+Biz en basitinden başlayacağız arkadaşlar.
+En basitinden başlayabilmek için bir kalemizin açık olması lazım.
+Ben şu anda kalem açık bir de Windows'un açık olması lazım arkadaşlar.
+Benim şu anki bilgisayarımda Windows 11 yüklü sanal makina olarak o yüzden onu açtım.
+Fark etmez 11 olur 10 olur ne istiyorsanız o olur kısacası.
+Hani herhangi bir Windows makinada olması yeterli.
+VirtualBox'ta ya da UTM'de nerede çalışıyorsanız aynı ağda olduğundan emin olun.
+Daha önceki bölümlerde yaptığımız gibi.
+Ve Kalenin Ünüksü açın arkadaşlar.
+Burada bir sonraki dersimizde hemen backdoor nasıl oluşturulur vs.
+Üstünde konuşmaya başlayacağız.

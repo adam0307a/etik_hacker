@@ -1,0 +1,48 @@
+Evet arkadaşlar öncelikle ben de Engel okumu çalıştırabildim banlı olmadığım bir hesaptan girip bu sefer bu IP verdi bana.
+Dediğim gibi mesela bu IP aldığımda direkt olarak kopya link yaptığımda arkadaşlar buraya girdiğimde yani direkt olarak o IP'ye gittiğimde benim için burası açılıyor.
+Bu arada burası açılırken size bir uyarı mesajı gösterebilir.
+Önce şunu deneyelim mesela bu IP kendi bilgisayarımda çalışacak mı?
+Yani şey Kali Linux'ta değil yani direkt olarak burada girdiğimde bakın şöyle bir uyarı mesajı gösterebilir.
+Bu uyarı mesajının göstermesi çok mantıklı.
+Çünkü arkadaşlar Engel oku işte şu an bizim kullandığımız gibi kötü amaçla biri kullanmak isterse buna çok açık.
+Şu an biz öyle yapıyoruz mesela o yüzden böyle bir uyarı mesajı vesaire gösterebiliyor.
+Birincisi bu bu göstermesin diye napmamız gerekiyor.
+Arkadaşlar Engel okun ücretli hesabını almamız gerekiyor en kolay.
+Ya da burada arkadaşlar işte bu istekleri atarken bazı headerlar falan koymamız gerekiyor ama o sosyal mühendis ile uygun bir şey değil.
+Çünkü sosyal mühendislikte işte diyelim ki ben kurbanım bana bu linki atacaklar ben de tıklayacağım açacağım.
+Ücretli versiyon olursa Engel okun direkt açılıyor yani direkt şurası açılacak mesela sallıyorum.
+Ama ücretsiz versiyonu olursa arkadaşlar işte önce bir şey böyle uyarı mesajı gösterebiliyor.
+Ama bakın çalışıyor şu an gerçek telefonda yani gerçek bir bilgisayarda açtım sonuçta şey Kali Linux içinde değil ve çalıştı.
+Şimdi burada açtığınız linkten admin admin diyerek giriş yapabilirsiniz demin gösterdiğim gibi.
+Admin admin diyerek giriş yapabilirsiniz ve bu arada hani bunlar değiştirilemez mi ya admin admin çok şey diye düşünüyorsanız tabii ki değiştirilebilir.
+Yani şöyle göstereyim mesela o PT'nin içine girelim Stormbreaker'ın içine girelim hani şu an için çok önemli bir şey değil de.
+Burada arkadaşlar bir yerlerde konfig dosyaları vardır aynen mesela konfig nokta PHP gibi sizin şu an için bir şey yapmanıza gerek yok.
+Ben sadece bir açıp göstereceğim herhangi bir şeyle bakın mesela admin işte admin'in adı parolası bilmem ne burada çıkıyor arkadaşlar.
+Bunları değiştirebilirsiniz ama dediğim gibi şu an bunu değiştirmenize falan gerek yok.
+Zaten hani yasa dışı bir şekilde bunun kesinlikle hiçbir şekilde kullanmamanız gerekiyor arkadaşlar 50 kere söylediğim gibi tekrar söylüyorum.
+Şimdi öncelikle başlayalım artık saldırı yapabiliriz.
+Şimdi burada şu an ben bakarken bazı şeyler var bilgiler var mesela kamerayı açmak için mikrofonu açmak için bir de near you var.
+Near you'dan başlayalım.
+Near you arkadaşlar şu linki atın diyor buradaki link işte şunu alıp şeye atacağız mesela kurban kimse onu atacağız.
+Bu konumu bulmak için şimdi ben kurbanım ve bana bir link geldi tamam ben de açtım işte tıkladım ona nasıl açılıyor görelim.
+Kurban tabi bu çıkıyor dediğim gibi ücretsiz versiyonunda çıkacaktır ücretli yaparsanız çıkmayacaktır.
+Çıkıyor ve bakın diyor ki işte şey böyle bir web sitesi yapmışlar yakınınızdaki insanlarla tanışabilirsiniz diye.
+Demek ki mesela bunu başkasına atarken şey gibi işte bak bununla birlikte çok güzel arkadaşlar bulabilirsin tıkla hemen falan kendine kız arkadaş bulabilirsin erkek arkadaş bulabilirsin diye.
+Bir de attık diye mi ya da doğru düzgün sosyal mühendislik yaptık işte inceledik insanları falan filan.
+Continue'ye bastığımızda bizden konumuzu isteyecek.
+Şimdi bakın da konum izni vermesem bile bazı bilgiler kalinükse düşmüş olabilir bakın gayet de düşmüş işte macos kullanıyor ip address'im düşmüş her şeyim düşmüş yani şu an her şeyimi görüyor aslında.
+Konum izni verirse meğer diyor ki işte teşekkürler diyor ürünümüze katkı sağladığınız için yakında açılacak diyor kapatıyor yani hani başka da bir şey yapmıyor ama bu tarafa döndüğümüzde bakın direkt google map linki vermiş.
+Konum izni şeyini geçtim baya bildiğiniz enlemi mi boylamı mı her şeyimi vermiş arkadaşlar enlemi boylamı vermeyeceğim buradan girip bu haritadan bunu kopyalayıp arkadaşlar gelip mesela burada açarsak şöyle açarsak.
+Tabiki tam yeri tam şu anda ev adresimi falan bulduğu için ben göstermeyeceğim ama bulurluyacağım burayı baya bildiğiniz hani ev adresimin hani dibine kadar bulmuş o yüzden de oldukça tehlikeli o yüzden bunu kapatıyorum ve buradaki logları vesaire de şeyi yapıyorum siliyorum.
+Bunu denedik mesela kameraya erişmeyi deneyelim arkadaşlar kamerayı tıklıyorum buradan kamerayı kopyalıyorum diğer tarafa gidiyorum yine ben yine aynı kurbanım bana atılan her şeyi tıklamayı çok seven bir insanım diyelim buraya tıkladım arkadaşlar bu açıldığında bakın bu sefer de kamera izni istiyor niye istiyor bakın arkada bir telefon şeyi var telefon yeri var bu telefonda işte şey sitesi gibi yapmışlar ne denir ona.
+Filtre işte buradan fotoğraf çekiyorsun filtre veriyorsun falan filan buna izin verdiğinizde şu anda benim kameram açıldı ve kameramın açıldığını görüyorum yeşil bir şekilde kamera şeyim çıktı buradan tabi tıklayıp işte kamera çekmeye çalışıyorum falan filan bir şey olmuyor aslında ama buraya döndüğümde bakın diyor ki şuraya kaydettik diyor görse de buraya kaydettik diyor ve kaydetmeye de devam ediyor gördüğünüz gibi.
+Open file derseniz eğer bakın şu anda gayet çirkin bir şekilde ben konuşurken mikrofona burada şeyim çıkmış kameram çıkmış ve şu anda da çıkmaya devam ediyor bak hala çekiyor şu anda kameram açık ve bu tekrar söylüyorum herhangi bir yerde şeyde açıldı bir anda benim lokasyonumu da bulmuş sağ olsun hani bayağı tehlikeli bir şey şuna açayım bakın hala çıkmaya devam ediyor hala çekmeye devam ediyor.
+Bir ben buradan stopa basabilirim tam artık yeter çekme diyebilirim iki buradan o kişi komple kapatabilir bunu şimdi bunun gibi arkadaşlar işte şeyde mikrofonla da tabi ki erişebilirsiniz yine aynı mantık aslında mikrofonu kopyaladım da yani çok da bir şey göstermeyeceğim açıkçası buraya geleceğim tıklayacağım bu linki attığımda işte benden mikrofon izni isteyecek eğer mikrofon izni verirsem kaydedecek kaydetmeye devam ediyor.
+İşte web sitesine git dediğimde bir yerlere götürüyor beni hani gereksiz bir web sitesi açıkçası bu mikrofon tarafı çok güzel olmamış açıkçası ama bakın bunda kaydediyor yani bunları da görebiliyoruz.
+Neden güzel olmamış diyorum çünkü diğerlerinde bir şey var diğerlerinde bir mantık var işte hani sana bir şey gösteriyor fotoğrafını editleyecekmişsin gibi ya da işte yanındaki insanları bul diye yer gösteriyor falan filan.
+O şekilde yapabiliyorsunuz ve daha da güzel mesela şurada weather diye bir yer var tamam mı şimdi weather'a tıkladınız ve geldiniz işte burayı yapıştırdınız diyelim şimdi weather dediğine hava durumu değil mi işte hava durumu uygulaması güya bu ama işte change location diyorsunuz işte lokasyonunuzu istiyor lokasyonu izin verdiğinizde arkadaşlar diğer tarafta yine sizin lokasyonunuzu bulabiliyor hani bunları falan güzel yapmışlar hatta bunları.
+Eğer python biliyorsanız ya da şeyiniz varsa nedeni olan kendi frontend bilginiz varsa ve bir geliştirme bilginiz biraz varsa şuradan durdurayım artık bunları çok rahat bir şekilde gelip şeyi alabiliyorsunuz arkadaşlar nedeni olan biraz önce gösterdiğim gibi mesela opt içerisine girip opt içerisinde nerede opt opt içerisine girip stormbreaker içerisine girip buradaki dosyaları vesaire değiştirerek mesela
+bu temlitsin içinde hepsini görebiliyorsunuz işte kamera template near you weather vesaire php hdml falan biliyorsanız burada çok rahat bir şekilde hepsini değiştirebilirsiniz daha da ötesini söyleyeyim aslında gitaba buradan git klonu yaptık ya bunu alıp bir sunucuya
+yapabilirsiniz ve kendi bilgisayarınız veya engroku çok fazla karıştırmadan sunucuda da kullanmaya çalışabilirsiniz ama bunun için yapılmamış araç kalide çalıştırılsın ve engrok üstünden yapılsın diye yapılmış o yüzden de hani denemedim ben bunu kalinik's üstünde çok rahat çalıştığı için engrok ile işiniz bittiğinizde arkadaşlar kontrol c ile bunu kapatabilirsiniz ilerleyen bölümlerde de bunu kullanacağımız için engroku hiç silmeyin aynı şekilde
+kalsın arkadaşlar diğer taraftan bunda kontrol c ile durdurabilirsiniz tekrar söylüyorum burada gördüğümüz bilgileri yasadışı bir şekilde kullanırsanız suç işlemiş olursunuz ve gerçekten pis cezasıyla çarptırılabilirsiniz bunlar mülakatlarda vesaire karşınıza çıkacaktır hani nasıl kullanıldığını vesaire bu tarz yöntemleri ne olduğunu size sorabilirler ama gidip de arkadaşa eşe dosta eski sevgiliye vesaire yaptığınızda ceza
+gününden bana mektup yazarsınız o sebeple burada duruyorum bir sonraki derste görüşelim

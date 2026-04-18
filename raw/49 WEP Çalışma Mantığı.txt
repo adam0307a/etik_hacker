@@ -1,0 +1,73 @@
+Merhaba arkadaşlar. Bir önceki dersde artık WEP Encryption'a, yani bu şifreleme yöntemine modemimizi geçirdik.
+Peki bu nasıl çalışıyor ve neden kolay hacklenebiliyor? Onun üstünde konuşalım.
+Normalde bizim A'mız nasıl çalışıyor? Cihazlar var değil mi?
+İşte telefonunuz var, bilgisayarınız var, evde bir ton cihazınız var.
+Bunlar modeme bağlı. Modem de internete gitme görevini üstleniyor.
+Yani biz bir istek yaptığımızda, request dediğimiz, mesela google.com'a gideceğim dediğimizde, telefon modeme iletiyor bunu.
+Modem de internete iletiyor. Google'ın kendi sunucusu neyse oraya iletiyor bu isteği.
+İnternet bir cevap veriyor. Tamam kardeşim gidebilirsin diyor.
+İşte şunları göstermen lazım browser'da diye o isteği dönüyor.
+Bu modemimiz de aslında telefona o cevabı geri iletiyor.
+Telefonumuz da onu bizim browser'ımız da yani tarayıcımız da bize gösteriyor.
+Aslında bizim A'mız böyle işliyor.
+Tabii bunları yaparken daha güvenli olması için şifreleme yöntemlerine başvuruyoruz.
+Birincisi, HTTPS dediğimiz şifreleme yöntemi yani güvenli HTTP dediğimiz şifreleme yöntemi var.
+Onu göreceğiz bir sonraki bölümde.
+Ama ondan da öte modemimizin zaten kendi bir şifresi var, parolası var değil mi?
+O parolayı kullanarak da bir şifreleme yapılıyor.
+Yani biz bağlı olmadığımız A'larda neler döndüğünü tam anlayamayabiliriz.
+Mesela bir önceki bölümümüzde aslında aerodump ile dinleme yaparken o çıktılar alıp wire şarkı atmıştık.
+Ve demiştim ki burada paketleri görebiliyoruz ama bir şey ifade etmiyor.
+Şifreleme algoritmaları aslında WEP dediğimiz ya da WPA dediğimiz.
+Bu algoritma nasıl işliyor?
+Birincisi gerçekten bir modem parolası var.
+Bizim için şu an biliyorum ben A1B2C ama bilmediğimizi farz edeceğiz tabii ki.
+Bir onu kullanıyor.
+Bir tane de Initialization Vector yani başlatma vektörü dediği her bir istek atıldığında ayrı tekrar baştan oluşturulan ve bizim parolamızla birlikte birleştirilip aslında şifrelenen bir yöntem kullanılıyor.
+Bu tabii ki yapması çok kolay.
+Neden?
+Şimdi telefon bu isteği attığında modemimiz buradan gelen bilgileri alıyor ve şifreli bir şekilde alıyor ama kendi dekript edebiliyor.
+Kendi görebiliyor bunu neden?
+Modem de parolayı biliyor sonuçta.
+Ben de parolayı biliyorum.
+Telefon da biliyor.
+Modem de biliyor parolayı.
+Evet sonuçta telefon bilmese parolayı zaten bu A'a dahil olamaz.
+A1B2C'yi şu da biliyor, şu da biliyor.
+Ama bir de Initialization Vector var.
+Sonuçta bu tekrar baştan oluşturuluyor bu istek giderken ve her seferinde bir daha oluşturuluyor dediğim gibi.
+Ve bunu modem o anda bilmiyor.
+O yüzden de hem parolayı hem de IVE Initialization Vector'ı bilmeden burayı dekript edemez.
+Dışarıda olan bir kişi yani bu A bağlı olmayan bir kişi ikisini de bilmiyor.
+Yani anahtarı da bilmiyor, IVE'yi de bilmiyor.
+Bir şekilde dinleyerek IVE'yi elde edebilir.
+Mesela aerodumpla yaptığımız gibi paketleri çalmaya çalışarak IVE'yi elde etmeye çalışabilir.
+Niye?
+Çünkü bu telefon bu modeme istek atarken IVE'yi de yolluyor tek başına.
+Anahtarı yollamıyor çünkü anahtarı biliyor modem zaten.
+Ama IVE'leri yolluyor.
+IVE dediğim herhangi bir Metin düşün.
+A1B2C, X, Y, Z, D bilmem ne.
+Hani bir kelime, bir Metin, bir karakter.
+Ve bununla birlikte bir şifreleme yapılıyor.
+Bu şifreleme sonucunda arkadaşlar buraya dediğim gibi şifreli gidiyor ve dışarıdan bir kişi dinlerse
+Bu dışarıdan dinleme olayı ne demek, nasıl oluyor hepsini göreceğiz merak etmeyin.
+Zaten bu paketleri dinlemeye ve işte mesela bu buraya bir şifre yolluyorsa ne bileyim bir yere bağlanıyor.
+Hatmey'le giriyor.
+İşte kullanıcı adını ve şifresini hackerlar nasıl çalıyor göreceğiz.
+Oralara şu an girmiyoruz.
+Şu an sadece parolayı kırma kısmını görüyoruz.
+Bu dinleme sonucunda IVE'leri ele geçirebilir bir kişi.
+Ama anahtarı bilmez.
+Ama bu IVE'ler bu web'teki IVE'ler buradaki karakterler o kadar küçük ki 24 bitlik karakterler belli bir yerden sonra tekrar etmeye başlıyor.
+Ve devamlı tekrar edince aslında belli başlı programlar kullanarak
+Devamlı tekrar eden patternları, devamlı tekrar eden şemaları birbirleriyle eşleştirerek bu kırma kolaylıkla gerçekleştirilebiliyor.
+Yani buradaki aslında en büyük özellik en büyük açıklardan bir tanesi şu oluşturulan IVE'lerin oldukça küçük 24 bitlik IVE'ler olması.
+Ve bu sebeple de kolaylıkla kırılabilir hale gelmesi.
+O yüzden de arkadaşlar Aircrack dediğimiz Aircrack NG hatta şu ana kadar kullandığımız araçlar gibi bir araç kullanacağız.
+Ve bu araç buradaki IVE'leri toplayarak bizim buradaki parolamızı bulmaya olanak tanıyacak.
+Bu olanakla birlikte de biz modem parolasını kırabilmiş olacağız.
+Şimdi isterseniz burada duralım hemen bir bölüm sonra bu paraloyu gerçekten kıralım ve görelim.
+Bunun için de Kali Linux'ünüzü şimdiden açabilirsiniz arkadaşlar.
+Kali Linux içerisinde işlemlerimizi yapmaya başlayacağız.
+Hatta USB WiFi kartınızda bağlı hazır bir şekilde bir sonraki bölümde buluşabiliriz.

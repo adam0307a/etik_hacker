@@ -1,0 +1,48 @@
+Bir önceki derslerimizde takip ettiğimiz listede en son bölümde robots diye bir dosya vardı arkadaşlar ve
+sonra hacking ile ilgili bazı bilgiler yaparken size ne olduğunu anlatacağım dedim.
+Aslında en iyisi burada nasıl buluruz nedir ne değildir bir onu göstereyim size.
+Daha iyi tam yerinde öğrenelim. Bu şekilde kavramımız daha kolay olacaktır.
+Şimdi bu meta-sploitable'ımızın içinde bazı web siteleri var dediğimiz gibi ve Matili de bunlardan biri.
+Bu bir web sitesi bunun içinde sayfalar var bağlantı yerleri var vesaire vesaire bir tane web sitesi gibi
+düşünebiliriz bunu. Tabii ki içinde bazı açıklar var ve ileride bunları bulacağız sömüreceğiz ve erişim
+bulamaya çalışacağız. Her web sitesinde olduğu gibi Matili de içinde de bazı gizli dosyalar gizli
+bağlantılar var. Bu ne gibi yani mesela adam bir tane dosyanın içinde şifrelerini kaydediyor ya da
+başka bir şeyini kaydediyor. Şimdi bu kaydettiği bilgiyi sonuçta web sitesinde herhangi bir yere
+gizli olarak koymuyor. Yani ben şimdi burada site içerisinde gezinse bahsettiğim gizli dosyaları,
+gizli klasörleri, gizli URL'leri bulamam. Tıklayacak bir yere koymaz adam o kadar da yanlış bir işlem
+yapmaz. Fakat bazı framework'lar bazı araçlar kullanarak bu gizli dosyalar var mı bakmaya çalışabilirim.
+Onun için bu adresi kopyalamam ve terminalime gitmem yeterli. Derp denilen D-I-R-B olarak yazılan
+bir framework kullanacağız arkadaşlar. Derp yazarsam eğer bana nasıl kullanılacağını gösteriyor ve
+burada da aslında help yazılmış gibi farklı seçeneklerini bulabilirsiniz. Şimdilik derp yazıp
+biraz önce kopyaladığınız linki yapıştırıp enter'a basmanız yeterli. Ne yapıyor bu derp?
+İçinde bir word list var yani daha önceden yazılmış olan kelimeler var ve bu kelimeler standart kelimeler
+işte admin, password, php, admin, home, footer filan filan böyle web terminolojisinde kullanılan bütün
+listelerin bütün kelimelerin bir listeye dökülmüş hali. Tek tek bu web sitesi içinde gerçekten bu
+listeleri bu kelimelere sahip gizli bir dosya var mı gizli bir klasör var mı herhangi bir yerde linkinin
+olmasına gerek yok ama barındırıyor mu içerisinde web sitesi bunu bakıyor ve bulduklarını bize söylüyor.
+Tabii ki derp'i kullanarak kendi word listlerinizi de yaratabilirsiniz yani daha doğrusu mesela daha
+önce öğrendiğimiz crunch'i kullanarak word listinizi yaratabilir ve derp için de onu kullanabilirsiniz.
+Bakalım neler bulmuş örneğin burada birçok örnek mevcut işte favicon diye bir şey bulmuş
+bir şey bulmuş bunlar çok önemli değil gibi geldi ona installation diye bir şey bulmuş login diye
+bir web sitesi bulmuş notlar diye bir şey bulmuş not bakalım mesela açalım bunu kopyalıyorum
+gelelim browserımıza yapıştıralım git diyelim bakalım neymiş kullanım kılavuzu varmış bunlar
+işte ne yapmak istiyorsanız falan filan yazıyor şu an tabii bu çok manalı bir şey gibi gelmedi bana
+hacklemek için kullanabileceğimiz bir bilgi değil tamam notes'u geçiyorum o zaman kullanmayalım diyorum
+php info var php myadmin var ve en son robots.txt dosyası var bu ilgimi çeker eğer gerçekten ben
+robot.txt sitesini hacklemeye çalışsaydım gelip hemen onu açıp bakardım neden çünkü robot.txt ne
+yapar artık gelelim en başında konuştuğumuz konuya sahne de gelelim robot.txt içinde gördüğünüz
+gibi aslında adminler bizim bulmamızı istemedikleri dosyaları koyarlar peki niye koyuyorlar bunu
+biz bulalım ve hackleyelim diye değil tabii ki işte arama motorları var google mesela kendi
+crawlerlarını yolluyor ve bu sayfaları yani bir web sitesi içindeki tüm sayfaları endekslemeye
+çalışıyor çoğu web sitesi de tabii ki google'ın kendi web sitesi içerisinde gezinmesini istiyor
+bütün sayfalarını endekslemesini istiyor ama robots.txt içine diz allow yani izin verme olarak
+yazdıkları sayfaları veya klasörleri indexlemesini istemiyorlar işte o yüzden bizim burada ne
+yazdığını bilmemiz çok önemli çünkü demek ki bir sakıncası varsa biz de bunu ele geçirirsek
+kullanabiliriz örneğin passwords diye bir dosya varmış gelelim passwords diye buraya yapıştıralım
+şurada iki tane slush oldu birini silelim enter basalım gördüğünüz gibi eğer çok güvenlikli
+bir site olsaydı buraya erişim sağlayamazdık ama tabii ki bu sitede bir açık bu ve hiçbir yerde
+linki olmamasına rağmen bunu bulduk ve robots.txt içinden çıkardık şu anda web sitesinin admin
+accountlarını ele geçirmiş durumdayız web sitesinde bir login sayfası bularak ki 4 arattığımızda
+onlar da çıkmıştı bu accountları bu usernameleri bu şifreleri kullanarak giriş yapıp istediğimiz
+tüm işlemleri yapabiliriz işte robots.txt kullanarak da nasıl hacking yapılır sorusunun cevabını
+bulmuş olduk

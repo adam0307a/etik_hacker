@@ -1,0 +1,350 @@
+Arkadaşlar şimdi biz burada dark web de özellikle tor ağlarına odaklanacağız.
+Tor ağları hem torun kendi aslında browser var tarayıcısı var.
+Hem de
+Nokta Onyan uzantılı ne olduğunu birazdan göstereceğim. Web sitelerine ulaşmamıza
+Olanak tanıyan bir ağdan bahsediyoruz.
+Bunu yükleyince arkadaşlar bu tor tarayıcısını yükleyince
+Bu ağdaki normalde giremeyeceğimiz web sitelerine girip
+Orayı gezip
+İçerisindeki içerikleri görme imkanını
+Buluyoruz.
+Tor aslında sadece Kali Linux'te değil normal bilgisayarınızda da
+Çalışır yani Tor browser'ı
+Windows kullanıyorsanız Windows Mac kullanıyorsanız Mac'e yükleyebiliyorsunuz.
+Fakat ben Kali Linux'e alışma sürecimizi daha da hızlandırması amacıyla size
+Kali Linux'de buna nasıl yükleyeceğimizi
+Kullanacağımızı göstereceğim.
+Olur da sonrasında gerçekten kendi bilgisayarınıza yüklemek isterseniz tabii ki
+Yapabilirsiniz.
+O sebeple ben Kali Linux'ümü açıyorum.
+Kali Linux'ümde VPN
+Hala çalışıyor arkadaşlar. Bir önceki bölümde VPN'i çalıştırmıştık.
+Aslında VPN'i sadece bu bölümde kullanmamız gerekecek kurs boyunca.
+Neden kullanmamız gerekiyor?
+Çünkü Tor ağları birçok ülkede aslında sansürlü arkadaşlar.
+Yani Tor browser'ı, Tor taraycısını indiremeyebilirsiniz.
+VPN'iniz yoksa.
+Tabii ki denenebilir.
+Ama VPN'iniz varsa onu çalıştırmanız iyi olur arkadaşlar.
+Gidip bunu indirdikten sonra isterseniz kapatabilirsiniz de.
+Eğer ki VPN bölümünü izlemediyseniz bir önceki bölüme gidip izleyebilirsiniz.
+Diğer bir şey
+Bizim
+Kali Linux'ümüzün içerisinde Tor servislerinin kurulu olması
+Birazdan indireceğimiz Tor taraycısının düzgün çalışması için önemli olabilir.
+O sebeple arkadaşlar.
+Burada Terminalimin tabii ki daha doğrusu VPN'imin
+Çalışıyor olması şu anda çok önemli değil ama
+Şuradan yeni bir tab açacağım hazır çalıştırmışken
+Durdurmamak istiyorum.
+Burada arkadaşlar şöyle bir
+Komutu yazacağım.
+apt-get install
+apt-get installu ne için kullanıyorduk?
+Bir kütüphane bir paket bir repozitörü yüklemek için
+Kendi Kali Linux'ümüze
+Tor
+Diyeceğim.
+Ve bu sırada bana Tor ile ilgili işte yükleyin mi yüklemeyin mi evet hayır gibi sorular sorabilir.
+O yüzden baştan
+Şöyle bir boşluk bırakıp
+Tire ye yani yes ne istiyorsan yükle kardeşim.
+Merak etme ben bu Tor'u yüklemek istiyorum.
+Deyip Enter'e basacağım arkadaşlar.
+Gördüğünüz gibi bende zaten yüklü olduğu için yüklü dedi.
+Sizde yüklü değilse
+İndirecektir arkadaşlar.
+Eğer ki indirme de bir sıkıntı yaşarsanız öncesinden apt-get update
+Çalıştırıp
+Sonra tekrar
+apt-get install Tor
+Boşluk Tire yeye çalıştırıp deneyebilirsiniz.
+Bu aslında aldığımız bir önlem diyebilirim.
+Tor'u indirip de buradan Terminal'den Tor ile ilgili bir işlem yapmayacağız.
+Ama Tor'un zaten Kali Linux'ümüzde bulunması
+Güzel bir hizmet sunacaktır bize.
+O sebeple bu işlemi de tamamladıktan sonra
+Bunu kapatabilirsiniz.
+Ve bunu da küçültelim.
+Şimdi
+Tarayıcım mı açacağım burada bu Terminalimde VPN çalışıyor arkadaşlar.
+Firefox'u açıyorum ve Google'a gideceğim arkadaşlar normal bildiğiniz.
+Çünkü Tor Browser'ın web sitesini size göstereceğim.
+Şöyle
+Burayı birazcık büyütelim ne yazdığımı daha iyi görebilin.
+Buraya gelip Tor Browser yazmanız yeterli.
+Şu şekilde.
+Bakın Tor Browser.
+Tor Browser diye arattığınızda sizi zaten Tor Browser'ın
+Ana sayfasına götürecektir arkadaşlar.
+Yani ilk çıkan sonuç
+O olacaktır.
+Bakın Tor Project.org.
+Bu Tor'un resmin sitesi arkadaşlar.
+Hatta direkt download sayfasına götürüyor sanırsam bir tıklayalım.
+Evet gördüğünüz gibi download sayfasına getirdi.
+Şimdi ben ana sayfaya gideyim belki sizi buraya getirmez buraya getirir.
+Bu arada sayfa tasarımı devamlı değişiyor.
+Tor Browser'ın.
+Şu an bende bu tarz resimler çıkıyor.
+Siz girdiğinizde başka bir şeyler çıkabilir.
+Önemli olan download sayfasını bulmak ve tıklamak arkadaşlar.
+Bunu da yaptıktan sonra içerisinde
+Hangi
+Operating System için hangi işletim sistemi için bunu indirmenizi istediğinizi size soruyor.
+Gördüğünüz gibi Windows'a da Mac' olsa da Linux'e de indiriliyor.
+Biz şu anda Cali Linux içerisinde olduğumuz için
+Şuradan download for Linux'e tıklayacağım.
+Buna tıkladıktan sonra indirme başlayacak.
+Buradan sayfayal yapabilirsiniz.
+Çok küçük bir dosya 76 MB.
+Ona rağmen VPN ile indirdiğimiz için biraz uzun sürebilir. O sebeple sizi bekletmemek adına
+Ben daha önce indirdim.
+O yüzden
+Okey dedim ama buradan durduracağım arkadaşlar ben indirmeyi.
+Siz burada videoyu durdurup indirdikten sonra devam edebilirsiniz.
+Şimdi bunu indirdik süper.
+Bunu kapatalım.
+Nereye indirdi arkadaşlar? Download klasörüne.
+Buradan da download klasörünü açacağım. Siz de neredeyse buradan bulup download klasörünü açabilirsiniz diye düşünüyorum.
+Download klasörümün içerisinde tabi benim
+Birçok şeyim var ama
+Gördüğünüz gibi Tor Browser buraya inmiş durumda.
+Bu şimdi tar dosyası yani ziplenmiş bir dosya gibi iniyor arkadaşlar.
+Bunu açmak için
+Üstüne sağ tıklayıp
+En aşağıdan şu menüden aşağı yukarı gidebiliyorsunuz gördüğünüz gibi
+En aşağıdan extract here derseniz direkt bu klasörün içerisine çıkartacaktır.
+Ya da
+Çift tıklayıp üstüne
+Direkt şu Archiver'da
+Açabilirsiniz arkadaşlar.
+Ya da
+Şu anda kitlendi.
+Sağ tıkladıktan sonra hangi programla açacağınızı da söyleyebilirsiniz.
+Aslında yaptığımız işlem çok basit.
+Zipten çıkartıyoruz.
+Gördüğünüz gibi çift tıklayınca da açıldı.
+İçerisinde hangi klasörlerin olduğunu gösteriyor.
+Biraz önce bahsettiğim şeyi de tekrar göstereyim.
+Üstüne sağ tıklarsam
+En üste çıkacak bakın X Archiver ile
+Aç
+gibi bir seçenek çıkıyor.
+Tekrar on tıklarsam aynı şey.
+Olacaktır.
+Yani sizin kalinüksünüzde
+Olur da bu Archiver yoksa
+Sağ tıklayıp Extract Here demeniz yeterli.
+Hatta ve hatta öyle yapmak daha da kolay arkadaşlar.
+Nasıl olduğunu göstereyim. Çünkü bütün kalinüksler de oluyor.
+Sağ tıkladıktan sonra
+Yine şu menüden aşağıya inip
+Extract Here derseniz.
+Biraz beklemeniz gerekecektir.
+Çünkü içerisindeki işte 70-80 megabaytlık ne kadar veri varsa hepsini
+Şu anda içerisinde güncel olarak bulunduğunuz Download klasörü içerisine çıkartacaktır arkadaşlar.
+Ve şöyle bir şey çıkacak.
+Sonra yukarıya çıkarsanız bakın klasör buradan çıkmış gözüküyor.
+Hatta ve hatta burada işiniz bittiyse bunu sağ tıklayıp silebilirsiniz de isterseniz.
+Şimdi
+Tor Browser'ın burada Download'sun içerisinde.
+Çift tıklarsam
+İçine şöyle açılırsa inşallah ya da sağ tıklayıp aç dersem içerisindeki verileri görebileceğim.
+Bu içerisinde arkadaşlar yapmamız gereken birkaç tane işlem olacak onları göstereyim.
+Birincisi gördüğünüz gibi Setup diye bir dosya var.
+Şimdi
+Bunu bazen buradan çift tıklayarak açmak işe yaramayabiliyor.
+O yüzden bundan sonra yapacağımız işlemleri terminalden göstereceğim arkadaşlar.
+Hem bizim için de pratik şansı olur.
+Şu an indirdiğimizi biliyoruz klasör haline getirdik.
+Çıkardık ve Tor Browser diye bir klasörün içerisinde Download'sun altında bunu görebiliyoruz.
+Bunu şimdilik bir küçültelim.
+Ve gelelim terminalimize.
+Terminalimde yeni bir tab açıyorum. File, New Tab demem yeterli.
+VPN çalışmaya devam ediyor arkadaşlar.
+Gerçi indirdik artık büyük ihtimalle ihtiyacımız olmaz ama olsun yan tarafta çalışıyor.
+Şimdi bir Downloads klasörüme gideceğim. CD Downloads yazıyorum. Gidiyorum.
+Siz eğer başka bir klasöre indirdiyseniz tabii ki o klasöre gitmeniz gerekiyor ama benimki
+Downloads'un içerisinde.
+Zaten default olarak da Downloads'a indirir.
+LS dersem arkadaşlar
+Bunun içerisinde Tor Browser'ın olduğunu zaten görüyorum.
+Bunun içerisine gireceğim. Nasıl giriyorduk? CD yazıp
+Tor Browser
+Şu şekilde yazıp hatta belli bir yerden sonra tab'e basarsanız
+kendisi otomatik tamamlayacaktır.
+CD Tor Browser diyerek
+Buraya girebiliriz.
+Şimdi tekrar bir LS dersem
+içerisinde biraz önce gördüğüm Browser klasörünü ve start Tor Browser nokta desktop şeklinde
+bir dosya olduğunu göreceğiz.
+Bu start Tor Browser desktop dediği aslında burada gördüğümüz
+Setup'ın aynısı arkadaşlar. Sadece ismi farklı gözüküyor.
+Neden farklı gözüküyor derseniz öyle ayarlamışlar ama
+bunu yapmanıza gerek yok. Ben sadece genel kültür olarak gösteriyorum.
+Mesela özelliklerine girecek olursak Tor Browser'ın
+Burada bir yerde. Bakın start Browser
+Start Tor Browser şeklinde gözüktüğünü
+zaten görürüz.
+Yani ikisi aslında aynı dosyadan bahsediyoruz.
+Kısacası buraya çift tıklamakla.
+Buraya gelip Terminal'den bunu çalıştırmak aynı dosyayı aynı işlemi yapıyor bizim için.
+Çalıştırmak için
+nokta
+Slash koyuyorum arkadaşlar.
+Burada birebir gördüğüm şeyi yazıyorum. Start Tor Browser nokta desktop.
+Sizde başka bir şekilde gözükürse indirdiğinizde siz de aynısını yazmanız gerekiyor.
+Yıllardır bu görünümü değiştirmediler ama olur da hani Tor Browser desktop yazar siz de onu yazmanız gerekiyor.
+Şimdi bunu enter'a bastığımızda gördüğünüz gibi bana şöyle bir hata veriyor.
+Diyor ki Tor Browser'ı root olarak kullanma arkadaşım diyor.
+Okey diyorum.
+Şimdi bu sorunu nasıl aşacağız?
+Şöyle aşacağız arkadaşlar.
+Biz Kali'yi root olarak kullanıyoruz ama Tor Browser bunu sevmiyor açıkçası.
+Onun için kendi içerisinde bazı korumaları var.
+Deminki yerden Browser klasörüne gidecek olursanız.
+Browser klasörü içerisinde Kali aslında Tor Browser'ın
+kendi dosyalarını göreceksiniz. Şöyle büyüteyim bütün hepsini
+aynı anda görelim.
+Şimdi aslında bakın Start Tor Browser Shell Script'i
+bu klasörün içerisinde burada gözüküyor.
+Start Tor Browser'ı buradan görebilirsiniz.
+Şimdi bunu açacağız arkadaşlar.
+Sağa tıklarsanız bunun üstüne bakın birkaç tane seçenek çıkıyor.
+Örneğin Vim ile aç.
+Örneğin Lifepad ile aç.
+Örneğin işte Mousepad ile aç vesaire vesaire.
+Hatta Open with Other Application derseniz
+ne ile açmak istediğinizi seçebilirsiniz.
+En Default yani bütün kalilerde olan Lifepad arkadaşlar.
+Lifepad ile açmak isteyeceğim.
+Lifepad dediğimde normal bildiğiniz şu şekilde text.
+Hani ben sadece kodunu görmek istiyorum.
+Eğer ki hiçbir şey yüklü değilse Kalinin yüksünüzde
+ki benim OVA dosyamı indirdiyse yüklüdür ama
+apt-get install
+işte Genie
+veya apt-get install
+Lifepad bunlardan birini çalıştırıp
+yükleyebilirsiniz arkadaşlar.
+Sonra dediğim gibi
+buna sağ tıkladıktan sonra işte herhangi biri ile bunu açabilirsiniz.
+Ben dediğim gibi Lifepad ile açtım.
+Çünkü Lifepad dediğimiz baya bildiğimiz
+Metin editörü bize metni gösteren bir şey.
+Şimdi bakın bu metni açtığımızda
+Tor Browser'ın kodlarını görüyoruz.
+Shell kodlarını.
+Shell script ile yazılmış
+kodları görüyoruz.
+Shell script bilmemize gerek yok çünkü
+root ile ilgili kısmını bulacağız.
+Ve root ile ilgili kısmını bulduktan sonra sileceğiz.
+O kadar başka hiçbir şey değiştirmeyeceğiz arkadaşlar.
+Böylece
+root ile çalıştırıyorsam
+sıkıntı kalmayacak bunun için.
+Şimdi bunu açtığımızda
+buradaki kodlara bir göz gezdirebilirsiniz.
+Tabii ki daha önceden programlama ile ilgili bir şey yapmadıysanız bu size zor gelebilir.
+Ama dediğim gibi bunu bilmenize de gerek yok çünkü nasıl olduğunu ben size göstereceğim.
+Şuradan bakalım options içerisinden fontu büyütebiliyor muyum siz biraz daha iyi görün diye.
+Okey yapalım.
+Aynen.
+Aşağı doğru biraz inersek
+bir yerlerde root ile ilgili bir mesaj verdiğini göreceğiz.
+Bakın burada gördüm bile.
+Diyor ki
+Tor Browser should not be run as root.
+Tam olarak aldığımız hata mesajı.
+Bu şu anlama geliyor bakın şurada bir if kontrolü var.
+If ne demek?
+Eğer.
+Eğer
+Şu koşul sağlanıyorsa
+bu hata mesajını ver.
+Sonra da
+çık kardeşim programdan diye bir kod yazmışlar.
+Çok güzel.
+Bakın bir de fil var. Finiş burası işte if ile başlıyor kontrol ediyor fil ile bitiyor.
+Ben burayı alırım.
+Tam olarak burayı başka bir şey değil sadece bu kodu seçmeniz lazım arkadaşlar.
+Ve silerim.
+Ve bu kadar sildim şu anda bana o hata mesajı veren kodu sildim işte açık kaynaklarla çalışmanın güzelliği bu.
+İstediğim zaman kodu istediğim gibi değiştirebiliyorum.
+Bunu yaptıktan sonra arkadaşlar
+file save deyip bunu kapatabilirim.
+Şimdi bunu kapatalım.
+Bunu da kapatalım. Buraya da işimiz bitti.
+Gelelim Star Tor Browser desktopu
+tekrar çalıştıralım arkadaşlar.
+Ve bakın çalıştırdığım gibi Tor Browser açıldı süper.
+Şimdi şuraları kapatalım.
+Şunu da kapatalım.
+Tor'a bağlan diye bir şey çıktı gördüğünüz gibi.
+Connect'e tıklıyorum ve Connect'e Tor'a bağlanmaya çalışıyor.
+Şimdi dediğim gibi VPN bağlantınız yoksa burada da sorun yaşayabilirsiniz.
+Yani sansürlü olmasından dolayı Tor networkleri
+ilk bağlanırken özellikle bazı sorunlarla karşılaşabilirsiniz.
+Gördüğünüz gibi bende süreç ilerliyor VPN'im de çalışıyor durdurmadım.
+Bu her zaman olmayabilir yani her zaman VPN'e ihtiyaç duyacaksınız diye bir şey yok aslında.
+VPN sizle Tor çalışıyor ve Tor'a bir kere bağlandıktan sonra aslında kendi zaten bir VPN gibi
+hareket edecektir.
+Ama ilk başta bağlanırken
+eğer bir sorun yaşarsanız mutlaka VPN'inizi çalıştırıp öyle
+denemenizi tavsiye ederim.
+Gördüğünüz gibi biraz burası uzun sürebiliyor.
+Burada bekledikten sonra tamamlandıktan sonra Tor Browser
+bizim için çalışacaktır.
+Ve diğer söylemem gereken bir şey eğer ki takılırsa
+VPN'i de açtığınızda yine takıldı ve ilerlemiyor.
+Örneğin en başında
+Cancel'a basayım.
+Şurada Configure diye bir yer vardı.
+Configure'a girdiğinizde
+Tor benim ülkemde sensörlüğü
+seçip ondan sonra
+burada işte farklı farklı köprüler üzerinden
+bağlanmayı deneyebilirsiniz.
+Örneğin Ops 4 gibi.
+Bunu arkadaşlar
+ilk başta yapmanıza gerek yok.
+Yani ilk yapacağınız seçenek bu olmasın.
+Ama olur da takılırsanız
+o Connect kısmında o zaman benim yaptığım gibi Cancel'ı yapıp buraya gelip tekrar
+Connect'e basıp
+deneyebilirsiniz arkadaşlar.
+Bakın bunu yapınca bende devam etti.
+Büyük ihtimalle yapmam iyi de oldu.
+Ama dediğim gibi
+eğer ki zaten düz Connect deyince bağlanıyorsa
+gelip de o ayarları tek tek değiştirmenize gerek yok.
+Orada Bridge içerisinde birden fazla
+şey görebilirsiniz birden fazla seçenek görebilirsiniz.
+Hepsini deneyebilirsiniz arkadaşlar.
+Farklı köprüler üstünden bağlanmaya çalışacaktır.
+Gördüğünüz gibi onu yaptıktan sonra daha hızlı ilerledi ve Tor Browser'ı benim için açtı.
+Şöyle büyüteyim.
+Evet gördüğünüz gibi Tor Browser bu arkadaşlar.
+Buradaki
+dediğim gibi görseller vs. hepsi değişebiliyor.
+Ama bir tane
+Browser.
+Şimdi bunu kullanarak Dark Web'e girmeyi öğreneceğiz. Bütün bu süreçte de bir hatayla karşılaştıysanız
+benim bu Terminal'den çalıştırmayı yaptığım gibi
+şöyle göstereyim kapatayım.
+Çift tıklayarak da deneyebilirsiniz arkadaşlar.
+Download'sa girelim Tor Browser'ı açalım.
+Tor Browser bir kere yaptıktan sonra zaten şu şekilde
+sizde gözükmeye başlayacaktır.
+Buraya çift tıklamanız yeterli olacaktır. Ama
+biraz önce yaptığım
+şu route'u silme işlemini her halükarda yapmanız gerekiyor.
+Ve artık Tor Browser'ı
+bu şekilde başlatma imkanını
+bulacaksınız arkadaşlar.
+Tor Browser'ı route'u silme işlemini yapmazsanız burayı çift tıklasanız bile size yine
+aynı hatayı
+verecektir.
+Dark Web'e yapma işlemini de bir sonraki derste yapalım ve bu bölümümüzü yavaştan bitirelim.

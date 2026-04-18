@@ -1,0 +1,148 @@
+Arkadaşlar merhaba. Şimdi USB WiFi kartı eline geçen arkadaşlarımızın bunu kendi bilgisayarlarına nasıl bağlayacağını,
+Kali Linux'a nasıl tanıtacağını göstereceğim. Bu aşamada mutlaka zorluk yaşayabilirsiniz.
+Tekrar söylüyorum her sistemde farklı, her bilgisayarda farklı, her sürücüde farklı sonuçlar verebiliyor maalesef.
+Çözüm önerilerini göstereceğim. Aynı zamanda bu dersten önce ya da sonra WiFi sorunları diye bir döküman var.
+Oradaki her şeyi denemeden mutlaka vazgeçmeyin veya soru sormaya çalışmayın hemen yapamadım diye.
+Mutlaka bir deneyin. İlla çözümü çıkacaktır arkadaşlar. Eğer ki doğru WiFi kartı aldıysanız sisteminizde çalışacaktır.
+Ama şimdi nasıl olduğunu gösterelim. Öncelikle ben bir tane Kali Linux'lüklerini daha önce hiç kullanmadığım direkt sıfırdan bağlayacağım ki.
+Daha önce yaptığım bir şey sebebiyle değil beraber yaptığımız bir şey sebebiyle çalışsın.
+Öncelikle şu anda USB WiFi kartım elimde ve bilgisayara bağlıyorum. Yani USB'ye takıyorum.
+Birazdan çıkartacağız bu arada ama şu anda taktım.
+Öncelikle işte Kali Linux'üm neredeyse onu seçip Ayarlar kısmına giriyor.
+Ayarlar kısmı içerisinde Ports diye bir yer var. Daha önce de işte network ile falan çalışmıştık net network'u seçmiştik vesaire.
+Ben Ports diye bir yere gitmek istiyorum. Ports tarafından buradaki görünümler ufak tefek değişebiliyor bu arada işte ne bileyim isimleri değişmiyor da ikonları mikonları değişebiliyor.
+İlla bulursunuz bağlantı kısmını. USB tarafı var USB'ye tıklıyoruz. Bir serial port gözüküyor bir USB gözüküyor.
+Bizim istediğimiz USB çünkü USB bağlantısı yapacağız.
+Şimdi burası seçildiyse tabi ki bunu etkin hale getirmemiz gerekiyor.
+Ve şu anda bakın USB 1 2 3 diye seçenek var.
+Maalesef ki şu an net olarak şunu söyleyemiyoruz ya işte USB 3 etkindir USB 3 desteklidir büyük ihtimalle aldığınız cihaz USB 3'u kullanın diyemiyoruz.
+Bazen 3'te çalışmayan şey 2'de çalışabiliyor 1'de çalışabiliyor.
+Ben genelde 3'ten denemeye başlıyorum. Olmuyorsa buradan silip 2'ye olmuyorsa buradan silip 1'e koyup tekrar tek tek denemeniz gerekiyor.
+Ne demek istiyorum? 3'e koydum ya şu an 3 seçiliyor.
+Şöyle bakın bir artı tuşu var.
+Ona bastığınızda şu an bilgisayarınıza bağlı olan cihazları görebilirsiniz.
+Burada benim şu an kaydettiğim mikrofon bile çıkıyor. İstesem mikrofonu da bağlayıp sanal cihaza kayıt edebilirim.
+Ya da işte kullandığım şeyler çıkıyor burada. Ne bileyim kontrolörler, sensörler, ışıklar bilmem neler.
+Benim derdim en yukarıdaki bakın.
+RALINK 802-11 bilmem ne VLAN yazan.
+Şimdi bu benim kablosuz işte AVO 036-NHM aslında.
+Ama sizde ayrı bir şey gözüküyor olabilir. İşte ATEROS gözüküyor olabilir, RALINK gözüküyor olabilir.
+Zaten çipsetini biliyorsunuz.
+Bu burada çıkacak. Onu seçmeniz gerekiyor.
+O seçince buraya tanımlanıyor.
+Şimdi birazdan yapacağımız işlemler olmazsa dediğim gibi bunu istediğiniz zaman buradan silebiliyorsunuz.
+Bakın silme yeri var. Sildiğinizde kalkıyor.
+2'ye gelip 2'ye tanımlayıp tekrar deneyebilirsiniz.
+Hatta ben de şu an ilk defa yaptığım için sizinle birlikte deneyeceğiz.
+Belki 3'te çalışmayacak sonra geleceğiz 2'yi seçeceğiz.
+Ama şu an 3 seçili olarak OK'ye basıyorum.
+Şimdi çalıştıracağım. Kali Linux'ü ama çalıştırmadan önce bir şey daha göstereceğim.
+Ayarlar içerisinde bizim net network'te işlemlerimizi yapmıştık.
+Bu sanal bir altyapı oluşturuyordu bize.
+Ve buradan biz direkt bilgisayarımızdan aldığımız internete kullanarak internete girebiliyorduk.
+Bunun içerisinde aslında bir de Bridge Adapter diye bir seçenek var.
+Bu Bridge Adapter köprü bağdaştırıcısı olarak da veya köprü adaptörü olarak da geçiyor olabilir.
+Türkçesinde.
+Bu sizin aslında internetinizi yine bilgisayarınızdan almanıza ve gerçek IP olarak yani sanal 10.0.0 ile başlayan değil de 192 ile başlayan IP olarak almanızı olanak tanıyor.
+Normalde bunu kullanmıyoruz net network'u kullanıyoruz.
+Çünkü ileride de net network lazım olacak başka işte Windows Metasploitable yükleyip onları hacklemeye çalışırken.
+Ama kablosuz ağ ile bağlanırken bu köprü bağdaştırıcısı sizin işinize yarayabilir.
+Birazdan yapacağınız işlemler çalışmazsa geriye gelip bunu seçebilirsiniz.
+Ve bunu seçtiğimizde alt tarafta herhangi bir ara yüzü seçiyorum.
+Yani kendi WiFi kartımı bile seçmiyorum.
+Şu an burada işte mesela Rallying veya Avus, Alfa bilmem ne bir şey çıksaydı onlardan birini seçmiyorum.
+Herhangi bir seçeneği seçiyorum aslında.
+Bunu göstereceğim ama şu anda biz yine net network'ta devam edeceğiz.
+Eğer çalışmazsa geri dönüp bunu deneyebilirsiniz.
+Okey diyorum ve Kalinux makinesini başlatıyorum.
+Başlattıktan sonra bakalım neler olacak.
+Hemen bir şunu küçülteyim birazdan buraya da tam ekran yapacağız merak etmeyin.
+İlk defa dediğim gibi sıfırdan kullanıyorum bunu ki her şeyi beraber yapalım.
+O yüzden de işte ne tam ekran başlıyor ne daha önceden başlattığım vesaire.
+Şimdi hemen şifremizi girelim açıldı.
+Bakalım ne olacak süper bir şeyler çıktı.
+Şimdi şunları bir kapatalım.
+Şimdi arkadaşlar bu aşamada açıldıktan sonra USB WiFi kartı problem olan arkadaşlarımız olabiliyor.
+Nasıl problem? Bir kere problem olmayan nasıl oluyor onu görelim.
+Şimdi Kalinux'un sağ üst tarafında tıkladığımızda şu anda bakın hemen şu an bile ben kablosuz ağları görebilir hale gelmişim.
+Herhangi birini seçip bağlanabilirim burada.
+Peki.
+Bu göremiyorsanız ne olacak?
+Birincisi şu menü içerisinde devices var cihazlar ve burada arkadaşlar USB içinde biraz önce tanıttığınız Rallynk'in seçili olup olmadığını kontrol etmeniz gerekiyor.
+Seçili değilse seçmeniz gerekiyor.
+Eğer burada çıkmıyorsa tekrar USB ayarlarını açıp yani VirtualBox'daki USB ayarlarını açıp işte biraz önce dediğim gibi.
+Bunun için tabii Kalinux'u kapatmanız gerekecek.
+İşte üçten ikiye alıp ikiden biri alıp tek tek denemeniz gerekiyor.
+Ve sonunda bir yerde gözükmesi gerekiyor.
+Ve sonra tekrar gelip seçili olduğundan emin olmanız gerekiyor.
+Eğer ki açarken bir hata verdiyse.
+Bu Kalinux'u kapatıp USB WiFi kartınızı USB'den çıkartıp.
+Kalinux'u tekrar açıp.
+Açtıktan sonra USB'yi takıp tekrar denemeniz gerekiyor.
+Bakın açılırken USB'nin takılı olması hatalara sebebiyet verebiliyor.
+Şu an için ben öyle yapmadım.
+Direkt açtım ve bir hata vermedi.
+Ama verebilirdi.
+Verseydi eğer tekrar kapatacaktım.
+Ve açtıktan sonra USB WiFi kartı takacaktım USB'ye.
+Sonra gelip cihazlardan seçilimi diye değilse seçecektim.
+Süper.
+Şimdi bunlar çözüm önerileri.
+Ama bütün bunlara rağmen birazdan bağlanacağım ben kabloz uzağa.
+Bağlanmıyorsa gözükmüyorsa biraz önce dediğim gibi bir döküman var.
+Onu incelemeniz gerekiyor.
+Şimdi bunu bir tam ekran yapalım.
+Bir terminalimi çalıştırayım.
+Şunu bir Türkçe hale getirelim.
+Ve buradan bir tane kabloz uzağa seçeceğim.
+Kabloz uzağılarda şu an ben kendiminkini görüyorum.
+Biraz önce resetlediğim için modelimi Süper Online bilmem ne diye gözüküyor.
+Buraya tıklıyorum ve benden bir şifre istiyor arkadaşa.
+Şifremi veriyorum.
+Enter'a basıyorum.
+Şimdi enter'a bastıktan sonra bakın bağlandı.
+Şimdi bağlandı ve ne olacak?
+Ne olacak beraber bakalım.
+Terminalime ifconfig yazıyorum.
+Daha önce görmüştük ip adreslerimizi almak için çalıştırdığımız bir şey.
+Ve bakın net network 10.0.2.10 bilmem ne geliyor hala.
+Bir problem yok.
+Ama bir de yeni bir şey çıkmış.
+WLAN 0.
+WLAN 0 ya da işte WLAN 0.
+Bu da bizim wireless ara yüzümüz.
+Yani bu ben biraz önce usb wifi kartı bağladığım için çıktı.
+Ve bakın ip adresi var.
+192.168.1.22.
+Aynen benim kendi ana bilgisayarım nasıl modeme bağlanıyorsa ve şu şekilde bir ip adresi oluyorsa şu an benim kali linux'umda da aynı şekilde ip adresi var.
+Eğer ki usb wifi kartı bağladıysanız ama internete bağlanmıyorsa dediğim gibi yine virtual box'a dönüp.
+Ayarlar içerisinden network'u bir de bridge adapter'da deneyebilirsiniz.
+İkisinin bridge adapter'da çalışmasının da bir problemi yok.
+Net network'da olmasının da bir problemi yok.
+Şu şeyi gördükten sonra sıkıntı yok arkadaşlar.
+192.168.1.22'yi aldıktan sonra sıkıntı yok.
+Yani bridge adapter'da da devam edebilirsiniz.
+Herhangi bir sorun olmaz.
+Hatta ben de bir geçeyim bakalım.
+Geçince bir problem oluyor mu onu görelim.
+Geçiyorum.
+Okey diyorum.
+Şu anda değiştirmesi lazım zaten ayarları.
+Bunu açıkken de çalıştırabiliyoruz.
+Bir temizleyelim.
+Tekrar ifconfig çalıştıralım.
+Gördüğünüz gibi herhangi bir problem yok.
+Aynen çalışmaya devam ediyor.
+Ama ikisinden birinde sıkıntı yaşıyorsanız mutlaka bir denemeniz lazım.
+Tabi son olarak bir internete bağlanmayı da deneyelim.
+Hani her şey çok güzel çalışıyor vesaire diyoruz da.
+Gerçekten çalışıyorum.
+Onu da görelim.
+Google'a gidiyorum ve gördüğünüz gibi açılıyor arkadaşlar.
+Herhangi bir problem yok.
+Süper.
+Şimdi bağlantımızı tamamladık.
+O yüzden şimdi bağlandıkta ne olacak?
+Tarzında sorular gelebilir.
+Hemen o soruları cevaplayalım.
+Bir ders sonra.

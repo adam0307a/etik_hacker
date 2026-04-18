@@ -1,0 +1,61 @@
+Evet her şeyden önce Digital Ocean'da bir hesap açayım arkadaşlar. Bu link çalışıyor mu onu da denemiş olurum.
+Şöyle ayrı bir yerden linkimi kopyalayıp yapıştırıyorum. Bu linkle kayıt olacağım.
+Buraya geldiğim gibi sign up'a basıyorum. Burada ekranlar değişebilir ama çok da önemli değil.
+Bakın bana diyor ki ilk defa Digital Ocean'a girdiniz ve davet edildiğiniz için 100 dolar kazandınız diyor.
+Bu 100 dolar siz bakarken 10 dolar olabilir. Genelde 10 dolar veriyorlar fakat şu anda sanırsam bir kampanya var.
+Kaydoluyorum. Bir şifre seçin arkadaşlar. Bir tane de mail adresi seçmeniz gerekiyor.
+Şöyle kaydolduktan sonra bakalım bize neler soracak.
+Öncelikle mail'i onaylamamız gerektiğini söylüyor. Hemen durdurup onaylıyorum.
+Evet onayladıktan sonra beni böyle bir yere geliyor doğrulama diye benden kredi kartı numaramı istiyor ve adres bilgilerimi istiyor arkadaşlar.
+Tabii ki kredi kartını girmemizi istiyor ki eğer bu kullandığımız kazandığımız 100 doların ya da 10 doların neyse üstüne çıkarsak bizden bunları kesebilsin.
+O yüzden ben buraya gireceğim durdurup siz de girebilirsiniz. Bir sorun yok ben digital ocean'ı yıllardır kullanıyorum.
+Eğer tabii ki kayıt olmak istemezseniz olmayın ama dersi de izlemenizi tavsiye ederim.
+O yüzden şimdi durdurup hemen kart numaralarımı giriyorum.
+Evet sonrasında kredi kartını girdikten sonra hemen ilk projenizi kolayca oluşturabilmek için sizi bir sayfaya yönlendiriyor.
+Aslında buradan yapmamıza gerek yok. Normalde herhangi bir şekilde digital ocean'u açıp girdiğimizde de oluşturabiliyoruz ama hazır burayı yönlendirmişken yapalım.
+Şimdi nedir ilk projemizin ismi? Örneğin işte oyun oynatacağız. Game web server diyorum ismi de yani oyun web sunucusu.
+Neden kullanıyorsunuz diyor şimdilik sadece bunlardan birini seçebilirsiniz. Bunlar anket için çok da seçmemize burada gerek yok aslında.
+Ondan sonra hangi teknolojileri kullanacaksınız onu soruyor burada.
+Bunlar içerisinde neleri kullanacağız arkadaşlar burada bir sürü geliştirici şeyleri var.
+Çok da seçmemize de gerek yok dediğim gibi bu aslında tamamen istatistik amaçlı.
+Bunlardan herhangi birini seçebilirsiniz. Şu an için hiçbirini seçmiyorum veya seçmezsek sanırsam ilerletmiyor.
+Herhangi birini seçeyim ne bileyim PHP kullanacağız diyeyim ve start diyeyim açsın bakalım.
+Şimdi game server diye yeni bir proje oluşturdu ama çok da önemli değil bunu oluşturma edebilirdin.
+Burayı açtığınızda buradan yeni proje deyip yine aynı şekilde bunları yazıp devam edebilirdiniz.
+Game server'ıma geldiğim şimdi bunun içerisinde new droplet diye bir yer var.
+Esas zaten bizim gitmek istediğimiz yer burası. New droplet'e tıklıyorum arkadaşlar yeni bir droplet oluştur diyorum.
+Şimdi burada hangi sunucuyla çalışmak istiyorsak onu seçeceğiz.
+Gördüğünüz gibi burada Linux'ün bazı versiyonları yani distribüsyonları var.
+Ubuntu Fedora, Debian gibi, Santos gibi belki bunları daha önce kullanmışsınızdır veya duymuşsunuzdur.
+Kali Linux Debian based bir aslında distribüsyon. Ubuntu da buna çok benziyor ve en popüler Linux distribüsyonlarından biri Ubuntu.
+O yüzden ben bu dersi Ubuntu üstünden göstereceğim. Hem farklı bir Linux çeşidi kullanmış olursunuz.
+Hem de kendi normalde şu ana kadar öğrendiğiniz Linux bilgilerini farklı yerlerde nasıl kullanabildiğinizi ve geliştirebildiğinizi de görmüş olursunuz.
+O yüzden Ubuntu'yu seçiyorum. Şöyle tıklarsanız versiyonlarını seçebiliyorsunuz.
+X64 dediği 64 bit, X32 dediği de 32 bit.
+Tabii ki şu anda ben 64 biti seçiyorum ve bunlar içerisinde bir de size yani ne kadarlık bir yer kullanacağız onu seçmemiz gerekiyor.
+Şimdi benim zaten bunu tamamen test amaçlı yapacağım.
+O yüzden en düşük fiyatlı olanı 5 dolar olanı seçiyorum.
+Gördüğünüz gibi burada arttıkça hafıza 1 GB, 2 GB, 3 GB para da artıyor.
+Aynı zamanda SSD disk arttıkça artıyor. Transfer veri sayısı arttıkça artıyor.
+Şu an için en düşüğünü seçmem bana yeterli.
+Bunları seçiyorum. İniyorum, iniyorum, iniyorum.
+Sunucumu hangi ülkede yapmak istiyorum kısmına geliyorum.
+Burada New York, San Francisco, Amsterdam, Singapur bir sürü seçenek var.
+Genelde Türkiye ile alakalı bir şey yapacaksak birazcık yakın mesafede bir yer seçmek mantıklı olacaktır.
+O yüzden bunlardan en yakını herhalde ya Amsterdam ya Frankfurt.
+Amsterdam'ı seçiyorum.
+Bunlardan birini istiyor muyuz? Private networking, işte IP versiyon 6 vs. şu an için hiçbirini gerek yok.
+SSH ile bağlanmak istiyor muyuz?
+Aslında gerçekten bir server çalıştıracak olsam kesinlikle isterdim.
+Şu an için hiç gerek yok.
+SSH birazdan göstereceğim zaten.
+Bir isim seçebiliyoruz.
+Ben default gelen ismi seçeceğim. Hiç önemli değil.
+Create diyorum ve yeni bir droplet, yeni bir sunucu oluşturuyorum.
+Bakın gördüğünüz gibi sunucum benim için oluşturuluyor.
+Şimdi bu sunucu oluşturulduğu gibi sizin buraya kayıt olurken verdiğiniz mail adresinize bir tane mail düşecek.
+Ve bu mail adresinde bu sunucuya bağlanma şartlarını göreceğiz.
+Ne düşecek? Kullanıcı adı ve şifre düşecek.
+Onu da burada şimdi hemen karşıma çıkan IP'ye bağlanarak kullanacağım.
+Buraya kadar gelebildiyseniz duralım.
+Bir sonraki dersimizde direkt Kalilidux içerisinden zaten devam edebileceğiz.

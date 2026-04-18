@@ -1,0 +1,178 @@
+Arkadaşlar şimdi bir önceki bölümde aslında küçükçe bahsettiğim gibi
+beefi açmak çok kolay ama olur da beef kalinüksünüzde
+yüklü gelmezse ne yapacağınızı da bilmeniz gerekiyor.
+Onu da çok kısa göstereceğim.
+Şimdi beef eğer yüklü değilse yani geldiniz buradan herhangi bir şekilde beefi arattınız
+ve işte beef de yazamadık ama yazabilseydik.
+Gördüğünüz gibi burada çıkmadı.
+O zaman ne yapacağız?
+O zaman beefi manuel olarak yüklememiz gerekiyor.
+Onun için internete bağlanmamız gerekiyor arkadaşlar.
+O yüzden firefoxu açıyorum ve şöyle burayı birazcık büyütüyorum.
+Şimdi bir google'a geleceğim.
+Google'da beefi aratacağım mecburen arkadaşlar.
+Şu şekilde beef diye aratıyorum.
+Genel olarak nedense beefi yazamıyorum.
+Beef diye arattım ve enter'a bastım.
+Şimdi beef diye aratınca tabii beef aynı zamanda et demek olduğu için bir sürü şey
+çıkabilir.
+O sebeple arkadaşlar isterseniz şöyle aratalım daha kolay olsun.
+Beef boşluk github yazıyorum.
+Şimdi github nedir?
+İşte kodları paylaştığımız bir web sitesi.
+Beef de aslında browser exploitation framework diye geçiyor.
+Yani biz zaten nasıl kullanıldığını ne işe yaradığını vesaire çok konuşacağız ama sonuçta açık
+kodlu açık kaynaklı bir geliştirme yapılan bir yazılım arkadaşlar ve github da bütün
+kodlarına ulaşabiliyoruz ve buradan indirip kullanabiliyoruz açıkçası.
+O yüzden beef github yazdığınızda github da direkt beef'in projesini bulabilirsiniz.
+Bunu da tıklayabilirsiniz.
+Böyle bir şey görürseniz arkadaşlar diyor ki ya burada şey olabilir işte sıkıntılı
+yerler olabilir fark etmez cd yazıp ignore the risk deyip ya da bunu görmezden ger deyip
+direk beef'in kendi sitesine gidebilirsiniz.
+Yani github da zaten sıkıntılı bir şey olmaz.
+Bu kullanan milyonlarca insan var ve kodlarını da buradan kendiniz görebiliyorsunuz.
+Açıkçası o yüzden sıkıntılı bir şey olursa zaten insanlar kullanmaz bunu buraya aşağı
+doğru indikçe arkadaşlar bir nedir nasıl kullanılır işte kim yazmıştır Twitter hesabı
+nedir vesaire vesaire gibi şeylerini görebiliyoruz.
+Ne denir ona açıklamalarını görebiliyoruz ve nasıl yükleniyor ve nasıl çalıştırılıyor
+hepsi anlatılıyor arkadaşlar.
+Fakat bunu kullanabilmemiz için yani yükleyebilmemiz için ne yapmamız lazım onu göreceğiz.
+Sonra ben şimdilik şurada yükleme şeyleri varmış arkadaşlar bakın yükleme instructionları
+yani efendime söyleyeyim nasıl yüklenir anlattıkları bazı dökümanlar varmış.
+Sizin bunu açmanıza gerek yok.
+Aslında benim yaptıklarımı birebir de tekrar edebilirsiniz.
+Olur da istiyorsanız açabilirsiniz.
+Şimdi bunu yapmanın en güzel yolu bir fi kendi projeniz kendi bilgisayarınıza kopyalamak ve
+onun üstünden devam etmek.
+Bunu nasıl yapacağız.
+Bunu git klom dediğimiz bir yöntemle yapacağız.
+Nasıl yapacağız arkadaşlar.
+Şöyle yapalım.
+Birincisi şunu bir küçülteyim tamam mı.
+Firefox'u ondan sonracığıma şöyle yapayım.
+Terminal açım terminal açtık.
+Terminalde hangi klasör yüklemek istiyorsam oraya gideceğim.
+Şimdilik şunu bir zoomlayayım.
+Daha iyi görebilin.
+Şöyle yapıyorum.
+Hangi klasör yükleyeceğim.
+Genelde nereye yüklenilir onu göstereyim.
+Şimdi ruttayken cd.
+nokta nokta yaparsanız arkadaşlar ve pwd derseniz bakın en baştayız home klasöründeyiz.
+Ve burada LS derseniz sizin içinde gidebileceğiniz bazı klasörler gösterilir.
+Burada opt diye bir klasör var.
+Bu optional yani opsiyonel yani seçeneğe bağlı ister yükle ister yükleme olan programları
+yüklediğimiz klasör.
+Buraya yüklemek zorunda değiliz ama hani bu işin doğrusu bu.
+Buraya yüklenir o yüzden cd opt deyip optun içine gireceğim.
+Ve LS dersen bende şu an bir şey gözükmüyor.
+Siz de daha önce yüklediyseniz gözükebilir.
+Ama optun için de yükleyeceğiz.
+Clear diyorum.
+Sonra git komutunu çalıştıracağız arkadaşlar.
+Git yazıp enter basarsanız git zaten bir şekilde kalinüks de yüklü geliyor arkadaşlar.
+Git nasıl kullanıldığı ile ilgili size bazı şeyler verecektir.
+Her dokumentasyonu verecektir.
+Şunu büyük yapayım daha iyi görelim.
+Ama bunları okumanıza gerek yok.
+Ben zaten nasıl kullanıldığını göstereceğim.
+Aslında nasıl kullanıldığı da burada şey içerisinde firefox içerisinde gösteriliyor.
+Diyor ki sen github da gördüğün şey neyse web sitesi neyse demin gittiğimiz web sitesi neyse onu
+al kardeşim git klo nu yüklediyor.
+Tamam mı.
+Yani şu web sitesi var ya ilk bulduğumuz google'dan bunu kopyalayacaksınız arkadaşlar ve
+Terminalize geri geleceksiniz.
+Terminalde bir clear çalıştırayım git klon yazıp o web sitesini buraya yapıştıracaksınız.
+Sağa tıklayıp yapıştırabilirsiniz ve enter basacaksınız.
+Bu kadar.
+Kendi direkt otomatikman bir klasör açacak ve bütün kodları alacak.
+İçerisine kopyalayacak.
+Şu an el estersem bakın indirilmiş bir klasör burada.
+Sidi bir diyerek bir klasörüne gidebilirim.
+El estiyerek bir klasörünün içine girebilirim.
+İçindeki her şeyi görebilirim.
+Burada aslında iki tane önemli şey var.
+Biri beef tamam mı.
+Bunu çalıştıracağız.
+Biri de install.
+Installu bir defaya mahsus çalıştırıyoruz.
+Kaydettikten sonra direkt bir çalıştırabiliriz.
+Çalıştırmak için arkadaşlar nokta ve slash yapıp install yazmamız yeterli.
+Şurada ne görüyorsak birebir aynısını yazıyoruz ve enter basıyoruz.
+Diyor ki bu sana bir bif yüklüyecek istiyor musun.
+Tabii ki yes diyoruz.
+Ve benim için yüklemeye başlıyor.
+Gerekli bir şey varsa kütüphane varsa benim bilgisayarımda olmayan onları indiriyor.
+Diyor ki 100 megabaytlık şey indireceğim indir diyorum.
+İndir kardeşim.
+Bu yola girdik bir kere artık dönüşü yok.
+Hepsini indiriyorum.
+Ve dediğim gibi bu bir defaya mahsus.
+Bir defaya mahsus olmayan şey ise beefi çalıştırmak.
+Beef eğer kalinüksünüzde hazır yüklü gelmezse beef diyar attığınızda çıkmıyorsa.
+Arkadaşlar o zaman ne yapmanız gerekiyor.
+O zaman her seferinde her bir açmak istediğinizde opt içerisine girip orada bir yazan şeyi.
+LS yazıp görmeniz ve ondan sonra nokta slash yapıp bir çalıştırmanız gerekiyor.
+Birazdan nasıl yapıldığını tekrar beraber göreceğiz.
+Ama ilk başta bir kere mahsus install çalıştıralım.
+Bu kere mahsus kullanıyor.
+Ruby yoksa bilgisayarımızda yüklensin.
+Varsa gerekli güncellemeler yapılsın falan filan bunların hepsi olması gerekiyor.
+Şimdi bunlar yüklensin ve yüklendikten sonra hep beraber yine devam edelim.
+Gördüğünüz gibi birçok şey yükledi arkadaşlar.
+Bir çalıştırmak için ben bilerek şimdi terminalimi kapatacağım.
+Şu yüzden kapatıyorum arkadaşlar.
+Hem terminali hem işte Firefox vs.
+Her şeyi kapatacağım.
+Bilgisayarı baştan açtığınızda ne yapmanız gerektiğini de beefi çalıştırmak için daha iyi anlayabilmeniz için şöyle yine optun içine girmemiz gerekecek.
+Ama artık beef yüklendiği için yani şöyle birazcık da zoomlayım.
+Beef yüklendiği için installu tekrar çalıştırmayacağız arkadaşlar.
+Sadece beefi çalıştırmamız gerekecek.
+Nasıl çalıştıracağız onu da optun içine girelim.
+CD opt diyelim.
+CD beef diyelim.
+Şöyle yapıyorum.
+Yine beef yazamadık.
+Ondan sonra LS dediğimizde hani installu görmüştük ya onu çalıştırdık artık bir de beef vardı burada.
+Şu şekilde yine nokta slash beef yazıp entera basmamız yeterli.
+Bu bizde beefi çalıştıracaktır.
+Eğer böyle bir şey alırsanız arkadaşlar hata alırsanız diyor ki ya kardeş diyor normal diyor beefin içerisindeki şeyler password'lar yani şifreler normal şifreler diyor.
+Bu şekilde çalıştırman çok da güvenli değil diyor.
+O yüzden şu konfig yaml dediğimiz şeyi editlemen lazım diyor.
+Değiştirmen lazım diyor ki kullanabil bir video.
+İyi değiştirelim o zaman.
+Konfig yaml da zaten burada arkadaşlar.
+Bunu değiştirmenin birkaç yolu var.
+Daha önce nano yu kullanmıştık hatırlarsanız.
+Nano bir tane işte text editörümüz.
+Nano boşluk konfig yaml yazmamız yeterli.
+Bu bize konfig açacaktır.
+Şimdi şöyle aşağı doğru inersek ok tuşlarıyla bakın gördüğünüz gibi kullanıcı adı beef password beef.
+Bizim normal şeylerimiz bunlar.
+Kullanıcı adı ve şifremiz bunlar.
+Bunu istediğiniz gibi değiştirebilirsiniz arkadaşlar.
+Yani ne bileyim kullanıcı adı ben atıl yapayım atil yazdım işte.
+Şifremide atılsam anca oğlu yapayım veya atılsam yapayım kolay olsun.
+Bu yaptıktan sonra kontrol o yapıyorum.
+Bu gerçekten bunu kaydetmek istiyor musun diyor.
+Ediyorum enter'a basıyorum ve kontrol x yapıyorum.
+Buradan çıkıyorum nano'dan çıkıyorum.
+Şimdi bunu tekrar çalıştırırsam arkadaşlar beef'i bu hatayı almamam lazım.
+Gördüğünüz gibi beef açılıyor benim için.
+Beef'i açtığında arkadaşlar size şöyle bir ekran vermesi lazım.
+127 001 de yani senin bilgisayarının lokalinde bunu çalıştırıyorum kardeş diye söylemesi lazım.
+Ve otomatikman firefox açması lazım.
+Bazen gördüğünüz gibi firefox açılmıyor.
+Fark etmez.
+Eğer öyle bir durumla karşılaşırsanız arkadaşlar şuradaki adresi arıyoruz aslında biz yani ya şunu ya da şunu 127 001 3000 UI panel yazan yeri arıyoruz.
+Bunu kopyalayıp üstüne sağ tıklayıp copy deyip ondan sonra şunu bir küçültelim.
+Gelip firefox'u kendiniz açabilirsiniz arkadaşlar.
+Firefox açıldıktan sonra ne yapacağız.
+Tabii ki kopyaladığımız şeyi buraya bu sefer yapıştıracağız.
+Şunu bir sileyim.
+Kontrol ve ile ya da sağ tıklayıp yapıştır diyerek açabilirsiniz.
+Biraz önce verdiğiniz şifre neydi kullanıcı adı Atil.
+İşte şifrede Atıl Samancıoğlu yapmıştım.
+Bunu yazıp logine basarsanız arkadaşlar gördüğünüz gibi bunu bize getirecektir.
+Böylece bir çalıştırabilirsiniz.
+Eğer hazır yüklü gelmezse aynen bu adımları takip ederek bir açmanız mümkün olacaktır.

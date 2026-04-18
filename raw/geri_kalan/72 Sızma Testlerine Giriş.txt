@@ -1,0 +1,207 @@
+Arkadaşlar merhaba. Şimdi bu bölüm itibariyle bilgisayarlara ya da sunuculara nasıl saldırılır,
+burada bir açık varsa nasıl bulunur, bu şekilde bilgisayarlar nasıl erişim elde edilir vs. gibi konulara giriş yapacağız.
+Bu aslında en önemli bölüm diyebiliriz. Çünkü burada sızma testlerine giriş yapıyoruz.
+Tabi ufak bir giriş yapıyoruz. Özellikle bütün sızma testlerini baştan sona görmeyeceğiz bu bölüm içerisinde.
+Ama 3-4 tane örnek göreceğiz ve çok önemli konuları işleyeceğiz.
+Bu bölüm bittikten sonra kafanızda etik, hackerlık, siber, güvenlik ve benzeri konularla ilgili biraz daha bazı şeyler canlanmaya başlayacak.
+Bu eğitim içerisinde bununla kalmayacağız. Kullanıcılara, sosyal mühendislik, ne bileyim, backdoor, trojan bilmem ne onları da göreceğiz.
+Web sızma testlerini de göreceğiz. Hepsinin temellerini görüyoruz aslında.
+Sonraki ileri seviye eğitimlerimiz var. Onların içerisinde de bunları pekiştireceğiz diyebilirim.
+Ama şu an göreceğimiz konular çok önemli.
+Şimdi öncelikle şundan başlayalım. Biz en başında daha ilk derslerde hani eğitimi tanıtırken ne demiştik?
+Aslında burada yapacağımız tüm işleri şu konsepte değerlendirmeniz gerekiyor.
+Hacker dediğiniz bir sistemde bu sistem bilgisayar olabilir, telefon olabilir, sunucu olabilir, hesap makinesi olabilir.
+Yani internete bağlanan herhangi bir şey olabilir. Bağlanmayan bir şey bile olabilir.
+Hani öncelikle bilgi topluyor ve bu bilgi dahilinde acaba bir açık var mı diye bakıyor.
+Açık varsa bu açığı sömürebilir miyiz diye bakıyor ve bir erişim elde ediyor.
+Ve ondan sonra yapılacak işlemleri yapıyor. Heklendikten sonra da hekledikten sonra da yapılacak işlemler var.
+Yetki, üzgüt, küseltme ve benzeri. Ondan sonra işi bitiyor.
+Şimdi bu aslında bir adım. Bu aslında bir metodoloji.
+Ve Google'a mesela Ethic Hacker veya Hacker's Metodoloji yazarsak, Hacker's Metodoloji şu şekilde yazarsak,
+sizin yazmanıza gerek yok, ben göstermek için yazıyorum.
+Karşınızda işte milyonlarca sonuç çıkacaktır.
+Görsellere baktığınızda da arkadaşlar hemen hemen her yerde aynı görselleri, aynı adımları görürsünüz.
+Şimdi bu her baktığınızda farklı adımlar işte birinde 5 adımı, birinde 6 adımı, birinde 7 adımı, birinde 8 adımı gibi gösterebilir.
+Bir kaç tanesini açayım mesela şuradan.
+Şimdi burada mesela 1, 2, 3, 4, 5, 6, 7, 8, 9 tane adım göstermiş.
+İşte ne bileyim burayı açayım 6 adım göstermiş.
+Biraz daha aşağı ineyim ne bileyim bunu açayım.
+1, 2, 3, 4, 5 adım göstermiş.
+Hani hepsinde farklı adımlar var arkadaşlar.
+Ama çok önemli değil. Hepsinin mantığı aynı.
+Şimdi herhangi birini açacağım. Sizin açmanıza gerek yok dediğim gibi.
+Mesela Hacker'ın metodolojisi.
+Bir Ethic Hacker'ın metodolojisi.
+En başta diyor ki izin alman lazım bir kere sisteme saldırmadan önce diyor eyvallah.
+Yani izinsiz zaten bu tarz aramalar taramalar yapmıyoruz.
+Özellikle bu bölümde göreceğimiz Nmap diye bir araç göreceğiz.
+Bu bölümde göreceğimiz taramalar bile yasal olarak sıkıntı çıkartabilir.
+Yani izniniz olmayan bir yere bu bölümde göreceğimiz araçları kullanarak bilgi toplamak bile sıkıntı oluşturacaktır.
+O yüzden aklınızda olsun yani eğitimde gördüğünüz şeyleri yapmanızda herhangi bir sıkıntı yok.
+Ama gidip de sonrasında başka bir web sitesine başka bir sunucuya bir şey yapmayın bunları.
+İzniniz yoksa yapmayın arkadaşlar.
+Şimdi neyden bahsediyorum?
+Öncelikle bakın başlangıçta hep Recon, Reconisans, bilgi toplama bundan başlar.
+Şuralara aslında ilk adımlar hep bilgi toplamaktır.
+İşte Google'la veya farklı başka araçlarda göreceğiz topladığımız bilgiler genelde pasif arama adıyla adlandırılır.
+Ve hani genelde kamuya açık bilgileri elde edersiniz ve bunu yapmakta bir sakınca yoktur.
+Zaten herkes bu bilgileri elde edebilir.
+Bununla ilgili şodan bölümümüz olacak.
+Farklı farklı işte web sitelerine yönelik bilgileri toplama bölümlerimiz olacak.
+Bunları göreceğiz.
+Şu anda web sitelerine direkt web sitesine yönelik yapmadığımız için bu adımı çok fazla göstermiyorum.
+Ama göreceğiz eğitimi içinde.
+Sonrasında daha çok nmap ve benzeri araçları kullanıp aktif tarama yaptığımız.
+Biraz daha hani tarama yaptığımız kişinin bundan haberi olabileceği taramaları yani onunla etkileşime geçerek yaptığımız taramaları yapıyoruz.
+Ama genel olarak burada bilgi topluyoruz.
+Bu topladığımız bilgilerle bir açık arayıp o açığı zafiyeti ve bu zafiyeti bulduktan sonra sömürebiliyorsak yani exploit edebiliyorsak
+Exploit kavramı oradan geliyor.
+İçeriye bir erişim sağlayabiliyoruz.
+Bu bir sunucuyu hacklemek olabilir.
+Web sitesinin sunucusuna girmek olabilir.
+Ne bileyim admin panelinin içerisine girmek olabilir.
+Genel olarak hani bir bilgisayarın bir cihazın içerisine girmek bir erişim elde etmek olabilir.
+Fakat bu erişimi elde ettiğimizde her zaman root olarak veya admin olarak girmemiş olabiliriz.
+Herhangi bir kullanıcıyla giriş yapmış olabiliriz.
+Ne bileyim o kullanıcılığın bilgilerini bulmuşuzdur hackleyerek bir yerden onunla girmişizdir.
+Hani yetkiyi yükseltmek ve ne bileyim işte logları temizlemek içeride devamlı oraya girebilir hale getirmek gibi hackledikten sonra yapılacak işlemler daha çok post hacking hackledikten sonra yapılacak işlemler olarak geçer.
+Ve en son da raporları hani gerçekten siber güvenlik uzmanı olarak çalışıyorsanız müşteriye raporlarsınız.
+Bak bu bu bu adımı izledim işte hackledim ekleyemedim şunlar oldu falan gibi en son bir rapor yazarsınız onlar da açıklarını kapar.
+Şimdi biz bu eğitimin içerisinde etiketkır olma kursunda özellikle bu ilk bilgi toplama ve erişim kısımlarını göreceğiz hatta hackledikten sonrakısı kısımlarını da göreceğiz.
+Tabii ki bu başlı başına bir sızma testi eğitimi değil biraz daha böyle siber güvenliği giriş temelleri oturtma eğitimi gibi düşünebiliriz.
+Bundan sonraki ileri seviye eğitimlerimiz var onlar içerisinde çok daha detaylı buralara girebiliyoruz.
+Örneğin hani web sitelerine sızma bu eğitimde göreceğiz bol bol göreceğiz hatta ama yeterli mi değil.
+Tabii ki bir ton bilgi var bunun dışında ne bileyim işte hackledikten sonra yetki yükseltme sırf yetki yükseltme üzerine ayrı bir eğitim var.
+Yudemi içerisinde hani bu tarz farklı farklı konular da mevcut.
+Bunlarla ilgili en son derste bir YouTube videosu paylaşıyorum benim hazırladığım siber güvenlik öğrenme süreci ve sertifikalar diye direkt benim YouTube kanalımda bulabileceğiniz bir video aslında.
+Linkini de zaten bu eğitimin sonunda paylaşıyorum atıl samancı ol diye YouTube da ararsanız bulursunuz zaten burada tek tek hani hangi eğitimler alınmalı hangi yoldan geçiyoruz anlatıyorum ama şu an için kafanızda olması gereken şey bu eğitimde.
+Bunların temellerini öğreniyoruz ve en iyi şekilde burada anlatılanları anlamanız yeterli arkadaşlar.
+Sonra zaten temeli sağlam oturtursanız buradan devam edersiniz.
+Şimdi burada en çok göreceğimiz en çok konuşacağımız konu en map aslında.
+En map'e bakacak olursak en map'in sitesi enmap.org sizin bir şey yapmanıza gerek yok.
+Kali içerisinde direkt zaten yüklü geliyor bu.
+En map nedir ama bundan bir konuşmak lazım.
+En map network mapper yani A haritalayıcısı diye geçer.
+Zaten net discover'ı gördüğümüzde bir görmüştük bunu.
+Ama açıkçası çok fazla özelliği var.
+İşte portları açık portları servisleri bunlarla ilgili kaçıncı versiyon da olduklarını bilmem neleri her şeyi görüyor.
+Ve ücretsiz o yüzden de çok fazla kullanılır bu araç.
+Bunun içerisinde mesela zen map diye de bir aracı var.
+Bu da GUI'si yani graphical user interface grafik ara yüzü olan hali en map'in.
+Eskiden bunu da kullanıyorduk ama bazı problemler çıkarmaya başladı.
+Son versiyonlarında kalinin o yüzden en map üzerinden göstermeye devam edeceğim.
+İkisi de aynı şey bu arada hani zen map sadece olur da bir yerde görürseniz diye göstereyim.
+Şöyle görsellerden açayım zen map'i.
+Şuna benzeyen bir araç.
+En map'te biz bazı komutlar çalıştıracağız.
+Birazdan görürsünüz şeyin içerisinde eğitimin içerisinde.
+Mesela en map işte tire sn ve ip addressi neyse onu yazacağız.
+Veya işte tire sv sg bilmem ne t4 gibi bazı komutlar çalıştıracağız.
+Bunu normalde işte zen map ara yüzden çalıştırıyor.
+Burada çalıştırılan komutu gösteriyor zaten.
+Bu komutu alıp terminale yazmanız birebir aynı şey.
+Biraz daha grafik olsun diye eskiden bunu kullanıyorduk da şimdi problemler çıkmaya başladım.
+Hani eğer gördüyseniz falan zen map'i bir yerde aklınızda olsun diye söylüyorum ama biz en map'i kullanacağız.
+Bununla birlikte en map'te yapabileceğimiz şeylerin çok sınırı yok.
+A içi A dışı yani normal bir ip addressinde yazarsanız herhangi bir ip addressini buraya istek atıp açıklarını buluyor.
+Ama dediğim gibi bu açığı bulmak bile sıkıntı yasal olarak.
+O yüzden gidip de işte bilmediğiniz tanımadığınız izniniz olmayan yerlere bu sorgu yapmayın arkadaşlar.
+Eğitime bağlı kalın en map tek alternatif değil en map'in alternatifleri var.
+Mesela nesus gibi bu nesus şuradan bakalım nerede tenable'ın bir ürünü bu nesus daha çok profesyonel indüstürde kullanılır.
+En map'in bir alternatif diyebiliriz.
+Fakat oldukça pahalıdır arkadaşlar.
+Yani şu anda ne kadar bilmiyorum ama bir bakayım.
+Yıllık 64000 lira falan diyor bana burada baktığımda.
+O yüzden oldukça pahalıdır.
+Hiç kesinlikle böyle bir şey almanıza denemenize gerek yok.
+Hani en map'le de bunu yapabilirsiniz.
+Yarın öbür gün bir şirkete girersiniz siber güvenlik uzmanı olarak çalışırsınız.
+Hani nesus'u hiç duymadım demeyin diye söylüyorum sadece adını.
+Biz en map'le çalışacağız ve bu bölümde bir de meta-sploitable'la çalışacağız.
+Şimdi meta-sploitable şu şekilde yazılıyor.
+Direkt google'a yazıp aratmanızı tavsiye ederim çünkü bunu indireceğiz.
+Bunu indirmek için iki tane kaynak çıkıyor genelde arattığınızda bir sourceforge.net bir tane de rapid7.com.
+Şimdi bunlar nedir bundan konuşalım.
+Sourceforge.net de herhangi bir download sitesi.
+Ama esas bu meta-sploitable denilen makineyi geliştiren kişi ya da kurum rapid7.
+Rapid7 karşımıza çok çıkacak bir şirket arkadaşlar.
+Metasploit'u da yapan şirket bu aslında.
+Peki meta-sploit ne?
+Önce bir ona bakalım.
+Ne olduğunu anlayacaksınız merak etmeyin hiç duymadıysanız.
+Metasploit.com'muş.
+Metasploit zaten bu bölümde de kullanacağız.
+İlerleyen backdoor bölümlerinde falan da kullanacağız.
+Dünyanın en çok kullanılan sızma testi framework'u.
+Yani sızma testi aracı.
+Bir yere hacklemeye çalışıyorsak hazır bir sürü içerisinde exploit var.
+İşte kendi dinleyicisi var vesaire.
+Bol bol bunu kullanacağız.
+Şimdi bu araca biraz da deneyebilmek için meta-sploitable diye bir makine oluşturmuşlar.
+Yani zafiyetli bir makine aslında meta-sploitable dediğimiz.
+Bu zafiyetli makineyi indirip hackleyerek kendi virtual box'ımız içerisine kurup.
+Karşı taraftaki saldırıları deneyebiliyoruz açıkları deneyebiliyoruz.
+Bol bol eğitimimiz içerisinde bu meta-sploitable'u kullanacağız.
+O yüzden de ne olduğunu anlatmak istedim.
+Bu kavramı çok duyacaksınız.
+Bu eğitim içerisinde aşırı çok girmeyeceğiz aslında.
+Ama CTF dediğimiz bir kavram var.
+CTF.
+CTF nedir diye aratma yaparsanız.
+CTF Capture the Flag.
+Yani bayrağı ele geçir yarışmasıdır.
+Bu normalde fiziksel bir yarışma çoluğun çocuğun oynadığı ama bu siber güvenlikte karşılığı size bir makine verilir.
+Bu makineyi hacklersiniz.
+Aynı işte Windows'a eklediğimiz gibi başka makineleri eklediğimiz gibi.
+Zaten hacklemeniz için oluşturulmuş bir makinedir.
+Bunu yaparken de öğrenirsiniz siber güvenlikle ilgili konuları.
+Burası çok önemli çünkü bol bol CTF çözmeniz gerekiyor.
+Eğitimleri tamamladıktan sonra bu eğitim bittiği gibi CTF'e başlayamazsınız arkadaşlar.
+O yüzden ben hem CTF çözmekle ilgili YouTube'da bir sürü video paylaşıyorum.
+Hem de eğitim de var bu Udemy'nin vesaire'nin içerisinde.
+Bu eğitimleri tamamladıktan sonra hacker olabilmek için.
+Yani güçlü, kuvvetli, temelli, güzel bir hacker olabilmek için.
+Bol bol CTF çözmeniz gerekiyor.
+Metasploitable'da bir tarz CTF diyebiliriz aslında.
+Peki şimdi Metasploitable'u son kez şunu göstereyim.
+Bizim kullandığımız Metasploitable Metasploitable 2 diye geçiyor.
+Farklı versiyonlar olabilir.
+Yani o kullanılır genelde o yüzden Metasploitable diye aratınca o çıkar.
+Yine de Metasploitable 2 download diye aratıp kesin %100 emin olduktan sonra bunu indirmeniz daha doğru olacaktır.
+Yine aynı yere götürdü ben de bir SourceForgeNet'e bir de Rapid7'a.
+Şimdi SourceForgeNet'i niye açıyorum?
+Madem Rapid7 üretiyor ya kendi sitesinden indireyim.
+Çünkü Rapid7 bunu indirebilmek için bizden kayıt olmamızı istiyor.
+İşte adımızı, soyadımızı, bilmem ne mizi, mailimizi istiyor.
+SourceForgeNet'e de yükleyen zaten Rapid7'ın kendisi ve buradan direkt download'a bastığımızda Metasploitable'u bizim için yüklemeye başlıyor.
+Metasploitable 2'yi indirdiğinizden emin olun arkadaşlar.
+Bunu indirmemiz gerekiyor.
+İndirdikten sonra bunu VirtualBox'ımız içerisine kuracağız.
+Bu arada daha önce kurduğumuzdan biraz daha farklı.
+Çünkü direkt OVA dosyası olarak inmiyor.
+Başka bir şey olarak inmiyor.
+O yüzden orayı bir göstermem gerekiyor size.
+Bu arada nedense olmadı tekrar bir download'a basayım.
+Ve şimdi oldu.
+Bunu ben masa üstüme save ediyorum arkadaşlar.
+Hani 800 MB mı ne öyle bir şey.
+O yüzden internet hızınıza bağlı olarak hemen inebilir ya da birazcık bekletebilir.
+Burada duracağız.
+Bir sonraki derste kurulumuyla devam edeceğiz.
+Dediğim gibi bu eğitimi izlerken her zaman zaten aklınızda şunu bir tutun.
+Acaba şu an hangi metodolojinin neresindeyiz?
+Recon yapıyoruz yani bilgi topluyoruz.
+Tamam işte aktif tarama yapıyoruz, pasif tarama yapıyoruz.
+Ya da şu an erişim sağladık, yetki yükselttik vs. gibi.
+Bunlar bir aklınızda olsun.
+Ben zaten yeri geldiğince buralara değineceğim.
+Ama çok şey nedenir ona.
+Ama hepsinin temellerinde en azından adımların ne olduğunu ve hangi metodolojide ilerlediğimizi kafanızda oturtmanız yeterli olacaktır.
+Ve tekrar söylüyorum.
+Her adımın çok daha detaylı kısımlarını ayrı ileri seviye eğitimlerinde göreceğiz.
+Ama bu bölümde artık güzel bir temelimizi sızma test temelimizi oturtmamız gerekiyor.
+Bu arada VirtualBox içerisinde bunu kurmak da hani zor bir şey değil.
+Şu an hatta ben de meta-sploitable bir yerde kurulu olmalı.
+Ama burası insim.
+Baştan ben zaten kurmayı size göstereceğim.
+Merak etmeyin.

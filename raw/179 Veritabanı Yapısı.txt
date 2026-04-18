@@ -1,0 +1,35 @@
+Arkadaşlar merhaba şimdi size SQL kodlarını gösterebilmek için ne yaptım?
+Öncelikle Google'a gittim SQL online gibi bazı aramalar yaptım.
+Çünkü sadece SQL kodlarını öğrenmek için gidip bir program yüklemekle uğraşmamak adına
+SQLiteOnline.com diye bir web sitesi buldum ve bunun içerisinde biz kodlarımızı test edebiliyoruz.
+Böylece hem SQL öğrenebiliyoruz hem canlı olarak aynı anda deneyip sonuçlarını görebiliyoruz.
+Web sitemizin adı SQLiteOnline.com siz de bu web sitesine giderek veya Google'a direkt SQL online kod vesaire yazarak bu tarz bir web sitesi bulabilirsiniz.
+Şimdi bu SQLiteOnline.com'da neler var? Ona bakacağız.
+Şimdi bu gördüğünüz gibi sol tarafta bize bazı bir menüler sunuyor ve bu menülerimizin içinde demo diye bir yer var.
+Şimdi bu bizim veri tabanımız içinde bir tablo. Table dediğimiz olay.
+Şimdi veri tabanını anlatırken genelde şu örneği vermeye çalışıyorum.
+Veri tabanının kendisini bir Excel gibi düşünebilirsiniz. Hani Excel var ya Word Excel MS Office programı.
+Bu Excel dosyası gibi düşünebilirsiniz ve tables Excel içindeki sheetler.
+Şimdi bu sheetlerde yani sayfalar da ne yapabiliyoruz?
+Bir Excel dosyasının içinde birden fazla sheet birden fazla sayfa olabiliyor.
+Aynı anda bir database içinde birden fazla tablo table olabiliyor.
+Bu table'ların içinde ne oluyor arkadaşlar? Tam olarak aslında kaydetmek istediğimiz değerler oluyor.
+Bakın burada gördüğünüz gibi şu şekilde sütunlar var kolumlar var ve bu şekilde de row'lar var.
+Yani satırlar var. Aynen Excel'deki gibi sütun ve satır mantığıyla bu değerler bizim table'ımızın içine kaydedilmiş gibi görünüyor.
+Biraz zoomlayalım. Bakın ilk sütun ID sütunu, ikinci sütun isim sütunu, üçüncü sütunda hint diye yani ipucu diye bir sütunu yapmışlar.
+Aynı zamanda işte birinci satır, ikinci satır daha doğrusu bunlar ID'nin değerleri.
+Birinci ID, ikinci ID vesaire isimlerin değerleri işte SQLite yazıyor, Multiverj'in yazıyor bir şeyler yazıyor.
+Bunlar tabi uydurulmuş veriler hani gerçek bir veri tabanı değil tamamen test etme amaçlı, kodları deneme amaçlı oluşturulmuş bir yerden bahsediyoruz.
+Bir web sitesinden bahsediyoruz. Burada veri tabanımızın içeriğini görüyoruz kısacası.
+Gerçekte de veri tabanı bundan hiçbir farkı yok. Sütunlar oluyor içerisinde. Bazı satırlar oluyor bazı değerler oluyor arkadaşlar.
+Biz bunları nasıl okuyacağız, nasıl yazacağız, kodla bunu öğreneceğiz aslında.
+Şimdi kodlama burada dediğim gibi değerleri görüyoruz alt tarafta ve bu değerlerin aslında bize gösterilen sonuçlar yukarıda yazdığımız kodların sonuçları.
+Şimdi sol tarafta tablomuzu görüyoruz. Burada sütunu satırı görüyoruz değerleri görüyoruz.
+Hemen üst tarafta ise bizim burada yazabileceğimiz kodları görüyoruz arkadaşlar.
+Şimdi oraya biraz zoomlayayım daha iyi görebilelim şu anda bir şeyler yazıyor belki göremiyorsunuz.
+Zoomlarsam mesela select yıldız from demo şimdi select ne demek seçmek yıldız ne demek her şeyi everything anlamına geliyor.
+From nereden demo da bizim tablomuzun adı yani kısacası bu kod diyor ki demo içerisindeki her şeyi seç.
+Yani ben bu sonucu yazınca gördüğünüz gibi demo tablosu içinde hani Excel sayfası gibi düşünün demo sayfası içindeki tüm verilerin sonuçlarını burada görüyorum.
+Kısacası ben buraya ne yazarsam bu web sitesi benim için bunu çalıştırıyor.
+Veri tabanında bu işlemleri yapıyor sonuçları da alt tarafta burada bana gösteriyor.
+Şimdi bu bilgiler ışığında burada duralım bir sonraki derste hemen kodlarımızı yazmayı öğrenelim.

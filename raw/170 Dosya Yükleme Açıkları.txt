@@ -1,0 +1,96 @@
+Evet arkadaşlar şimdi web sitemizde gezinmeye devam edelim ve başka açıklar arayalım.
+Önceki dersimizde bir kod açığını bularak nasıl bunu exploit edebiliriz, nasıl sömürebiliriz görmüştük.
+Şimdi burada Upload diye bir sayfa var. Girelim bakalım ne yapacağız.
+Gördüğünüz gibi dosya upload etmek için dosyayı yüklemek için yapılan bir sayfa.
+Bu ne olabilir? Resim yüklemek için veya bir dosya upload etmek için bir şey paylaşmak için yapılan bir form olabilir.
+Her web sitesinde karşımıza çıkan bir özellik aslında.
+Bunu gördüğümüzde ne yapacağız? Aynen bir öncekinde yaptığımız gibi bunu bozmanın, bunu kırmanın yollarını arayacağız.
+Yani her zaman bir web sitesine girdiğinizde bir form, bir bu şekilde upload edebileceğiniz bir araç.
+Bu tarz interaksiyona girebileceğiniz, etkileşime girebileceğiniz herhangi bir nesne görüyorsanız dediğim gibi buton olur form olur.
+Bunu her zaman bozmayı, sömürmeyi, başka dosyalar koymayı deneyebilirsiniz.
+Öncelikle browse diyelim ve downloads klasörümün içinde hazır zaten daha önceki derslerde indirdiğimiz bir imaj vardı.
+Onu upload edeyim. Bakalım gerçekten çalışıyor mu bu aracımız?
+Gerçekten de resmi upload etti. Hatta nereye ettiğini de gösteriyor.
+Hackerable diye bir yere koymuş. Upload IOS image diye kaydetmiş.
+Bunu alıp buradaki URL'in içine koyarsam herhalde görüntüleyebilirim.
+Gerçekten çalışıyor mu denemek için isterseniz bunu bir kopyalayalım.
+Buraya yapıştıralım. Gelelim.
+Hackerable Uploads IOS image diyor. 2 tane de öncesinde nokta nokta koymuş.
+Yani 2 klasör geriye gideceğiz. Ondan sonra bunu alacağız ve oraya yapıştıracağız.
+Bu kadar basit. Şu successful upload'ı tabi almıyorum. Sadece bu kısmını alıyorum.
+Yapıştırayım. 2 slush oldu yine. Birini sileyim ve enter'a basalım.
+Evet görüntüleyebildik. Demek ki bu form bu araç gerçekten çalışıyor ve benim resmimi buraya koydu.
+Şimdi tabi hemen ne yapacağım? Ben geleceğim burada şunu düşüneceğim.
+Ben buraya eğer image upload edebiliyorsam, image yükleyebiliyorsam neden bir PHP dosyası yüklemeyim?
+Neden bir PHP kodu çalıştırmayayım? Ve böylece bu PHP koduna bir reverse connection yani ters bağlantı yazabilirim.
+Aslında bir önceki bölümde aynen bunu yaptık değil mi?
+Yani ters bağlantı PHP kodunu bulduk. Onu çalıştırdık ve kendimize bağlantı elde ettik.
+Bu şekilde hacklemiş olduk. Yine aynısını yapabiliriz.
+Sadece bu sefer kodu direkt ekseküt ettirecek yerimiz yok.
+Onun yerine hazır yazılmış bir kod hazır yazılmış bir PHP dosyası koyacağız.
+Bunu yine internetten arayabiliriz veya meta-supploid framework'ta yapabiliriz.
+Fakat ben size bir tool daha göstereceğim. Tam olarak bu case için yaratılmış bu örnek için yaratılmış adı Weebly.
+Bu şekilde yazılıyor arkadaşlar.
+W-E-E-V-E-L-E diye.
+Gördüğünüz gibi bastığınızda işte too few arguments dedi ve bana nasıl kullanılması gerektiğini gösteriyor.
+Weebly generate diyoruz. Bir şifre veriyoruz ve nereye kaydeteceğini söylüyoruz.
+O da bize bir PHP dosyası oluşturuyor.
+Hemen yapalım. Weebly generate diyorum.
+Şifre istediğiniz gibi söyleyebilirsiniz.
+Ben işte 6 tane bir koyuyorum ki kolay olsun benim için.
+Ondan sonra root klasörünün içine kaydet diyorum.
+İsmine de işte istediğiniz gibi dosya ismini değiştirebilirsiniz.
+MyConnection.php diyorum ben benimkine.
+Ve enter'a basarsam eğer benim için bu yeni bir backdoor yaratacaktır.
+Şimdi dediğim gibi bunu MSF adminle ama MSF konsolla da tabii ki yapabilirdik.
+Yani meta splod framework ile de yapabilirdik.
+Fakat Weebly sadece bunun için yaratılmış yani şu MyConnection.php yapmak için yaratılmış.
+Şimdilik downloads klasörümün altına koyayım ki bunu root da durmasın.
+Gelelim buradan browse'a tıklayalım ve MyConnection.php'i upload edelim.
+Gördüğünüz gibi upload'ı diyor.
+Normalde eğer bu tabii ki düzgün bir şekilde konfigüre edilseydi ayarlansaydı buna izin vermezdi web sitesi.
+Ama burada bir açık var.
+Şimdi bu açığı gördük.
+Gerçekten çalışıyor sanırsam.
+Deneyelim bakalım gerçekten php dosyamı da upload etmiş mi yapıştıralım.
+Bu sefer hiç slash olmadı.
+Şurayı bir türlü yapamadım.
+Evet.
+Enter'e basıyorum.
+Gördüğünüz gibi bir şey açılmadı ama dosya orada.
+Bana bir hata da vermedi.
+Yani eğer dosya olmasaydı 404 bulunamadığı hatası almayı beklerdim.
+Onu da almadık.
+Demek ki dosya orada çalışıyor.
+Güzel.
+Ne yapalım şimdi?
+Yine vivly kullanarak daha doğrusu vivly framework'ünü kullanarak gelen bağlantıları dinleyelim ve bağlantı bize bağlanacak mı görelim.
+Nasıl bağlanıyoruz?
+Gördüğünüz gibi burada vivly'nin nasıl bağlandığını da gösteriyor.
+Öncelikle diyor ki urela'yı bulun.
+Yüklediğiniz yeri bulun.
+Onu bir alın.
+O yüzden burayı bir kopyalıyorum.
+Siz de aynı şekilde kopyalayabilirsiniz.
+Ondan sonra yine vivly yazıyorum ve bu kopyaladığım urela'yı buraya gelip yapıştırıyorum.
+Ondan sonra bir de şifreyi vermeniz lazım.
+Neydi şifremiz?
+11111.
+6 tane 1'i koyuyorum.
+Enter'e basıyorum.
+Ve gördüğünüz gibi aslında enter'e bastıktan itibaren hemen session'ım açıldı.
+Hemen bağlandım.
+PWD diyorum.
+Şu an nerede olduğumu görüyorum.
+Şu an session'ın içindeyim arkadaşlar.
+CD diyerek burada gezmeye çalışabilirim.
+LS diyelim bakalım neler var.
+Gördüğünüz gibi dosyalara tam erişimi şu anda sağladım.
+Siz de bu vivly'yi kullanarak ya da diğer araçları kullanarak bu tarz file upload vulnerabilities'ini
+Yani dosya yükleme açıklarını kullanarak kendi hacking'inizi yapabilirsiniz.
+Gördüğünüz gibi help yazarsanız burada vivly'nin size sağladığı başka komutlarda mevcut.
+Backdoor yükleyebilirsiniz.
+Dosyaları indirebilirsiniz.
+Kaldırabilirsiniz.
+Zipleyebilirsiniz bile.
+Bunları kendi boş zamanınızda deneyebilirsiniz.

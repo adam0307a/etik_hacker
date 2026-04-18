@@ -1,0 +1,187 @@
+Evet arkadaşlar şimdi gelelim.
+Mesela gerçek bir sosyal mühendislik saldırısı yapacağız diyelim.
+İşte bana yapacağız Atıl Samancıoğlu'na yapacağız.
+Artık günümüzde bir kişi ile ilgili bir bilgi toplayıp o kişinin hani neye daha
+fazla inanabileceği
+ya da hani nasıl bir dosya yaparsak nasıl bir saldırı yaparsak onun daha
+Kolay bir şekilde kendi bilgisayarına bunu çalıştırabileceğimi bilmek için çok büyük araçlara ihtiyacımız yok açıkçası sosyal medyada
+Bunun bir ton örneğini bilgisini vesairesini görebiliyoruz.
+Aynı zamanda şimdi ben kendim üstümden gösteriyorum yine daha önce bahsettiğim gibi bu bölümde gördüğünüz şeyler
+yasa dışıdır.
+Yani tabi ki izinli olarak yapıyorsanız
+herhangi bir sıkıntı yoktur çünkü siber güvenlik uzmanları bunu zaman zaman yapmak zorunda kalıyor olabilir.
+Fakat biz hem kendimizi korumak adına hem de siber güvenlik uzman olur da karşımıza böyle bir şey çıkarsa neler yapmamız
+gerektiğini öğrenmek için bunları yapıyoruz.
+Gidip de sağa sola arkadaşlarınıza ona buna yapmaya çalışıp başınızı derde sokmayın arkadaşa.
+Burada neyden bahsediyorum?
+Diyelim ki benim hedefim Atıl Samancıoğlu ve kendisiyle ilgili öncelikle bilgi toplamam gerekiyor tamam mı?
+Zaten Google'a gidip işte Atıl Samancıoğlu diye yazsam
+karşıma
+binlerce
+farklı şey çıkıyor.
+Nedenir ona örnek çıkıyor.
+Atıl Samancıoğlu'nun ne zaman doğduğundan hangi yaşta olduğundan
+nerede okuduğuna kadar
+hani kitap yazmış falan filan.
+Zaten ilk saniyede görüyorum işte kendi web sitesi var sosyal medya hesapları var
+onları inceleyebilirim tek tek.
+İşte BTK Akademide, Udemy'de vesaire, Youtube'da bir ton şeyi var.
+Buralara bakabilirim Twitter'ı var yani buradan toplayabileceğim bilginin haddi hesabı yok.
+Gitabı var
+vesaire bakabilirim yani şu
+10 saniyede bile bu arkadaşın biri yazılımcı olduğunu.
+Efendim söyleyim işte Youtube kanalı olduğunu yazılma sibergövenlikle ilgilendiğini, buradaki videolarını vesaireleri
+işte Instagram'dan baktığında köpeğinin olduğunu çocuğunun olduğunu vesaire falan filan onları
+görebiliyorum.
+Efendim söyleyim LinkedIn'e girdiğinde işte kaç
+takipçileri varmış bir sürü işler yapıyor yapay zekayla ilgili makaleler yazmış falan filan
+işte Harvard'da master yapmış falan ya bir ton bilgiyi
+bir saniye içerisinde
+toplayabiliyorum.
+O yüzden sosyal mühendislik
+için yani bir kişinin zafiyetini anlamaya çalışıyoruz ya
+buraya baktığımızda bayağı bir bilgi karşımıza çıkıyor zaten herhangi bir insan için.
+Bunları biraz daha
+efendim söyleyim
+sistematik yapmak için bazı araçlar var şimdi bunlar bir kenarda dursun
+bu araçları kullanmak zorunda değilsiniz sadece
+ya hiç mi
+bundan bahsetmedin ne biçim eğitim bu demeyin diye
+birkaç tane göstereceğim dediğim gibi bir şey yapmanıza gerek yok bence bunları yüklemeye çalışmayın
+uğraşmayın falan bilginiz olsun diye gösteriyorum
+en basitinden
+bizim malt ego dediğimiz bir araç vardır genelde kalide yüklü gelir
+bakın aratırsanız kalinin menüsüne tıklayıp malt olarak yazarsanız
+yüklü gelmemiş bunda malt ego installer yani malt ego yükleyicisi gelmiş
+takladığınızda termineli açıyor zaten diyor ki malt ego yüklemek istiyor doğru mu diyor
+yes veya no diye soruyor arkadaşlar büyük yay ya da küçük ne
+büyük yay yapıp entrabasıyorum
+parola mı soruyor onu da girip entrabasıyorum
+ve malt ego yükliyor malt ego nedir bu tarz bilgi toplamak amaçlı yapılmış bir tane araç
+arkadaşlar
+yani biraz öncesinde ben google'a girdim işte hedefim kim atıl samancı oğlu onu arattım
+onunla ilgili
+bilgiler buldum bu bilgileri bulup
+bir yerde sadece derli toplu tutmamıza olanak tanıyan bir araç
+ne işe yarar
+gerçekten bu işi profesyonel olarak yapıyorsunuz diyeyim yani sosyal mühendislik yapan bir siber güvenlik
+şirketinde uzmansınız
+şimdi bir atıl samancı oğlu ile ilgili tabi hemen açtık iki saniyede bin tane bilgi bulduk da
+bir benim bulduğum bilgiler kafamdan çıkabilir 10 gün sonra tekrar baktığımda illa o kişiyi çok iyi tanıyor
+olmak durumunda değilim
+iki aynı projede birden fazla kişi çalışıyor olabilir
+yaptığınız işleri daha derli toplu tutup o kişiyle işte başkalarıyla proje amaçlı paylaşmak zorunda
+olabilirsiniz
+birçok farklı bilgi kaynamdan
+bilgi toplayıp tek bir yerde
+toplamaya çalışıyor olabilirsiniz falan
+o gibi durumlar için mesela maltego kullanılabilir
+genelde paralı versiyonu falan düzgün çalışıyor arkadaşlar hani o yüzden
+çok fazla araçlara girmek istemiyorum ama
+yine bir açıp göstereceğim yüklüyor
+yüklenirken şunu tekrar bir
+firefox açayım oradan maltego diye aratayım size
+neyden bahsettiğimi göstereyim
+maltego.com
+görsellere gidersek de belki
+şimdi mesela
+maltego şunun gibi bir araç tamam mı
+şöyle tıklayayım herhangi bir görseli açayım
+şu görsellere bakacak olursanız birbiriyle bağlantılı bir sürü
+şey böyle grafikler çizildiğini görüyorsunuz
+maltego birazdan yüklenirse açıp bakarız onun içinden de gerçi sadece bunu göstermek istiyordum
+açıkçası
+aslında şunu yapıyor
+işte diyelim ki bir tane isim var
+işte atıl samancıoğlu burada
+onun email'larını araştırıyor o efendim de söyleyeyim twitter hesaplarını araştırıyor
+facebook hesaplarını araştırıyor
+hepsini şöyle bir
+grafikte tutuyor
+grafik çok büyüyebilir böyle mesela
+hani şurada bir örneği var
+yani bir tane kişinin etrafında binlerce
+şey oluşmuş olabilir obje oluşmuş olabilir
+ve bu objeler işte biri ne bileyim web sitesidir biri onun email'dır arkadaşlarıdır
+twitter arkadaşlarıdır falan
+böylelikle o bir kişiyi
+böyle hani maplıyorsunuz haritalıyorsunuz
+kimlerle ne ilişkisi var çıkartıyorsunuz
+ve oradan bir saldırı stratejisi yapmaya çalışıyorsunuz
+yani bunu manuel olarak kağıt kalemle de yapabilirsiniz
+işte bunun gibi maltigo gibi araçlarla da
+yapabilirsiniz arkadaşlar bakın yüklüyor hala yükleye dursun o
+bizim için hani ikisi de şu anda gayet işimizi
+görür
+ya da çok daha basit araçlar var maltigo dediğim gibi biraz daha profesyonel ve
+bu arada maltigo web sitesine de bir bakalım
+şöyle göstereyim maltigo diye arattığımda maltigo.com muydu
+maltigo.com'a gidelim arkadaşlar
+bunun hani çok fazla oturup da bütün eğitimi bunun üstünden yapmama veya
+hani çok fazla yere ayırmama sebeplerinden bir tanesi de
+tamam işte en bilinen dünyada en çok kullanılan
+araçlardan bir tanesi bu tarz durumlarda ama
+daha çok arkadaşlar
+şeye yarıyor
+nedenle ona ücretli versiyonları çalışıyor
+şu şeyleri bir sileyim
+cookieleri sileyim bakın mesela pricing tarafına gidecek olursak biz ücretsiz versiyonunu kullanacağız tabi ki de
+ücretsiz versiyonu community edition diye geçiyor
+profesyonel organizasyon falan gibi
+şeyleri de var hatta kaç para olduğunu bile söylemiyor hani buradan
+tıklayıp şeye gidiyorsunuz oradan istek atıyorsunuz bilmem ne falan filan hani onları
+görüyorsunuz buradan
+şurada mesela 5000 euroluk
+bir tane şey varmış yani 5000 euro verirseniz arkadaşlar
+bunu ücretli versiyonunu kullanabiliyorsunuz öyle grafikler bilmem neler yapmak için
+gerek var mı yok profesyonel anlamda gerek olabilir
+o zaman zaten şirketiniz alıyor size yani hani bunu kullanmayı çözersiniz
+o yüzden işte çok biz hep bu tarz eğitimlerde
+en basit en
+basittan kastım kullanımı kolay
+hem de ücretsiz araçlara yöneliyoruz yoksa
+kimliğe cebinden 5000 euro versin buraya
+ama
+bir tane daha araç göstereyim o arkada yüklenir dursun arkadaşlar
+mesela Sherlock diye bir araç vardır Sherlock Holmes'tan gelen
+add update yapın routeken
+bir işte update olsun arkadaşlar eptiniz
+ondan sonra apt install Sherlock yapabilirsiniz mesela şu şekilde yazılıyor
+apt install Sherlock yaptığınızda
+şu anda yapamıyor şu anda indiremiyor
+çünkü büyük ihtimalle
+arkada gördüğünüz gibi şu Maltigo indirmeye çalışıyor ya
+o yüzden sıkıntı çıkıyor
+Sherlock'u
+indirebilirsiniz bunu ctrl c ile durduruyorum buradaki indirme işimiz bittikten sonra devam edeceğim
+Sherlock da şu onu da göstereyim
+onu da birazdan deneriz hep beraber yine Google'a gireyim
+Sherlock
+GitHub diye aratsak herhalde en mantıklısı yoksa Sherlock Holmes çıkacak
+Sherlock da arkadaşlar
+o kadar Maltigo o kadar kapsamlı grafik bilmem ne falan değil de
+en azından şeyleri buluyor size
+nededir ona sosyal medyalarını buluyor
+mesela nick name'le de verebiliyorsunuz bunu diyelim ki
+birinin peşindesiniz ama ismi değil nick'i var elinizde
+burada bir örnek gösterilmiş mesela
+Hackerman1337'i bulduyu
+Hackerman1337'in açtığı bütün sosyal medya hesapları işte 9gig'i
+Fortnite'ı bilmem nesi GitHub'ı Instagram'ı çıkıyor
+diyebilirsiniz ki kardeşim
+ne gerek var Google'dan açıp hackerman bilmem ne diye aratsam zaten
+çıkmayacak mı bunların çoğu
+evet çıkacak
+bunun
+amacı bunu araçla böyle hızlı bir şekilde sadece
+buralara istek atarak yapması arkadaşlar
+zaten en başında söylediğim gibi yani Maltigo'yla
+gerek yok şu an sizin için sizin seviyenizde
+profesyonel olarak bu işi yapmadığın sürece Sherlock'a da
+gerek yok
+ama işte eğitimlerde
+ya bu şey Maltigo bile anlatılmamış işte Sherlock diye bir araç vardı Atıl Hoca eğitimde bahsetmemiş falan
+gibi
+durumlar olmasın diye
+kısaca gösteriyoruz
+şimdi videoyu durduracağım bunlar hemen bir insin arkadaşlar sonra onun üstünden size göstermeye devam edeyim

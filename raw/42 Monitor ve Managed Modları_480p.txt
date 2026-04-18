@@ -1,0 +1,163 @@
+Arkadaşlar merhaba. Şimdi daha ilk başta hani USB WiFi kartı seçerken vs.
+Monitor mode diye bir şeyden bahsetmiştik ve hani bu özelliğe sahip olması gerekiyor.
+Alacağımız USB WiFi kartını demiştik.
+Ve şimdi onu neden kullanıyoruz ve nasıl kullanıyoruz onu görme vaktine zaman geldi.
+Zaten bundan sonra da bir sonraki bölüme geçeceğiz ve orada hakikaten artık
+bilgi toplayıp sızma testlerine başlar
+duruma geçeceğiz.
+Şimdi bunu yapabilmek için
+öncelikle şu olması lazım. Ifconfig yazmanız lazım ve VLAN 0'u görüyor olmanız lazım.
+Aynı zamanda
+Ifconfig gibi bir de
+IVconfig var.
+Ifconfig gibi yani şurada
+if yazıyoruz burada da ew yazıyoruz.
+Ewconfig de çalıştırabiliyoruz.
+Bu sadece aslında wireless ile ilgili bilgileri veriyor bize yani işte
+normalde burada hepsini veriyor kaç tane arayüz varsa veriyor.
+Burada ise wireless ile ilgili bilgileri veriyor bize.
+Ve daha detaylı veriyor.
+Şimdi iki tane moddan bahsediyoruz. VLAN 0'u şu anda burada görüyorum ve modu
+managed
+olarak görülüyor.
+Şimdi modumuz managed olabilir yani yönetiliyor.
+Ya da monitor olabilir.
+Ne farkları var?
+Monitor modda
+bağlı olmadığımız A'lar hakkında bilgi toplayabiliyoruz.
+Managed modda ise internete bağlanabiliyoruz.
+Yani kısacası
+ben birazdan bunu monitor moda alacağım ve internet bağlantım kopacak çünkü
+internete bağlanamayacağım.
+Bununla beraber ve bu çok normal bir şey kopabilir.
+Ama
+şeyden managed modda internete girebiliyorum. O yüzden
+hani her zaman monitor modda kullanamıyoruz kablosuz wifi kartlarımızı.
+Lazım olduğu zaman kullanmak durumundayız.
+Şimdi monitor modu almayı öğrenince sadece bunu başarabiliyorsak bir sonraki bölüme hazırız demektir.
+O yüzden birkaç tane şey göstereyim. Yani burada yapmanız gereken şey
+ifconfig veya ewconfig çalıştırdığınızda
+wireless'ınız gözüküyor mu gözükmüyor mu yani şu arayüzümüz gözüküyor mu onu görmek.
+Süper.
+Bu arada işte VLAN 0 değil de VLAN 5 gözükse ne olacak hiçbir şey olmayacak. 5 yazmanız lazım.
+Benim VLAN 0 yazdığım yerlerde.
+Clear diyorum.
+Şimdi yapacağımız işlem şu.
+AirmonNG dediğimiz bir şey var.
+Araç var. Yine Kali Linux'de hazır bir şekilde geliyor.
+Entra bastığımızda çok bir şey göstermiyor. Şu an bir tek
+arayüzümüzü gösteriyor ama sanırsam AirmonNG
+Help yazarsak
+işte nerede kullanabileceğimizi vesaire görebiliyoruz.
+Bunu da çok basit yapmışlar. Bir satırlık.
+Help Dökümentasyonu var.
+Ama aslında gayet de açıklayıcı bir şey olmuş. Çünkü neden?
+Bakın aslında kullanımını gösteriyor. AirmonNG aracını şöyle kullanabilirsin diyor.
+Start dersin
+ve arayuzu yazarsın diyor.
+Ve istersen kanal veya frekans verirsin diyor. Kanal, frekans vesaire onları birazdan göreceğiz.
+Ya da stop dersin diyor. Ya da
+kontrol et, çek dersin diyor.
+Bu,
+monitör modu başlatmak için kullandığımız araçlardan bir tanesi. Sonunda NG olan bir sürü araç göreceğiz birazdan bir sonraki bölümde.
+Bunların hepsi işte wireless networklerle alakalı. I2, sızma testleriyle alakalı araçlar.
+Ve bol bol kullanacağız hepsini.
+Ama ilk başta bir monitör moda geçmemiz gerekiyor. Hiçbirini yapmadan önce.
+O yüzden AirmonNG yazıyorum.
+Start diyorum.
+Burada yazdığı gibi.
+Ve arayuzu yazıyorum. Arayuzum ne? VLAN 0.
+Entra bastığımda
+gördüğünüz gibi böyle bir şey veriyor bana. Uyarı veriyor. Hata gibi bir şeyler veriyor.
+Ama monitör modu almış gözüküyor.
+Şimdi bu hatalar ne? Hata şu.
+Çalışan bazı şeyler var diyor.
+Süreçler var diyor. Hala hazırdı. Şeyin çalıştırdı işte. Kalitiyonik'sin çalıştırdı. Network manager gibi.
+Zaten bunu çalışması lazım. Yoksa internete bağlanamayız ama.
+İşte bunlar çalışıyor diyor.
+Eğer diyor.
+Bir problem çıkarsa, çıktıysa senin için diyor.
+AirmonNG check kill.
+Başlat.
+Ondan sonra bir daha bunu çalıştır diyor.
+Ne yapıyor peki AirmonNG? Şimdi çalıştırmayacağım ben de. Check kill. Şöyle yazın, enter'a basın diyor.
+Bu şu yapıyor.
+İşte araya girebilecek süreçler varsa
+Network manager gibi işte VPA Sublicant diye bir araç varmış.
+Artık ne iş eridin bilmemize de gerek yok.
+Göreceğiz VPA'leri vesaire de.
+Böyle bir şey varmış. Bunları kapatacağım diyor.
+Bu şeyleri, programları kapatacağım. Ondan sonra bir daha bunu çalıştırırsan o zaman olur diyor.
+Şimdi ama bunu çalıştırmadan yapmış mı görelim. Bunu anlayabilmek için bir ifconfig çalıştırabilirim.
+Ifconfig çalıştırdığımda zaten alt tarafta VLAN 0 mon olarak gözüküyor bende.
+Monitor moda geçmiş yani sonuna mon eklemiş.
+Ama bazen eklemiyor da olabilir. İlla ismi değişecek diye bir şey yok.
+Modu değişmiş olması önemli. Onun için de IVconfig. Yani demin gördüğümüz IWconfig'i çalıştırıp bakabiliriz.
+Ve bakın mod, monitor olarak gözüküyor.
+Ve şu anda benim bağlantım kopmuş. Bakın gördüğünüz gibi bağlantım yok.
+YTH 0'dan vardır çünkü onun derdi değil. Ben bunu monitor almışım, menajide almışım. Bunun derdi olmaz ama...
+...şeyden kopmuşum. Kendi wireless A'mdan kopmuşum.
+Çok normal çünkü monitor moda internette bağlanamayız. Ancak bağlı olmadığımız A'ların bilgilerini elde edebiliriz.
+O yüzden zaten monitor moda geçiyoruz.
+Çok iyi. Bunu gördüyseniz arkadaşlar veya çalıştıysa artık hazırız aslında ama birkaç şeyi daha görmemiz lazım.
+Bir, manaj moda dönmek istiyorum çünkü internete bağlanacağım. Nasıl bağlanırım?
+Demin görmüştük. Airmon, Hengi, Stop, VLAN 0.
+Ama sonuna herhalde bu sefer monu da eklememiz lazım. Çünkü arayüzümüzün adını böyle değiştirdi adam.
+Enter'a basıyorum ve bakın kapatıyor.
+Eğer sizde adını başka bir şey yaptıysa onu yazmanız gerekiyor buraya.
+Kapatmak için.
+Evconfig çalıştırayım direkt.
+Ve bakın mod manajı alınmış. Artık yani doğal olarak internete bağlanabiliyor olmam lazım ve bakın çıkıyor.
+Eğer yine çıkmazsa, service, network, manager, restart falan çalıştırabilirsiniz.
+İnternete bağlanmak için.
+Ama çok iyi bunları yaptık. Hem manajı aldık hem monitörü aldık hem geri alabildik.
+Ama bazen bu yöntem çalışmayabiliyor. Bir yöntemi daha var demiştim. Şimdi onu beraber görelim.
+Onu beraber görmek için arkadaşlar şunu yine biraz önce yaptığımız gibi.
+Ifconfig kullanacağız.
+Ifconfig, VLAN 0, down yapacağım.
+Kapatacağım bunu. Sonra ifconfig, VLAN 0, mod, monitör yapacağım.
+Ve bakın ifconfig her işe karışıyor gördüğünüz gibi.
+Hani monitöre de alabiliyor.
+Efendime söyleyeyim ne bileyim Mac adresini de değiştirebiliyor.
+Gibi gibi.
+Ama bakın bazen böyle hatalar verebiliyor.
+Yani şu an diyor ki bunu ben şey yapamam ifconfig help çalıştır oradan bak diyor bana.
+Aslında bu ifconfig'in içerisinde arkadaşlar işte modla ilgili bir
+şeyi olması lazım.
+Değişikliği yapabiliyor olması lazım.
+Ama işte gördüğünüz gibi bazen bu tarz şeyleri
+yapamayabiliyor, hata verebiliyor ve hani olmasına rağmen şu anda bu liste içerisinde ben göremiyorum.
+O yüzden de problem çıkartabiliyor ama
+aim onenciyi çoğu zaman çalışsa da
+sizin mutlaka ve mutlaka hani
+eğer ki çalışmazsa ayrı şeylerde denemeniz
+gerekebiliyor bunun gibi.
+Bunu çalıştırdığınızda
+çalışmıyorsa sorun değil eğer aim onenciyi çalışıyorsa
+aim onenciyi de çalışmıyorsa yani o da monitör modu almıyorsa
+kendi usb wifi kayırtınızda bir sıkıntı olabilir.
+Çünkü
+şeyde yani
+desteklemesi gerekiyor normalde monitör modu
+desteklemesi gerekiyor.
+Eğer ki monitör modu desteklemiyorsa zaten bir sonraki bölümde yapabileceklerimizi maalesef
+yapamaz hale
+geleceksiniz.
+Ama dediğim gibi aim onenci büyük ihtimalle çalışacaktır.
+Eğer bu çalışsaydı ifconfig vlan0 mod monitör
+çalışsaydım
+bu sefer ifconfig
+vlan0 app yapıp
+geri gelecektim.
+Bakalım hani şu anda ne gözüküyor, menj gözüküyor hani çalışmamış.
+Ama sorun değil aim onenciyi çalışıyor.
+Belki sizde bu çalışır, aim onenci çalışmaz.
+İkisini de göstermek istedim.
+Çoğunlukla benim aim onenciyi kullanacağımı göreceksiniz zaten ilerleyen bölümlerde de.
+Süper.
+Arkadaşlar bu sadece bir alıştırma idi hani usb wifi kartı bağlanabiliyor mu ne oluyor işte monitör modu nedir mac adresi nedir.
+Zaten dediğim gibi bunları öğrenmek için yapıyoruz bunları
+işte usb wifi kartı alamadığınız bunlara not mu alıyorsunuz hiç sorun değil.
+Yine gayet öğreniyor olmanız gerekiyor.
+O sebeple burada duruyorum hemen bir sonraki bölüm itibariyle
+biraz daha aksiyona girelim.

@@ -1,0 +1,222 @@
+Arkadaşlar merhaba.
+Şimdi burada birkaç tane konu var görmemiz gereken.
+Teorik kısmını konuşacağız dediğim gibi.
+Sonra da hemen pratiğe dökeceğiz.
+Öncelikle port diye bir kavram çıktı karşımıza.
+Biraz önce nmap taraması yaptığımızda işte bazı portlar olduğunu gördük.
+Numaralar olduğunu gördük.
+Ne olduğunu çok konuşmadık.
+Şimdi burada değil bizim ilerleyen bölümlerimizde teorik olarak networkün katmanlarını,
+modellerini vesaire de göreceğiz.
+Ve özellikle TCP, UDP gibi bağlantı çeşitlerini göreceğiz.
+Bunlar aslında bilgi aktarımına olanak tanıyan protokoller.
+Yani bilgiyi bir şekilde bir bilgisayardan bir bilgisayara, bir sunucudan diğer bir sunucuya,
+bir sunucudan bilgisayara, telefondan bilmem neye,
+hani internet, elektrik kullanarak aktarımı yaptığımız her türlü konuda.
+Sonuçta o aktarımın yapılabilmesi için bazı kural setleri olması lazım.
+Nasıl aktaracağız? İlla bir teknoloji kullanarak aktarıyoruz.
+Şimdi bu teknoloji TCP'yi kullanarak aktarıyoruz çoğu zaman.
+Farklı metodlarını veya farklı alternatiflerini de konuşacağız.
+Bunları kullanırken, hani sonuç olarak mesela ben internetten bir bilgi toplarken,
+hani o bilgiyi bana sağlayan sunucunun IP'sinden,
+bir şekilde benim bilgisayarımın IP'sine o bilgi bir şekilde ulaştırılıyor.
+Ve bu ulaştırılırken sadece tek bir bilgi olmayabilir, bir sürü bağlantı olabilir,
+ya da aynı anda bir web sitesine giriyor olabilirim, bir yerden bir şey yüklüyor olabilirim,
+birçok farklı servis kullanıyor olabilirim.
+Mesela örneğin FTP kullanıyor olabilirim.
+FTP'yi belki daha önceden duymuşsunuzdur, file transfer protokoller.
+İşte dosya transferi yaptığınız zaman FTP'yi kullanabilirsiniz.
+Bir web sitesi falan oluşturduysanız daha önce.
+Port 21'den mesela FTP kullanmış olabilirsiniz.
+Ya da SSH, secure shell.
+Yani bir bilgisayardan bir sunucuya bağlanırken mesela,
+ya da bir sunucudan başka bir sunucuya falan bağlanırken,
+SSH protokolünü kullanarak direkt o bilgisayara erişim sağlayabilirsiniz.
+Eğer parolayı kullanacağını vesaire biliyorsanız.
+Şimdi bunların hepsi farklı amaçları var.
+İşte ne bileyim mail server'ı oluşturabilirsiniz, DNS oluşturabilirsiniz,
+işte HTTP portu 80'dir vesaire.
+Bunların hepsinin farklı amacı var.
+Ve hepsi aynı anda bir bilgisayarda ya da bir sunucuda çalışabilir.
+O yüzden hani hangi bilgi nereden geliyor, nereye gidiyor,
+bunları kontrol etmek zor olabilir.
+O yüzden portlar oluşturulmuş.
+İşte şunu diyebiliyoruz,
+yani port kapı demek 22 kapısından bu bağlantı gelecek.
+25 kapısından bu bağlantı gidecek.
+Şuradan şu gelecek falan gibisinden hepsini kategorize etmiş olabiliyoruz.
+Bunlar genelde hani çok bilinen portlar.
+Ezberlemenize kesinlikle gerek yok.
+Kullandıkça zaten aklınızda kalacak bazıları.
+Ve bu şekilde kullanılması da zorunlu değil.
+Ama genelde bunlar kullanıldığı için bu şekilde yazdım.
+Yani ne bileyim işte HTTP bir web sitesi oluşturuyorsanız,
+o sunucuda 80 portunu ve HTTPS 443 portunu açmanız gerekiyor.
+Şimdi 443 dediğimiz HTTPS yani secure HTTP.
+Hani bir web sitesine giderseniz yukarıda bir kilit işareti olur ya browserda.
+O kilit varsa demek ki bütün istekler, cevaplar şifrelenerek gidiyor demektir.
+Bu da HTTPS'dir, bu da 443 portunda çalışır.
+Eğer o kilit yoksa şifrelenmeden gidiyor demektir.
+O da 80 portunda, HTTP'de çalışıyor demektir.
+Bunları bilmenize veya ezberlemenize gerek yok arkadaşlar.
+Port nedir?
+Hani bilgiyi aldığımız kapıdır ve her servisin kendine has bir portu vardır.
+Bu bilgiyi bilmeniz gerekiyor.
+Yani siber güvenlik uzmanı olmak istiyorsanız ya da hacker olmak istiyorsanız.
+O sebeple bunları gösteriyorum, anlatıyorum şu anda.
+O yüzden hani biraz önce gördüğümüz portların bir anlamı var.
+Ve bol bol da kullanacağız ilerleyen bölümlerimizde de.
+Şimdi HTTP ve HTTPS arasındaki fark da önemli bu bölümümüz için.
+O yüzden de biraz bundan bahsetmek istedim kısacası.
+Şimdi portlar böyle ama gelelim esas konumuza.
+Şimdi man in the middle attack dediğimiz yani ortadaki adam, man in the middle, ortadaki adam saldırısı dediğimiz bir şey var.
+Burada hacker bilgisayar kendini ortaya konumlandırmaya çalışıyor.
+Ne demek istiyorum?
+Şimdi normalde nasıl işliyor internet işi?
+Ben evdeyim, bilgisayarım işte bir şeye bağlı modeme bağlı bir istek yapıyorum.
+Yani diyorum ki Google com'a git kardeşim.
+Şimdi bu bilgisayarım benim modeme bunu iletiyor.
+Diyor ki ya ben Google com'a gideceğim.
+Şimdi modem DNS sunucusuna gidiyor.
+Diyor ki ya Google com nerede?
+Hangi ip de kardeş?
+Bu ip de tamam.
+O ip'ye istek atıyor.
+Diyor ki bak ben sana gelmek istiyorum.
+Hani şey, cevapla beni diyor.
+Google bir cevap yolluyor.
+Cevabı alan modem de bu arkadaşa geri yolluyor.
+Diyor ki bu cevap da işte HTML kodunu, JavaScript kodunu yolluyor.
+O da tarayıcıda gösteriliyor sonuçta.
+Yani aslında bu modem üstünden gidip geliyor bütün şeyler.
+Paketler, bilmem neler, bilgiler.
+Ama diyelim ki ben de hacker'ım geldim bu modeme bir şekilde bağlandım.
+Yani işte zaten bağlıydım.
+Ben de bir şey istediğimde istek atıyorum.
+Modem bana cevabını veriyor.
+Şimdi ben bir şekilde kendimi ortaya konumlandırabilirsem.
+Yani bu adamları kandırabilirsem.
+Modemi diyebilirsem ki.
+Arkadaş ben aslında şuradaki bilgisayarım.
+Buradaki bilgisayara da diyebilirsem ki.
+Arkadaşım ben aslında modemim.
+Bu arkadaş beni bu bilgisayar sanırken.
+Bu bilgisayarda beni modem sanabilir.
+Böylelikle bu isteğini bana atarken.
+Ben onu modeme geri forwardlayabilirim.
+Modemden de cevabı aldığımda.
+Yine hacklediğim arkadaşa cevabı geri yollayabilirim.
+Bu benim ne işime yarar?
+Gelen istek, gelen cevap, giden istek neyse.
+Hepsi benim üstümden geçer.
+Böylelikle eğer ki şifreli değilse yollanan bilgiler.
+Yani HTTP protokolünde atıldıysa.
+HTTP'yizden öte.
+Ben bunların içerini de görebilirim.
+Bu adam bir parola, bir kullanıcı adı yazıyorsa da.
+Onları çalabilirim mesela hacker olarak.
+Ama bunu nasıl yapıyoruz?
+Yani ben nasıl bu arkadaşı kandırıyorum?
+Ne oluyor da?
+Bunlar bana inanıyor da beni ortada konumlandırıyor.
+Önemli olan o.
+Şimdi burada ARP Poisoning dediğimiz.
+ARP, ARP Poisoning dediğimiz.
+ARP zehirlenmesi dediğimiz.
+Bir protokolü, bir saldırı çeşidini daha doğrusu kullanacağız.
+Şimdi ARP dediğimiz olay aslında bir protokol.
+Şu şekilde yazılıyor.
+ARP şeklinde yazılıyor.
+Ve internetten de tabii ki bu tarz bilgilere bakabilirsiniz.
+Örneğin Google'a gidip direkt ARP şeklinde veya ARP Spoof şeklinde aratabilirsiniz.
+Spoof kandırmak demek arkadaşlar.
+Bu terimi kullandığımızı göreceksiniz.
+ARP Spoof veya bilmem ne Spoof, email Spoof.
+Genel olarak bir karşıdaki hacklemeye çalıştığınız kişiyi kandırmak için kullanılıyor.
+Burada ARP kandırması yapıyoruz.
+ARP zehirlemesi yapıyoruz.
+Ama aynı zamanda farklı durumlar için de kullanılabilir.
+Mesela email spoofing.
+Başkasından email geliyormuş gibi göstermek gibi kullanılabilir.
+ARP Spoof diye aratınca hep saldırılar çıkıyor herhalde.
+ARP protokolü diye aratalım.
+Tabii ARP diye aratınca da müzik çalgısı olan ARP çıkıyor.
+ARP protokolü diye aratalım.
+Bu aslında adres çözümleme protokolü.
+Adres Resolution Protokol.
+Kısaltılmışı da bu.
+ARP adres Resolution Protokol.
+Adres çözümleme protokolü.
+Bu hani bir saldırı çeşitli değil.
+Bu bir protokol.
+Bu bir kural bütünü.
+Aynı işte bilgi aktarımında nasıl kural bütünleri kullanıyoruz dedim biraz önce.
+Bu da bir kural bütünü bizim için kullandığımız ne işe yarıyor.
+İşte MAC adresle IP adresini birleştirmeye yarıyor.
+Aslında biraz önce gördüğümüz net discover bu işlemleri yaparken ARP isteği atıyor.
+ARP broadcast'a ARP yayını yapıyor şeyin içerisinde.
+Ne denir ona?
+A'ın içerisinde network'in içerisinde.
+Ve bana geri kalan tablo olarak şey gösteriyor.
+Ne denir ona?
+Birleşimini işte IP adres ile MAC adresinin birleşimini gösteriyor.
+Buraya bakıyorum hani başka bir şey var mı?
+Değişik bir şey var mı?
+Vesaire diye.
+Burada da ARP spoofingten bahsedilmiş.
+İşte bunun saldırısı var diye.
+Burada işlem şöyle işliyor aslında.
+Burada çok uzun bir şekilde anlatmışlar ama hani who has diye bir olayı var.
+Şöyle göstereyim mesela.
+Who has.
+Belki burada daha düzgün bir şekilde görseller içerisinde çıkacaktır diye düşünüyorum.
+Şuradan bakalım.
+Herhangi bir görseli gösteriyorum.
+Who is diye de geçebilir.
+Who has veya who is.
+İşte ben mesela yayını yapıyorum ya.
+ARP yayını yapıyorum net discover çalıştırdığımı düşünün.
+Aslında tek tek o a şeyi yapılıyor.
+İşte 192.168.52.1 kim?
+52.2 kim?
+52.3 kim gibi MAC adresleriyle de o a da kiler cevap veriyor.
+Böylelikle biz IP ve MAC adresini eşleştirmiş oluyoruz.
+Ama ARP protokolü bu böylelikle bize eşleşme geliyor.
+Fakat burada bir açık var güvenlik açığı var.
+O da şu şimdi herhangi bir kişi soru sorarsa yani bizim örneğimizde mesela.
+Modem soru sorarsa işte bu kim diye tamam mı?
+Eyvallah.
+Bu soru sorarsa çok güzel cevabı gelir.
+Ama sıkıntı şu güvenlik açığı şu.
+Soru sormadan da cevap alabiliyor.
+Soru sormadan da cevap alabiliyor.
+Ve bu bizim için tabi ki bir güvenlik açığı oluşturuyor.
+Şöyle yapalım tekrar büyütelim bunu.
+Bu güvenlik açığı da şu.
+Ben hacker olarak durduk yerde hiç soru yokken gidip modeme şunu diyebiliyorum.
+Kardeş benim MAC adresim bu.
+IP'im de bu.
+Yani şu IP bana ait diyebiliyorum.
+Ve böylelikle bu arkadaşın IP'sini söylersem tabi ki modeme.
+Beni bu bilgisayar sanıyor modem.
+E modemin de IP'sini biliyorum.
+Net Discover'da çıkıyor sonuçta.
+Enmap'te de çıkıyor.
+Gidip buradaki bilgisayara da dersem ki ben modemim.
+İşte 10.0.2.1'im ben.
+Buna da gidip 10.0.2.6'im ben dediğimde.
+Bu arkadaş beni bu makine sanarken bu arkadaş da beni modem sanıyor.
+Böylelikle bu isteklerini bana atıyor.
+Bu da cevaplarını bana yatıyor.
+Böylelikle ben ortaya geçiyorum.
+Art Protocol'un da bu zafiyet bulunmuş.
+Tamam mı?
+Ve işte hemen o zafiyet sömürülmüş.
+Yani bu zafiyeti kullanarak bir saldırı çeşidi ortaya çıkmış.
+Bu saldırıyı biz ortadaki adam Man in the Middle saldırısı diyoruz.
+Bu saldırıyı yapmanın ve gelen gidenceyi paketleri cevapları bilmem nere okumanın
+bir sürü yolu var arkadaşlar.
+O yollar üstünde birazdan geçeceğiz merak etmeyin.
+Ama genel olarak teorisini anlamamız için bunun üstünde uzun uza diye durmak istedim.
+Süper.
+Şimdi burada duralım bir sonraki dersimizde hemen ilk saldırımızı yapalım.

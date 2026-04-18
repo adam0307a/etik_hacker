@@ -1,0 +1,107 @@
+Evet arkadaşlar şimdi gelelim esas bu C Tool Kit'in ya da C Tool Kit'in bence işe yaradığı kısma.
+Ama tabi ki siz diğer modüllerinde deneyebilirsiniz.
+Hani bu Spear Fishing Attack vs. belki sizde çalışıyordur ama şu an ben denediğimde çalışmıyor.
+O yüzden de çalışmayan bir şeyde çok üstünde durmak istemedim ama siz kendi zamanınızda deneyebilirsiniz.
+En azından çalıştığını düşündüğüm bir şeyi göstereceğim.
+Bunu gösterirken de şunu söylemekte fayda var.
+Bunu bu şekilde yapmak zorunda değiliz ki farklı şekillerini önceki bölümlerde gördük.
+Mesela Instagram hesaplarının çoğunlukla nasıl hacklendiğini hackerlar tarafından gördük.
+Sosyal mühendislik yönüyle bir web sitesi hazırlanıyor.
+O web sitesine insanlar kullanıcı adı parolasını görünce girince hackerın karşısına başka bir hesaptan düşüyor.
+Şimdi burada bunu bu araçla yapacağız.
+İşte Gmail için, Twitter için, farklı şeyler için yapabiliyoruz.
+Nasıl yapıyoruz mesela ikinciye gelelim.
+İki diyorum şu anda yine hani web site saldırı vektörlerinin içerisine gireceğim.
+Burada diyor ki web sitesiyle ilgili yapabileceğiniz her şey anlatılıyor.
+Yani neler yapabilirmişiz işte browser'da exploit edebiliyoruz ama biz zaten beef biliyoruz gerek yok vesaire.
+Hani birçok farklı şey burada bize gösteriliyor ve açıklanıyor.
+Bizim burada odaklanacağımız credential harvester dediğimiz,
+yani kullanıcının credential'i yani kullanıcı adı ve parolasını çalma üstüne olan modülü göreceğiz.
+Bunu tekrar söylüyorum.
+Üstüne basa basa hani izniniz olmadan, arkadaşınıza bile yatsanız yapsanız suç olarak sayılıyor.
+TCK'ye göre o yüzden bunu mutlaka ve mutlaka eğitim amaçlı kullanmanız gerekiyor.
+Şimdi üçüncüye tıklıyorum.
+TCK sizde başka sırada olabilir adı değişebilir zaten buradan ne olduğunu çok rahat bir şekilde anlarsınız diye düşünüyorum.
+Enter'e basıyorum.
+Şimdi iki tane üç tane daha doğrusu bize seçenek veriyor.
+Biri diyor ki benim hazır template'larım var yani hazır temalarım var ister onu kullan diyor.
+İster bana bir site söyle ben onu klonlayayım direkt diyor.
+Ya da diyor custom import yani daha önceden senin hazırladığın bir HTML falan varsa onu kullanabiliriz diyor.
+Şimdi site'yi klonlamak her zaman işe yaramıyor arkadaşlar niye?
+Mesela twitter.com diyorsunuz ama twitter.com'a gidince genelde direkt bir kullanıcı adı parola soran bir şey çıkmıyor.
+Ayrı şeyler çıkıyor karşımıza o yüzden bunu hazır template'larıyla yapmak daha kolay oluyor.
+Ama bir şey klonlamak isterseniz bu ikinci seçeneği de kullanabiliyorsunuz.
+Ben şimdi hazır template'lar üstünden gideceğim.
+Bir diyorum.
+Buraya dediğimizde şimdi karşımıza şöyle bir şey çıkıyor.
+Diyor ki ben sana bu şeyi kullanacağım işte neyi artık gmail mı twitter mı neyse template'dan seçtiğin şeyi kullanacağım.
+Kullanıcı diyor parolayı ve email'ı girince nereye yollayayım onu geri diyor.
+Şimdi ben buraya normal lokal ip adresimi yazarsam çalışır ama sadece lokalde çalışır.
+Test amaçlı bu şekilde yapabilirsiniz.
+Ama hackerlar ne yapıyor?
+Hackerlar bunu dışarıya açmak için yine işte engrok gibi tünel servislerini kullanabiliyor.
+Bakın biz bunu zaten hdml'ini bilmem nesini javascript'ini hazır bir şekilde daha önce web servise yükleyerek işte bir yerden bir sunucu oluşturup oraya yükleyerek yapmayı gördük.
+Bu yaptığımız tamamen opsiyonel tekrar diyorum.
+Hani bu çalıştı çalışmadı yapamadım beceremedim ay hacker olamadım öyle bir durum yok.
+Tamamen örnek olması amaçlı öğrendiklerimizi pekiştirmek amaçlı gösteriyorum.
+O yüzden belki çok hoşunuza gider belki hiç hoşunuza gitmez bu saldırı tipi kullanmak zorunda değilsiniz.
+Hele ki izinsiz kesinlikle kullanmamanız gerekiyor.
+Ama o sebeple daha önce bu bölümde indirdiğimiz engroğu kullanmamız gerekiyor.
+Şimdi ben cd download'un içine gireceğim.
+Bir yeni bir terminal yeni bir tab açayım en iyisi direkt oradan girmeye çalışayım.
+Daha kolay olacaktır çünkü ben download'un içine koymuştum diye hatırlıyorum engroğu ama optun içindeyim.
+Şöyle bir route'a gideyim cd route diye benim download'um orada olmalı.
+Aynen engroğu ben buraya koymuşum.
+Şimdi engrok daha önceden nereye indirdiyse sizin de o klasöre gitmeniz gerekiyor.
+Sizde route yoktur başka bir şeydir nereye koyduysanız orayı bulmanız gerekiyor açıkçası.
+Engroğ kullanmayı görmüştük ve daha önceden başka bir porta gelen başka bir işte ne bileyim 44 44 portuna gelen bilgiyi kendimize yönlendirmek için kullanmıştık.
+Şimdi ise ben ne yapacağım biliyor musunuz ben ve web servisimi dünyaya internet açmak için kullanacağım.
+Şimdi web servisten kastım nedir?
+Bizim normalde şu anda kendi içimizde daha bakın burayı tamamlamadım hiçbir şey yazmadım ama bir web servisimiz var.
+Yani hatırlarsanız service apache 2 start dediğimizde bizim bir web servisimiz başlıyor ve işte ip adresimiz neyse ip konfig if konfig diyeyim 192.168.1.103.
+İşte benim normalde şu anda ne varsa web servisimde işte standart şey varmış apache varmış veya burayı değiştirdiyseniz sizde o çıkıyordur.
+Hani bunu sadece lokalden erişebiliyorlar şu anda yani benim virtual box'ımdan erişebilirler şu anda kimse buna erişemez.
+Ama ben engroğ kullanırsam buraya yeni bir adres tanımlayıp buna bütün herkesin internete bağlı herkesin erişmesini sağlayabilirim.
+Burada yapacağımız işlem de setoolkit işte ne işe yarayacak burada twitter'ın şeyini gelip benim web servisimin içine koyacak.
+Ben de onu insanlara açacağım insanlar da oradan kullanıcı adı parolasını girdiğinde bana geri verecek.
+O yüzden ip adresi buraya lokal adresimi yazmak yerine engroğun bana verdiği adresi yazmam gerekiyor.
+Engroğun bana verdiği adresi de şöyle göstereyim engroğ gidersek zaten engrok.io muydu com muydu neydi.
+Buradan indirmeniz gerekiyor dediğim gibi eğer indirmediyseniz mutlaka çalıştırmanız daha önceki bölümleri izlemeniz gerekiyor.
+Zaten direkt ana sayfada bile nasıl kullanıldığı gösteriliyor yani engrok işte HTTP hangi portta çalıştıracağımızı yazmamız yeterli.
+Şimdi buradaki şey setoolkit 80 portunda yani default HTTP portunda çalıştırıyor arkadaşlar web servisini.
+Zaten başka bir yerde çalıştırırsa size gösterecektir o portu ama 80 portunda çalıştırıyor yani en azından senelerdir.
+O yüzden 80 portunda denemenizde bir sakınca yok.
+Kısacası şunu yapmanız gerekiyor engroğ bulduğunuz değil mi işte nokta sılaç engrok dediniz.
+HTTP 80 bunu yazmanız yeterli nokta sılaç engrok HTTP 80 engroğun olduğu klasör içerisinde bunu yapıyorum.
+Enter'a basıyorum şimdi bu 80 portunu dışa açıyor bütün dünyayı açıyor ve şöyle bir adres veriyor bana artık bu adrese girildiğinde yani şuradaki adrese girildiğinde.
+Bu HTTPS ile de olabilir HTTP ile de olabilir fark etmez bizim web servisimize erişecek insanlar şuraya bir onu yapıştırmaya çalışayım enter'a basayım.
+Bakın artık buradan erişiliyor ve bu sadece burada değil yani işte birazdan kendi bilgisayarıma da gidersem telefonumdan da girersem başka bilgisayardan da girersem artık bu gözükecek bende.
+Ama ben bunun gözükmesini değil de işte Twitter'ın veya Gmail'ın ne hangi parolayı hedefleyeceksek onun gözükmesini istiyorum.
+O yüzden bu bir açık dursun yani şu terminali kapatmayın bu açık çalışa dursun bunu alıp buraya vermemiz lazım.
+Fakat şöyle bir durum var şimdi buraya bakacak olursanız bize diyor ki IP adres ver kardeşim diyor.
+Bizde ise IP adres yok böyle bir adres var değil mi?
+O yüzden ben bunun IP adresini bulmam lazım internet'teki kaynaklarda bunu verseniz de yani bunu gelip buraya yapıştırsanız da olur diyor.
+Fakat benim çok aklıma yatmayan bir durum buraya direkt IP adresini vereceğiz IP adresini verince çalışmazsa eğer bu şekilde hani direkt adresi vererek de deneyebilirsiniz.
+Bunun IP adresini almak için yeni bir terminal açıyorum ve oraya bir ping atıyorum.
+Şu şekilde direkt buraya ping atabilirsiniz.
+Atamadık şöyle HTTP ve slash'ları falan silip sizde adres tamamen farklı gözükücektir doğal olarak ne gözüküyorsa ona ping atmanız gerekiyor.
+Ve bakın IP adresi karşıma çıktı 3.13.191.225 bunu kopyalıyorum.
+Ve gelip buraya yapıştırıyorum arkadaşlar sizde IP adresi farklı olacaktır önemli değil Entra basıyorum süper artık cevaplar buraya gelecek bana gelecek diyor.
+Tamam hangisini kullanayım diyor üçten teması varmış sizde farklı seçenekler gözükebilir işte Google'ı kullanacağım ben mesela iki diyorum.
+Google kullanıyorum sonra da diyor ki apaçı çalışıyor diyor biraz önce çalıştırmıştım sizde belki apaçı çalışıyor gözükmüyordur ama çalışıyorsa yes deyip apaçıyı kapatabilirsiniz.
+Apaçıyı kapatıp tekrar kendi şeklinde hazır hale getiriyor.
+Şimdi deneyelim bunu nasıl deneyeceğiz yine şu adresi alalım.
+Bir buradan girmeye çalışalım bakalım gerçekten şey gözüküyor mu web sitesi gözüküyor mu şu anda gözükmüyor apaçı çalıştığı için olabilir öyle bir sıkıntı çıkmış olabilir.
+Şöyle yapalım arkadaşlar kontrol C yapalım bunu bir kapatalım baştan yapacağız hepsini ama kısa sürecek merak etmeyin.
+Service apaçı to stop diyorum apaçıyı durduruyorum sonra gelipse toolkit'i tekrar açıyorum.
+Ben hani örnek olması için göstermiştim ama o işleri karıştırmış sosyal mühendislik saldırısı diyorum web site saldırısı diyorum credential harvester diyorum web template diyorum.
+Buraya biraz önce bulduğum ip adresini yazmam yeterli şunu alıp yapıştırıyorum.
+Şöyle tekrar etmiş olduk hepsini de paste diyorum ondan sonra Google diyorum entrabasıyorum ve çalışmaya başlıyor.
+Şu anda tekrar deneyelim şunu bir kopyalayalım gelelim buraya yapıştıralım bakalım gerçekten görmeye başlayacak mıyız arkadaşlar Google.
+Bu arada cash'den okuduğu için de olabilir şunu bir kapatıp tekrar açıp bir şey veya şey temizleyip nedenir ona history'i temizleyip de bakabiliriz.
+Çünkü şu an hala gördüğünüz gibi şeyi gösteriyor kontrol re yapayım evet cash'den oluyormuş arkadaşlar bir yenilediğimde kontrol re yaptığımda doğru halini göstermeye başladı.
+Bakın bizim viktimiz yani kurbanımız girdiğinde bunu görecek email ve parolasını girip saynına basarsa bize düşecek olayımız bu.
+Peki şimdi bir de şunu söylemiştim bu setulkit'in email'ı çok düzgün çalışmıyor ben size çalışan bir halini göstereceğim demiştim.
+Göstermeme gerek yok yani normal bir herhangi bir email'dan da atabilirsiniz ama en azından bunu görmeniz güzel olur diye düşünüyorum.
+O yüzden şimdi çalışan bir şeyimiz var kurbanımıza birazdan bunu atacağız bakalım kurbanımız yiyecek mi bunu ve email'a atacağız arkadaşlar.
+O sebeple burada duruyorum bir sonraki dersimizde email'ı nasıl fake bir şekilde yollarız onu göreceğiz.

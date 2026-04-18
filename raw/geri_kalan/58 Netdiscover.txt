@@ -1,0 +1,170 @@
+Arkadaşlar merhaba. Şimdi bu bölümümüzü itibariyle A içi saldırılara odaklanacağız.
+Önceki bölümlerde yine A ile ilgili, network ile ilgili bir çok temeli öğrendik.
+Bütün bu bölümlerin amacı aslında size network temellerini doğru düzgün öğretebilmek.
+Yani bir etik ekrilik ya da siber güvenlik yolunda network ile ilgili A içi bağlantılarla ilgili bir çok şeyi öğrenmeniz gerekiyor.
+Ve temellerin sağlam olması gerekiyor.
+İlerleyen bölümlerde network ile ilgili teorik bilgiler de edineceğiz.
+Fakat şu anda eğlenceli bir şekilde bunları öğrenmeye çalışıyoruz.
+Burada öğreneceğimiz protokoller, burada öğreneceğimiz saldırılar, burada öğreneceğimiz bir çok farklı bilgi de sizin kariyeriniz boyunca etik ekrilik, siber güvenlik artık ne kariyeri yapacaksanız hepsi boyunca karşınıza çıkacak emin olun.
+Şimdi ne yapacağız?
+Örneğin bir A bağlandık, bir kablosuz A bağlandık diyelim ya da bir şirket A'na bağlandık.
+Kablosuz A'ları hacklemeyi gördük mesela diyelim ki bağlandınız ya da hacklemediniz yani herhangi bir restorana, otele bir şeye gittiniz, ortak bir A bağlandınız.
+Parolayı biliyorsunuz zaten ya da bir şirkette bir yere bağlandınız.
+Ve o A'daki diğer bilgisayarları nasıl hackleyebilirsiniz?
+Burada ne tarz bilgileri kendiniz okuyabilirsiniz bunun üstünde konuşacağız.
+Bu şekilde tamamen pratik yine.
+Şimdi bunu simüle edebilmek için tabii ki bir kaç yol var.
+Bir, kablosuz A'mız varsa yani Wi-Fi kartımız varsa bağlayıp Kalinüksü direkt yine modeme bağlayabiliriz.
+Ama olmayabilir.
+Hani almak zorunu değil demiştik önceki bölümlerde.
+İki, kendimiz zaten VirtualBox'ımız var.
+İşte Windows gibi bir tane makineyi açarak, kurban bir makineyi açarak hem Kalinüksü hem Windows'u aynı A'a koyabiliriz.
+Sanki aynı kablosuz A bağlanmışçasına ikisini de aynı Net Network'e koyabiliriz.
+O sebeple burada Net Network'u kullanacağız.
+O sebeple öncelikle Windows'ta geliyorum.
+Ayarlardan yine Net Network'un seçili olduğundan emin oluyorum.
+Ayarlarım aynı bu şekilde yapılı.
+Kalinüks de hangisini kullanıyorsanız artık fark etmez dediğim gibi biz zaten Linux kullanmayı biliyoruz.
+Aynı Net Network'ta olduğundan emin oluyorum.
+Ve bunların ikisini aynı anda çalıştıracağım.
+O yüzden start'a basıyorum önce bir Kaliyi çalıştırayım.
+Şimdi ikisinin de aynı A'da olduğu çok önemli arkadaşlar.
+Dediğim gibi bütün olayımız zaten aynı A üzerine.
+Bu arada tabii bu VirtualBox'ın güzelliği.
+Yani biz ilerleyen bölümlerde mesela dış A saldırılarını da göreceğiz.
+Web sitesini nasıl ekleriz vs. bu tarz konularda da konuşacağız.
+Bu arada parolama falan gireyim.
+Ama mesela aynı Net Network'ta kullanabiliriz yine simüle etmek için.
+Mis gibi özellik veriyor VirtualBox bize.
+Sanal bir A oluşturup.
+Böylelikle aynı A'da nasıl saldırı yapabiliyoruz vs. hepsini test edebiliyoruz.
+Açmışken şunu bir Türkçe de yapayım arkadaşlar.
+Bir de burada yine bütün işlemlerimizi root'ta kullanacağız.
+O yüzden root'a geçiyorum.
+Eğer zaten root olan makinayı kullanıyorsanız sorun değil.
+Root'ta olduğunuzdan emin olun yeter.
+Süper şimdi bir de Windows'u çalıştırayım.
+Geldim Windows'u da açtım.
+Zaten Windows'umuzu yüklemiştik.
+Yani aynı A'da olduğundan emin olsanız yeter.
+Ve yine en başta konuştuğum gibi Windows 10'muş 11'miş 7'miş 20'miş hiçbir şey fark etmez.
+Sanal bir makina kurban bir makina olarak kullanacağımız için.
+İşte içinde ne olduğu falan filan bizi hiç ilgilendirmiyor arkadaşlar.
+Şöyle bunu da açayım çalışıyor hale getireyim.
+Ondan sonra işlerimize dönelim.
+Şimdi öncelikle mesela şu an biz biliyoruz Windows'um var burada bir tane.
+Burada da Kali Linux'um var.
+Sonuçta sanal A'dayız biliyoruz.
+Ama diyelim ki bilmiyoruz.
+Mesela bağlandığınız dediğim gibi bir A'yı eklediniz.
+Wi-Fi kartınızla wireless bir A'yı eklediniz.
+Bağlandığınız ya da dediğim gibi herhangi bir A'dasınız.
+Bağlandığınız Kali Linux'ünüzle.
+Hani o A'da başka hangi bilgisayarlar var nasıl öğreneceksiniz.
+O A'ı nasıl haritalayacaksınız.
+Önemli olan bu.
+Şimdi bunu öğrenmemiz gerekiyor.
+Bunun için de Net Discover dediğimiz bir aracı kullanacağız.
+Net Discover şu şekilde yazılıyor.
+Fakat Net Discover'a geçmeden önce bizim anlamamız gereken bazı konular var.
+O da ifconfig.
+Ifconfig çalıştırdığımda bir kere zaten IP adresimin ne olduğunu burada görüyorum.
+10.0.2.15
+Ara yüzümün ne olduğunu görüyorum.
+ETH 0.
+Netmask'imin ne olduğunu görüyorum.
+Broadcast'imin ne olduğunu görüyorum.
+Netmask'in detaylarını ilerleyen bölümlerde uzun uzadıya öğreneceğiz.
+Vesaire.
+Ama önemli olan şunu görüyorum.
+Demek ki benim 10.0.2.15 IP'sinde burada bir şeyim var.
+Bilgisayarım var.
+Diğer bu a'da olanlar da 10.0.2.1.2.3.4.5.
+Vesaire olabilir.
+Ama hangisinde var, hangisinde yok, ne cihazlar var vesaire.
+Bunlarla ilgili bir fikrim yok.
+Bunu anlayabilmek için öncelikle şuradaki IP adresimi bilmem gerekiyor.
+Tamam buldum.
+Mesela Wi-Fi kartımla bağlı olsaydım ifconfig çalıştırdığımda burada wlan0 yazım.
+Aynetimde de 192.168 falan olabilirdi.
+Fark etmez 10.0.2.15'le de yaparım.
+İşte 192.168 1.24'le de yaparım.
+Hiç fark etmez.
+IP adresini bileyim yeter.
+Şununla başlayacağım bildiğim benim için yeterli olacaktır.
+Şimdi Netdiscover'u çalıştıracağız ve bu bizim için a'daki bütün cihazlara bir istek yollayacak.
+Bu isteğin detaylarını da göreceğiz.
+Ondan sonra teorik kısımda da.
+Bu istek aslında bizim için MAC adreslerini ve IP adreslerini eşleştiren bir tablo ortaya çıkaracak.
+Netdiscover'un kullanımı şu şekilde.
+Tire IDEEP yani EDIEEP interface'i yani ara yüzümüzü yazıyoruz.
+ETE 0.
+Wi-Fi kartım bağlı olsaydı ve onunla birlikte bir test yapsaydım buraya wlan0 yazacaktım.
+Ama şu anda ETE 0 yazıyorum.
+Sonra range'i yani hangi IP range'ini hangi IP aralığını tarayacağız ve hangi IP aralığına istek atacağız onu görüyoruz.
+Şimdi burada yazacağım 10.0.2.0.24.
+Bu ne demek?
+10.0.2.0'ı biliyorum.
+Çünkü neden?
+Şuradan yeni bir tab açayım.
+Ifconfig çalıştırdığımda 10.0.2'yi biliyorum zaten.
+10.0.2 oradan geliyor.
+0.0.0.24 ise 0'dan 24'e kar olanları değil 0'dan 255'e kar olan bütün IP range'ini tara demek.
+Buna CIDR gösterimi yani şöyle yazılıyor CIDR gösterimi deniyor.
+Bunun detaylarının neden böyle olduğunu ve şurada çıkan netmask ile ilişkisini öğreneceğiz dediğim gibi teorik kısımda.
+Ama şu an için bilmeniz gereken 0.0.0.24 yazdığımda bu IP aralığındaki tüm cihazları tarayacak.
+Hani tek tek 0.1.2.3.4.5.6.7.8.9.10.255.256'e kar yazmamak için bu şekilde bunu yapabiliyoruz.
+Şimdi en sonunda da trece 10 yazıyorum.
+Bu 20 de olabilir 100 de olabilir 200 de olabilir.
+Bu kaç kere istek atılacağı.
+Eğer bir şey yazmazsak bir kere atıyor ve bir kere attığında bazen bulamayabiliyor.
+O yüzden trece 10 eğer çalışmazsa trece 50 100 falan deneyebilirsiniz.
+Fark etmez.
+Şimdilik ben 10 deyip geçiyorum.
+Yani komutumuz bu netdiscover.it 0.0.0.192.168.0.0.24 yazacaktık.
+Yani son oktat burada değişmeyecekti.
+Ve 10 kere atacağız bunu.
+Enter'a basıyorum.
+Enter'a bastığımda şu an benim için taramaya başlıyor.
+Ve hemen gördüğünüz gibi bazı sonuçlar çıkartıyor.
+Bu 10 yaptığım için 10 kere atacak.
+Hani bitmesi biraz uzun sürebilir.
+Fark etmez bittiğinde yani şurada sonuçları gördüğünüzde ctrl c'ye basarak durdurabilirsiniz.
+Ve gelen sonuçları görebilirsiniz.
+Bakın ip adresiyle mac adresi eşleşmesi yapıyor bu cihaz.
+Bu cihazın yaptığı iş bu.
+Diyor ki 10.0.2.1 genelde modemimiz, router'ımız ilk ip adresini alır.
+Yani 0.1'i alır.
+Bu bizim modemimiz.
+Ama tabi ki modem dediğimiz şu anda virtualbox'ın kendisi net network'tan aldığımız için.
+Eğer ki gerçekten wireless kartımla bağlı olsaydım yine modem olacaktı.
+Burası 192.168.0.1 olacaktı mesela.
+Yine onun mac adresini görecektik.
+İkincisi burada işte bunların hepsi bu arada şeyle ilgili virtualbox ile ilgili.
+Yani şu an ağamızda bir sürü şey yok.
+Ama şu 0.6 dediği büyük ihtimalle bizim windows'umuz.
+Ifconfig çalıştırdığımızda burada zaten bizim 15 olduğumuzu biliyoruz.
+15'i ayrıca hani virtualbox'ın kendi ıvır zıvırları hariç.
+10.0.2.6 diye bir şey var.
+Bu da windows olmalı.
+Kontrol etmek için windows'a gidebilirim.
+Ve burdan windows tuşuna tıkladıktan sonra cmd yazabilirim.
+Cmd command prompt yani komut istemcisini açacaktım.
+Bu windows 11'de de farklı değil arkadaşlar.
+Burada da ipconfig yani ifconfig değil windows'da ipconfig.
+Şeyimiz komutumuz ipconfig yazıp enter'a basabiliriz.
+Bakın 10.0.2.6 olduğunu görüyoruz.
+Ve burada default gateway yani internet çıkış adresimizin 10.0.2.1 olduğunda gösteriyor zaten bize.
+Normal bir sızma testi gerçekten bir hekleme yapsaydık.
+Gidip kurban makinaya abi bir ipconfig yaz da adresine bakayım diyemezdik.
+Ama şu anda test yapıyoruz deniyoruz.
+Ama olayımız buymuş demek ki netdiscover bunu gösteriyor.
+Önemli değil netdiscover çalışmazsa ne yapacağımızı da şimdi bir ders sonra göreceğiz.
+Ama gördüğünüz gibi netdiscover gayet düzgün bir şekilde çalışıyor arkadaşlar.
+Şimdi burada duralım.
+Tabi yavaş yavaş giriş yapıyoruz.
+Bunları aldıktan oldu diyebilirsiniz.
+Merak etmeyin göreceğiz.
+Bir cihaz daha var bir aracımız daha var.
+Bu tarz bilgileri alabileceğimizi onu da görelim.
+Ondan sonra saldırı kısımlarına yavaş yavaş gireceğiz.

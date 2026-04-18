@@ -1,0 +1,48 @@
+Arkadaşlar merhaba. Şimdi son olarak artık kendi ağamızı ya da kendi evimizdeki
+ağa kendi iş yerimizdeki ağa yani sorumlu olduğumuz kablosuz ağaları nasıl daha güvenli
+hale getirebiliriz bir de bunu konuşalım. Aslında zaten bir önceki yani üç bölümü
+izleseydiniz izlediyseniz eğer kablosuz ağlara bilgi topladığımız saldırı yaptığımız
+işte paralolarını kırdığımız zaten hemen neler yapılması gerektiğini anlıyorsunuz
+diye düşünüyorum ama yine de bir üstünde geçelim. Ben yine kendi modem ara yüzüme girdim.
+Burada daha önce size gösterdiğim gibi yani herkesin kendi modem ara yüzü farklıdır
+büyük ihtimalle. Ama benimki böyle diğerlerinde de hani şu zamankar bir çok farklı modem
+ara yüzünü gördüm. Hemen hemen aynı ayarlar var. En azından ayar isimleri aynı hani
+şuradaki görüntüler falan farklı da olsa. Burada ne dikkat edebiliriz. Birincisi tabii ki hani web
+kullanmamak zaten hani web etkin gelmiyordur ama aklımızda olsun olur da bir yerde bir şeyde
+karşılaşırsak o ağın güvenli olmadığını bilelim. Hala bazı ülkelerde kullanılıyor dediğim
+gibi yarı yarı karşılaşıyoruz. WPA2 kullanabilirsiniz direk kendi şeyinizde ev anızda.
+İkincisi height broadcast diye bir yer var. Bu yayını saklıyor eğer bunu seçerseniz ama
+bu yayını saklamak hani mesela bir kişi telefonunda arattığında şey çıkmıyor. İşte
+efendime söyleyeyim. Neyse adı Academy Club diye gözükmüyor. Sadece ismi biliyorsanız katılabiliyorsunuz
+ama bunlar zaten hani Airmonenci ile veya aerodampla yaptığımız taramalarda monitör modda çıkıyor.
+O yüzden hani bu çok hackerlardan korunma yöntemi değil. O sebeple de çok da bir işine
+geleceğini sanmıyorum. O sebeple de yani yayını gizlemek çok büyük bir şey olmaz açıkçası.
+Çok büyük bir önlem olmaz. Onu söyleyelim. Üçüncüsü burada parolanızı olabildiğince uzun ve
+karışık yaparsanız biraz önce gördüğümüz gibi hani kırması o kadar zorlaşır. Crunch'da bir
+şeyler yapılabilir veya hazır word listlerle saldırı yapılabilir. Hani bunlar olur ama ne kadar
+karışık gerçekten o işte listelerde word listlerde olmayan parololar seçerseniz kırılma
+ihtimali o kadar düşer arkadaşlar. O yüzden çok basit parololar kullanıyorsanız mutlaka onu
+geliştirin. İşte büyük harf küçük harf özel karakter vesaire ekleyin ve biraz önce paylaşılan
+word listlerde geçiyor mu parololarınız. Bir bakın. Böylece daha güvenli bir ağa gelebilirsiniz.
+Bu bölümü beğendiyseniz ileri seviye etiket kırılık kursu var. Yani seviye iki A içi saldırılara
+sadece odaklanıyoruz. Bir sonraki bölümümüzde gördüğümüz saldırıları da tabii ki kapsıyor.
+Amacımız hem A içi saldırılarda uzmanlaşma yoluna gitmek hem de siber güvenlik bilgilerimizi
+arttırmak. O ileri seviye eğitime de bakmanızı tavsiye ederim. Sonrasında başka konularda daha
+seviye eğitimler de mevcut. Onları da vakti gelince konuşacağız. Son olarak belki şundan
+bahsedebilirim. Bir de VPS dediğimiz bir modül var. Bu nasıl kullanılıyor? Ne için kullanılıyor?
+Söyleyeyim. Hani mesela işte printerların kablosuza bağlanması için veya işte başka cihazların
+kablosuza bağlanması için kullanılabiliyor. Bu kullanılmıyorsa kapatmanız tavsiye edilir.
+Ben kullanıyorum. O yüzden açık. Bu VPS'e de hani kendi ara yüzünüzde nerede ulaşırsınız bilmiyorum.
+Tekrar arayıp şey sorabilirsiniz. Ne denir ona? İnternet sağlayıcınıza sorabilirsiniz. Benim ara
+yüzümde VLAN aksesinin içinde görülüyor ve ben kullanıyorum. Butonla açık bir şekilde. Bunun bir de
+pinle çalışanı var. Pin de şu. Yani normal pin numarası. Dört tane değil numara bankamatik kartımıza
+veriyoruz. Eğer ki pin numarasıyla VPS'i etkin hale getirirseniz bazı araçlar kullanarak yine buraya
+saldırı yapılabiliyor ve açıkçası Dictionary'dan daha kolay hale geliyor. Çünkü sadece dört
+taneli birçok şey deneniyor. River diye bir araç var. Bu saldırı çoğu zaman çalışmaz. Çünkü çoğu
+kişi de zaten pinli bir şekilde VPS açık değildir. İleri seviye eğitimde bunları da görüyoruz ama
+tamamen genel kültür olarak görüyoruz. Çünkü çok büyük ihtimalle böyle açık bir şey bulamazsınız.
+Ama olur da yanlış bir konfigürasyon varsa pinle kullanmanızı tavsiye etmem. Push butonla
+kullanabilirsiniz. Eğer ihtiyacınız varsa yoksa komple kapayabilirsiniz. Eğer daha önce hiç
+görmediyseniz VPS ayarının büyük ihtimalle kapalıdır sizden. Ya da internet sağlayıcınızı arayıp
+ne VPS'im açık mı, açıksa kapayın diyebilirsiniz. Süper daha güvenli olmayı da konuştuk. Şimdi
+hemen bir sonraki bölüme geçelim ve A içi saldırıları üstüne gidelim.

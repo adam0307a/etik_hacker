@@ -1,0 +1,50 @@
+Evet, temel komutları gördük arkadaşlar. Meter, filter de. Şimdi çok önemli bir konuyu işleyeceğiz.
+Bu yüzeysel geçmek istemediğim bir konu olduğu için ayrı bir ders yaptım.
+PS yazarsanız size prosesleri gösterecek.
+Hacklediğiniz bilgisayarda çalışan prosesleri, çalışan programları, hepsini görebileceksiniz.
+Şimdi bu neden önemli anlayacağız. Bunu bir büyütelim.
+Daha iyi görelim çalışan bütün prosesleri, çalışan bütün işlemleri hacklediğimiz bilgisayarda.
+Gördüğünüz gibi aslında çalışan tüm programların bir listesi bu.
+Yani Windows'ta ctrl alt delete yapıp tasklerden çalışan programlara bakmak gibi bir şey.
+Ve burada tüm Excel dosyalarını çalışan tüm programları yanında idleri ile beraber görüyoruz.
+Yanında bu işlemcilerimde proses idleri var.
+Hangi dosya çalışıyor, hangi id de çalışıyor vesaire hepsini görüyoruz.
+İşte Winzip çalışıyor, Memory çalışıyor ve gördüğünüz gibi burada bizim backdoorumuz da çıkıyor.
+KerkneyPayload.exe de çalışıyor.
+Şimdi mantıken adamın bir açıp sistemde benim bilgisayarımı kasıyor veya internet bağlantımı ne kullanıyor diye baksa ve bunu görse bu sefer gerçekten şüphelenebilir.
+Ve nerede olduğu da gözüküyor. Gördüğünüz gibi download'un altında konumlandırılmış olarak görüyoruz.
+Adam ne yapar gider bunu siler kapatır baştan çalıştırır vesaire bizim session'ımızı kapatıp bağlantımızı koparmak için elinden geleni yapar.
+Fakat biz bunu bir yere gizlemek istiyoruz.
+Yani alacağız KerkneyPayload.exe'yi ya da session'ımızı başka bir proses içinde çalıştıracağız.
+Ve meterpreter gelişmiş bir session bize bunu yapmaya olanak sağlıyor arkadaşlar.
+Ben bu KerkneyPayload.exe'mi istediğim gibi bunların içinde birini gizleyebiliyorum.
+Şimdi neyin içine gizlesem mantıklı olur?
+Tabii ki her zaman kullanılan insanların şüphe duymayacağı explorer.exe mesela.
+İşte Windows'un kendi explorer'ı bu.
+Yani internet explorer da değil Windows'un arka planını çalıştıran explorer.
+İşte ne bileyim Skype.
+Ondan sonra daha teknik şeyler olabilir Services.exe gibi çok da ilgi çekmeyen ve her zaman Windows'ta çalışan bu tarz exelerin birine biz kendi trojanımızı gizleyebiliriz.
+Böylece kimse de açıp explorer.exe benim ramimi yiyor internet bağlantımı kullanıyor falan filan gibisinden düşüncelere kapılmaz.
+Zaten bunu bekliyorlar.
+Bunun komutu migrate arkadaşlar.
+Migrate 2824 yazıyorum.
+Neden 2824 yazıyorum?
+Gördüğünüz gibi explorer.exe'nin içinde solunda 2824 rakamını görüyoruz.
+Oraya migration yapıyorum.
+Yani göç ediyorum.
+Ben aldım kendi service'imi explorer'ın içine göçürttüm.
+Yani göçürtmek diye bir kelime yok tabii ki de migrate ettim.
+PS yazarsam tekrar yine işlemlerimi göreceğim.
+Gördüğünüz gibi meter-peter session'umu kaybetmedim.
+Hala bağlantım duruyor.
+Fakat şu anda hacklediğimiz insan açıp service'lerine bakarsa ya ne çalıştırıyorum diye bakarsa büyük ihtimalle bizim payload'umuzu bizim backdoor'umuzu bulamayacaktır.
+Çünkü artık biz migration'ımızı yaptık.
+Bu çok önemli.
+Neden önemli?
+İşte gördüğünüz gibi burada yukarıları da çıkıyorum.
+Şu an Kirkney payload diye bir şey yok.
+Explorer.exe'yiz.
+Onun için de çalıştırıyoruz.
+Bu çok önemli.
+Belki de bir hacking yaptığınızda yapmanız gereken ilk işlemlerden biri kendinizi gizlemek olabildiğince garantiye almak.
+Tabii ki session'ı daha düzenli kılmanın daha sürdürülebilir kılmanın başka yolları da var ama ilk adımı bu düşünebilir ve birini hacklediğinizde ilk olarak bunu yapabilirsiniz.

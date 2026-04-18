@@ -1,0 +1,61 @@
+Arkadaşlar şimdi bu bölümde ne yaptık kendi bektörümüzü bir trojana çevirdik yani onu bir
+görselle birleştirdik artık çift tıklayınca bir kere görsel gösteriyor bize ikonunu da görselle
+çevirdik ve hatta uzantısını da jipe gibi görsel gibi göstermeyi başardık ve artık hedefimiz
+yani ben atıl samancı oğlu bir mail görecek yani yudemiden bir mail gelecek zaten saldırı
+stratejisi de bununla alakalıydı hatırlarsanız ve mail de mesela diyecek ki işte kurs görsenizle
+ilgili bir sorun var şu dosyayı indirip bakar mısınız gibi şimdi tabii ki biz kolaylık olsun diye
+yine kendi web serverımızı kullanacağız ama normalde ne yapar ekrular arkadaşlar işte gider bunu
+veya herhangi bir upload sitesine bir drop box'a bir transfera vesaire bir yere yükler yani bir bu
+dosyayı genelde de zip olarak yükler ki hani direk egze gibi inmesin hani onun zipin içerisinden
+çıkarıp atsınlar önce antivirüse yakalanma olasılığı da düşer ve burada hackerların yaptığı
+özellikle kötü niyetli hackerların yaptığı sosyal mühendislik her zaman onu inandıracak bir
+veya mesela yudem admininden sanki bu mail geliyormuş gibi göstermeye çalışırlar falan şimdi bu
+tarz email spoofing işlemlerini yani email'ı farklı bir şeymiş gibi gösterme işlemlerini
+yapabileceğimiz birçok site var fakat bu siteler devamlı kapanıyor açılıyor o yüzden yine ben
+Google'a nasıl aratma yapılacağını göstereceğim ve karşımıza çıkan bütün aslında siteleri bir
+deneyeceğiz en azından üç beş tanesini deneyeceğiz ve çalışan bir tane bulmaya çalışacağız bunların
+ücretleri var ücretsizleri var genelde ücretliler tabii ki daha iyi çalışır ama test amaçlı böyle
+bir şey yapmanıza gerek yok aynı zamanda tekrar diyeyim söyleyeyim yani bu ilegal bir şeyde yapmanız
+gerekiyor yasa dışı bir şekilde izniniz olmadan gidip de başkalarını kandırmak için bunları
+kullanmamanız gerekiyor arkadaşlar buna dikkat edelim şimdi gelelim Google'a Google'da arkadaşlar
+en azımız email sender gibi bir aratma yapıyorum ne demek bu işte kimden geldiği belli olmayan
+bir email yollayıcı burada email'ı başkası yollamış gibi yapabiliyoruz burada karşıma çıkan bir
+siteyi deneyeceğim bakın send inanımız email en azımız email mail spree nokta com gibi gibi işte
+m case fake mailer bunların hepsini deneyebilirsiniz arkadaşlar bakalım hangisi çalışıyor mesela send
+en azımız email nokta net işte burada ne var kime gidecek Jack Kiroks nokta gmail et com et gmail
+diye bir şey açtım sender z mail yani kimden gidecek admin et yudemikom ve subjecte de mesela
+e-bato android korsi yazıyorum hani yudemiden geliyormuş gibi şunu indir diyorum ve benim
+bekdol linkim nedir bir bakalım 10 nokta sıfır nokta iki nokta dört içerisinde şu linki tık
+kopyalıyorum arkadaşlar ve buraya yapıştıracağım hani sanki yudemiden bu mail gelmiş gibi olacak
+siz receivers email yerine kendi mailiniz neyse onu yazıp deneyebilirsiniz şöyle bir de burada şey
+varmış doğrulama kodu varmış onu da yazalım yollayalım buradan yolladık şimdi birkaç
+tane daha yollayacağım mesela mail spree nokta com varmış buradan yollayalım yine cekir okset gmail
+noktama gidecek siz dediğim gibi buraya kendi mailinizi hangi mailden gidiyor admin et yudemikomdan
+geliyormuş gibi yazacağız subject kısmına yine android kursuyla alakalı yazıyorum ve bunu indir
+diye yine linki kopyalıyorum yolluyorum buradan da yolladık bakalım son açtığımız açılmamış
+bu ki çalışmıyor bir de buradan gidecek bu arada windows'tan o email açıp kontrol edeceğim daha
+gelen bir şey olmamış bunlar çalışmıyor olabilir arkadaşlar çalışan biten bulmak için devam ediyorum
+mesela 5y mail nokta komdan şu anda deniyorum bu çalışıyor büyük ihtimalle siz de bundan deneyebilirsiniz
+eğer bu çalışmazsa başka bir yerden deneyebilirsiniz ebat york ors diyorum işte atıyorum buraya
+bak nereden geliyor yudemik admin bakın hangi email'dan geldiğini değiştiremiyoruz ona ücret istiyorlar
+tamam değiştirmeyelim şimdilik sadece gelen kişinin adını değiştirsin ve burada bakalım burada
+bir şey değiştirmemize gerek yok arkadaşlar zaten ücretliymiş geri kalanları değiştirmek mesela
+indir diyeceğim yine yapıştıracağım buradaki şeyi bir de buradan yollamaya çalışalım bu çok
+gerçekçi olmayacak ücretsiz yolladığımız için bakın sent for free var bir de ödemeyle yollayın
+var neden gerçekçi olmayacak yine yudemi admin'den geliyor gibi gözükülecek ama işte şey yani
+email'ı farklı gözükecek bir doğrulama kodu istiyor yine doğru mu yazdım bakayım ücretsiz
+yollaya tıkladım evet yolladık diyor şimdi kontrol edelim hemen windows'a geri geliyorum bakın
+gelmiş yudemi admin'den geliyor tıkladık bu linki indir diyor tıkladığımda bana bu linki gösteriyor
+hemen indireceğim işte atıl zamancı ol burada diyor ki ya yudemiden ne güzel jpeg gelmiş açayım
+bakayım diyor çift tıklıyor açıyor ve hackleniyor tabii ki hani tekrar hackleme msf konsolu o işlere
+gelmeyeceğim ama genelde hackerlar böyle çalışıyor şimdi ben 5y mail nokta komdan yollamayı
+başardım mail arkadaşlar siz de farklı servisleri deneyebilirsiniz dediğim gibi tabii ki kendi web
+serverinizden değil bunu hackerlar ne yapar işte dropbox'a eee upload eder dropbox nokta kom veya
+direkt file upload diye aratırsanız karşınıza bir sürü zaten size çıkacaktır işte izi upload
+transfer go file bunların herhangi birini upload etmeye çalışabilirsiniz upload etmeden genelde
+hackerlar zipe çevirir arkadaşlar ki bazı siteler egze upload etmeyi izin vermez böylece bunu da
+geçerler zip dosyası olarak upload ederler o da aklınızda olsun biz burada test amaçlı web
+server'ımızı kullandık ama gerçekte kendi ip adresinizi açık etmemek için web server'ınızla
+bulamazsınız bu tarz bir site ile yollarsınız süper burada sosyal mühendislikle ilgili bir
+çok şeyi bu bölümde gördük arkadaşlar umarım sizin de hoşunuza gitmiştir ve sizin
+içinde faydalı olmuştur bir sonraki bölümde görüşmek üzere

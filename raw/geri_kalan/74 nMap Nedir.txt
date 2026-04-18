@@ -1,0 +1,188 @@
+Arkadaşlar şimdi hem kaleli nüksüm çalışıyor hem meta-sploitable çalışıyor.
+İkisi de aynı net network de net ağında.
+Bunun öyle olduğundan eminseniz eğer artık işimize dönebiliriz.
+Şimdi işimiz o karşıdaki makinayı hacklemek.
+Bu kadar basit aslında.
+Ama hani bunun adımlarına bakacak olursak hani şu an bilgi toplamakla ilgili özellikle
+hani IP adresini bulmakla ilgili vesaire yapacağımız işler
+Biraz hani senaryosal kalacak çünkü mesela şey olalım root olalım bir de klavyemizi de değiştirelim.
+Daha önce çalıştırdığımız net discover komutunu çalıştıracağım.
+Yani çok da farklı bir şey yapmayacağım açıkçası.
+Çünkü hani aynı ağdayız biliyoruz vesaire.
+Bu biraz senaryo olacak çünkü IP adresini de gördük.
+Bakın 10.0.2.5.
+O yüzden çok kolay bir bilgi toplam oldu ama aslında bilgi toplamada burada bitmedi.
+Şimdi aktif bilgi toplama kısmına geçeceğiz.
+Ondan önce şunu göstereyim.
+Belki hani ilk yapılacak işlerden biri de olabilir aslında bu ama.
+FireFox'u açıyorum.
+10.0.2.5 diyorum.
+Tamam mı?
+Yani sizde de Metasploitable'ın IP'si neyse onu yazabilirsiniz.
+Sizde farklı olabilir sonuçta.
+Şimdi bunu yaptığımda karşıma bir web sitesi çıkıyor.
+Demek ki neymiş?
+10.0.2.5'de bir web sunucusu çalışıyormuş.
+Sadece sunucu hani Metasploitable'ın iki makinesi web sunucusuna ibaret olmayabilir.
+İçinde bir ton farklı servis çalışabilir.
+Ama bir web servisi de çalışıyor.
+Sonuçta web sitesi dediğimiz ne?
+Çalışan bir sunucu içerisinde hani dosyalar var.
+Bir servis çalışıyor.
+O dosyalara ulaşabiliyoruz ve o dosyalar da bunlar.
+Ben bir istek yaptığımda o bana cevap dönüyor.
+Sadece bunu internet üstünden yapmıyorum.
+Güvenli olsun diye.
+Kendi sanal makinemden yapıyorum.
+Zaten kesinlikle Metasploitable'ı isteseniz bile interneti açmamanız gerekiyor.
+Çünkü 5 dakikada hacklenirsiniz.
+İçinde hacklenmesi için oluşturulmuş bir makinadan bahsediyoruz.
+Ve bakın içinde bir sürü uygulama var.
+İşte Tevwiki, phpMyAdmin, Matelide, DVWA ve Dev gibi.
+Bunların bazılarına bakacağız şimdi.
+Ama bunları geçtim hani buradaki işte DVWA'ya girmeyi falan filan.
+Bunların hepsini geçtim.
+Esas sunucunu komple hacklenir miyim?
+Ben ona bakacağım.
+Bunu yapmak için de dediğim gibi aktif taramayı yapacağız.
+Sonrasında yine Metasploitable örneği üzerinden mesela web sitesi diyelim ki şeyde bir sıkıntı yok.
+Ne denir ona?
+Enmap yaptık sunucuda bir sıkıntı yok.
+Hani hackleyemiyoruz.
+Buralardan hacklenebilir mi?
+Vesaire onlara da bakabiliyoruz.
+Oralarda vakti gelince konuşacağız.
+Şimdi biraz enmap'i konuşalım.
+Şimdi öncelikle şunu söyleyeyim.
+Enmap yüklü geliyor demiştim.
+Enmap yazıp direkt enter'a basarsanız sizin için help dokumentasyonunu gösterecektir.
+Ama sırf dokumentasyona yani şuradaki help dokumentasyonuna bile bakınca
+hani buradan çok da okuyarak yapabileceğiniz bir araç gibi olmadığını görüyorsunuz.
+Enmap diğerlerine nazaran yani mesela netdiscover'u gördük değil mi?
+İşte netdiscover yazayım.
+Enter'a basayım.
+Neyse root ol diyor.
+Netdiscover yazayım enter'a basayım.
+Veya netdiscover help yazayım.
+Enter'a basayım.
+Bakın hani biraz daha şey yani kolay.
+Şurada baksam 10-15 tane argüman var.
+Parametra var.
+Oku zamanı hangisine iş yapıyor büyük ihtimalle anlarım.
+Kullanım diyor.
+Hani zaten şu kadarcık şurayı okurum yani 10 dakikada ne olacak.
+Ama enmap ya sırf enmap için bir 5 saatlik eğitimi yapılabilir öyle diyeyim.
+O kadar girmeyeceğiz.
+Dediğim gibi bu bir sızma testi eğitimi değil veya enmap eğitimi de değil.
+Sibel güvenliği giriş eğitimi ama enmap çok kullanılan bir araç.
+O yüzden de enmap'i de öğrenmemiz gerekiyor.
+O sebeple ben genelde şunu yapıyorum.
+Bu komutları yıllar geçtikçe zaman geçtikçe öğreniyorsunuz ama ilk başta akılda tutmaya imkan yok.
+Enmap cheat cheat daha önce de görmüştük hani kopya kağıdı diye bir aratma yapıyorum internette.
+Ve karşımıza bir sürü sonuç çıkıyor.
+Bunlardan birkaç tane de teypim.
+Bir station x çıktı.
+Nathan'ın şirketi onu açalım.
+Bakalım burada.
+İşte Comperytech.com falan diye bir şey çıktı.
+Açıyorum.
+Buraya bakalım.
+Geekflayer.com.
+Fark etmez yani şu anda rastgele açıyorum açıkçası.
+Ama size göstermek istediğim bazı konular var.
+O yüzden açıyorum.
+Şimdi bunlardan birkaç taneye bakalım hani benzer olanları şey yaparız.
+Bunlar çok karmaşık göstermiş.
+Evet bu biraz daha güzel.
+Station x şunları kapatıyorum.
+Şuraya bakalım bu neymiş geekflayer.
+Bu da sağ olsun bizim bulduklarımızı buraya koymuş bize gösteriyor.
+Google'dan aratmış.
+En map cheat.
+Buraya bakalım.
+Aynen burada da bir şeyler var.
+Merak etmeyin üstünden geçeceğiz bu arada da.
+Şimdilik sadece hani göstermek için size ne tarz kaynaklardan faydalanabilirsiniz diye göstermek için bunları açıyorum.
+Şuradan bir iki tane daha açayım.
+2022 versiyonu falan diyor.
+Yıllardır aynı komutlar hani çok da değişen bir şey konu söyleyebilirim.
+Aşağı doğru in ye bakalım.
+Aynen bu da güzelmiş.
+Bunu da tutalım şimdi.
+Bunları bir zoomlayalım ve nedir derdimiz onlara gösterelim.
+En map ne işi yapıyor onu görelim.
+Birkaç tanesini açık bırakıyorum.
+Sizin aynı şeyler üstünden geçmenize bile gerek yok arkadaşlar öyle diyeyim yani.
+Sadece benim yaptığıma bile baksanız yeterli ama mantığı anlamanız için bunları gösteriyorum.
+Hatta bunları da kapatayım.
+Çok olmasına gerek yok iki tanenin üstünden gidelim.
+Şimdi en map dediğimiz bir kere bir şey içerisinde belirttiğimiz ip içerisinde bir sürü istek atıyor.
+Bu attığı istekler küçük küçük paketlerde olabilir.
+Ping'lemek gibi düşünebilirsiniz.
+ICMP protokolü gibi nasıl pingliyoruz ip adresini geri veriyor.
+Burada da bir sürü ufak tefek istekler atıyoruz ve bu istekleri atma sebebimiz dönen cevaplara bakarak bazı çıkarımlar yapmak.
+Örneğin işte şu port açıkmış bu port kapalıymış işletim sistemi bu gibi duruyor.
+Vesaire gibi çıkarımlar yapmak.
+Şimdi bunları öğrenmek bizim için çok önemli.
+Neden çok önemli ben sızma testi yapıyorum belki adam hala Windows XP kullanıyor.
+Hani XP kullanan kalmamıştır büyük ihtimalle.
+Var yani sunucularda var açıkçası aratırsanız bulursunuz.
+İnternette ve hani çok kolay ekleyebiliyoruz.
+Çünkü bin tane güvenlik açığı var veya ne bileyim eski versiyon bir işletim sistemi kullanıyor.
+Veya Linux'un 10 yıl önceki halini kullanıyor.
+Geçtim Windows XP'yi adam sunucuyu açmış güncellememiş o günden beri.
+Sunucu güncellemek çok sıkıntı iş bu arada.
+Web sitesi sahibi olanlar varsa bilir hani her şey çalışırken dersiniz ki Allah aşkına bir sıkıntı çıkmasın.
+Hani bunu güncellemek zorunda kalmayayım.
+Çünkü bir güncelleme atarsınız sunucu çöker servisler çalışmaz.
+Web sitesi kapanır bir ton iş o yüzden 10 sene güncellemeyen adam var.
+10 senede olsun Linux'te belki açıklar bulundu.
+Hemen ekleyebiliyoruz.
+Şimdi bir bunu öğrenmek çok önemli.
+2. Linux ile de bitmiyor ki iş.
+Şimdi adam bunun içerisinde bir sürü servis kullanabilir.
+Ne servisinden bahsediyorum yani bu FTP servisi de olabilir yani dosya upload etmek için bir servis de olabilir.
+Bağlantı kurmak için bir servis de olabilir.
+Ne bileyim görselleri küçültmek için servis de olabilir.
+Aklınıza gelebilecek herhangi bir programdan bahsediyorum yani program.
+Ve o programlarda da güvenlik açıkları olabilir.
+O programlarında 6 sene önceki sürümünü kullanıyor olabilir adam kendi sunucusu içerisinde.
+Ve bunun hiç farkında bile olmayabilir hakikatten.
+Çünkü çok kolay gözden kaçan şeyler bunlar.
+Ve her gün bir güvenlik açığı bulunuyor.
+Şimdi bu bulunan güvenlik açıklarıyla birlikte biz çok rahat hani şunu görebiliriz.
+Ne bileyim işte servislerin versiyonlarını bulmaya çalışabiliriz.
+Ve bakın mesela burada gösteriyor.
+Bütün TCP portlarını tararım diyor.
+Tamam mı?
+Komutu buymuş.
+İşte TREP 1'den 65535 e kadar.
+Hani konuşmuştuk ya 65535 tane port var.
+Hepsini tararım diyor.
+Bu arada bunu dash pire dash yani TREP TRE şeklinde de yapabiliyoruz.
+Bu niye böyle yapmış bilmiyorum.
+Sonrasında mesela SV yani service version detection.
+Servis versiyonunu anlamaya çalışırım diyor.
+Ve bununla birlikte bunun zamanlamaları var.
+İşte bazıları daha hızlı bazıları daha yavaş.
+T4 T5 gibi.
+Onları koymuş ve işte target dediği de hedef IP.
+Şimdi bunu çalıştırırsanız diyor bütün portları tararım diyor.
+Servislerini bulmaya çalışırım.
+Servislerin versiyonlarını bulmaya çalışırım diyor.
+Şimdi bu gördüğünüz gibi işte bu arada diyor ki T4 kullanırsanız daha doğru sonuçlar çıkartırım diyor.
+T5'e göre daha yavaş ama T5'den daha doğru sonuçlar çıkartırım diyor.
+İşte T5 yaparsanız da daha hızlı yaparım bunu vesaire vesaire diyor.
+Şimdi bu T4 T5'i hani çok üstünde durmaya gerek yok.
+Çok hızlı ve hani ne bileyim aşırı aceleiniz var bir şey için belki işte T5 kullanabilirsiniz ama yani ona bakacak olursanız da farklı farklı sıkıntılar çıkartabilir size.
+Ama çok önemli değil yani buradaki bütün nmap komutlarını kullanabilirsiniz.
+Bunları öğrenene kadar hepsini deneyebilirsiniz.
+Sonra göreceksiniz ki işte bazen çok hızlı bir tarama yapıyorsunuz ve işte sistem sizi banlıyor.
+Karşı taraftaki sunucu anlıyor bana diyor nmap çalıştırdı biri diyor o IP banlıyım diyor vesaire.
+O yüzden siz de gidip VPN açıp bir daha yapmak zorunda kalıyorsunuz falan.
+Ama bu kursun çok konusu değil açıkçası onlar.
+Bu kursun konusu karşımızdaki hedefin versiyonlarını anlamak orada bir açık var mı nasıl bakarız onları anlamak ve basit açıkları kullanarak içeriye girebilmek.
+Kısacası şimdi birazdan burada gördüğümüz komutları deneyeceğiz.
+Yani nmap'in ne iş yaptığını hemen hemen anladık diye düşünüyorum.
+Ve karşı tarafta yani Metasploitable 2 makinamızda bir açık var mı ona bakacağız.
+Buraya kadar geldiyseniz süper burada duralım bir sonraki dersimizde devam edelim.

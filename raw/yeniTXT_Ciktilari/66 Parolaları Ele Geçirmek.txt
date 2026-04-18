@@ -1,0 +1,57 @@
+Evet şimdi arkadaşlar gelelim bu parametreleri değiştirme işlemine.
+Ne demiştik ARP Spoof Full Duplex bir kere bunu true yapacağız yani doğruya çevireceğiz.
+Burada parametreleri değiştirirken genel olarak BetterCap'te sadece bu modül için değil parametre adını bilmemiz gerekiyor.
+Bakın set diyorum set boşluk set ne demek ayarla.
+Art nokta Spoof nokta full duplex birebir aynı yazmam lazım yanlış yazarsam çalışmaz.
+Boşluk true yani genel olarak bizim bütün sinteksimiz bu şekilde bir set ayarla iki neyi ayarla üç hangi değeri ayarla hep böyle yapacağız.
+Burada da öyle yapacağız mesela internal'ı da true yapalım.
+Set Arp Spoof nokta internal true diyelim mesela.
+Bu arada eğer ki çalıştırdığınızda bir hata bir şey alırsanız bunu false yapıp da deneyebilirsiniz sonra yani false yapmak için de set işte Arp nokta Spoof nokta internal false yapıp enter'a basmanız yeterli.
+Şu an ben yapmıyorum true yapıyorum.
+Skip restore'ı böyle ne geliyorsa öyle bırakalım demiştik çünkü durdurduğunda tekrar doğru olanı belirtmesi mantıklı bir şey.
+Arp nokta Spoof nokta target dediğimizde de hedefleri gireceğiz.
+Hedefi nereden biliyoruz net nokta showdan almıştık 10 nokta 0 nokta 2 nokta 6.
+Eğer birden fazla hedefim olsaydı virgül koyup 10 nokta 0 nokta 2 nokta 7 bilmem ne diye devam edebilirdim.
+Şu an benim tek hedefim olduğu için 10 nokta 0 nokta 2 nokta 6 diyorum enter'a basıyorum.
+White List ile ilgili bir şey yapmama gerek yok.
+Sonrasında arkadaşlar ee tabi ki Arp nokta Spoof 10 çalıştırıp burada saldırıları başlatıyorum.
+Şimdi saldırı başladığında diğer tarafa saldırı başlamış oldu.
+Bir windows'umu açayım bakalım gerçekten saldırı başarılı oldu mu kontrol edeyim.
+Yine komut istencisine gidip Arp çalıştıracağım Arp A çalıştıracağım daha önce yaptığımız gibi.
+Ve gördüğünüz gibi 10.02.1 ile yani modern Mac adresi ile benim 10.02.15'in Kali'nin Mac adresi birbirinin aynısı.
+Demek ki şu anda saldırım başarılı olmuş duruyor burada süper şimdi buraya geri dönelim.
+Şimdi tabi ki saldırı başladı halt diyelim hani probe ve recon çalışıyor gözüküyor.
+Event çalışıyor gözüküyor Arp Spoof çalışıyor gözüküyor ama şu anda gelen bilgileri dinleyemiyoruz.
+Onun için de net nokta sniff denilen modülü çalıştırmamız gerekiyor.
+Sniff koklamak manasında genelde de siber güvenlikte bu terim kullanılır.
+Hani bir kendi aslında bilmeye yetkimizin olmadığı bir bilgiyi almaya çalışmak, koklamak, sniff etmek denir.
+O yüzden bunun adını da sniff koymuşlar.
+Hep net nokta sniff çalıştırdığımızda burada da hani parametreler olduğunu görüyoruz.
+Hiçbirini değiştirmemize gerek yok açıkçası.
+Sadece açılımı yine her zaman olduğu gibi net nokta sniff 10 şeklinde yapılıyor.
+Burada farklı özellikleri de var.
+Farklı özellikler içerisinde özellikle fuzzing vesaire gibi farklı farklı durumlar da var.
+Bu hani farklı sniff edilen bu yani koklanan bizim tarafımızdan alınan paketlerde daha fazla alabiliyor mu diye bir sürü istek yolluyor.
+Bu tarz şeyler yapmamıza gerek yok net nokta sniff 10 çalıştırmamız yeterli bizim için şimdi bunu çalıştırdığımızda artık hep dediğimde her şeyin çalıştığını görüyorum.
+Şu an itibariyle Windows'a geri dönecek olursam burada bir kurban makinam var.
+Hiçbir şeyden haberi yok halbuki işte ortadaki adam saldırısı altında bilmeden işte bir web sitelerine girmeye başlıyor.
+Öncelikle bakalım çalışıyor mu Google Koma vesaire girelim internetimiz çalışıyor.
+Öncelikle HTTP de deneyeceğiz arkadaşlar.
+Unicorn items nokta koma giriyorum yine.
+HTTP olan herhangi bir web sitesinde deneyebilirsiniz dediğim gibi ben bu web sitesi hani benim web sitem bilerek kapatmıyorum denemeleri falan yapabilmek için.
+My account kısmına gittiğimizde buranın içerisinde herhangi bir şeyle deneyebiliriz yine test test test yapıyorum bu sefer.
+Parolayı da 1 2 3 1 2 3 1 2 3 yaptım ve login olmaya çalıştım.
+Kullanıcımız böyle bir web sitesine giriş yapmaya çalışıyor diyelim.
+Giremedi öyle bir hesap yok bunun içinde ama Kalinüks'e dönecek olursak bakın bilgiler akmaya başlamış buraya ve doğru yukarı doğru çıkacak olursak gelen yine bir sürü yakalanan paket olduğunu görüyoruz.
+Şu anda bu paketler şeyde gördüğümüzden Vile Shark'ta gördüğümüzden daha özet bir temiz bir şekilde geliyor gördüğümüz gibi.
+En başında postlar getler vesaire gözüküyor daha çok da postları getirmiş hani bilgilere ihtiyaç duyacağımız için.
+Ve bakın post my account da zaten hem username'i hem password'ı buraya getirmiş gözüküyor.
+Yani çok daha kısa bir aratma yaparak bunu bulmuş olduk açıkçası hani bu yüzden otomatik sistemlerde bu yüzden daha iyi olur diye karşımıza çıkar diye söylemiştim.
+Süper şimdi HTTP bir siteye girdiğimizde kullanıcı adı ve parolanın çok kolaylıkla çalınabildiğini gördük aslında bunu düşünürseniz eğer yaklaşık bir işte böyle 2013-14-15 civarlarında çok rahat bir şekilde herhangi bir yerde gezerken
+internete ortak internetlere bağlanıp herkesin parolası ve kullanıcı adını görebildiğiniz bir dünya vardı çünkü hem HTTPS'ler de HTTP'ye çok rahat düşürülüyordu hem de bu kadar güvenlik önlemi almıyordu birçok web sitesi.
+Şu an tabii ki bunlar biraz daha güvenli çünkü HTTP bilgiler bu kadar kolay okunurken daha önce de bahsettiğim gibi HTTPS yani secure HTTP bağlantılarında bu gelen paketlerin içerikleri şifrelenip geliyor.
+O yüzden de mesela hani karşı taraf Google com'a gitse bile işte mesela Google com kendini şifreliyor değil mi?
+Bu arada hani şurada kilit işaretini görüyoruz HTTPS ile başlıyor. Ben hani bu tarafta Google com'a gidildiğini görebilirim bakın Google com'a girildiğini görebilirim ama Google com'da yapılan işlemleri göremem.
+Ne bileyim işte ben buraya gelip işte Atıl Samancıoğlu diye aratma yaptığımda mesela karşıma bir şeyler çıkacaktır ama bu tarafa döndüğümde bu arkadaş ne aratıyor Google'da göreme.
+Google'da bir aratma yaptığını çok rahat anlarım ki bu da çok istenilen bir şey değil sonuçta adamın hangi siteye girdiğini ne yaptığını tahmin edebiliyorum ama yine de içeriklerini göremiyorum.
+Peki böyle bir durumda ne yapabiliriz? Burada duralım bir sonraki dersle de bunu konuşalım.

@@ -1,0 +1,122 @@
+Merhaba arkadaşlar. Şimdi WPA algoritmasına geçecek olursak WPA ile şifrelenmiş A'ları nasıl hackerler kırıyor ve bu paraloları nasıl ele geçiriyor.
+O konuya geçeceğiz. WP'yi bitirdik.
+Onun için biraz önce gösterdiğim gibi yine modemin ara yüzüne girdim.
+Burada WPA olarak güncelledim. Demin de WP seçmiştik artık.
+Şimdi WP'yi bitirdik. WP'yi kullanıyorum.
+Hatta parolamı da göstereyim.
+X, X, X, Y, Y, 1, 2, 3 gibi basit bir paralola yaptım.
+Bunlar üstünde konuşacağız.
+Ama amacımız bunu kırmak.
+Yani WPA paralolasını kırmak sonuç olarak.
+Peki. Şimdi burayı bırakalım.
+Hemen bir dönelim sunumuza.
+Şimdi daha önce webin çalışma mantığını görmüştük.
+Tabii ki hani mantığa dönecek olursam WPA da aynı mantıkla çalışıyor.
+Yani yine hani cihazlar modeme istek yapıyor.
+O internete yapıyor. Gelen cevabı.
+İşte cihazları dağıtıyor vesaire.
+Hatta orada da yine aynı şekilde istekler belli başlı algoritmalarla şifreleniyor.
+O yüzden önüne gelen herkes, dinleyen herkes bu şeyleri göremiyor.
+Bu paketleri göremiyor.
+Paketlerin içeriğini göremiyor.
+Ve modem şifreyi bildiği için, en azından algoritmayı bildiği için bunu kırabiliyor.
+Tabii ki webi güvensiz olarak gören, artık mühendisler veya o zaman kim geliştirdi ise bu encryption'ı.
+Buradaki açıkları bilerek WPA'yı geliştirmişler ve bu açıkları ortadan kaldırmışlar.
+Bu arada WPA ve WPA2 aynı şekilde kırılıyor arkadaşlar.
+İki tane var demiştik.
+İkisinin kullandığı şifreleme algoritmaları farklı ama yaptıkları iş hemen hemen aynı.
+O yüzden de kırılma yöntemleri de birebir aynı şekilde olacak.
+Kafanızda WPA, WPA2 falan bunlar yer tutmasın.
+Aynı şeyden bahsediyoruz gibi düşünebiliriz.
+Burada artık her bir paket geçici bir anahtar kelime ile şifrelenecek.
+Ve anahtar kelime bu paketlerin içerisinde açık bir şekilde bu IV'lerin yollandığı gibi yollanmayacak.
+WPA'lerin içinde.
+O yüzden biraz önceden yapmaya çalışmıştık.
+Aircrack bizim için bir sürü paket toplamıştı.
+Ve o IV'leri alıp aslında deşifre etmeye çalıştı.
+Şimdi burada istediğimiz kadar paket toplayalım.
+10 tane, 1000 tane, 100.000 tane, milyon tane hiçbir işe yaramaz.
+Çünkü burada yollanan istekler ve cevapları içerisinde şifreyi veya parolayı kırabileceğimiz herhangi bir bilgi aslında yok.
+Peki nasıl var?
+Nerede var ve nasıl kırılıyor?
+Sadece şöyle.
+WPA Cracking'de iki tane bize öye lazım.
+Handshake dediğimiz paketler var.
+İşte parolayı bunun sayesinde kırabiliyoruz.
+Bu Handshake ne demek? El sıkışması.
+Bir client yani bir cihaz işte telefonumuz, bilgisayarımız, tabletimiz o modeme bağlanırken
+yani parolayı giriyor bağlanıyor, authenticate oluyor.
+Fake authentication değil gerçekten.
+Parolayı vererek authenticate oluyor.
+Bu sırada 4 tane paket değişmesi oluyor.
+Buna el sıkışması deniyor.
+Hem bu el sıkışması aslında her şeyin doğru olduğunu gösteren bir sıkıntı olmayan paketler.
+Ama bunun içerisinde direkt parola yok.
+Yani o paketi yakaladık açtık içine baktık, parolayı bulduk yapamıyoruz.
+Sadece şu var.
+Eğer doğru parolayı verebilirsek o Handshake bize evet parola bu doğru diyor.
+Şimdi tabi şunu düşünebilirsiniz.
+Zaten doğru parolayı verirsek o zaman açayım tek tek deneyim hani.
+Wi-Fi ayağına bağlanmaya çalışayım tek tek deneyim oradan işte.
+X, X1, X2, X3 hani uydurup mu bulacağız?
+Evet bu arada deneyerek bulacağız.
+Wordlist dediğimizde o.
+Wordlist herhangi bir kelime listesi.
+İçerisinde parola olabileceğini düşündüğümüz her şeyi yazacağız.
+Ve ona karşı bu Handshake'e karşı bunu deneyeceğiz.
+Dediğiniz gibi tek tek denemekten bir farkı yok aslında.
+Ama tek tek deneyemezsiniz.
+Çünkü ne kadar sürecek yani.
+Bin tane kelimeyi ne kadar sürede deneyebilirsiniz.
+Tek tek telefonunuzdan bağlanmaya çalışın ya da bilgisayarınızdan çok uzun sürer değil mi?
+Bunu programla kodla yaparsak çok daha hızlı olur.
+Aslında avantajı o.
+Yani elle yapmaktansa kodla yapıyoruz.
+Aslında deneyerek bulacağız hakikaten.
+Bunun dışında deneme yöntemininle ilgili tabii ki hani parolaları nasıl oluştururuz?
+Nasıl wordlist nedir?
+İşte nasıl kafadan mı uyduracağız?
+Ne yapacağız?
+Onu da konuşacağız merak etmeyin.
+Yani bu şeyleri daraltıp doğru düzgün parolaları gerçekten nasıl bulabiliriz?
+Bunun üstünde konuşacağız.
+Ama genel olarak biz bu Handshake'i yakalayacağız birincisi.
+İkincisi de bir wordlist oluşturacağız ve ona karşı çalıştıracağız.
+Deneyerek bulacağız.
+Şimdi bunları bir yapalım.
+Bakalım gerçekten nasıl oluyor?
+Bunları yaparken şu ana kadar kullandığımız araçları kullanacağız.
+Yine Airdump NG, Airplay NG, D.O.D saldırısı yapacağız mesela.
+Neden olduğunu söyleyeceğim.
+Yeni bir araç göreceğiz.
+Crunch diye wordlist oluşturmak için.
+Ve en sonunda da yine Aircrack NG kullanarak çözeceğiz olayı.
+Şimdi gerçekten bunları bir görelim bakalım.
+Hani nasıl yapıyor?
+Şu an Kali Linux'umu açtım.
+Wi-Fi kartım bağlı ve çalışıyor olması lazım.
+Hemen bir deneyelim.
+Öncelikle bir terminalime bakayım.
+Türkçe mi?
+EW config yazalım.
+Evet, Manage mode'da VLAN 0'un bağlı.
+Bunu hemen şey alarak başlıyorum arkadaşlar.
+Ne denir ona? Monitor mode.
+Tamam. Zaten bu zamana kadar çok kez yaptığımız şeyler.
+Bunları o yüzden hızlı hızlı yapıyorum.
+Monitor mode alıyorum.
+Monitor mode'da olduğunu görüyorum.
+Sonrasında da Aerodump NG'yi çalıştırayım.
+Aerodump NG'yi çalıştırayım.
+Ve A'larımı görmeye başlayayım.
+Yani temel ilk şu ana kadar yaptığım her şeyi tekrar baştan yaptım.
+Neden bunu yapıyorum?
+Birincisi bakın yine Academy Club burada ve WPA2'ye dönmüş.
+Bunun da bahsetmiştim. Daha önce web görüyorduk.
+Ben zaten değiştirdim.
+Aynı zamanda Mac adresini de burada görüyoruz.
+Şuraya kadar şimdilik bizim için yeterli.
+Ctrl-C yapıp bunu durduracağım.
+Şimdi o A'a özel olarak bunu çalıştıracağız.
+Ama çalıştırırken Handshake nasıl yakalanır onu göreceğiz.
+O sebeple burada duruyorum. Bir sonraki dersle beraber bakalım.

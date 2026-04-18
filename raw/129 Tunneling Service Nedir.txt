@@ -1,0 +1,130 @@
+Evet arkadaşlar gördüğünüz gibi şu anda benim bilgisayarımda virtualbox çalışıyor ve Kali Linux'ümde açık.
+Windows'u sonradan açacağım bütün işlemlerimiz tamamlanınca.
+O yüzden şu anda Kali Linux'u açıyorum.
+Siz de aynı şekilde Kali Linux'ünüzü çalıştırmanız gerekiyor.
+Zira biraz bahsettiğim şu tünel servisleri nedir ne değildir bunun içerisinde bakacağız ve gerekli servisleri Kali Linux içerisinde kullanmaya çalışacağız.
+Şimdi ne olduğunu göstermek için size Google Com'a gideceğim ve burada Tunnel Service Alternative diye bir aratma yapacağım.
+Bunu sizin yapmanıza gerek yok bu arada.
+Ben sadece göstermek için yapıyorum.
+Bu tünel servisleri dediğimiz şeyin ne olduğunu birazdan konuşacağız ama bakın arattığımda da hani milyonlarca sonuç çıkıyor ve aslında tek bir tane alternatif yok.
+Biz Angrok dediğimiz en popüler olanla aslında bu işlemi yapacağız.
+Bakın zaten en üstte o çıkıyor ve Angrok alternatifler var mı diye bir aratma yaptığımızda işte Lokal Tunnel, Servio gibi farklı farklı seçeneklerle karşılaşabiliyorsunuz.
+Bunlar arasında ben Servio'nun iyi olduğunu daha önce test edip onayladım.
+Fakat Angrok en güzel bende performans vereni oldu.
+O yüzden işlemleri dediğim gibi Angrok üzerinden göstereceğim.
+Olur da siz başka bir şeyle çalışmak isterseniz mesela Servio'yu açtığımızda yani Servio diye arattığımızda Servio.net'e girip buradan işlemlere bakabiliyorsunuz.
+Fakat ben dediğim gibi bunlara girmeyeceğim Angrok üstünden size göstereceğim.
+Onun da web sitesi direkt angrok.com.
+Angrok.com nedir ve bu tünel servisleri ne işe yarar?
+Aslında tünel servisleri sizin kendi makinanızda çalıştırdığınız servislerdir ve size farklı farklı avantajlar sunar.
+Örneğin kendi sunucunuzu mesela bizim Kali Linux içerisinde çalıştırdığımız Apache sunucusu gibi sunucuları direkt internete açmanıza olanak tanır.
+Yani biz ne yapıyorduk mesela Terminal'e gidip service Apache to start diyorduk.
+İçerisinde bir web sitesi başlatıyorduk hatırlarsanız ve o bir web sitesiyle işte bazı farklı işlemler yapıyorduk.
+Hatta backdoor'larımızı test amaçlı onunla birlikte taşımıştık ki zira burada da öyle yapacağız.
+Mesela biz bunu gerçekten bir web sitesi haline dönüştürebiliriz.
+Angrok'u kullanarak ve bizim kendi bilgisayarımızda Kali Linux içerisinde çalıştırdığımız Angrok servisi sayesinde kendi sunucumuzu internete açabiliriz.
+Bu tabi kullanım alanlarından bir tanesi.
+Fakat benim kullanacağım şekli ise yine kendi bilgisayarımda çalıştırdığım servise bağlantı almayı sağlamak ve o bağlantıyı dinlemek.
+Zira size gösterdiğim şemaya hatırlarsanız kurban makinadan Angrok servisine gelecek bağlantıyı kendi bilgisayarımda burada çalıştırdığım için dinleyebiliyorum.
+Şimdi bunu nasıl yapacağız?
+Birincisi Angrok'a kayıt olmanız gerekiyor.
+Burada sign up diye bir yer var.
+Buraya gelip ücretsiz bir şekilde bunu kayıt olup kullanabiliyorsunuz.
+Sadece isim, email ve şifre vermeniz gerekiyor.
+Ben tabi ki daha önceden test amaçlı bir şey açtım.
+Hesap açtım.
+Şimdi oraya gireceğim böyle bir tane fake bir email ile.
+Yani daha doğrusu çok da kullanmadığım bir email ile açtım ve bunu açtığımda karşıma böyle bir yer geliyor.
+Şimdi burada yapılması gereken tabi ki sizin kayıt olmanız.
+Kayıt olduktan sonra siz de ya bu sayfaya ya da buna çok benzer bir sayfaya gelebilirsiniz.
+Buradaki görünümler değişebilir.
+İşte isimler buradaki resimler görseller falan değişebilir.
+Sorun değil.
+Geldiğiniz yerde sonuç olarak şu şekilde bir download for Linux butonu göreceksiniz.
+Bu aslında Linux'te de Mac'te de Windows'ta da çalışıyor bu arada ama biz zaten Linux üzerinde yapacağımız için işlemleri direkt download for Linux'e basmamız yeterli olacaktır.
+Ve gördüğünüz gibi Angrok stable Linux falan diye bir Zip dosyasını benim bilgisayarıma indirmek istiyor.
+Okey basıyorum.
+Bunu yapınca bunu kapatmayın çünkü kendinize ait bir tane şu şekilde bir authentication token verilecek.
+Nedir authentication token?
+Size ait olan bir ID.
+Bunu kullanarak Angrok servisini kullanmaya başlayabiliyorsunuz.
+Zaten aslında bunu download etmek için değil de bu token bizim için oluşturulsun diye biz buraya kayıt olduk.
+Benim tokenumu kullanarak siz bu işlemi yapamazsınız.
+Ben zaten siliyorum bunları.
+Siz kendiniz kayıt olup kendi tokenunuzu kullanmanız gerekiyor.
+Böylece bu servisin kimin çalıştırıldığı kimin tarafından çalıştırıldığı Angrok tarafından bu şekilde takip edilebiliyor.
+Şimdi bunu indirdik.
+Tabii ki downloads klasörüme indi diye düşünüyorum.
+Hemen şuradan bir download klasörümü açacağım.
+Download klasörümün içerisinde benim birçok şeyim olabilir.
+Angrok'u da daha önce indirmişim sanırsam o yüzden eskisini sileyim.
+Şuradan yenisi ile sadece işlem yapayım.
+Yenisini sağ tıkladığımda direkt XArchive ile açabilirim.
+Ya da extract here diyerek içerisinden çıkartmaya çalışabilirim.
+İçerisinden çıkarttığınızda aslında veya open with XArchive diye açtığınızda sadece şöyle Angrok diye bir dosya olduğunu göreceksiniz.
+Bu Angrok işle çalıştırılabilen bir dosya aslında.
+Bunu çalıştırarak servisimizi istediğimiz gibi ayarlayabiliyoruz.
+Ama çift tıklayıp çalıştırmayacağız.
+Bunu yine terminal üstünden çalıştıracağız.
+O yüzden ya açtıktan sonra tutup şu şekilde buranın içine atarak çıkartabilirsiniz.
+Ya da sağ tıkladıktan sonra extract here diyerek buraya çıkartabilirsiniz.
+Zipten çıkarttıktan sonra yapmanız gereken birkaç işlem var.
+Öncelikle isterseniz terminalimizi açalım ve CD Downloads diyerek downloads klasörümüzün içerisine gidelim.
+Artık LS dediğimde burada şu Angrok dosyasını görebiliyorum gördüğünüz gibi.
+Süper.
+Şimdi Angrok dosyasını bu arada unzip komutuyla da tabi ki açabilirsiniz.
+Biraz önceki işlem işe yaramıyorsa.
+Angrok dosyasını şu şekilde çalıştırmanız gerekiyor.
+Burayı kopyalayarak zira burada sizin tokenınız var.
+Şimdi bu token kullanacağımız için herkesin oradan kopyalayıp buraya yapıştırması gerekiyor.
+Ve enter basması gerekiyor.
+Böylece bu authentication token buradaki dosyanın içerisine kaydediliyor.
+Bu bir kere kaydedildikten sonra istediğiniz gibi kullanabilir hale geliyorsunuz aslında.
+Peki nasıl kullanacağız?
+Şimdi bunun kendi help dosyası vesaire de var ve kendi dökümantasyonu da var.
+Artık direkt nokta slash Angrok diyerek çalıştırabilecek hale geldik.
+Nokta slash Angrok help yazarsak Angrok'un help dosyasını bize gösterecektir.
+Yani nasıl çalıştırılabildiğini.
+Mesela kendi web serverimizi açmak için Angrok HTTP 80 çalıştırmamız gerekiyormuş.
+Ama dediğim gibi bizim yapacağımız işlem o değil.
+Biz bir HTTP servisi vesaire, web servisi vesaire açmak istemiyoruz.
+Biz ne yapmak istiyoruz?
+Burada bir servis başlatacağız ve bu servis devamlı çalışacak.
+Buraya bir bilgi geldiği takdirde o bilgiyi alabileceğiz böylece.
+O sebeple yine nokta slash Angrok yaptıktan sonra TCP servisini çalıştıracağım diyorum.
+Bu arada eğer ki TCP nedir, UDP nedir vesaire bunlar kafanızda çok oturmuyorsa hala.
+En son da yani bu eğitimin en sonunda bir tane network eğitimi var.
+Yani network bölümü var.
+Bütün bölümleri izledikten sonra her şey kafanızda çok daha net oluşturacağı,
+o SI model dediğimiz bir modeli size anlatıyorum.
+RTCP nedir, işte HTTP nedir, layerlar, layer 1, layer 2, layer 3, layer 4, MAC adresleri, IP adresleri.
+Bunlar tam net değilse en son bölümü mutlaka bitirince izlemenizi tavsiye ederim.
+Sonra TCP servisi çalıştıracağız ama bir tane de port söylememiz gerekiyor.
+Buradaki port önemli değil.
+Mesela çok 80 portunu falan kullanmamamız lazım çünkü o web servis portu ama.
+Mesela 42-42 gibi, 80-80 gibi, 50-50 gibi, 40-40 gibi normalde çok kullanılmayan portları deneyebiliriz.
+Bu, buna enter'a bastığımızda, Engrogg TCP şeklinde bizim için açılacaktır.
+Bakın ben kayıt olurken isim, soy isim falan soruyor.
+Oraya ismimi Atil yazmıştım.
+Direkt Atil diye burada çıkıyor zaten.
+Kimin kullandığı çünkü authentication token içerisinde var.
+Ve bana şöyle bir yer veriyor.
+Diyor ki, sayın diyor Atılcığım, buraya TCP 0.tcp.engrogg.io'ya
+11620 portundan gelen verileri ben senin lokal hostuna yani bilgisayarına yönlendireceğim diyor.
+Burada 11620 herkes için farklı olacaktır.
+Bu bizim için bir tane sanal port açıyor arkadaşlar.
+Kendi sunucusu içerisinde.
+Bu bizim bilgisayarımızda olan bir işlem değil.
+Kendi sunucusunda bunu açıyor ve o sunucudan bana bunu yönlendiriyor.
+Ve böylece aslında aynı modemin yaptığı gibi 11620'den gelen bilgileri benim servisime benim IP adresime
+ama benim IP adresimi açık etmeden yönlendirme işlemini yapmayı başarıyor.
+Ve benim burada alacağım yer de 42.42 olacak.
+Böylece ben lokal host ve lokal portlara artık lokal host ve 42.42 yazarken
+remote host ve portlara yani mesela oluşturacağım backdoor içerisindeki IP adreslerine
+şuradaki IP ve portu yazmam gerekiyor.
+Tabii ki bu çok açık olmayabilir.
+Birazdan zaten üstünde şey yaparak örnek yaparak göstereceğim.
+Ama mantığını anlatmaya çalıştım.
+Şimdi servisi başlattıysanız artık burada durabiliriz.
+Şimdi bir sonraki dersde backdoorumuzu oluşturacağız.
+Buradaki bilgileri kullanarak ve bakalım çalıştırabilecek miyiz?

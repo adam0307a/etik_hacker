@@ -1,0 +1,19 @@
+Arkadaşlar merhaba. Bu bölümde sosyal medya güvenliğini konuşacağız.
+Hackerlar Facebook, Instagram hesapları nasıl ekliyorlar?
+Ve ne tarz saldırılar var?
+Brute Force saldırısını nasıl yapıyorlar?
+Ya da Kabakuvvet sözlük saldırıları nasıl yapıyorlar?
+Ve sosyal mühendislik yöntemleri nasıl kullanıyorlar?
+Bunu göreceğiz.
+Özellikle bu bölümde yasa dışı işlere karışmamanız gerektiğini tekrar hatırlatmak isterim.
+Bu tarz yöntemler kullanarak hacklenen birçok Instagram hesabı olduğu için
+bunlar tamamen suç çerçevesindedir.
+Ve burada öğrendiklerinizi kendi hesaplarınızı korumak için kullanacağınızı tahadüt etmeniz gerekiyor.
+Diğer türlü kendinizi derdi sokmayın.
+Mutlaka ve mutlaka bölümü izleyin arkadaşlar.
+Fakat uygulama açısından özellikle de yeni teknikler
+işte efendim söyleyeyim paylaşılan bir kod paylaşacağım mesela
+işte nasıl Instagram benzeyen bir web sitesi yapılıyor ve buradan nasıl parol olarak alınıyor diye
+onun farklı alternatifleri vesaire sizinle paylaşılmayacak.
+Dediğim gibi bu tamamen eğitim amaçlı öğrenmeniz gereken bir bölüm olacak.
+O sebeple hazırsanız hemen başlayalım.

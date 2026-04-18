@@ -1,0 +1,81 @@
+Bu noktada arkadaşlar veri tabanımızın ismini biliyoruz.
+Aradığımız Table ismini de biliyoruz.
+Accounts yani işte kullanıcılar diye bir Table'ı da bulduk.
+Aynen bölümün başında yaptığımız gibi Select Yıldız From Accounts diyerek yani bir Union Select kullanarak zaten bütün bilgileri ele geçirebiliriz.
+Bu dakikadan sonra.
+Fakat yine daha detaylı bir çalışma yapacağım.
+Daha da derine ineceğim ve yine aynı şekilde bu Union Select 1, 2, 3, 4, 5 sütunlarını kullanarak Colm isimlerini yani sütun isimlerini nasıl buluruz?
+Accounts Table'ın içindeki sütun isimlerini nasıl buluruz?
+Ve onları bulduktan sonra verileri nasıl çekeriz?
+Yine manuel bir şekilde görelim.
+Dediğim gibi aslında bize yine aynı sonucu verecek.
+Yine de bunu da pratik yapmış olalım arkadaşlar.
+Bunu kopyalıyorum.
+Biraz önceki kodumun aynısı.
+Fakat Table name yerine Colm yazıyorum.
+Yani sütun ismini getir diyorum.
+3 ve 4 de yine bir şeye ihtiyacım yok.
+Mal yazıyorum.
+Burada Information Schema'ın nokta Columns diye bir dosyamız mevcut.
+Oradan al diyorum.
+Burada Table Schema'yı OWASP 10 ile değiştirmiştik.
+Bu sefer Table name'i vereceğiz.
+Artık biliyoruz Accounts diyeceğiz onun adına da.
+Ve bu sefer Union Select olarak bu kodumuzu kopyalıyorum.
+Ve buradaki Union Select kodunu siliyorum.
+Yine %23'ün son başına kadar gelip silip yeni kodumu yapıştırıyorum ve Enter'a basıyorum.
+Geleceğim.
+Ve gördüğünüz gibi burada bir hata aldık.
+Neymiş hatamız?
+Şurada iki tane tırnak işareti olmuş sanırsam.
+Bir tanesini sileyim.
+Enter'a basayım.
+Evet gördüğünüz gibi bu sefer sütun isimlerini ele geçirdik.
+Ne varmış?
+İşte username, password zaten bilindik şeyler.
+CID diye bir şey var.
+Büyük ihtimalle ID'si kullanacağı adının.
+Bir de isadmin diye bir şey var.
+Kullanıcı admin değil mi?
+Onu belirtiyor.
+Bu da işimize yarayabilir.
+Ne güzel.
+Kullanıcının admin olup olmadığını da görürsek.
+Direkt admin kullanıcı adıyla giriş yapabiliriz.
+Admin kullanıcı isimlerini de ayrıştırmış olabiliriz.
+Şimdi bunu yine kopyalıyorum arkadaşlar.
+Artık sütun isimlerini de biliyorum.
+Her şeyi biliyorum.
+Geriye kalan tüm verileri de elde edelim.
+Olsun bitsin.
+Şimdi username'i bulmuştuk.
+İşte şifreyi bulmuştuk.
+Password'ı bulmuştuk.
+Bir de ne vardı burada isadmin diye bir şey vardı.
+Onu da alalım.
+1 ve 5'den zaten bir sonuç alamayacağız.
+Bu sefer bunların hepsini silebilirim.
+From accounts diyebilirim artık.
+Çünkü zaten accounts table'ın içinde çalışacağım.
+Ne istediğimi biliyorum.
+Her şeyim mevcut.
+Artık kodumu bu kadar basit bir hale getirip yazabilirim.
+Union selectten sonrasını %23'ün başına kadar yine sildim.
+Ve yeni kodumu yapıştırdım.
+Enter'a bastım.
+Gelelim aşağı.
+Gördüğünüz gibi tek tek her şeyi ele geçirdik.
+İşte admin admin pass.
+Altta true yazan isadmin.
+Yani admin mi?
+True dedikleri doğru.
+Yani gerçekten admin.
+Bu da adminmiş.
+Adrian diye de bir admini ele geçirdik.
+Gördüğünüz gibi.
+Bunlar da false normal kullanıcılarımız.
+John'dur, Jeremy'dir, Bryce'dir.
+Artık her şeyi ele geçirdik arkadaşlar.
+Ve bu yöntemleri kullanarak ne kadar rahat veri tabanındaki tüm dosyaları,
+kredi kartı bilgilerin, kullanıcı bilgilerini ele geçirebiliriz.
+Görmüş oldunuz.

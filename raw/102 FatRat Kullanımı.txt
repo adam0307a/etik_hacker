@@ -1,0 +1,292 @@
+Evet arkadaşlar şimdi yükleme neredeyse bitiyor.
+Backdoor Factory diye bir aslında araç daha lazım.
+İki tane seçenek sundu bana.
+Birincisi diyor ki ya işte Backdoor Factory kendim manuel gir ya da direkt ben yüklüyüm diyor.
+İkincisini seçiyorum arkadaşlar enter'a basıyorum.
+Yine kendisine yüklemesi için izin veriyorum burada gördüğünüz gibi.
+Ve diğerlerini arıyor.
+Eğer bir eksik varsa bizim için hepsini yükleyecek.
+Şu anda gördüğünüz gibi yükleme bitti.
+Diyor ki ya ben bu default olarak root klasörün içerisinde fat rate generated diye bir şey oluşturacağım.
+Bir klasör oluşturacağım ve bunun içerisine kaydedeceğim.
+Senin için uygun mu diyor.
+Uygunsa direkt enter'a basabiliyoruz.
+Değilse kendiniz baştan bir klasör yazabilirsiniz buraya.
+Benim için şu anda bu uygundur.
+Enter'a basıyorum.
+Diyor ki senin için bir shortcut yani kısa yol oluşturuyor mu mesela fat rate yazınca her yerde açılsın mı.
+Yes diyorum.
+Y'ye basıyorum enter'a basıyorum.
+Ve bakın artık direkt nerede olursak olalım.
+Şu an fat rate'in içindeyim klasörün ama başka yerden de yazsam.
+Şöyle direkt fat rate yazıp enter'a basarsam benim için fat rate'i çalıştıracaktır gördüğünüz gibi.
+Şu anda fat rate çalışıyor.
+Gerçekten yüklemeleri yaptık mı diye kontrol ediyor.
+Şimdi birazdan menüsü karşımıza çıkacak.
+Bakın burada hemen menü karşımıza çıktı.
+Ve bize diyor ki virüs total'e bunları yüklemeyin diyor.
+Hani burada oluşturduğunuz bektorları niye öyle diyor.
+İşte biraz önce konuştuğumuz şeyden hani orayı yüklersiniz bakarsınız hiçbir antivirüsle yakalanmıyor.
+Ama zaten virüs total onu antivirüslere bildiriyor.
+Bak böyle bir şey geldi.
+Bana sizi yakalayamıyorsunuz diyor.
+Onlar da ekliyor database'ini o yüzden yüklemeyin diyor.
+No Distribute'a koyun falan diyor.
+Enter'a basıyorum burada.
+Ve sonrasında meta sploit servislerini başlatıyor.
+Başlattıktan sonra enter'a tekrar basmanızı istiyor.
+Enter'a basıyorum.
+Şimdi bakın çıkan seçeneklere bakın.
+Bir çok seçenek var.
+Örneğin backdoor oluşturmak.
+Şu fat dediği full undetectable hiçbir şekilde yakalanmayanlar.
+İşte backdoor oluştur, backdoor oluştur, backdoor oluştur.
+Burada APK dediği Android işletim sisteminin egzesi gibi düşünebiliriz son ürünü.
+İşte orjinal bir APK'nız varsa herhangi bir app onun içerisine backdoor koyma işlemini bununla yapabiliyorsunuz.
+Normal backdoor'lara geçiyor.
+İşte office için böyle malware makrolu şeyler üretebiliyor vesaire.
+Gibi gibi bir çok seçenek var burada gördüğünüz gibi.
+Ve bunların mesela 1 numara 2 numara bu numaralar değişebiliyor.
+Seçenekler değişebiliyor.
+Fat rate güncellendikçe.
+O yüzden ben yaparken bir şey çalışıyorsa siz yaparken çalışmayabilir.
+Seçenekler değişmiş olabilir.
+Çok normal.
+Bunların hepsi normal.
+Devamlı güncelleniyor ve bu da göstermek istediğim şey dediğim gibi.
+Tamamen opsiyonel bunları yapmanız.
+Tamamen izleyebilirsiniz kendinizi yapmasanız da olur.
+Farklı seçenekler var.
+Şu an sadece o farklı seçenekleri deniyorum ben.
+Şimdi MSF Winim ile backdoor yapmayı zaten göreceğiz dediğim gibi ileride.
+O yüzden şu an için ona girmiyorum.
+Fad Win ile başlayalım.
+Yüzde 100 Fad yani hiçbir şekilde yakalanmayan backdoor yap diyor.
+Fad Win diye bir şeyle.
+Tamam 2 diyorum.
+Buradan tabi ki seçtiğimiz 1,2,3,4,5,6 neyse seçeneği yazıp enter'a bastığımızda o seçeneğe girecektir.
+2'ye 2 yazdım enter'a bastığım.
+Burada da 2 tane seçenek veriyor bize.
+Üçüncüsü menüye geri dönme.
+Bir power stage'ir diye bir şey var diyor.
+Bu yeni diyor.
+Bir de slow but powerful yani yavaş oluştururum ama çok güçlü olur dediği eski yöntem var diyor.
+Ben bu yeni yöntemi de eski yöntemi de denemiştim.
+Eski yöntemin daha iyi çalıştığı kanaatine varmıştım.
+Ama siz ikisini de deneyebilirsiniz.
+Zira benim yapacağım yöntem de çalışmayabilir.
+Başka şeyleri de denemek durumunda kalabiliriz.
+Siz denediğinizde ben denediğimde çalışır siz denediğinizde çalışmaz olabilir.
+Farklı şeyleri denemeniz gerekebilir tekrar söylüyorum.
+Slow but powerful yani yavaş ama güçlü olanla ben gideceğim.
+2'ye tıklıyorum o yüzden enter'a basıyorum.
+Şimdi buraya bastığımda benim için yeni bir menü çıkarıyor.
+Bir kere bu menü içerisinde gördüğünüz gibi benim lokal adresim ve public IP adresimi de görüyorum.
+Ve public IP adresimi de gösteriyor.
+Sağolsun lokal adreslerin görüme sıkıntı değil ama public IP adreslerini genelde göstermek istemeyiz ki gidip de biri işte saldırı maldırı yapmasın.
+O yüzden burayı ben buğulayacağım.
+Şimdilik lokal IP adresimi zaten biliyordum 10.0.2.10.
+Burada da diyor ki el host IP'yi ne yapayım yani lokal host'u ne yapayım.
+10.0.2.10 yapacağız arkadaşlar.
+Basıp enter'a basabiliriz.
+El portu ne yapayım diyor.
+Yani işte 44 44 80 80 55 55 çalışmadığı sürece deneyebilirsiniz.
+Örneğin ben yine 80 80'i deneyeceğim burada enter'a basıyorum.
+Bunu yaptıktan sonra diyor ki 32 bit mi 64 bit mi oluşturuyoruz.
+Bizim sistemde kullandığımız windows 64 bit aslında windows 10 için.
+32 bit oluşturursanız hem 64 bit hem 32 bit bilgisayarlarda çalışabilir.
+Bu sebeple ben 32 bit deneyeceğim önce.
+Olmazsa 64 bit deneyebiliriz.
+1 diyorum 32 bit için ve enter'a basıyorum.
+Buna bastıktan sonra diyor ki şimdi biraz bekleyeceksin diyor.
+Hani slow yani yavaş olmasının da bir sebebi bu.
+Biraz bekleyecek çalıştırana kadar yani bu şeyi oluşturan kadar backdoor oluşturan kadar.
+Ondan sonra tekrar kullanabilirsiniz diyor.
+Şimdi bu nerede oluşturacaktı?
+Root klasörün içerisinde oluşturacaktı arkadaşlar.
+O yüzden de root klasörün içerisine gideceğim ben bu kendi kendim burada oluşturmaya çalışırken.
+Buradan root klasörün içerisine gidiyorum ve bakın fat rate generated diye bir klasör oluşturulmuş burada.
+Fat rate generated klasörün içerisine birazdan burada yapacağım.
+Burada yapacağım şeylerin gelmesi gerekiyor.
+Şöyle açalım terminalimizin şu xterm müydü neydi?
+Burada hemen oluşturulmaya başlasın.
+Burada bir hata mı veriyor bakalım.
+Block file sıkıntısı var diyor.
+Metasploit framework ile ilgili ve burada bir hata mesajı verdi.
+Acaba bu hata mesajı gerçekten çalışmasını engelledi mi yoksa öylesine gördüğümüz hata mesajları mı?
+Tam olarak da bilmiyoruz şu dakika.
+O yüzden sonuna kadar bekleyeceğiz arkadaşlar.
+Bakalım gerçekten backdoor benim için oluşturulacak mı?
+Yoksa bir hata varsa o hatayı gidermeye çalışacağız.
+Şimdi burada bekliyoruz.
+Evet beklememize rağmen burada gördüğünüz gibi bir devamlı aynı hataları veriyor.
+Büyük ihtimalle bir sıkıntı var.
+Siz de bu sıkıntıyla karşılaşırsanız ctrl c basarak bunu durdurabilirsiniz arkadaşlar.
+Burada gem ile ilgili yani yine ruby paketleri ile ilgili bir sıkıntı aldık.
+O yüzden ben terminale geri dönüyorum.
+Fatred açık dursun bir yandan.
+Şu anda boş bir terminal de açabiliriz.
+Direkt boş bir tane açalım isterseniz.
+Burada cd slash usr yani user share içerisine gireceğim.
+Ve burada meta sploit ile ilgili bir yer olması lazım.
+LS dediğimde karşımıza çıkabilir.
+Bunun içinde birçok farklı şey olacak ama meta sploit framework diye bir klasör olduğunu görüyorsunuz.
+Tekrar söylüyorum.
+CD slash user share çalıştırdım ve içerisinde meta sploit framework diye bir klasör var oraya gireceğim.
+CD meta sploit framework deyip bunun içerisine girebiliyorum.
+Şimdi bunu bir clear yapayım.
+Durdurayım.
+Şimdi bunun içerisinde arkadaşlar meta sploit framework'ın içerisinde bazı gem file'lar var.
+Bunlarla birlikte ruby paketlerini vesaire indirebiliyoruz.
+Şöyle yapacağız.
+Öncelikle gem install bundler çalıştıracağız.
+Gem install bundler çalıştırdığımızda bundle diye bir yükleme işlemini yapacak bizim için.
+Bundan sonra bundle install çalıştırabiliriz.
+Ve birçok şeyi gördüğünüz gibi yükledi ve şeyleri güncelledi.
+En son olarak da gem update system şu şekilde yazabilirsiniz.
+Güncelleme yapacağız.
+Entra bastığımızda diyor ki sizinkiler apt ile yüklenmiş diyor.
+Tamam sorun değil.
+Bu bize bir hata verdi ama burada istediğimiz her şeyi yükledi diye düşünüyorum.
+Şimdi tekrar Fetret'e geri dönüp şurada terminal içerisinde deneyebiliriz.
+Hatırlarsanız ikinci seçeneği denemiştik ve bunun içerisinde de ikinci seçeneği denemiştik.
+Tekrar burada çıkan şeyler içinde 10.0.2.10'u veriyorum.
+80.80'i veriyorum.
+32 biti seçiyorum.
+1'i yazıp entra basıyorum ve bekliyorum.
+Bakalım bu sefer hata mesajları gitmiş mi?
+Bu eksik Ruby paketlerini vesaire yükledikten sonra bu hata mesajların gitmiş olması gerekiyor.
+Biraz da bu sebeple opsiyonel dedim.
+Arkadaşlar Fetret kullanmanın, araç kullanmanın çok büyük bir şeyi yok, olayı yok.
+Ama gördüğünüz gibi karşınıza farklı sorunlar çıkabiliyor.
+Her araçta mutlaka bir sorun çıkacaktır.
+O yüzden hepsi için çok büyük vakit kaybetmeye de gerek yok.
+Bunlar sonuçta elimize verilen araçlar ve her zaman %100 doğru araçlar olmayabilir.
+Çalışmayan araçlar karşımıza çıkabilir.
+Fetrette yapacağımız backdoor çalışacak mı?
+%100 emin değiliz.
+Ama şu anda denemek amaçlı bunu yapıyoruz.
+Tekrar söylüyorum.
+Şu an gördüğünüz gibi yeşil olarak gözüküyor.
+Her şey herhalde biraz önce yaptığımız işlem işe yaradı diye düşünüyorum.
+Bu gemlerdeki, bundledeki sorunu çözdükten sonra bizim için payload oluşturdu.
+Backdoor oluşturdu diye düşünüyorum.
+Ama yine beklememiz gerekiyor.
+Gerçekten emin olana kadar.
+Ve burada en son bittikten sonra.
+Evet şu an diyor bakın.
+Fetret generated klasyonun içerisine powerful.exe diye bir şey koydum diyor.
+Şimdi de onu daha az detectable.
+Yani kimsenin görmeyeceği bir şekilde ayarlamaya çalışıyorum diyor.
+Bunu da bekleyeceğiz.
+Her şey bittikten sonra kullanabilir hale geleceğiz.
+Süper.
+Şimdi bekliyoruz.
+Son şeylerini versin.
+Son mesajlarını versin bize.
+Ve bakalım gerçekten Fetret bizim için backdoor oluşturabiliyor mu?
+Oluşturabiliyorsa bakalım gerçekten Windows'a indirebiliyor muyuz?
+İndirdikten sonra da deneriz zaten.
+MSF konsol yardımıyla gelen şeyi görebiliyor muyuz diye.
+Bu arada belki ilk başta dikkat etmemiş olabilirsiniz.
+İlk başta şöyle bir şeylere bakacak olursak arkadaşlar.
+Buradaki açıklamalara bakacak olursak.
+Bu meterpreter ve reverse TCP payloadunu kullandığını söylüyor bize.
+Hani Windows meterpreter reverse HTTP.
+Windows meterpreter reverse HTTPS gibi.
+Burada da payloadun Windows meterpreter reverse TCP olduğu bize baştan söyleniyor aslında.
+O sebeple biz de burada işlemlerimiz bittikten sonra.
+MSF konsolda payloadumuzu seçerken buna göre seçmemiz gerekiyor.
+Ve her şeyde reverse TCP kullanılacak diye bir şey yok.
+Biz Fetret'in içerisinde ikinci seçeneği seçtik.
+İkinci seçeneği seçtik ve o ben de reverse TCP kullandığını söyledi.
+Başka bir seçenek seçseydik mesela belki orada HTTPS kullanacaktı.
+Belki HTTPS kullanılacaktı ama protokol mutlaka size söylenecektir ya da size seçtirilecektir.
+Aynı Weald'a olduğu gibi.
+Weald'a biz kendimiz seçiyorduk.
+Burada seçtirmedi kendisi verdi.
+Evet şu an bitti diyor.
+Enter'a basın diyor.
+Enter'a bastığımda buraya geri dönüyor.
+Buradan exit yapabiliriz.
+Yani çıkabiliriz.
+Enter'a bastığımızda artık bizim için bitmiştir.
+Ve bakın yine Virus totale koymayın diye üstüne basa basa söylüyor.
+Süper.
+Şimdi Fetret Generated klasörümüze geri gidelim.
+Gördüğünüz gibi Powerful FUD exam burada çıkmış.
+Bunu buradan kesiyorum arkadaşlar.
+Cut yapıyorum ve var WWW, HTML ve Bectors klasörümün içerisine bunu yine koyuyorum.
+Koyuyorum. Nevegon'un yanına koyduğum tabi adını değiştirsek güzel olur.
+Rene'yim diyorum. Mesela Povegz gibi bir şey olsun. Povegz.
+Povegz yaptım. Siz istediğiniz adı verebilirsiniz tabi ki de.
+Şimdi buraya geri gelelim. Tekrar bir service Apache 2 start çalıştıralım.
+Ve ne yapalım? Gidelim Windows'a şimdi Windows'a geri geldim.
+Windows'da arkadaşlar yine biraz önce girdiğim yere bir gireceğim. Şuradan gelelim.
+10.0.2.10 backdoor'a girdim. Siz de tabi ki kendi IP'inize girmeniz gerekiyor.
+Povey.exe'ye tıkladım. Bunu kaydetmek istediğimi söyledim.
+Kaydettikten sonra arkadaşlar. Öncelikle kaydederken bakacağız.
+Gördüğünüz gibi şu anda Defender açık bir kere.
+Ve gördüğünüz gibi Defender engellemedi. Open folder diyorum.
+Şu anda Povey.exe'yi ben buraya kaydetmeyi becerdim. Bir kere Defender engellemedi.
+Defender'dan geçti. Bu bizim için büyük bir başarı şu anda.
+Hemen geri dönüyorum. Kali Linux'üme daha çalıştırmadım çünkü MSF konsolu falan açmadık.
+MSF konsolumu açıyorum arkadaşlar. Ne kullanacaktık?
+Bir kere Multi Handler'ı kullanacağız. Her zaman kullandığımız gibi.
+Ve ondan sonra da Windows Metaprtr Reverse TCP bu sefer. Reverse HTTP değil.
+Hangi protokol ile bağlanacağı bize söyleniyor.
+Şimdi hemen yazıyorum. Use exploit slash multi slash handler.
+Hatırlarsanız use exploit multi handler diyerek.
+Aslında gerçekten multi purpose bir şey. Yani çok amaçlı bir şey.
+Her türlü gelecek bağlantıyı bu Multi Handler sayesinde kullanabiliyoruz.
+Ama payload'u ona göre seçmemiz gerekiyor.
+Set payload diyorum. Bu sefer bizim için Windows Metaprtr Reverse TCP.
+Şu şekilde birebir aynısını yazmanız gerekiyor.
+Show options dediğiniz takdirde.
+Opsiyonlar içerisinde Lhost ve Lport isteniyor.
+Lhost'um benim. 10.0.2.10. Set Lhost 10.0.2.10 diyorum.
+Set Lport 8080 diyorum arkadaşlar.
+Ve tekrar Show options dersem. Şu an bütün opsiyonlar buraya girilmiş gözüküyor.
+Exploit. Tire J, Tire Z diyorum.
+Arka planda bunu çalıştırması için.
+Direkt exploit da diyebilirsiniz. Gerçi çok sorun olmaz.
+Ama exploit J, Z derseniz arka planda çalışmaya devam eder.
+Siz de burada işlemlerinizi yapabilirsiniz.
+Ve dönüyorum Windows'a.
+Windows'a geliyorum.
+Bu WinOcta XZ'ye çift tıklıyorum arkadaşlar.
+Tabii ki çalıştırayım mı diye soracak. Bunu yapacak bir şey yok.
+Çalıştır diyeceğiz.
+Evet şu anda açık kaldı ve çalıştığı gibi gözüküyor arkadaşlar.
+Buraya geliyorum.
+Gördüğünüz gibi bir şeyler geldi. Session'lar gelmiş gözüküyor.
+Session's L diye çalıştırıyorum.
+Şu anda aktif bir Session yok.
+Tekrar bir çalıştırayım bakalım hani.
+Gerçekten çalışıyor mu görelim. Şu an dinlemeye devam etmesi gerekiyor.
+Şu anda bir Session gelmiyor gibi.
+Şöyle yapalım.
+Exploit JZ şu anda kullanılıyor diye düşünüyorum ama.
+Evet şu anda tekrar bir Session geldi.
+Gördüğünüz gibi Session 2 tekrar açıldı.
+Bir deneyelim. Session's-L yazalım.
+Evet şu anda gördüğünüz gibi Session 2 içerisinde Windows'u almış gözüküyoruz.
+Session-2 yazarsam eğer.
+Daha doğrusu Session's-2 yazarsam eğer.
+Veya Session's-1 yazalım bakalım.
+Evet şu anda Metapriter Session içerisinde girdim.
+Siz info çalıştırırsan gördüğünüz gibi Windows 10'u hacklediğimizi görüyoruz.
+Şu an işte LS veya Dirmir çalıştırdığımda onun içerisinde gezinebiliyorum ve Povey Exe'nin olduğu klesörün içerisindeyim.
+Gördüğünüz gibi hackledik ama hani sorunlar da çıktı.
+Bir kere çalıştırdık gelmedi işte bir daha tıkladık öyle geldi falan.
+Burada anlatmaya çalıştığım şey yani %100 çalışan bir backdoor bulmak için biraz uğraşmanız gerekebiliyor.
+Gerçekten endüstri de bunlar baştan herkes kendi için yazdığı ve kendi şirketi için yasal yöntemler dahilinde kullandığı seçenekler olabiliyor.
+Bu tarz hazır araçların da işte Fetret gibi, Wheel gibi çalıştığı olabiliyor arkadaşlar.
+Biraz araştırma işi biraz deneme ve uğraşma işi açıkçası.
+İlk denediğiniz seçenek olmayabilir ama tekrar söylüyorum bununla zaman kaybetmenize gerek yok.
+Hani şey gibi hiçbir zaman düşünmeyin ya benimki çalışmadı ben hacker olamadım.
+Hiç öyle bir durum yok. Daha öğreneceğimiz çok şey var daha bu başlangıç dediğim gibi.
+Burada önemli olan bu mantıkları kavramak yavaş yavaş üstüne koya koya gideceğiz.
+Bu daha yolun başı onu söyleyebilirim arkadaşa. Buraya kadar geldiyseniz süper.
+Şimdi yine bu backdoorlarla ilgili biraz daha Trojan'a çevirme amaçlı işte sosyal mühendislik dediğimiz yöntemleri biraz konuşacağız.
+Ondan sonra zaten çok daha teknik yerlere yavaş yavaş ilerleyeceğiz.

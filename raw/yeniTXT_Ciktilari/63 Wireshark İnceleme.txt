@@ -1,0 +1,80 @@
+Evet şimdi arkadaşlar bu WireShark'ta bir çok paket yakaladığımız için bir kere burayı hani incelemek de biraz zor.
+Neden zor? Çünkü hani bütün detayları görüyoruz dediğim gibi yani yapılan ARP saldırısını, ARP isteğini de işte TCP'leri bilmem nereyi yani aklınıza gelebilecek bütün protokolleri,
+bütün bu yollanan bilgi yollanırken çalıştırılan işlemleri her şeyi görüyoruz.
+Bu çok güzel bir şey çünkü bize adım adım her şeyi görmemize ve incelememize olanak tanıyor ama bir yandan da işimizi zorlaştırabilir.
+Şimdi bir şifre girildi, test test diye 1,2,3,4,5,6 diye.
+Tabii ki bu şifrenin girilip girilmediğini ben bilmiyorum saldırgan olarak ve burada aramaya çalışıyorum diyelim.
+Bunun daha kolay yöntemleri de var.
+Bir araç kullanarak bulmaya çalışacağız bundan sonraki derslerde ama WireShark'ı kullanmayı öğrenmeniz sizin için çok iyi olacaktır.
+O yüzden bunu gösteriyorum.
+Burada protokol kısmında bir kere HTTP protokollere gidelim arkadaşlar.
+Herhangi bir HTTP protokolü bulup protokole göre dizmesini şu şekilde izleyebilirsiniz.
+Ya da Apply a Display Filter denilen yerde HTTP yazıp, HTTP seçip enter'a basabilirsiniz ve sizin için karşınıza sadece HTTP filtrelenmiş şeyler çıkacaktır.
+Şimdi bu alt taraflar sizde böyle gözükmüyor olabilir.
+Daha küçük daha büyük gözüküyor olabilir.
+Alt tarafın nasıl gözüktüğü çok önemli değil.
+Zaten birazdan göstereceğim ki çift tıkladığımızda da istediğimiz şekilde büyüklükle şey yapabiliyoruz görebiliyoruz büyütüp görebiliyoruz detaylarının paketleri.
+Şimdi info kısmı önemli burada.
+Hangi destineyşinden hangi source'dan hangi kaynaktan hangi destineyşine gittiğini görebiliyoruz.
+Böylece source mesela 10.0.2.6 yani Windows'tan işte şu IP adresine gitmiş bu istekler.
+Demek ki benim Unicorn Items de bu ip de duruyor.
+Windows'tan gelenleri görebiliriz mesela benim kaliden giden bir şey varsa onlara hiç bakmam mesela.
+Ama zaten çoğu gördüğünüz gibi Windows'tan yani 10.0.2.15'lik benim kalemin ip'lik bir şey yok burada hepsi Windows'u inceliyorum süper.
+Peki info tarafı önemli dedik burada get'ler var ve postlar var.
+Şimdi birkaç tane farklı istek şekli olabilir get olabilir.
+Genelde bir veriyi sunucudan çekmeye çalışırken onu görmeye çalışırken kullandığımız.
+Post da genelde bir bilgi yollarken kullandığımız buradaki metottur.
+Şimdi post ve get böyle olmak zorunda değil o yüzden bu söyleyeceğim her zaman geçerli olmayacaktır.
+Ama genelde web yazılımcıları bu şekilde yazar hani bir bilgi yollayasanız post isteğiyle yollarlar sonra ona göre kontrol ederler.
+O sebeple de post isteğine bakmak şu an için bizim için mantıklı çünkü ben kullanıcı bir parola ve kullanıcı adı yollamış mı ona bakmaya çalışıyorum.
+O yüzden post isteklerini de gezeceğim buradan.
+O yüzden de yine daralttım biraz hani HTTP'lere geçtim şimdi de postlara bakıyorum.
+Şimdi herhangi birine çift tıkladığınızda o paketin detaylarını görebiliyorsunuz.
+Alt tarafta heksade simul görünümünü görebiliyorsunuz.
+Üst tarafta doğru düzgün hani katmanları görebiliyorsunuz.
+Şu şekilde görünüyor olabilir.
+Genelde bizim aradığımız buradaki bilgi hypertext transfer protokol yani HTTP'nin içerisindedir.
+Burada yollanmış bir kullanıcı adı veya parola varsa bunun için de çıkacaktır.
+Şu anda burada görmedim.
+Ama diğer postlara bakayım.
+Post VP admin diyor.
+Post my account diyor.
+Zaten hani my account olduğunu biliyorum.
+Unicornitemz.com'da my account'daydı.
+Büyük ihtimalle bu istek içerisinde yollanmıştır parola.
+Çift tıklıyorum.
+Aşağı doğru iniyorum.
+Yine HTTP'yi açıp bakarsanız eğer.
+HTTP'nin içinde burada bir yerlerde çıkması gerekiyor karşımıza.
+Şöyle bakalım en alttakine bakalım.
+HTML form varmış burada.
+HTML form URL varmış.
+Ve burada bakın username test test.
+Parola da 1 2 3 4 5 6 olarak belirlendi diye karşımıza çıkıyor.
+Böylelikle karşı taraftaki kullanıcının kullanıcı adını ve parolasını ele geçirebiliyorum.
+Wireshark'ta inceleme yaparak.
+Tabii ki diyebilirsiniz ki ya bir bu HTTP yani HTTPS değil.
+Evet HTTPS olsaydı güvenli olsaydı.
+Bunu alamazdık arkadaşlar yani bu veri bizde olurdu ama şifreli olurdu.
+Bunu kıramayacağımız için bu şifreyi de bilgileri göremezdik.
+Birincisi HTTP olmalı.
+İkincisi de tabii ki bu Wireshark'ta bunu incelemek uzun sürebilir.
+Hani biz sadece alt tarafı bir tane web sitesine gittik HTTP.
+O yüzden çok az burada paket vardı ve postları filtraledik gördük falan.
+Hani postta bile olmayabilirdi bir şekilde gette de olabilirdi.
+O yüzden Wireshark'la bunu bulmak zor olabilir hakikaten.
+Başka araçlarda göreceğiz birazdan.
+HTTPS'i HTTP'ye çevirebilir miyiz onu da konuşacağız.
+Yani yapabildiğimiz yapamadığımız örnekler olabilir.
+Ama her zaman şunu unutmayın arkadaşlar.
+Biz bunu milletin parolasını çalmak için değil buradaki araçları buradaki protokolleri vs. öğrenelim diye yapıyoruz.
+Yarın öbür gün siber güvenlik mülakatına girdiğinizde ya da bir web sitesine bir şey eklemeye çalıştığınızda bu ARP nedir, Wireshark nedir bunların kullanımı ve benzeri şeyleri mutlaka çok iyi bilmeniz gerekiyor.
+Bunları da işte biz böyle egzersizlerle öğreniyoruz.
+Bunları sunumdan açıp klasik bir şekilde anlatan bir ton kurs var hani onlara da bakabilirsiniz tabii ki ama böyle öğrenmek emin olun çok daha keyifli.
+O sebeple mesela burada diyelim ki bulamadınız bir şekilde bir daha deneyin arkadaşlar bir daha ARP saldırısı başlatın bir daha gidin karşı tarafta ne bileyim başka tarayıcı ile deneyin.
+Burada bir sürü HTTP protokolü olsun tek tek üstünde gezip bulmaya çalışın.
+Yine bulamayabilirsiniz sorun değil sıkıntı değil dediğim gibi birazcık da burada teoriyi pratiği temelleri sağlam oturalım diye bunları yapıyoruz.
+Önümüzdeki derste göreceğimiz aracı deneyerek bulmaya çalışabilirsiniz ama bunları anladıysanız süper.
+Önemli olan bunun teorisini anlamaktı.
+Quit without saving diyorum bunu tamamlıyorum hatta bunları da kapatabiliriz ARP saldırısını artık manuel bir şekilde yapmayacağız.
+Daha otomatik araçlarla bu tarz işlemleri nasıl yapabiliriz onu göreceğiz bir sonraki derste.

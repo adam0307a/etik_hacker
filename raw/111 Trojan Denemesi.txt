@@ -1,0 +1,126 @@
+Evet arkadaşlar şimdi bu haliyle çalışıyor mu diye göreceğiz şeyimizi
+Ne denir ona?
+Backdoor'umuzu
+Bunu görmeden önce hemen Kali'ye geçiyorum çünkü çalıştırmadan
+Kali'de dinliyor olmam lazım
+ESF konsolumu açıyorum her zaman olduğu gibi
+Orada
+Use
+Exploit
+Slash Multi
+Slash Handler'ı kullanacağım
+Bunun içinde Set Payload deyip
+Daha önce oluşturduğumuz Windows
+METERPRETER
+Slash Reverse
+HTTPS
+Yapacağım arkadaşlar
+Ve Show Options diyeceğim daha önce yaptığımız için bunları birazcık hızlı yapıyorum
+Lhost ve Lport'u değiştirmemiz gerekiyor
+Daha önce ne verdiyseniz onu vermeniz lazım
+Benim IP adresim burada
+Hemen ona göre Set
+Lhost
+192
+168
+648 yapıyorum
+Siz de kendiniz değiştirin
+Lport'u da 4545 vermiştim diye hatırlıyorum
+Exploit
+Z
+Çalıştırıyorum arkadaşlar olduğu gibi
+Ve şu anda dinlemeye başladım
+Burada yine hatırlatayım hani
+Windows'a geldiğimizde
+Eğer ki
+Ayarlardan
+Ne denir ona? Defender ayarlarından
+Security ayarlarından
+Virüs ile ilgili bir sıkıntınız varsa
+Onları yine istediğiniz gibi kapatabilirsiniz
+Açabilirsiniz test yapıyoruz daha bunlara yakalanmayan bir şey yaptıysanız
+Onu burada yapabilirsiniz
+Onu kullanabilirsiniz yani bunu kapatmadan da çalışan bir backdoor yaptıysanız
+Fetret de yapmıştık ya
+Onu falan kullandıysanız
+Tabi ki açıkken de deneyebilirsiniz arkadaşlar
+Hatta istiyorsanız işte daha önce yaptığımız gibi exception'lara falan ekleyebilirsiniz
+Burası size kalmış yani
+Bunu kapatıyorum arkadaşlar
+Android'in üstüne çift tıklıyorum
+Çift tıkladığımda bakalım ne olacak?
+Bakın bir kere
+Android'i açıyor
+Android'i gördüğünüz gibi görseli gösteriyor bana
+Şu an bu Windows'da normal bir gösterici yok herhalde
+Paint da açıyor yüzden hani sıkıntı yok
+Sonuçta açıyor yani burada gördüğünüz gibi karşımıza çıkıyor çalışıyor
+JPEG dosyası gibi çalışıyor yani adı da Android
+Buraya geldiğimizde ise bakın session açıldı
+Enter'a basıyorum
+Sessions El diye çalıştırıyorum ve session'ın burada olduğunu görüyorum
+Sessions Tire 1 yaparsam bu session'la etkileşime geçebiliyorum
+LS çalıştırırsam işte yine onların karşı tarafın dosyalarını falan filan göreceğiz
+Bağlantı kopmuş olabilir şu anda bilmiyorum
+Tekrar deneriz sıkıntı yok
+Ama hani çalıştığını gördünüz
+Karşı tarafta şöyle göstereyim
+Burada arkadaşlar hani çift tıkladığımızda şunun açılıyor olması süper bir şey yani
+Direk olarak JPEG olarak çalışıyor ve karşı taraf eğer ki antivirusa da yakalanmayan bir şey yaptıysak
+Şüphelenmeden bunu kullanabiliyor
+Tabii ki burada bakalım şimdi bir şey falan koptu gibi gözüküyor ama
+Bağlantı koptu gibi gözüküyor
+Tekrar deneyebiliriz tabii ki sorun olmaz
+LS dediğimizde bakın time out error'ı veriyor
+Büyük ihtimalle bağlantı koptu burada ama hala işte çalıştırmaya filan çalışıyor burada bir şeyler yapacak
+Buradan çıkalım background'ı yapalım
+Background yaptıktan sonra arkadaşlar tekrar exploit.js yapalım bakalım burayı
+Şu an dinlemeye başladı tekrar bir çalıştırıp deneyeceğim
+Windows'a geliyorum
+Tekrar hemen buna çift tıklayacağım
+Arkadaşlar bakın açılıyor yine tehdit olduğunu algılamaya çalışıyor ama
+Yani biz bağlantıyı burada gördüğünüz gibi alıyoruz
+Tekrar deneyim sessions L çalıştırayım iki tane session oldu şu anda ikinci session deneyelim
+Sessions Tire 2 diyorum ve bakın buraya giriyor
+Sysinfo çalıştırmaya çalışayım
+Bağlantıyla ilgili yine problem yaşıyorum arkadaşlar
+Bu daha önce de bahsettiğim gibi hani genel olarak bunlar şeyden oluyor
+Backdoor'un yakalanmasından vesaire oluyor
+Tabii ki şunu yapabiliriz mesela exit diyeyim çıkayım bundan
+Şu an biz her şeyimiz hazır değil mi yani istesem çok hızlı bir şekilde backdoor'umu değiştirebilirim ben
+Ne yapabilirim şöyle yapalım exit diyeyim buradan çıkayım exit Tire diyeyim çıkayım komple
+Şimdi MSF Venom çalıştırdık daha önce
+Diyelim ki böyle yaptık işte portu 80 80'e değiştireyim
+Ne bileyim reverse HTTPS demeyeyim TCP diyeyim mesela buna
+Reverse TCP diyeyim ve adını falan değiştirmeyeyim
+Bakın my HTTPS exit olsun ne fark eder adı ne olursa olsun ve bunu oluştureyim tamam mı
+TCP ile oluşturdum değiştirdim şimdi derdimi buradaki şeyi backdoor'umu
+Ve bunu alayım yine kopyalı kat yapayım buradan arkadaşlar ve yine var
+www.html backdoor'un içerisine geliyor buradakini sileceğim tabii ki silmek için root olmamız lazım
+Open as root diyorum bu arkadaşı buradan sileceğim sil diyorum yeni sini yapıştıracağım arkadaşlar şu an yenisi var burada
+Şimdi yenisi olduğu için buraya geleceğim bu sefer şeyimi falan değiştirmem gerekecek TCP portumda 80 80 oldu arkadaşlar
+Dinlemeyi ona göre yapacağım use exploit multi handler diyorum mesela
+Bunu dediğimde bu seferde set payload windows meterpreter yine ama bu sefer reverse TCP diyorum
+Show options dediğimde arkadaşlar el hostumu yine kendi şeyimi olarak ayarlıyorum ipimi olarak ayarlıyorum
+El portumu da 80 80 en son yaptım exploit cz yapıp bunu dinlemeye başlıyorum mesela
+Windows tarafına geldiğimizde ise aynı kodu şimdi bunu silelim buradan bu arkadaş gitsin aynı kodu yine çalıştırabiliriz
+Bu sefer şeyler compile script o exe de kodu hiç değiştirmeme gerek yok desktop'taki kodu neden
+Çünkü adını falan aynı koydum ve yeni dosyayla yapacak ikonda değiştirmeme gerek yok convert dediğimde arkadaşlar bakın
+Conversion buraya geldi bunun adını değiştirebiliriz tabii ki rename yapalım mesela android 2 diyelim buna da yine
+Bunu deneyeceğim şimdi denemek için yine hemen çift tıklayabilirim buna çift tıkladığımda arkadaşlar burası yine
+Açılıyor buraya gelelim bakalım bakın yine geldi gördüğünüz gibi sessions 1 ile etkileşime geçebilirim
+Şimdi hemen yine bir el s çalıştırayım ve bakın bu sefer çalışıyor arkadaşlar yani çalışma edebilir tabi ki işte
+Farklı şeyleri denemek zorunda kalabilirdik ne bileyim biz ne yaptık tcp'ye çevirdik çalıştı işte udp'ye çevirebiliriz
+Http'ye çevirebiliriz portları değiştirebiliriz farklı farklı bir ton şey deneyebiliriz hatta fedretle işte şey açıkken de defender
+Açıkken de çalıştırdık bir sıkıntı olmadı bütün bunların hepsini deneyebilirsiniz açıkçası ve bütün bunlarla
+Aslında karşı tarafta çift tıkladığımızda görsel gibi açılan ama aynı zamanda arka plandan bize bağlantıyı yollayan
+Tamamen trojan olarak adlandırdığımız bir zararlı yazılımı yapmayı başardık gördüğünüz gibi hani stabil olarak da çalışıyor
+Bir problemi yok ama sizde çalışmazsa dediğim gibi farklı bek torlarla bunu denemeniz gerekecektir yapmak zorunda değilsiniz
+Yani daha önce de söylediğim gibi bunları sağa sola hackleyin diye yapmıyoruz zaten siber güvenlik uzmanı olum diye yapıyoruz arkadaşlar
+Bunları anlayın diye yapıyoruz çünkü yasal olarak bunları kullanacağınız zeminler ileride karşınıza çıkacaktır
+Ama bir konu daha var onun için windows'a geri dönmemiz gerekiyor işte bu şekilde ben aslında şuradaki şey mi back door mu çok daha inanılır bir halde
+Getirebiliyorum bunda tek bir şey sıkıntısı kaldı açıkçası mesela download kısmına alayım bunu masa üstünde durmasın şuraya getireyim şuraya bir atayım bunu
+Şimdi android 2 diye gözüküyor bu ne olduğu da tam gözükmüyor aslında ama eski versiyonlarda arkadaşlar şu şekilde gözüküyor yani şunu kapatayım android 2.exe olarak gözüküyor aslında
+Şu an burada egze olarak gözükmüyor çünkü windows 11 de böyle uzantılar gözükmese de çalışıyor gördüğünüz gibi çift tıklayınca çalışıyor yani bir problem olmuyor
+Ama ve lakin nokta egze gözüktüğü için hani inandırıcılığını kaybediyor eğer gözükmese nokta egzeyi sildiğinizde biraz önceki gibi mesela ando rename yapayım arkadaşlar şöyle gözükse çok daha inandırıcı
+Ama eski versiyonlarda windows 10 da falan filan mecbur gözüküyor ama böyle bir durumda da bu uzantıyı nasıl değiştirebiliriz biraz da onun üstünde durmamız gerekiyor arkadaşlar o yüzden de burada duracağız önümüzdeki derste de uzantı böyle gözükürse nasıl mesela başka bir şekilde gösterebiliriz onun üstünde konuşmaya başlayacağız

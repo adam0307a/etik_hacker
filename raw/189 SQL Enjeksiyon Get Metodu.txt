@@ -1,0 +1,55 @@
+Evet arkadaşlar şimdi gelelim SQL injeksiyonun başka bir metoduna bir önceki post metodunu görmüştük.
+Şimdi de get metodunu göreceğiz.
+O yüzden şurada OWASP top 10'e giriyorum ve injeksiyonun içine giriyorum.
+Burada extract data diye bir yer var arkadaşlar.
+SQL injeksiyonu başlığı altında ve user info diyor.
+Şimdi bu normal bir web sitesi. Ne işe yarıyor görelim.
+Buraya kullanıcı adımızı ve şifremizi verdiğimizde bize o kullanıcının detaylarını gösteriyor.
+Aşağı doğru iniyorum.
+İşte kullanıcı adım var şifrem var ve signature'im yani imzam var.
+Peki burada değişik olan ne?
+Bir öncekine göre burada farklı gördüğünüz bir durum var mı arkadaşlar?
+Belki dikkatinizi çekmiştir.
+Bu sefer URL'de bütün parametreleri görebiliyoruz.
+Şimdi bunu kopyalıyorum ve gelip burada şuraya yapıştırayım.
+Böylece daha kolay görebilelim.
+Gördüğünüz gibi info php submit button'a tıklandığında bir web sitesine gidiyor.
+Bu web sitesine giderken işte username ve şifre, username ve password değişkenlerini submit ediyor.
+Yani yeni bir değer veriyor.
+Bu örnekte kullanıcı adımız James şifremizde 1111.
+Bunu yaptığımız zaman ne yapıyor bu kod?
+En üstte gördüğümüz kodu çalıştırmaya çalışıyor değil mi?
+Yani neydi en üstteki kod?
+Select everything from accounts where username is James and password is 1111.
+Yani kullanıcı adı James ve şifresi 111 olanı bul.
+Hatta sonunda tabi 1 eşittir 1 diye bir şey yok.
+Tam olarak bu kodu çalıştırıyor.
+Ben ne yapabilirim?
+Bu kodda ya işte 1 eşittir 1 deneyebilirim.
+Veya en alttaki örneğimizi hatırlayın.
+Kullanıcı adından sonra hash koymuştuk.
+Ve gerisinde ne yazdığımız fark etmemişti bile onu deneyebiliriz.
+Onun için ne yapacağım?
+URL'ye bir enjeksiyon yapacağım.
+Ve James'den sonra bir tane tekli tırnak işareti koyup bir de hash yani kare işareti koyacağım.
+Bu şekilde kodun geri kalanının bir anlamı olmaması gerekiyor.
+Ve James ile birlikte yani James ile benim yine James'in bilgilerini alabilmem gerekiyor.
+Bakalım.
+Evet gördüğünüz gibi alamadık.
+Demek ki bir yanlışlık var.
+Ya bu metod çalışmıyor ya da bir şeyi biz yanlış yaptık.
+Neyi yanlış yaptığımızı söyleyeyim.
+Biz bu kareyi URL'ye koyduğumuzda HTML koduna çevrilmedi.
+Belki biliyorsunuzdur.
+Örneğin URL'ye bir boşluk koyarsanız o HTML koduna çevrilir.
+Kareyi çevirmek için de %23 yazıyoruz.
+Yani kare yerine %23 koymamız gerekiyor.
+Gördüğünüz gibi %23'ü koyduğumuzda yani HTML karakterine çevirdik artık bunu.
+Bu şekilde biz istediğimiz bilgileri alabildik.
+Yani en alttaki bypass'i uygulayarak en alttaki enjeksiyonu uyguladık.
+Fakat bu sefer URL'i içine koyduk.
+Formlarla uğraşmadık.
+Ama yine biz en alttaki kodu çalıştırdık.
+Yani ben eğer şu anda James yerine silip admin yazıp enter'a basar isem en alta gelip adminin kullanıcı adını şifresini ve imzasını görebileceğim.
+Bu şekilde de URL'de parametre gördüğünüz takdirde bu metodu kullanarak bu SQL açığını tabii ki sömürmeyi deneyebilirsiniz.
+Altyazı M.K.

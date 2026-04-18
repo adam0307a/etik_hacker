@@ -1,0 +1,3 @@
+Arkadaşlar merhaba. Bu bölümde biraz önce öğrendiğimiz SQL kodlarını, komutlarını kullanarak SQL enjeksiyonu nedir?
+Nasıl veri tabanlarına ilişim sağlayabiliriz ve oradaki bilgileri nasıl alabiliriz, nasıl çekebiliriz?
+Bunları göreceğiz. Eğer şimdi hazırsanız hemen başlayalım.

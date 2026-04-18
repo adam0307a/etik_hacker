@@ -1,0 +1,123 @@
+Evet arkadaşlar şimdi Stormbreaker kullanabilmemiz için Angrok dediğimiz bir sistemi kullanmamız gerekiyor.
+Angrok'u zaten ilerleyen bölümlerde de kullanacağız. O yüzden şimdi ne olduğunu görelim.
+Bir tunneling bölümümüz var arkadaşlar. Orada tünelleme yapmayı öğreneceğiz Angrok'la birlikte.
+Şimdilik sadece angrok.com'a gidebilirsiniz. Burada anlatacağım.
+Angrok'u şu yüzden kullanıyoruz.
+Angrok'u bir, tünelleme yapmak için iki kendi bilgisayarımızdaki web sunucusunu veya herhangi bir servisi dış dünyayı açabilmek için kullanabiliriz.
+Neyden bahsediyorum ya zaten ikisine de tünelleme diyebiliriz.
+Angrok'ta şunu yapabiliyoruz arkadaşlar. Mesela backdoor oluşturmuştuk ya.
+Ne yapıyordu backdoor? Karşı taraf açınca backdoor'u, zararlı yazılımı onun bağlantısını benim bilgisayarıma yolluyordu.
+Peki biz bunu A içinde yaptık. A dışında nasıl yapacağız?
+E çok kolay yapacağız. Şimdi A dışında yapabilmemiz için internet üzerinden bağlantının bir şekilde benim bilgisayarıma kadar ulaşması gerekiyor.
+O yüzden backdoor'u oluştururken mesela angrok'tan aldığımız bir IP adresini vereceğiz.
+IP adresine gidince, angrok'taki IP adresine gidince bağlantı, angrok'ta onu alıp benim bilgisayarıma yönlendirecek.
+Böylelikle ben backdoor'larımı aslında tünelleme sistemiyle dışarı açabileceğim.
+Bunu yapmayı göreceğiz. Şimdi ise, şu an ise angrok'la ilgili yapmamız gereken şey arkadaşlar.
+Biz dediğim gibi bu Stormbreaker'ı çalıştırdığımızda bizim bilgisayarımızda çalışacak.
+Ve o linkler oluşacak dedim ya işte mesela attığınızda kamera açılacak falan filan.
+O linkler eğer angrok'la çalıştırmazsak bu sefer sadece bizim kendi A içimizde geçerli olacak.
+Ve bu da çok ihtiyacımızı görecek bir şey değil. O yüzden angrok'u çalıştırmamız gerekiyor.
+Angrok.com'a gidiyoruz arkadaşlar. Öncelikle angrok.com'a üye olmanız gerekiyor.
+Ücretsiz bir şekilde üye olabilirsiniz.
+Sign up kısmına geldiğinizde arkadaşlar sizin için buradan hani bir şey çıkacaktır.
+İsm, email ve parola vesaire bunları vermeniz gerekiyor.
+Hemen mesela bir tane dolduralım işte örneğin atıl diyelim.
+İşte herhangi bir email veriyorum. Bu arada olması gereken yani elinizde olan bir email olsun.
+Hani uydurabilirsiniz emaili ama bir şey olsun yani bir email olsun.
+Çünkü onaylamanız gerekecek o hesabı.
+İşte termleri kabul ettim robot değilim dedim falan filan ve girdim arkadaşlar.
+Zaten daha önce kayıt olmuşum ben o yüzden bu mail ile giriş yapabilirim diye düşünüyorum.
+Normal sayfada arkadaşlar mesela angrok.com'a giderseniz login tarafı da vardır.
+Siz öyle kayıt olabilirsiniz ama ben login tarafından giriş yapacağım.
+Daha önceden bu mail ile kayıt olmuşum.
+İşte bir parola vesaire gireyim bakalım.
+Şöyle bunu da kapatalım ve evet en sonunda giriş yapmayı başardım.
+Dediğim gibi arkadaşlar email ile ilk defa kayıt olduğunuzda o email'a bir doğrulama kodu atar.
+Onu mutlaka yapmanız gerekiyor. Onu yapmadığınız sürece bu sefer kullanamıyorsunuz.
+Onu mutlaka yapın.
+Sonra burada download for linux var arkadaşlar zaten hani hangi işletim sisteminde iseniz bir download buton çıkacaktır.
+Burada angrok'u direkt olarak bilgisayarımıza indirebiliyoruz.
+Bunu herhangi bir yere kaydedebilirsiniz arkadaşlar.
+Herhangi bir yere kaydettikten sonra sizin için ben download klasörüne kaydettim sanırsam bakalım.
+Aynen download klasörünü açıyorum.
+Sizin için bir zip halinde gelecektir bu.
+Zipi tabi ki terminalden de unzipleyebiliriz.
+Antarlığa da şuraya sağ tıklayıp direkt buradan da extract here diyerek klasörü çıkartabiliriz.
+Ve bakalım nereye çıkarttı bunu.
+Direkt şuraya çıkartmış aynen.
+Angrok diye bunun içerisine çıkartmış arkadaşlar.
+Öncelikle bu işim bitti. Bunu bir sileyim burası kafayı karışmasın.
+Bakın Angrok diye bir sistem buraya çıktı şu anda.
+Angrok'u çalıştırabilmek için arkadaşlar zaten yerdede de yazar.
+Öncelikle token'ınızı girmeniz gerekiyor.
+Hangi token ile yapacaksanız onu çalıştırmanız gerekiyor.
+Bu token da sizin için gösterilir.
+Burada tabi ki benim token'ım gösteriliyor.
+Ama siz kendi token'ınızla yapmanız lazım.
+Çünkü ben zaten token'ları iptal ediyorum ders sonrasında.
+Yani burada yazan token'ı girmeye çalışmayın boşu boşuna.
+Kendi hesabınızdaki direkt bunu kopyalayıp gelip buradan çalıştırmanız gerekiyor.
+Öncelikle bunu bir ctrl c yapıp durduruyorum.
+Bu stormbreaker'ın şeyinden çıkayım.
+Sonra yeni bir tab açayım hatta.
+Bir hemen root olayım.
+Ve cd downloads'un içine gideyim arkadaşlar.
+Cd downloads'un içine gideyim.
+Çünkü oraya kayıt olmuştu sanırsam aynen.
+LS dediğimde Angrok'u gördüğümden eminim.
+Bana verilen şu kopyaladığım şeyi Angrok config add-out token vs. gibi olan token'ı
+enter'a basıp kaydetmemiz gerekiyor.
+Tabi ki Angrok bu şekilde bir komut olarak bilgisayarımda yok.
+Ama şöyle var.
+.slash yaparsam enter'a basarsam en başına bakın .slash Angrok şeklinde çalıştırırsam.
+Token save edilecektir.
+Tekrar söylüyorum siz kendi token'ınızla yapmanız gerekiyor.
+Yoksa çalıştıramazsınız arkadaşlar.
+Ve bunu biraz önce bize ne deniyordu.
+Şuradan bakalım.
+Angrok HTTP 2525 çalıştırmanız gerekiyor diyor.
+.slash angrok HTTP 2525
+2525 yazarsanız arkadaşlar.
+2525 portunda benim için bunu çalıştırmaya başlayacaktır.
+Ve bakın böyle bir sistem göreceksiniz.
+Bu da şu demek oluyor.
+Ben birazdan Stormbreaker'ı açtığımda çalıştırdığımda artık şu ip'den buraya erişilebilecek.
+Ve şu adresten gidebileceğiz.
+Bu adreste arkadaşlar dediğim gibi sizde de tamamen farklı olabilir.
+O yüzden siz burada ne çıkıyorsa ona bakacaksınız.
+O yüzden kendi account'unuzla kendi token'ınızla yapmanız gerekiyor.
+Stormbreaker'ı tekrar çalıştırıyorum şimdi.
+.stn.py'ye diyorum.
+Şu anda Angrok çalıştığında ve 2525 portunda çalıştığında.
+Büyük ihtimalle zaten o şu anda algılıyordur.
+Başka bir şey yapmamıza gerek yok.
+Yine aynı mesajı görüyoruz sıkıntı değil.
+Bakın şimdi ne yapalım biliyor musunuz?
+Lokalhost bile değil.
+Bize verilen gerçek IP adresine bir gidelim.
+Copy link adres diyelim.
+Ve bunu herhangi bir şeyde browser'ı da açalım.
+Tamam mı?
+Ve bakın şu anda bu arkadaş açtığımızda öncelikle benim account'umu banlamış.
+Tamam mı? O yüzden benim account'umu banladığı için sıkıntı var demektir.
+Demek ki başka bir account açacağız.
+Ondan sonra arkadaşlar eğer sizin account'unuzda böyle bir problem yoksa onu görmeyeceksiniz.
+Burayı açtığımızda neyi göreceksiniz biliyor musunuz?
+Şöyle yapayım.
+Van copy selection diyelim.
+Ve geliyim.
+Lokalhost'u açayım size.
+Lokalhost'u açtığımızda siz bunu göreceksiniz arkadaşlar.
+Eğer hesabınız benim gibi banlanmadıysa.
+Ve kullanıcı admin parola admin olarak buraya girebilirsiniz.
+Tabii ki bunları değiştirebiliyoruz.
+Ve bunu görebilirsiniz.
+Ama bakın burada sizin için dediğim gibi kameraya erişme mikrofona erişme ve benzeri şeyler açılmış.
+Bunda sıkıntı yok.
+Ama önemli olan bunları A dışında kullanabilmek.
+O yüzden de engrok'unuzun banlı olmaması gerekiyor.
+Şimdi şöyle yapacağız.
+Ben aynı işlemleri bir daha yapmak için başka bir engrok hesabı oluşturacağım arkadaşlar.
+Tabii ki bunu size hemen göstermeden hızlıca yapacağım.
+Siz bunu oluşturduysanız zaten o size verilen yani şurada çalışan ip adresinde düzgün bir şekilde açılmıştır diye düşünüyorum.
+Burada duralım bir sonraki derste ben de düzgün bir şekilde açayım ve devam edeyim.

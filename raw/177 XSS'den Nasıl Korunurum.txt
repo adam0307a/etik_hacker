@@ -1,0 +1,71 @@
+Evet arkadaşlar XSS kullanarak insanları hacklemek, web sitelerine zarar vermek ve kişilerin bilgisayarında kod çalıştırmak ne kadar kolay gördük.
+Bunlardan nasıl korunabiliriz?
+Öncelikle onu konuşalım.
+Tabii ki de tanımadığınız kişilerden gelen URL'lere tıklamayın. En kolay bu.
+Sosyal mühendislik sizin üstünüzde işe yaramaz.
+Gelen maillere itibar etmeyin.
+Her zaman doğrulayın öncelikle bunları.
+Fakat bazen stored XSS'lerde olabiliyor gördüğünüz gibi. Yani siz bir web sitesini gezerken adamı oraya enjekte etmiş olabilir.
+Yani sizin illa tıklamanıza gerek yok.
+O sebeple
+Daha önce Tor Browser'da görmüştük bunu.
+Java script kodlarını
+çalıştırmayı engelleyebiliyoruz.
+Tabii bu sefer güvenli siteler düzgün çalışmayabilir ama
+Siz bunu da ayarlayabilirsiniz. Nasıl yapılır?
+Google Chrome üstünden göstereyim. En çok genelde bu kullanılıyor.
+Diğerlerinde de hemen hemen aynı bu arada kendiniz bulabilirsiniz.
+Burada
+Ayarlar
+Kısmı var.
+3 noktaya tıklarsanız eğer
+Bunun altında Settings diye bir
+Yerimiz mevcut.
+Buradan tüm Google Chrome ayarlarını
+Yapabilirsiniz.
+Şimdi
+Settings'in içinde
+Advanced var ve burada da Privacy and Security
+Ayarları var.
+Zaten bizim ilgilendiğimiz kısım da burası.
+Privacy ve Security kısmında
+Yani güvenlik kısmımızda
+Content Settings
+Mevcut.
+İçerik ayarları olarak da
+Geçiyor olabilir.
+Bunun için de Java script'i göreceksiniz zaten.
+Şu an ben de allowed.
+What does allowed mean? İzin veriliyor.
+Google Chrome'un da önerdiği zaten bu şekilde olması.
+Bunu tamamen kapatabiliriz de.
+Bunu kapatırsak
+Bazı web siteleri gerçekten güvendiğiniz web sitelerinde
+Düzgün çalışmalar gözlemleyebilirsiniz.
+Bunun için gerçekten tehlikeli web sitelerinde yazınacaksanız
+Tamamen kapatıp
+Allow kısmına
+Manüel olarak bazı web sitelerini ekleyebilirsiniz. Facebook'u Twitter'ı
+Allow kısmına
+Ekleyebilirsiniz.
+Veya blog kısmına
+Güvenmediğiniz web sitelerini ekleyebilirsiniz.
+Tor'da hatırlarsanız
+Sadece HTTPS yani güvenli bağlantıya sahip olan
+Web sitelerinde Java script'i çalıştır gibi
+Bir seçenek vardı.
+HTTPS kullanan web sitelerinde genelde
+Stored XSS gibi
+Açıkları bulmanız çok zor olur. O yüzden
+Oraya bir
+JavaScript injekte edilmediğini düşünüp onu
+Kullanabilirsiniz tabi ki de.
+O güvenli olacaktır.
+Buradan
+Kendi güvenlik ayarlarınızı değiştirerek
+Biraz önce
+Öğrendiğimiz,
+Bahsettiğimiz
+Tüm saldırılardan
+Kendinizi
+Koruyabilirsiniz.

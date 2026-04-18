@@ -1,0 +1,157 @@
+Evet arkadaşlar şimdi bu bölümde size şunu göstereceğim.
+Kendi bilgisayarımda mesela biraz önce ne yaptık?
+Windows Defender falan kapattık.
+Kapatmamıza rağmen sıkıntılar çıktı.
+Hep şey sorusu gelir yani daha iyi virüs nasıl yaparım?
+Yani şey yakalanmasın tamam mı?
+FM'e söyleyeyim antivirusa yakalanmasın, Defender'a yakalanmasın falan nasıl görürüm?
+Daha iyi nasıl çıkartırım?
+Aslında biraz önce konuştuk.
+Bu tarz şeyleri işte sadece tek bir araç yok.
+Biz MSF Venom ile yaptık ama.
+İşte Wheel diye de bir araç var mesela.
+Bahsetmiştim Wheel GitHub diye aratayım daha iyi buluruz.
+Sizin şu an bir şey yapmanıza gerek yok.
+Hani bir kaç tane farklı şeyi göstereceğim.
+Ama ne demiştim işte bu şey oldu zaten archivlendi artık güncellenmiyor.
+Hani bunu çok hızlı göstereceğim.
+Siz bunu kesinlikle indirip uğraşmayın arkadaşlar.
+Çalışmadığını yani daha doğrusu çalıştın ama yine antiviruslara yakalandığını göstereceğim.
+Biz ne yaptık?
+İşte MSF Venom kullandık değil mi?
+MSF Venom diye aratayım mesela.
+Metasploit'tan çıkma bir şey zaten.
+Araç onun kullanımları var.
+Ama daha bir sürü var demiştik ki.
+Fat Red'den bahsetmiştim.
+Bunu kullanacağız.
+GitHub Fat Red diye aratırsanız.
+Şu an bir şey aratmanıza gerek yok.
+Ben sadece anlatmak amacıyla gösteriyorum.
+Burada mesela işte farklı araçların burada reklamları olduğunu görüyoruz.
+İşte Wheel gibi, Unicorn gibi, Phantom gibi falan filan.
+Bunların hepsini daha önce eğitimde biz denedik arkadaşlar.
+Hani en çok çalışan şu anda işte MSF Venom ile Fat Red.
+Peki niye böyle oluyor yani?
+Niye antiviruslere yakalanıyor?
+Çünkü arkadaşlar antiviruslerin iki tane olayı var.
+Bir, hani daha önceki bu tarz backdoorlarla, daha önce oluşturulmuş backdoorların kodlarıyla...
+...sizin aslında yaptığınız, oluşturduğunuz backdoorların kodlarını karşılaştırıyor.
+Ve eğer bir benzerlik buluyorsa ya bu büyük ihtimalle bu sıkıntı bir şeydir diyor. Tamam mı?
+İkincisi de kodlarını karşılaştıramasa bile...
+...şeyi karşılaştırıyor, davranışlarını.
+Davranış dediğim nedir?
+Çift tıklayınca hemen karşı tarafa bir bağlantı açan bir program.
+Başka hiçbir şey yapmıyor mesela.
+Oradan anlamaya çalışıyor.
+İşte bunları ne kadar farklı şekilde yazarsa, ne kadar farklı kodlar kullanırsa,
+ne kadar o kodları şifrelerse o kadar başarılı oluyor aslında bu tarz backdoor oluşturan programlar.
+Ve baştan bir backdoor yazmak ve onun üstünde çalışmalara yapmak.
+O kodlarını şifrelemek falan.
+Hakikaten antiviruslerin bayağı bir şeyini azaltıyor yani.
+Yakalanma olasılığını azaltıyor.
+Hatta yaptığınız antivirusleri arkadaşlar şöyle göstereyim.
+Bir anti-scan diye bir şey vardır, web sitesi vardır.
+anti-scan.me olması lazım.
+Bir de no-distribute diye bir şey vardır arkadaşlar.
+no-distribute.com mu? O da bakalım çalışıyor mu?
+no-distribute.com gibi web siteleri vardır.
+no-distribute açılmıyor galiba da anti-scan açılıyor.
+Burnray'a arkadaşlar mesela gelip oluşturduğunuz backdoor'u atarsanız, tamam mı?
+Seç yap atarsanız, bu size hangi virüsleri, hangi antiviruslere yakalandığını, hangilerine yakalanmadığını gösterir.
+Buradan deneyebilirsiniz mesela.
+Bu işte birçok antivirus de şey yapar nedeni ona paylaşıp bu datayı yakalanıyor mu, yakalanmıyor mu bakar.
+Ama en son bu bak antivirus diye bildirmez o antivirus dosyalarını, antivirus şirketlerini.
+O yüzden de hani hem hackerlar için güvenli hem de backdoorlarını deneyebileceği bir sistemdir arkadaşlar.
+no-distribute diye de bir web sitesi vardı da o kapanmış.
+Buradan deneyebilirsiniz yani anti-scan meydan deneyebilirsiniz mesela oluşturduğunuz backdoorları.
+Denemeyi geçtim, dedim ki bir ton şey denemek gerekiyor.
+Ama şeyi düşünebiliriz, ya sonuçta bu siber güvenlik milyarlarca dolarlık paranın döndüğü bir endüstri yani hani kardeşim burada bunun doğru düzgün bir yolu yok mu, daha profesyonel yolu yok mu açıp 50 tane şeyde deneyeceğiz mi bunları yani diye.
+Var arkadaşlar mesela ya örnek olması açısından gösteriyorum Cobalt Strike diye bir şey var tamam mı backdoor şirketi var yani CobaltStrike.com.
+Şimdi bu red teamler için yani siz bir şirkette çalışıyorsunuz siber güvenlik uzmanısınız ve hakikaten işte bir yere böyle backdoor falan yollayıp saldırmaya izniniz var.
+Ama bunu kullanabilirsiniz mesela ne antivirusa yakalanır ne öyle bağlantı ölür mis gibi çalışır ama yani bakalım mesela pricingine bakalım parasına bakalım diyor ki yıllık en az 3500 dolardan başlıyor.
+O da hani bir sürü alırsanız falan filan hani tek başınıza kullanmaya çalıştığınızda böyle 10 bin dolar falan para vermeniz gereken ve herkese vermedikleri sadece şirketlere verdikleri bir backdoor mesela hani yasal kullanımlar için.
+Yapılmış şimdi bu mesela gayet profesyonel bir çözüm işte antivirüse de yakalanmaz şey de yapılır falan gayet kullanılabilir yani Cobalt Strike veya işte birçok gittapta aynı bunlar gibi veya dark web forumlarında falan dönen ya antiviruslere işte Defender'a kesinlikle yakalanmıyor denilen backdoor'lar da var parayla satılan denenebilir ama profesyonel olarak uğraşıyorsanız zaten şirketin size bunun en düzgün
+yolunu sağlayacaktır arkadaşlar ama sizin çalışma prensiplerini öğrenmeniz lazım. Şimdi bütün bunlar içerisinde mesela veel'da nasıl yapılıyor çok hızlı böyle videoyu hızlandırarak gösterdiğim bir şeyi göstereceğim.
+Kendi bilgisayarımda şeyi deneyeceğim arkadaşlar hiç Windows Defender'ı deaktive etmeden Windows Defender çalışırken bir veel'la göstereceğim o çalışmayacak o yüzden onu denemeyin ama sonra Fatrat'la göstereceğim.
+Fretin daha detaylı olarak bütün kurulumluğu bilmem nesnini her şeyini göstereceğim Fatrat'le Defender'a yakalanmadan çalıştığımı göstereceğim mesela ama siz bakarken tabi ki Fatrat'i de yakalayabilir.
+Fatrat'le benim oluşturduğum değil de başka bir setup ile yine Fatrat içinde başka seçenekler seçerek oluşturduğunuz bir backdoor yapmak durumunda kalabilirsiniz.
+Aklınızda kalmasın ya hiç mi yolu yok antivirusa yakalanmamanı falan diye kalmasın diye yolu olduğunu göstermek amacıyla bunu yapıyorum.
+Bu bölümleri çekiyorum ama velakin hani dediğim gibi uğraştıran bir şeydir bende çalışan şey siz o an baktığınızda çalışmayabilir farklı şeyleri denemek durumunda kalabilirsiniz.
+Ama bunun mutlaka bir yolu var ve profesyonel anlamda da nasıl yapıldığını da size bir bahsedeyim dedim ve sıfırdan yazmakta her zaman bir seçenektir.
+Mesela işte python eğitiminde basit anlamda nasıl yapıldığını görüyoruz onu geliştirmek işte şifrelemek etmek vs.
+Antiviruslere yakalanmayacak hale getirecek kadar geliştirmek sizin elinizde olmaktadır.
+Şimdi hemen bir bunları kapatalım Kallinux'a dönüp Veal ile nasıl yapılıyor bir onu görelim.
+Şimdi arkadaşlar burada dediğim gibi videoyu hızlandırarak göstereceğim ve yılı kullanmanızı istemiyorum çünkü artık arşivlendi güncelliği yok.
+Sadece antivirusları yani şey açıkken defender açıkken ve ilin yakalandığını göstermek amaçlı bunu gösteriyorum.
+Belki de kurmak istersiniz denemek istersiniz yapacak bir şey hızlandırılmış olarak bunu görün ve ona göre işlemlerinize karar verin diye bu videoyu çekiyorum.
+Yani ama videonun devamındaki fetret bölümünde hızlandırmayı hafifleteceğim arkadaşlar orada hızlı değil normal baştan yine fetreti kurduğumuz ve defender açıkken gördüğümüz bir şey yapacağız.
+Şimdi msfven vsra'yı zaten denedik dediğim gibi bu bir aklımızda dursun fetreti de deneyeceğiz arkadaşlar fetret gitaplıyı aratıp gideceğiz ve fetreti indirmeyi kurmayı falan göstereceğim.
+Yapmak zorunda değilsiniz bu bölümü ve bir sonraki bölümü sırf hani size şey olsun diye gösteriyorum mesela unicorn diye de bir şey var unicorn gitaplı yaratırsanız unicorn diye de bektor oluşturucu var.
+Efendim söyleyeyim empire diye bir şey de var empire project şöyle hızlandırarak gösteriyorum.
+Bunların hepsi eski arkadaşlar bir tek fetret ve msfven güncel olarak doğru düzgün devam ediyor o yüzden hani o ikisini eğitimde fazlasıyla görüyoruz.
+Hani kurmak uğraşmak fetreti kurmak falan da uzun sürüyor birazdan göreceğiz zorunda değilsiniz sorunlar çıkarsa bence uğraşmayın zamanınıza harcamayın ama çalıştığını da ve antivirusa yakalanmayan bektor yapma mümkün olduğunu da göstermek istiyorum açıkçası.
+Çünkü sonra sosyal mühendislikte de kullanacağız. Bakın şimdi bir kaliye gireyim diğer bilgisayardan yapacağım bunu o yüzden direct route olarak girdim.
+Wheel yüklü burada arkadaşlar bakın mesela bir tane şey nedenir ona şey oluşturacağım bektor oluşturacağım burada herhangi bir program mama diliyle yine meterpreter session'la ve reverse hd tp olarak oluşturuyorum.
+İşte el host el portu falan vereceğim burada da bakıyorum burada net network değil o yüzden 10 0 2 diye çıkıyor fark etmez el portumu veriyorum işte bütün diğer seçeneklerini falan oluşturuyorum ve diyelim ki işte yeni bir şey nevgo diye bir isimle bunu kaydettim ve nereye kaydettiğini bana gösteriyor.
+Bu kaydettiği yeri bulacağım arkadaşlar ve şeyin içerisine atacağım web server'ın içerisine atacağım nevgo egze'yi buldum kestim dedim ki buraları çok hızlı gösteriyorum yapmanıza gerek yok yapmayın çalışmayacak zaten o yüzden hızlandırarak gösteriyorum hani ne biçim eğitim bu diye düşünmeyin yani.
+Windows'ta açacağım şimdi arkadaşlar ve Windows indirebilmek için Apache 2'yi çalıştıracağım Windows'da 10 0 2 10'a gidip bunu indireceğim arkadaşlar şöyle gireyim bu bilgisayarda Windows 10 varmış da fark etmez bakın hiç şeyi falan bozmuyorum.
+Bunun ekran görüntüsünü değiştirmiş fark etmez hiç defender falan kapatmıyorum bilerek backdoor'umu indireceğim burada bakın indirtmiyor bile şu an defender açık indirtmiyor bile başka browser'dan deneyim başka tarayıcıdan deneyim yine indirtmeyecek yani çalıştırmayı bırakın indirtmiyor indirdiği gibi siliyor yani hani o yüzden gördüğünüz gibi bu çalışmıyor o yüzden hızlandırdım şimdi ne yapacağız.
+Bir de Fatretle bunu göstereceğim size arkadaşlar.
+Öncelikle Firefox'u açıyorum arkadaşlar Kalinükss'üm içerisinde ve Fatret'in demin gittiğimiz gibi github sayfasına gitmeye çalışacağım.
+Google'a gelebilirsiniz Google'a geldikten sonra burada direk Fatret github yazdığınız dünyada sizin için Fatret'in github sayfasını çıkartacaktır.
+Hemen buraya geliyoruz bunu indireceğiz şöyle biraz zoomlayalım nasıl indireceğiz kod kısmına tıklıyoruz ve burada bize bu github sayfasının bir adresini veriyor şu kopyalama tuşuna basarak ya da buradan seçip kopyala diyerek kopyalayabilirsiniz.
+Bunu kopyaladıktan sonra terminalime geri dönüyorum.
+Bunu kaydetmek istediğim yere gideceğim cd komutlarıyla şu anda opt wheel'ın içindeymişim ben hiç fark etmez nerede olduğum direk cd slash opt yazabilirim ve optun içine girebilirim.
+Hatırlarsanız opsiyonel şeyleri opt içerisine yüklüyorduk genelde zorunlu olmasa da ve bunu yapabiliriz git clone yazıp biraz önce kopyaladığım şeyi buraya yapıştırıyorum.
+Yerlerine girmem yeterli olacaktır ve enter'a bastığımda benim için bu kopyalanacaktır arkadaşlar internetten github'dan en azından bu şekilde Fatret'i indirebiliyorduk.
+Fatret çalışacak mı yine fully undetectable bir backdoor oluşturabilecek miyiz hani defender bunu yakalayacak mı ve antivirusler yakalayacak mı bu noktada bilmiyoruz dediğim gibi sizin denediğiniz zaman yüzde yüz bu çalışacak diye bir şey yok.
+Belki wheel'da zaten yakalanmayacak belki biraz sonra yapacağımız şeyi yakalanmayacak.
+Önemli olan farklı alternatifleri denemek ve önemli olan bu antiviruslerin bunları yakalarken kullandığı işte birçok farklı kodun olduğu sinyallerin olduğu imzaların olduğu ve buna karşı hackerlarında kendi kodlarını yazmaya çalıştıkları ve o şekilde kendilerine özel backdoor'lar çıkardıklarını anlayabilmek.
+Ve önemli daha da önemlisi olan işte port seçiyoruz diğer taraftan dinliyoruz o bağlantı geliyor o mantıkları anlayabilmek yoksa illa işte defender'a yakalanmayan virüs yaptınız diye veya backdoor yaptınız diye siber güvenlikçi olamazsınız veya yapmazsanız da olamazsınız diye bir şey yok yani.
+O sebeple bunların hepsi tamamen egzersiz amaçlı arkadaşlar hepsi aklınızda olsun zaten bunları hiçbir şekilde dediğim gibi yasadışı bir şey için kullanmamak gerekiyor tamamen kanunda bunun cezası var daha önce de çok kez belirttiğimiz gibi.
+Şimdi gördüğünüz gibi %95 şimdi biraz da büyük 300 megabyte'dan fazla bir şey inmiş gözüküyor.
+Bunun kurulumu da uzun sürebilir en azından bu ders içerisinde inmesini bekliyoruz.
+El est diyorum.
+Fat rate klasörü burada çıktı.
+Sidi de Fat rate içerisine giriyorum.
+Gördüğünüz gibi bir ekranı temizleyim.
+Fat rate'e girdikten sonra el est derseniz gördüğünüz gibi setup nokta eseç diye bir dosya var.
+Beş dosyası bunu çalıştırıp kurulumunun tamamlanması gerekiyor.
+Sudo 5 setup nokta s h çalıştırıyorum.
+Enter'a basıyorum.
+Bu dakika itibariyle sizin bilgisayarınızda daha doğrusu kalinik's içerisindeki eksikleri bulacak kendi çalışması için gerekli olan eksikleri bulacak.
+Hepsini tek tek yükleyecek şu aklınızda olsun arkadaşlar hepsi yüklenmezse çalışmıyor.
+Hepsi yüklenirse çok rahat bir şekilde çalışıyor.
+Belki yüklemede bir hata mesajı alırsanız mutlaka o yüklenmenin tamamlanması bir şekilde gerekiyor.
+Gerekirse manuel yüklemeniz gerekiyor.
+Diğer türlü dediğim gibi çalışmıyor.
+Arada böyle gördüğünüz gibi enter'a basın gibi şeyler söylüyor.
+Enter'a basmanız gerekiyor.
+Devam etmek istiyor musun?
+Evet enter'a basıyorum.
+Devam ediyor.
+Gördüğünüz gibi tek tek kalem kalem kontrol edecek.
+İnternet var mı? Var.
+Xterm, DNS, Uttils bilmem ne var mı? Var.
+Gnom terminal yokmuş mesela Gnom terminal ekli değilmiş.
+Şu an yükliyor benim için ekli olmadığından ötürü ve yükledim diyor.
+Super.
+Ruby var mı? Var.
+Python 3 var mı? Var.
+Python 3 pip var mı? Var.
+Tek tek bakıyor arkadaşlar.
+Olmayanları ekliyor.
+Bakın Java yokmuş mesela.
+Javayı ekliyor.
+Javayı ekleme sebebi de ne demiştim?
+Burada sadece bilgisayar için değil mesela Android işletim sistemi için de backdoor oluşturulabiliyor.
+O sebeple de hani bu tarz şeyler de Java'dır, APK Tool'dur, JarSigner'dır.
+Bu tarz araçların da olması gerekiyor.
+Bunların hepsini mobile etiket kursunda görüyoruz bu arada.
+Telefonlarla ilgili hekleme işlemlerini.
+Ama tabii ki araştırırsanız internette de bunları bulabilirsiniz diye düşünüyorum.
+Kısacası bunun bitmesini bekleyeceğiz arkadaşlar bütün bu işlemlerin bitmesini.
+Ondan sonra bir sonraki derste devam edeceğiz.
+Ben şimdilik videoyu burada durduruyorum.
+Başka bir şey isterse benden size bir sonraki dersin başında göstereceğim.

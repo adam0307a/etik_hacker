@@ -1,0 +1,23 @@
+Evet arkadaşlar şimdi ilk iki burada listelenen toola baktık netcraft ve yougetsignal.com'a bakmıştık.
+Arkadaş bize iki tane daha aslında araç önermiş. Biri archive.org, biri de robots.txt.
+Şimdi robotsa geleceğiz bir arkayvı göstereyim. Bu aslında internette web sitelerinin daha önceki hallerini arşivleyen bir web sitesi.
+Tabii ki bununla daha önceki halleriyle alakalı bilgiler toplayabiliriz. Buradan açıklar arayabiliriz vs. ama şu anki örneğimizde çok işimize yaramayacaktır.
+Örneğin travelersgifts.com diye aratıyorum. Zaten yeni bir web sitesinden bahsettiğimiz için öncesinde çok arşivlenen bir şey olacağını sanmıyorum.
+Diyor ki 2001 ile 2014 arasında 8 kere arşivlenmiş. Zaten şu anki web sitemiz 2001 ile 2014 arasında yoktu bile daha bir yıllık iki yıllık bir site.
+O da gördüğünüz gibi çok bize bir sonuç getirmiyor. Ama aklınızda olsun böyle bir web sitesi mevcut. Çoğu zaman işinize yarar mı bilmiyorum ama kullanabilirsiniz.
+Robot.txt yine bu çok önemli bir konu aslında ve ne olduğu ile alakalı ilerleyen derslerimizde ayrıca bir örnek yapacağız.
+O yüzden şu anda burada göstermeyeceğim. Başka bir hacking yaparken nasıl kullanıldığını ne işe yerdiğini anlatacağım arkadaşlar.
+Burada listelenmeyen bir tool var. Aslında onun adı da Whoislookup. Şu şekilde Whoislookup şeklinde aratabilirsiniz Google'dan.
+Bunu sağlayan birçok servis var. İlk çıkan sonuç Ikenin. Bu da aslında uluslararası bir şirket ve bu domainleri IP'lere bağlama konusunda yetkili bir şirketimiz.
+Burada travelersgifts.com'u lookup yapalım mesela. Ve bize birçok sonuç verecek. Ne sonucu olduğunu göreceğiz.
+Öncelikle şurada istenilen bilgileri gireyim ve devam edelim. Evet gördüğünüz gibi Travelersgifts.com için bir Whoislookup çalıştırmış olduk.
+Ne işe yerdik ve bu Whoislookup? Yine temel bilgileri aslında elde ediyoruz. Ne gibi? Kontakt informasyon yani iletişim bilgileri.
+Kim bunu registre etmiş? Nereden etmiş? GoDaddy'den etmiş. Arizona, Arizona telefon numaraları vesaire var.
+Nasıl ulaşabilirim bu web sitesine derseniz web sitesinin adminiyle ilgili belki burada bazı bilgiler bulabilirsiniz.
+Name serverlerini gösteriyor. Önemli tarihler var. Ne zaman alınmış ne zaman bitecek vesaire gibi önemli bilgileri görebiliyoruz.
+Burada Whoisrecord var. Nereden alınmış nereden tescil edilmiş. Domaini kim almış vesaire gibi.
+Aslında en temel bilgiler yani daha Maltigo'dan Netcraft'dan her şeyden önce bunlara bir bakabilirsiniz.
+Ama bunu yani çok büyük gerçekten hacking de işinize yarayacak belki bilgiler elde edemezsiniz ama yine de en temel sorgu olduğu için bunu da bilmeniz gerekiyor diye düşündüm.
+Bazen kullanıcılar kendi iletişim bilgilerini gizlemiyorlar. Onun için ekstra bir para ödemeniz gerekiyor.
+Bu web sitesi ödediğim için çıkmıyor mesela ama kimin registre ettiğinin adresini telefonunu ev adresine kadar burada görebilirsiniz.
+Bazı web siteleri için.

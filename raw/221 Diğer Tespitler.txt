@@ -1,0 +1,298 @@
+Evet arkadaşlar şimdi kaldığımız yerden devam ediyoruz.
+Yine bir görsel sorusu.
+Bu görsel nerede çekilmiş olabilir diyor.
+Bu soru çok kolay şu açıdan çok kolay.
+Deminki denediğimiz her şeyi deneyebilirsiniz.
+Yani bunu işte reverse search falan yapmayı deneyebilirsiniz.
+Mesela deneyelim ama hiç gerek yok.
+Neden olduğunu da söyleyeceğim.
+Bir de şuna da bakalım bu arada Yandex'in de reverse search'u var.
+Şimdi normalde tabi ki her zaman Google tercih meselesi çünkü en iyi buradaki arama motoru Google.
+Ama görsel aratmak için hepsini denemekte fayda var.
+Sonuçta görsel ayrı bir şey.
+Ve görselde bulma şansınız her zaman çok yüksek olmuyor.
+Yine en iyi sonucu Google veriyor bu arada her yerde olduğu gibi.
+Ama bunu mesela bu tarz şeylerde Yandex'de denemenin de faydası olabilir.
+O yüzden bakıyorum hani burada nasıl deneniyor diye de o da çıkmadı.
+Yandex reverse image internette görsel'e göre arama.
+Aynen bunu arıyorum. Şuradan mı?
+Aynen görseli buraya sürükleyin diyor.
+Dosyamı seçeyim mesela aratmaya çalışayım.
+Hani bunun da nasıl kullanıldığını görelim ki hep beraber.
+Böyle bir arattığımda mesela karşıma bir şeyler çıktı.
+Benzer görseller var diyor ama şimdi bu da tam yani renklerde yazılarda Asya'da herhangi bir yerde karşımıza çıkabilecek bir şey.
+O yüzden yanıltıcı olabilir.
+Bir de işte Yandex'te aramanın sıkıntısı bu. Her şey Rusça Musça çıkıyor yani.
+Şuradan ne anlayalım biz?
+Google'da her şey çok daha güzel çıkıyor arkadaşlar.
+Ama bunu da görmüş olduk.
+Ama zaten bu soru için bir şey yapmamıza gerek yok çünkü deli gibi yazı var burada değil mi?
+Telefonunuzdan Android veya iOS fark etmez.
+Google translate indirin arkadaşlar.
+Zaten bu tarz yazıları detect etme özelliği var app'te.
+App'i buraya tuttuğunuzda direkt olarak bu dilin ne dili olduğunu sizin için algılıyor.
+Şu an yaptığımı tabii ki size gösteremem ama yapınca bir şey diye çıkıyor.
+Bangladeş dili Bengali diye çıkıyor.
+O yüzden bunun da cevabı Bangladeş arkadaşlar.
+Hatta kontrol edeyim bakayım cevaplardan.
+Aynen Bangladeş olarak buraya girebilirsiniz.
+Süper.
+Şimdi bu soru değişik bir soru.
+Bir şey bulunmuş plaka bulunmuş.
+İşte hangi ülkeden bu plaka bulmanız gerekiyor diyor.
+Yine bakın bir konum bir geolocation sorusu.
+Yine hani bir şüphelinin birinin plakasını veya onun telefonda bulunmuş hangi ülkede olduğunu bulmaya çalışıyor.
+Vesaire olabilirsiniz.
+Ve zor olan kısmı plakan sadece bir kısmı gözüküyor.
+O yüzden hani bunu bulmamız lazım.
+Bir şöyle şeyler var.
+Burada bakalım var mı bu arada o synth framework'de license plate diye geçer.
+License plate herhalde yoktu burada.
+Neyse şöyle göstereyim zaten çok uğraşmaya gerek yok.
+World license plate's mi ne?
+Öyle bir şey vardı.
+License plate's plaka demek.
+İşte dünyanın bu zaten worldlicenseplates.com'muş.
+Oldukça çirkin bir web sitesi.
+Tamam mı?
+Ama girdiğinizde mesela Avrupa'ya girdiğiniz Avrupa içinde herhangi bir yeri bulmaya çalışıyorsunuz.
+Türkiye'yi buldunuz tıkladınız.
+Türkiye'den ilgili şeyleri gösteriyor size.
+Hani Türkiye'deki plakalar nasıldır diye.
+Hatta bakın 1940'lardan başlıyor.
+Yani şöyle olduğunu tabi ben bile bilmiyordum.
+Türk olmama rağmen buradan bakarak öğrendim.
+Ama şu andaki işte şeye bakacak olursak güncel duruma bakacak olursak bunların güncel olduğunu gözüküyor.
+Şimdi bu şöyle güzel bütün herkes var burada.
+Demek ki bu sitede her yeri gezersek bunu bulabiliriz.
+Tamam mı?
+Bir bu.
+Şöyle aramalar yapabiliriz.
+Mesela şuradaki 230 ya da 330 gibi bir şey bulunuyor.
+Bunları sallarız.
+Tamam mı? Rakam sonuçta.
+Mesela 94-330-J6 diye internette ararım.
+Tamam mı?
+Google'a gelirim.
+94-330-J6 diye ararım mesela.
+Ve derim ki license plate.
+Tamam mı? Sonuna bir de plakayı eklerim.
+Bir de böyle aramayı deneyebilirim.
+Ve buradan bakmaya çalışırım.
+İşte bir şey çıkıyor mu diye.
+Bilmiyorum bu arada çıkacak mı.
+Veya işte görsellerden falan da bakmaya çalışabilirim.
+Sonuçta bana bir ipucu verecektir.
+Şurada mesela benzer bir şey gibi var gibi ama yok aslında.
+Çünkü bakın bizim aradığımız şeye bakalım.
+İşte 5 tane harf var.
+5 tane rakam var.
+Sonra bir harf var.
+Burada arada böyle divider gibi şeyler var.
+Yani dikey bölünmeler var.
+Bir de burada bir rakam daha var.
+Ama bu yani maceristanın şeyine bakacak olursak alakası yok bizim aradığımızla.
+Yani görseller içinde hiç öyle bir şey açıkçası çıkmadı.
+Şöyle bir şey aratabilirim.
+Mesela license plate, 5 number, divider, letter gibi bir şey aratabilirim.
+Bu ne demek işte plaka arıyorum.
+5 tane numara var sonra bir divider var yani o dikey divider var.
+Sonra da harf geliyor gibisinden.
+Yine bir şey çıkmadı.
+Şöyle aratabilirim.
+License plate with vertical divider gibi bir şey aratabilirim.
+Yani ipucu arıyorum arkadaşlar.
+İpucu arıyorum bilmiyorum çünkü.
+Ve şöyle görsellerde arayayım.
+Görsellerde arayıp ya tek tek bakacağız.
+Ülkelerin hepsini tek tek gezeceğiz.
+Ya da bir yerden bir ipucu bulacağız.
+Şunu diyebilirsiniz ya işte şeyde çalışsaydık kardeşim.
+İşte ne denir ona adli bilişimde çalışsaydık.
+Gerçekten tek tek bakmak zorunda kalabilirdik.
+Çünkü ölüm kalın meselesi veya suçlu bilmem ne işimiz ne.
+Açacağım bu license plate of the world'u.
+Kaç? 170-180 tane ülke var hepsine bakacağım.
+Çok tajayı değil.
+Şimdi biraz daha sonuçta eğitim yapıyoruz.
+Hızlandırmaya çalışıyorum.
+Alakalı görsel var mı diye bakıyorum.
+Ve bakın bir tane bu çok alakalı gibi geldi.
+Bana şu harf mi bilmiyorum ama Arapça olabilir.
+Bakalım.
+Gördüğünüz gibi Moroko yani FAS.
+FAS'ın plakalarına bakalım.
+Buradan gelelim FAS'a gidelim.
+M'ye tıklayalım bakayım.
+Meksika çıkıyor.
+Moroko, Moroko.
+Moroko'ya tıkladım.
+Ve bakın çok benziyor gerçekten.
+Şu neredeyse şeyde ki plaka ile aynı gibi.
+J var.
+Şurada 7 var.
+Hatta şu birebir aynısı bakın.
+41-621 J-26.
+Bu da öyle bir şey J-6.
+Büyük ihtimalle Marrakech şehrine ait bir plaka.
+Bu ve bunun cevabı Moroko FAS olarak.
+Hatta şehir sorsaydı Marrakech derdim.
+Yani bir tahmin yapmış olurdum en azından.
+Şuradaki veriye bakarak.
+Ve cevabı bulmuş oluyoruz.
+Tabi ki teyit etmek amacıyla.
+Yine sizinle paylaştığım cevaplara bakabiliriz.
+Ve Moroko arkadaşlar.
+Süper.
+9. soruya geliyorum.
+9. soruda diyor ki bir tane elektrik prizi bulduk diyor.
+Bir şey işte bir şey investigate ediyormuşuz.
+Bir araştırma içerisindeymişiz.
+Hangi ülkeye ait olduğunu bilmiyoruz diyor.
+Bu bariz reverse image sorusu.
+Yani bunu alıp görsellerde aratacağız.
+Ya da deminki gibi.
+Hani tek tek işte bunun gibi bir database var mıdır bilmiyorum ama.
+İşte hangi priz nerenin falan gibi.
+Ama büyük ihtimalle şey yaparak daha kolay buluruz.
+Reverse image ile bunu daha kolay buluruz arkadaşlar.
+Çok spesifik çünkü.
+Öyle mesela şey çok genişti değil mi?
+Yani demin yaptığımız o görsel çok genişti.
+Arattığımız şu şeyi hatırlarsanız.
+Yani şu görseli.
+Ya bulunacak gibi değil ama bu da çok spesifik.
+Yani büyük ihtimalle çat diye karşımıza çıkar.
+O yüzden şuraya gelelim yine.
+Images.google'a.
+Images.google.com'a geliyorum.
+Diğerlerinde de tabi ki isterseniz deneyebilirsiniz.
+Şuradan hemen bir bunu yükleyelim.
+Bir elektrik prizi.
+Biliyorsunuz her ülkede farklı olan bir elektrik prizi.
+Ama bu da çok spesifik.
+Yani bu da çok spesifik.
+Yani bu da çok spesifik.
+Biliyorsunuz her ülkede farklı oluyor bunlar.
+Ve işte o yüzden nerede üretildiğini veya nasıl olduğunu bulmamız lazım.
+Bakın zaten Türkiye ile alakalı olmadığı çok belli.
+Çünkü 3 tane şöyle giriş var.
+Ona benzeyen görseller çıktı.
+Ama birebir aynısı çıkmadı.
+Burada bakıyorum birebir aynısını bulabileceğimiz bir şey var mı diye.
+Şöyle tıklayalım.
+Şöyle tıklayalım.
+Visually similar images yani benzeyen görselleri açtık.
+Ama bu böyle yapınca da wall soketliyi arattı.
+Burada çıkmadı arkadaşlar.
+Bir de Yandex'i deneyelim.
+Yandex görsel aratma kısmına gelelim.
+Yine dosya seç diyelim.
+Bir de Yandex'den aratalım.
+Demin bulduğumuz o pin, pinice, pin bilmem ne oralardakilere falan tıklayabiliriz.
+Bakın burada biraz da alakalı sonuçlar çıktı.
+Şu mesela 3 tane şeyle çok benziyor.
+Google'da çıkmamıştı burada çıktı.
+Bunlar neymiş?
+Tabii ki onu bulmamız lazım.
+Yanlış şeye tıkladım.
+Neredeydi o?
+Buydu herhalde.
+En benzeri bu arkadaşlar.
+Bu nerenin prizi acaba diye bir mağazaya gidiyorum.
+Bu mağazaya gittiğimizde çok oldukça değişik bir alfabe ile karşılaşıyoruz.
+Bunu en iyisi şöyle yapalım.
+Shekeva Teka.
+Onu bir aratalım.
+Neymiş Shekeva Teka?
+Buraya bakıyorum.
+İsrail'deymiş arkadaşlar.
+İsrail'deki böyle incik cincik satan bir mağaza.
+Gördüğünüz gibi bir şekilde bu prizlerin İsrail'de kullanıldığına ulaştık.
+Tabii ki teyit etmek için yine bulduğumuz diğer görselleri de bakmayı isteyebilirsiniz.
+Daha önceden bakmıştım ben o yüzden karşıma çıkmıştı.
+Bakın burada da mesela.
+Sakat'in İsrail.
+İsrail'de kullanılıyormuş demek ki bu.
+Şunu diyebilirsiniz.
+Dünyanın ya birden fazla yerinde kullanılıyor olduğu gibi.
+Birden fazla yerinde kullanılıyor olsaydı.
+Büyük ihtimalle o zaman işte birden fazla cevabı olurdu sorumuzun.
+Bu CTF'de de çok abartı olmasın diye.
+Tek bir yerde kullanılanı seçmişlerdir diye düşünüyorum.
+Süper.
+Son sorumuza geliyoruz.
+Bu uçak nereye indi diye çok spesifik bir soru var.
+Bu tarz durumlar tabii ki hani belki gerçek normalde hani günlük hayatta da kullanabileceğiniz bir sürü.
+Flight tracker uygulamaları var biliyorsunuz arkadaşlar.
+Yani hani hava trafiği kayıt olması zorunlu olduğu için.
+Flight radar 24.com gibi yerlere girip.
+İstediğiniz uçağın nerede olduğunu zaten takip edebiliyorsunuz.
+Hatta an-be-an takip edebiliyorsunuz yani.
+İşte şu an İstanbul'un üstünde ne uçuyor diye baktığınızda tabii ki.
+Binlerce şey çıkacaktır sonuç çıkacaktır ama.
+Her şeyi görebiliyorsunuz kısacası.
+Tabii ki burada takip edilecek numaraya bakacağız.
+Kuyruk numarası çok bariz belli zaten.
+N16US.
+Bir Amerikan uçağı da olduğu çok belli.
+US Airways.
+N16US.
+Bir kere bir Google'da aratalım.
+N16US diye bir şey yapalım.
+Aratalım bakalım.
+Hani ne alaka diye.
+Ve N16US diye arattığımızda flight tracker uygulamaları var.
+N16US diye arattığımızda flight tracker diye de aratabiliriz.
+Google'dan çıkan sonuçları da bakabiliriz.
+Ama şuraya bakacak olursak arkadaşlar.
+Bakın aircraft accident yani bu uçak muhtemelen şeyi yapmış.
+Hani bir kazağıyla bir kazaya sebebiyet olmuş.
+Ya da bir kaza geçirmiş.
+Büyük ihtimalle de ondan verdiler.
+Wikipedia'da çıkıyor.
+US Air flights flight 1549 diye çıkıyor.
+Çıkıyor.
+Ve bu ünlü şey.
+Salih filmini izlediyseniz arkadaşlar.
+Uçağa kuş çarpıyor falan.
+Hudson Nehri'ne inen.
+Aynen.
+Bunun da cevabı arkadaşlar.
+1549 uçağa kuş çarpıyor.
+Adam da şey indirmeye çalışıyor.
+İşte nehre indiriyor.
+Ve herkesi kurtarıyor hakikatta.
+2009'da inmiş.
+Hani zaten sorunun gelişatından belliydi.
+Çünkü bu uçak nereye indi?
+Garip bir soru.
+Bir şu havaalanını reverse image ile aratmamızı istiyor olabilir.
+İki, spezifik bir şey var belli ki yani.
+Bir kere inmiş bir daha kalkmamış gibi durumlar var.
+Bu da onlardan biri nehre düştüğü için muhtemelen bir daha kullanılamadı.
+Bu şekilde bunu da çözmüş olduk arkadaşlar.
+Dediğim gibi ben cevabları buraya da yazdım.
+Siz de kontrol edebilirsiniz.
+Bunun dışında hani bu osinti biraz size tanıtmak için yaptığımız bir şey dediğim gibi bölümde umarım keyif almışsınızdır.
+İşte adli bilişim tarzı şeylerde de bu tarz şeylerde çok fazla uğraşıldığı için bir bilinirliğinizin bir şeyinizin olması çok iyi olacaktır.
+Osint framework aklınızda olsun.
+Dediğim gibi yani burada çok fazla şey var.
+Çok kolay şeyler de var.
+Dark web mesela dark web'e tıkladığınızda.
+Tor ile ilgili kısımlar, tor search yapabileceğiniz yerler vesaire hani onlar da çıkıyor.
+Mesela terörizme karşı araştırma yapan siber güvenlik görevlilerinin global terörizm database'e ulaşabileceği yerler vesaire.
+Hani bunlar da çıkıyor.
+Arşivleri bulabilirsiniz.
+İşte kayıtları bulabilirsiniz.
+Mesela telefon numarası için telefon numarasından insan bulmak tamam mı?
+Burada bin tane yer var.
+Bin tane şey veriyor bize.
+True color, reverse gene bilmem ne.
+Bunlar çalışıyor mu?
+Bazen çalışıyor bazen çalışmıyor arkadaşlar.
+Ama hani nereden bulurum derseniz işte burada var.
+Bir denemekte fayda var.
+Ve bir sürü seçenek var sonuçta.
+Osint framework her şeyinizi çözmez ama sizin yapısal ve düzenli bir şekilde bu işi takip etmenizi olanak tanır.
+Burada duruyoruz bir sonraki bölümde devam edelim.

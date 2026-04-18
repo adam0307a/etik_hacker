@@ -1,0 +1,40 @@
+Evet arkadaşlar gördüğünüz gibi hala tarama devam ediyor.
+Ama tarama bir yandan devam ederken bir yandan hali hazırda elde ettiğiniz sonuçları görüntüleyip test edebiliyorsunuz.
+O yüzden daha da artık uzatmayacağım. Bitmesini beklemeyeceğim. Zaten bir sürü sonuç getirdi bana.
+Burada pause tuşuna basabilirim. Yani duraklatıp sonradan tekrar devam ettirebilirim.
+Bu seçenekler bu kadar sonuç benim için yeterlidir. Nasıl istiyorsanız isterseniz sonuna kadar da bekleyebilirsiniz.
+Gördüğünüz gibi alerts kısmında bir sürü sonucu görüyorum.
+Şimdi bu alerts nedir? Bana verilen mesajlar. Burada bir sürü zaten bulunmuş açık hala hazırda var.
+Gördüğünüz gibi kategorize edilmiş açıklar. Örneğin XSS açıkları en yukarıda gözüküyor.
+Buradan kategorize edilmiş yerleri açıp açıkların üstüne tıklayıp tek tek detaylarını aslında görebilirsiniz.
+Şimdi örneğin reflectedmiş bu cross site scripting atağı. Zaten daha önce ne olduğunu görmüştük.
+Fakat burada tıkladığımızda bu açığı ele geçirmek için nasıl bir HTTP request yani HTTP istediğini gösteriyor.
+Alt tarafta da teknik detaylarını kodlarını ve işte neler olduğunu neden bu açığın ortaya çıktığını gösteriyor.
+Hatta ve hatta bu kodların arasında bazı yerlerde yorumlarını yazarak teknik detaylarına kadar giriyor.
+Bu tool çok güzel. Özellikle bir müşteriyle vesaire çalışırken gördüğünüz gibi burada işte kodun burasında şöyle bir açık var.
+Burasında böyle sorun var diye burada da hatta description açıklamaları vesaire de mevcut.
+XSS nedir ne değildir bilmiyorsanız diye her şeyi görebiliyorsunuz.
+Eğer bulunduğun post yani buradaki bulunan açığın üstüne tıklayıp yeni bir sayfada aç derseniz o sayfayı o deneme requestiyle açıyor.
+Bu açtığımız sayfada bir şey yokmuş sanırsam mesela daha güzel bir örnek bulalım buradan.
+Örneğin yine XSS'in içinde burada denenmiş bir alert var.
+Bir yazmışlar biz IHQ yazmıştık. Tıklıyorum gördüğünüz gibi XSS enjeksiyonu yani JavaScript enjeksiyonu daha doğrusu başarılı olmuş.
+Ve ben açtığımda da çalışıyor.
+Bunları biz manuel olarak yapmıştık. Şimdi direkt aracımızla yazılımızla başarılı hale getirebildik.
+Gördüğünüz gibi pratik bir araç.
+Fakat şunu da belki anlamışsınızdır.
+Eğer biz bilmeseydik XSS nedir, işte bunun teknik detayı nedir falan şu anda bu araca çok hakim olmayacaktınız.
+Mesela SQL injection.
+Gördüğünüz gibi burada detaylarda işte ne gözüküyor SQL injeksiyonu yaptım diyor ve ata bakarsanız AND bir eşittir bir kullanmış.
+Yani bu da işte SQL kodu çalıştırabiliyor muyuz da bizim kullandığımız yöntemin aynısını kullanmış.
+Bunu da yine URL browser'da çalıştırarak teyit edebiliyoruz.
+Şimdi eğer ben size bu SQL'de bir eşittir bir nedir vs. anlatmasaydım.
+Burada bulduğunuzda evet bir SQL açığı olduğunu anlayacaktınız.
+Fakat neden bu açık var? Nasıl sömürülür?
+Neden oluyor? Çözümü nedir? gibi soruları çok fazla kafanızda cevaplayamayacaktınız.
+Şimdi daha iyi oturduğunu tüm teknik detaylara daha iyi hakim olduğunuzu düşünüyorum.
+Gördüğünüz gibi bunlar kırmızıdan sarıya doğru dizilmiş ve risk seviyelerini gösteriyor.
+En yukarıdakiler high yani yüksek en sarılarda yani en aşağı indikçe de low yani riski düşük yerlere gidiyor.
+Örneğin bu örneğimizde XSS çok yüksek riskli bir saldırıymış bu web sitesi için.
+Şimdi bütün artık detayları öğrendiniz.
+Kendiniz tüm bu detayları artık Matilde içinde de DvW içinde de tek tek test edip daha burada yapmadığımız örnekleri de kurcalayarak bulmanızı tavsiye ederim.
+Umarım beğenmişsinizdir. Bir sonraki kursumuzda görüşmek üzere.

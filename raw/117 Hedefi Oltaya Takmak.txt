@@ -1,0 +1,31 @@
+Arkadaşlar şimdi BFİI çizgide deneyeceğiz. A dışı saldırılarda çalışma prensibi de hemen hemen aynı.
+O yüzden bu bölümü öğrenmeniz çok önemli. O yüzden hiçbir şekilde geçmeden devam etmenizi tavsiye ederim.
+Şu anda gördüğünüz gibi Windows çalışıyor. İkisi de sanal makina ve ikisi de net network de çalışıyor.
+O yüzden aynı adalar arkadaşlar. O yüzden ben buraya geri dönüyorum.
+Şimdi bir ne demiştim bizim bir web sitesi oluşturmamız lazım. O web sitesi içinde bu kodu koymamız lazım.
+Kod herhangi bir hedef bilgisayar buraya tıklayınca çalıştırılsın. Çalıştırılınca da bizim A'mıza girmiş olacak.
+Hukumuza gelmiş olacak. Şimdi nasıl yapacağız? Bizim bir Apache server'ımız var değil mi?
+Bunu ortadaki adam saldırıları bölümünde öğrenmiştik. Ne yapıyorduk arkadaşlar?
+Biz Kalil Linux'ümüzü bir web server gibi kullanabiliyorduk. Bunun için tek yapmamız gereken şu şekilde service Apache to start çalıştırmak ve böylece servisi başlatmak aslında.
+Daha önce ne yapmıştık? Bir açalım web sitemizi. Dosyaları açıyorum arkadaşlar. Şöyle şuraya geleyim.
+Other locations da. Komputörümüzün içinde şöyle var.
+www.html içerisinde index.html diye bir dosya vardı ve bu neydi arkadaşlar? İlk açılınca gösterilecek kod. İlk açılınca çalıştırılacak HTML web sitesi.
+Saifası daha doğrusu. Şimdi bunu bir editleyelim yine. Text editor ile açabilirsiniz arkadaşlar ya da leafpad ile. Hiç fark etmez içeriğini göreceğimiz herhangi bir şey olması yeterli.
+Şimdi burada ne varsa yine siliyorum. Şöyle ctrl a yapıp komple siliyorum. Daha önce hatırlarsanız bir header koymuştuk. Sizde belki direkt şu şekilde gözüküyor olabilir şu anda arkadaşlar.
+Ve şöyle yapmıştık hani hatırlarsanız. Şimdi bu IHackU yazdırmıştık ve bu aslında bir web sitesiydi değil mi? Şimdi bu ne yapıyor? Şu anda çalışan bir web sitesi.
+Şu an ip adresimiz neymiş? Bir bakayım. Ifconfig çalıştırırsanız tabi ki ip adresinizi görebiliyorsunuz. 10.0.2.8 çok güzel.
+Şu an ben Windows'tan gelip Chrome ile yapalım. Daha gerçekçi olsun. Sadece Microsoft Edge ile denemelerimizi yapıyoruz ama genelde insanlar Chrome kullanır.
+10.0.2.8 diyorum. Enter'e basıyorum. Şimdi bu web sitesine girince bakın IHackU diye çıkıyor. Ama şu an bir şey olmayacak çünkü bu normal bir web sitesi.
+Yani şu an mesela şuradan beef'e gelirsek bakın herhangi bir browser, browser hedefi hiçbir şey gözükmüyor. Şimdi gelelim gerçekten hedefi altıya takma işine.
+Şimdi ne demiştik? Burada bize bir örnek kodu veriliyor. Şimdi şu şurası var ya script source diye başlayalım. Bunu komple alın arkadaşlar.
+Şöyle şurayı alın tamam mı? Ve sağa tıklayıp kopy deyin. Buraya gelip kendi indeksinizin altına şu şekilde yapıştırabilirsiniz.
+Burada tek değiştirmeniz gereken sizin ip adresiniz. Bakın 127.0.0.1 localhost demek yani kendi makinada çalıştır demek.
+Biz bunu kendi makinamızda değil. Nerede çalıştıracağız arkadaşlar? 10.0.2.8 yani Kali Linux'un ip adresi neyse demin ifconfig'den baktınız.
+Onu yazmanız gerekiyor. Bakın Windows'un değil Kali Linux'un ip adresini yazmanız gerekiyor. Şimdi bu ip adresinde hook.js diye bir dosya var.
+Bu çalıştırılacak ve bu bizim hedefimizi bizim beef'imize bağlayacak. Bunu save yapıyorum. Bunu kapatıyorum. Tamam mı? Şimdi tekrar dönüyorum Windows'uma.
+Şimdi bunu yenileyelim. Bakalım web sitesine giriş yapabilecek miyiz? Öncelikle yenileniyor arkadaşlar. Şu an sanırsam bir yavaşlık söz konusu.
+Hemen açıldı tamamdır. Buraya gelelim ve şimdi tekrar browser'ımı açıyorum ve bakın gördüğünüz gibi 10.0.2.4 şu anda online olarak gözüküyor ve benim şu şekilde hukuma takıldı.
+Şimdi şu anda ben hedef browser'a karşı bir güç sahibiyim. Şu an istediğim komutu üstünde çalıştırabilirim. Şimdi Windows'u kapatmayın.
+Özellikle de browser'ı kapatmayın. Browser kapanırsa gücünüzü kaybedersiniz arkadaşlar. Diyebilirsiniz ki hedef web sitesini açacak da şu an sadece I hack yazıyor.
+Bu adam niye orada kalsın? Hemen kapatır diye düşünebilirsiniz. Tabii ki bu örnek için doğru. İlerleyen bölümlerde daha ileri seviye beef ile ilgili işlem yaparken hem dış ağalarda nasıl saldırı yapılır hem de nasıl biz aslında kullanıcıyı tutarız.
+Browser'ı kapatmaması için önlemler alırız. Bunu konuşacağız. Fakat buraya kadar geldiyseniz burada duralım. Bir sonraki dersimizde farklı saldırı çeşitlerini konuşacağız çünkü.

@@ -1,0 +1,270 @@
+Evet arkadaşlar şimdi biraz önce çevremizdeki bütün ağların bilgilerini topladık.
+Ve burada işte yok kanalı bizden uzaklığı, MAC adresleri, isimleri hani bir ton bilgimiz oldu.
+Ama çoğunlukla tabii ki belli bir ağ odaklanmak isteyebiliriz yani belli bir ağın hani o ağ özel bilgileri toplamak isteyebiliriz ve daha detaylı
+almak isteyebiliriz.
+O sebeple de arkadaşlar onu da yapmayı öğrenmemiz gerekiyor ve bunu da yaparken bu arada yine
+aslında aerodampla yapacağız hani çok da
+farklı bir şeyle yapmayacağız açıkçası o sebeple işimiz kolay olacak.
+Şimdi bakalım nasıl yapacağız onu görelim şimdi geri dönüyorum Kaleli Nüksümü açabilirsem eğer
+bir kere bilgileri yani şu ana kadar yaptıklarımızı yapmamız gerekiyor.
+Biraz önceden bunu kapatmayın demiştim ama kapattıysanız yine bir
+aerodump NG VLAN 0 mon çalıştırmanız gerekiyor.
+Çünkü şu bilgilere ihtiyacımız var şimdi yapabileceğimizi yapacaklarımızı yapabilmek için.
+Buradaki bilgileri kullanacağız. Örneğin ben etrafımdakileri aldım ve dedim ki Akademi Club'un Wi-Fi ana saldıracağız.
+Saldırma diye de yine bilgi toplama aşamasındayız aslında bir sonraki dersde hemen mesela ilk saldırımızı yapacağız.
+Şimdi
+birincisi yeni bir terminal tabinde
+ev config çalıştırayım bakim hala monitör modda mıyım süper
+monitör moddayım bir sıkıntım yok.
+Çalıştıracağım şey çünkü yine hani şey aerodump olacak sadece farklı parametreler kullanacağız.
+Örneğin aerodump NG
+diyeceğiz.
+Birincisi
+kanalı yazmamız gerekiyor.
+Kanala bakalım Akademi Club'un kanalı neymiş
+8'miş sizde
+kendi Wi-Fi anız için
+kendi ev anız ne gözüküyorsa şu anda onda deneyebilirsiniz bunu.
+Kendi anızı gördünüz dediniz ki kanal kaç 8
+ya da kaçsa sizde ben de 8
+Channel 8 yazıyorum.
+Şu şekilde iki tane Tire
+Channel 8 burada yanlış yazarsanız çalışmaz arkadaşlar bir yazdığınız şeyleri kontrol edin lütfen mesela bundan sonra
+boşluk bırakıyorum
+vesaire
+hani birebir aynı olması lazım yazdığınız şeyleri.
+Channel'dan sonra
+BSSID yazacağım yani MAC adresini
+BSSID burada zaten bana veriliyor değil mi?
+Akademi Club'unki hangisiymiş şu.
+Şöyle direkt buradan alabilirim.
+Sağa tıklayıp
+Copy diyebilirim.
+Copy alayım yapıştırayım ki 50 kere uğraşmayalım şimdi onu yazmakla.
+Paste diyebilirim.
+Ve bakın gördüğünüz gibi yapıştırdım.
+Aerodump NG
+Channel'ı yazdık BSSID yazdık.
+Sonrasında
+eğer ki
+bu yapacağım işlemin sonuçlarını
+bir dosyaya kaydetmek istiyorsam.
+Neden isteyebilirsiniz göstereceğim şimdilik kaydedelim hakikaten.
+Write diyorum.
+Write ne demek yazmak.
+Burada yapacağım işlemlerin sonucunu bir yere yaz diyorum.
+Tamam mı?
+Yazacağım şeyin adı da ne bileyim işte Aerodump
+Aerodump
+Test gibi bir şey olabilir.
+Yazmamıza gerek yok ama yazarsak ne olacak onu da göstermek istiyorum.
+Son olarak da
+VLAN O0-MON yine ara yüzümü
+vermem gerekiyor.
+Tabii ki sizde ara yüz adı farklı ise onu yazmanız gerekiyor.
+Kendi BSSID'inizi kendi kanalınızı
+yazmanız gerekiyor.
+Kendi ara yüz isminizi yazmanız gerekiyor ama çalıştıracağımız komut bu kadar.
+Eğer tam göremediyseniz burada
+hani bir durdurup
+şey yapabilirsiniz.
+Yazabilirsiniz ama şimdi ben enter'a basacağım.
+Bakın bastığım gibi
+bilgileri almaya başlıyor.
+Şimdi burada aldığı bilgilere bakalım ve biraz öncekinden farkı nedir onun üstünden geçelim.
+Bir kere biraz öncekinden farklı olarak
+en üst tarafta sadece ve sadece
+bir tane
+BSSID gösteriliyor.
+Diğer şeyleri artık görmüyor sadece benim kendi
+hedef aldığım A'yı görüyoruz.
+Alt tarafta ise yeni bir yer açıldı.
+Ve burada
+BSSID'de
+hep aynı MAC adresi yazıyor çünkü hepsi aynı modem.
+Ama bir de Station diye bir şey var.
+Station, istasyon.
+Bu istasyon da
+bu modeme bağlı olan cihazlar.
+Bu cihazların MAC adresleri gözüküyor arkadaşlar ve bu cihazların işte power'ı bilmem nesi gösteriyor.
+Burada Frames dediği de
+şu anda bu cihazların ne kadar internet kullandığı,
+hani ne kadar şey paket yolluyor geliyor vesaire onları görebiliyoruz.
+Ve bakın arada cihazlar giriyor çıkıyor.
+Doğaldır sonuçta ev şeyi bu ülke ihtimali de
+şu anda benim evde biri giriyor internet'e çıkıyor falan.
+Ve o şekilde
+o cihaza bağlı olan şeyleri görebiliyorum ben.
+Paketleri bilmem nere yani cihazları görebiliyorum.
+Modemim bu,
+cihazlarım bu dediğim gibi.
+Cihazların MAC adreslerini görüyorum, modemin MAC adresini görüyorum ve
+ne kadar internet harcandığını görüyorum.
+Modemin paralısını kırmak için bunların hepsi çok güzel bilgiler.
+Aynı zamanda modeme sadece paralı kırmak değil başka saldırılar da yapılabiliyor.
+İşte birazdan göreceğiz.
+De-authentication saldırısı yani DOS saldırısı,
+modeme bağlı olan kişileri buradan düşürme saldırısı mesela.
+Onu görebileceğiz vesaire vesaire.
+Süper.
+Şimdi bunları aldık, bu bilgileri aldık. Burada hepsini yine görüyoruz ve CTRL-C yaptığımda
+bu yine benim için durdurulacaktır.
+Peki write diye bir şey yapmıştık, aerodump test diye bir şey yazdırmıştık.
+Bu ne işimize yaradı?
+Bir kere bir LS çalıştırayım ama
+hangi klasörde yaptık?
+Bunu root klasöründeyim. Ben siz de başka bir yerde olabilirsiniz. Bunun içinde bir ton dosya vardır kesin.
+Gerçi yoktur çünkü bu Kali Linux'u sizin için şimdi sıfırdan açmıştım.
+LS çalıştırdığımda burada gözükecektir.
+Gördüğünüz gibi işte aerodump test
+hepsi burada gözüküyor şu anda.
+Ve bunun içinde CAP diye bir dosya oluşturulmuş.
+Şimdi bu CAP dosyaları
+WireShark dediğimiz bir programda incelenip
+çok daha detaylı olarak, biraz önce gördüğümüzden çok daha detaylı bir şekilde ele alınabilir.
+Ne demek istiyorum?
+WireShark Windows'ta, Windows'ta diyorum Kali Linux'de yüklü geliyor. Windows'a falan da yüklenebiliyor zaten.
+Aslında bir
+network admin programı. Yani siz bir modern bir admin yöneticisiyseniz
+işte ne bileyim bir şirkette bir şeyde. O ağada neler oluyor? Onları incelemeniz için geliştirilen bir program.
+WireShark
+yazarak direkt Entra basıp çalıştırmayı deneyebilirsiniz.
+Buradan çıkmazsa
+sol üstten Kali simgesinden WireShark diye aratıp
+yine bulmayı deneyebilirsiniz. Burada çıkmadı bakalım
+buradan çıkacak mı?
+Burada da çıkmadı.
+Eğer bu arada sizde açıldıysa ne ala?
+Yani çünkü arayınca şu anda bakın burada da WireShark çıkmıyor yazınca da çıkmıyor yani bende şu anda çalışmıyor.
+Sizde açılmış olabilir.
+Açılmadıysa yüklememiz gerekecek baştan.
+Şu andaki dersimiz için hiç önemli değil WireShark.
+Çünkü bakın biz verileri gördük zaten. Çok detaylı burada bir inceleme yapmamıza gerek yok.
+Ama bir sonraki bölümlerde özellikle de wireless password'u kırdıktan sonra
+içeri girdikten sonra oradaki paketleri incelememiz vesaire gerekiyor.
+Aynı zamanda da
+siber güvenlik uzmanı olmak istiyorsanız ileride mülakatlarda falan sorulabiliyor. İşte bununla ilgili alıştırmalar yapılabiliyor.
+O yüzden WireShark denilen programı
+kullanmak sizin için faydalı olabilir.
+O yüzden çıkmıyorsa burada ne yapacağız? Yükleyeceğiz arkadaşlar.
+Firefox'a gidip interneti açıyorum. Şunları bir kapatayım.
+Firefox'umuzu
+açalım.
+Ve Google'a gideceğim.
+Şunu birazcık aşağı doğru alıyorum şöyle.
+Şimdi programımızın adı dediğim gibi WireShark. WireShark'ı aratırsak zaten WireShark.org web sitesi
+direkt karşımıza çıkıyor.
+WireShark bir kere ücretsiz tamam yani tamamen ücretsiz bir program.
+Ve open source bir program. Hani kodlarını vesaire de görebiliyorsunuz.
+Download edeceğiz bunu.
+Bu Windows'a da yüklenebiliyor. Mac' olsa da yüklenebiliyor.
+Farklı yerlere yüklenebiliyor kısacası.
+Şimdi bunların içerisinde muhtemelen Linux'e yükleneceği de bir
+şey olması lazım. Şu anda downloads page'e yönlendiriyor beni.
+Burada bakalım Linux'le ilgili bir şey var mı? Aratalım.
+Linux diye aratalım.
+Ctrl F ile aratıyorum da sizin aratmanıza gerek yok. Nasıl indirileceğini bulunca ben size göstereceğim zaten.
+Burada Debian buldum. Kalinux'da Debian bazı olduğu için buna bir bakayım.
+Büyük ihtimalle paket yöneticisine koymuşlar. O yüzden şöyle deneyelim arkadaşlar.
+apt install
+WireShark diyelim mesela.
+Evet zaten böyle yüklenebiliyormuş. Yes diyelim.
+apt install WireShark yazdım arkadaşlar ve bizim için yükleniyor.
+Eğer ki benim koyduğum Kalinux sunumunu, sürümünü kullanmıyorsanız
+sudo apt install WireShark diyerek de yükleyebilirsiniz.
+Dediğim gibi şu an için hiç önemli bir araç değil. Hatta sonraki bölümler içinde çok önemli bir araç değil.
+Ama
+genel olarak önemli bir araç. Bunu kullanmayı bilmemiz gerekiyor. Özellikle siber güvenlik uzmanı olmak isteyenler için.
+Öyle bir soru geldi.
+Non-superusers da
+şey kullanabilsin mi bunu? Eee kullansın. Yes diyelim.
+Direkt açılsın bizim için. Özellikle siz root olarak kullanmıyorsanız kaliyi ona yes demeniz
+gerekecektir.
+Benim için yüklendi.
+Şimdi bir kere buraya gelmiş mi merak ettim. Bir bakayım WireShark. Aynen şu anda gelmiş buraya.
+Ama buradan da çıkıyor olması lazım WireShark yazınca.
+Evet gördüğünüz gibi açıldı. WireShark böyle bir şey.
+Ne denir ona? Program.
+Şöyle
+genişletiyorum.
+Şimdi WireShark aslında
+bir şey programı. Bir network analiz programı. Hekleme programı falan değil.
+Bir ağa içerisinde
+giden gelen paketleri dinleme. O paketleri detaylıca işleme
+programı.
+Ve o paketler içerisindeki her türlü analizi yapabiliyoruz. Mesela
+kablosuz ağa sızdıktan sonra şeyi göreceğiz. İşte ortadaki adam olup
+aynı ağada bulunduğumuz
+bir kişinin parololarını çalmayı. Hackerlar bunu nasıl yapıyor? İşte mesela WireShark ile yapabiliyorlar.
+Ama
+şu an bakın hatta ara yüzlerimiz de burada gözüküyor. ET0 çıktı. VLAN, VLAN OAMON çıktı falan.
+Burada bakın bir şeyler geliyor. Böyle bir grafikler çıkıyor. Bu şey demek.
+Şu an VLAN ve VLAN OAMON'un içerisinde
+bir şeyler oluyor. İstersen çift tıklayıp dinleyebilirsin demek.
+Şu an hani çok dinlememize gerek yok da. Bir göstereyim. Çift tıkladığımızda bakın tek tek
+işte ne paketler geliyor, kime gidiyor, nereden geliyor, hangi IP adresinden geliyor falan buraya işleniyor.
+Benim derdim bu değil. Benim derdim şu.
+Ben file yapacağım.
+Open yapacağım.
+Ve
+biraz önce nereye kaydettiyseniz şu şeyi, Aerodump testi.
+Onun CAP dosyasını burada açabiliyorsunuz.
+Buradan bulup o CAP dosyasına arkadaşlar.
+Çift tıkladığınızda
+bu ne diyor? Daha önceki dosyalarınızı kaydetmek istiyor musunuz diyor. Yok istemiyorum.
+Continue diyorum. Ve bakın bana o CAP dosyasını açtı. Aerodump testi.
+Bunu neden gösterdim? Dediğim gibi biz zaten bütün verileri gördük.
+Hani
+çok da gelip de buradan detaylara vesaire bakmamıza gerek yok.
+Ama burada şunu göstermek istiyorum.
+Burada arkadaşlar.
+Aslında
+tek tek
+nasıl bir paket yollandı?
+Tamam mı?
+Hangi kaynaktan yollandı? İşte Apple'dan yollanmış. Nereye yollanmış? Huawei'ye yollanmış.
+İşte hangi protokolle gitti?
+İçerisinde neler vardı?
+Vesaire her şeyi görebiliyoruz.
+Burada aklınıza şey gelebilir. Ya
+hangi paket vardı? Her şeyi görebiliyoruz. O zaman sallıyorum. Çift tıkladığımızda
+Örneğin bu paket içerisinde bir parola, bir şifre, bir şey gittiyse görebilecek miyiz vesaire diye.
+Hani
+A'ı hackledikten sonra.
+Şu an için A'ı hacklemeden bir kere bunu göremeyiz. Çünkü
+A'ın içerisinde yollanılan paketleri daha göremiyoruz.
+Bu bizim işte bu aramaları vesaire yaparken yolladığımız paketleri gösteriyor bize.
+Ama velakin
+A'ın içine girdikten sonra yani parolayı verip modeme bağlandıktan sonra
+hakikaten de o modem içinde
+örneğin başka kişilerin
+yolladığı o paketleri vesaireleri görebilir hale geleceğiz.
+Onları da şifreli veya şifresiz görebileceğiz.
+Bunlar için neler yapacağız? Konuşacağız. O yüzden bu araç bizim için
+önemli bir hale gelecek bir yerden sonra.
+Şu an için
+sadece hani böyle bir araç var
+ve
+CAP dosyalarını burada açabiliyoruz. Onu göstermek istedim.
+İlerleyen bölümlerde dedim gibi biraz daha bunun üstünden konuşacağız.
+Şimdi bunu kapatıyorum.
+Ve dediğim gibi
+işte LS çalıştırdığımızda burada zaten
+dosyalar kaydediliyordu.
+İsterseniz bunları komple silebilirsiniz. Sadece
+write olarak çalıştırıldığını göstermek için yaptım.
+Burada write yapmanıza gerek yok arkadaşlar. Bu şekilde de
+write yapmadan da
+aynı böyle
+şu şeyi komutu writesız da çalıştırabilirsiniz.
+Sadece bunları alıp bir yere yazmaz.
+Bizim için sadece gösterir. Control C dedikten sonra
+bir daha burası kalmaz. Ama zaten burada da yazmamıştık.
+Burada sadece yazılabildiğini göstermek istedim. Aero Dampı kullanarak.
+Süper.
+Şimdi bu arada bunu bir daha çalıştırıp gerçekten şu sonuçları almanızda bir fayda var.
+Çünkü kendi ev adresinizde
+seçtiğiniz bir tane cihazı birazdan bu ağdan atmayı öğreneceğiz.
+O yüzden yine bu sonucu alıp bir Control C yapıp
+burada bir durdurmanızda fayda var arkadaşlar dediğim gibi.
+Birazdan buradan devam edeceğiz bir sonraki derste.

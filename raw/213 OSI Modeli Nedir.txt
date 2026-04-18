@@ -1,0 +1,31 @@
+Arkadaşlar Merhaba Şimdi Bu Bölümümüzde Network Teori Göreceğiz.
+Yani Bu Zaman A Kadar Zaten Bir Çok Şey Gördük.
+Artık Eğitimi Neredeyse Bitirdik.
+Fakat Bunca Zamandır Konuştuğumuz Bir Çok Konu Aslında Büyük Bir Resme Oturuyor.
+Büyük Bir Model İçersine Oturuyor.
+Ve Bunu Bilmek Size Hem Aslında Yapacağınız Etik Hackerlık Uygulamalarında.
+Penetrasyon Testlerinde Hemde İşte Network Sınavlarında Cisco'nun CCMP'sinde Vesaire.
+Bu Tarz İşlere Girecekseniz Sertifikalar Da Çok Faydalı Olacaktır.
+Aynı Zaman Da Bir Çok Mülakatta İşte Kamplarda Sibel Güvenlik Kamplarında Sorulan Sorulara Cevap Verebilmek İçin.
+Kendiniz Teori Daha İyi Anlayıp Daha İyi Araştırıp Kendinizi Geliştirebilmek İçin Yardımcı Olacağını Düşündüğümden.
+Bu Bölümü De Ekleme Kararı Aldık.
+Ve Bundan Sonra Aslında Burada Öğrendiklerinizi Hem Daha Önce Uyguladıklarınızla Kafanızda Daha İyi Oturtabileceksiniz.
+Hemde Bunu Araştırıp Bunun Üstüne Kendiniz Bilgilerinizi Aslında Geliştirebileceksiniz.
+Neyden Bahsediyorum Bir Kere OSI Dediğimiz Open System Interconnection Yani Açık Sistem Bağlantıları.
+Dediğimiz Bir Model Mevcut Ve Bu Model İçerisinde Katmanlar Var.
+Deniyor Bunlara Şu Termi Belki Duymuşsunuzdur İşte Layer 2 Layer 3 Bu İşlem Layer 4'de Oluyor Katman 4'de Oluyor Gibi.
+Farklı Farklı Konuşmalara Şahit Olmuş Olabilirsiniz Ya Da Girdiğiniz Mülakatlarda Veya Sınavlarda Size Layer 4 İle İlgili Sorular Sorulmuş Olabilir.
+Bu Tarz İşlemler İçin Open System Interconnection Dediğimiz Modeli İyi Anlamamız Gerekiyor.
+Bu Model Nedir Bu Model En Baştan Aşağı Doğru Birinci Katmandan Yedinci Katmana Doğru Büyüyerek Giden Ve Hani Büyüyerekten Kastım.
+En Temelden Başlayıp Daha Üstüne Koyarak Gittiğimiz Daha Gelişmiş İşlemlere Doğru Yol Açtığımız Bir Model Gibi Düşünebiliriz.
+Şimdi Ne Var Bunun İçerisinde Bir Layer Bir De Yani Katman Bir De Fiziksel Burada Bilerek İngilizce Terimleri Yazdım Arkadaşlar Çünkü Sınavlarda Vesaire İngilizce Terimler Konuşulur.
+O Yüzden Buradaki Terimlerde Hakim Olmanız Gerekiyor Fiziksel Oluşumlardan Bahsediyoruz Örneğin Veri Kabloları Gibi Bildiğiniz Kablo Yani Bir Bağlantıyı Sağlamak İçin Hani Internet Kablosunu Bilgisayar.
+Bilgisayara Takmak Gibi Düşünebilirsiniz Tabi ki Bu Arada Ben Burada Size Bir Sunumda Bunu Gösteriyorum Fakat Gelip Google A Osi Model yazarsanız Ben Güzel Bir Görsel Bulurum Belki Onu Size Gösteririm Dedim Ama Çokta Bulamadım Daha Doğrusu Bir Sürü Gördüğünüz Gibi Sonuç Var Fakat İçerisinde Hepsi Özellikle İngilizce Hepsinde Farklı Farklı Terimler Var Farklı Örnekler Var O yüzden En İyisi
+Kendim Yazayım Dedim Hani Bu Tarz Yerlerden De Bakıp Bunlara İçerisinde Ne Olduğunu Görebilirsiniz Mesela Fizik Fiziksel Katmana Bakacak Olursak İşte Burada Fiber Kabloları Kablosuzağları Vesaire Olduğunu Repeat'rları Yani Çoğaltıcıları Kablosuzağa Çoğaltıcılarını Bilirsiniz Bu Tarz İşlemlerin Olduğunu Görebilirsiniz Şimdi Buradan Geri Dönüyorum Arkadaşlar Yine Kendi
+Presentasyonumuzun Üstünden Gidelim Bu Fiziksel Taraf İkincisi Katman 2 Layer 2'de Veri İşleniyor Veriden Bahsediyoruz Veri Deyince Ne Geliyor Aklımıza İşte Switchler Switch Nedir Arkadaşlar Bir Switch Var Bir Router Var Burada Gördüğünüz Gibi Router Layer 3'de Gözüküyor Switch Daha Çok Aynı A İçerisinde IP Adreslerini Daha Doğrusu MAC Adreslerini MAC Adreslerini Kullanarak
+İletişim Kuran Ve Bir Çok Bilgisayarı Tek Bir A Bağlamak İçin Kullandığımız Cihazlar Router İse Farklı A'ları Birbirine Bağlamak İçin Ve IP Adreslerinin İşin İçerisine Girdiği Cihazlar Diyebiliriz Yani İkinci Katman Veri Üçüncü Katman İse Network Şeklinde Özetlenebilir Ve MAC Adresi Deyince MAC Adresi İşlemlerinin Layer 2'de IP Adresi İşlemlerinin
+Layer 3'de Yapıldığını Anlamamız Gerekiyor Bu Arda Şuanda Ben Bir Özet Geçiyorum Burada Ya Ne Diyorsun Ne Katmanı MAC Adresi Nedir Biliyoruz Ama Hani Detaylarını Anlatacak Mısın Vesaire Diyebilirsiniz Evet Anlatacağım Arkadaşlar Şu An Sadece Hani Büyük Bir Resmi Gösteriyorum Birazdan Detaylara Gireceğiz Şimdi IP Adresleri Mesela Aşırı Detaylı İnceleyeceğiz Birazda Dördüncü Yere Gelirsek Transport Yani
+Aslında Taşıma İşlemi Veriye Taşıma İşleminden Bahsediyoruz TCP UDP Gibi Farklı Protokollerle Yapılan İşlemlerden Bahsediyoruz TCP UDP Nedir Ne Farkları Vardır Vesaire Bunların Da Detaylarına Gireceğiz Bundan Sonrası Arkadaşlar Çok Fazla Detaya Girmeyeceğiz Daha Burada Resim Büyüyor Örneğin Session Dediğimiz Bir Session Açmak Yani Bağlantı Kurmak O Bağlantının
+Session Management Ve İletişim İşlemlerinin Yapıldığı Katman Layer 5 Prezentasyon Artık Verinin Görselleştirildiği Yer İşte Bir Görsel JPEG Vesaire Gördüğünüz Aslında Katman Layer 6 Oluyor Layer 7 De Uygulama Katmanı Arkadaşlar Artık En Büyük HTTP Mail Server Vesaire Den Bahsediyoruz Burda Dikkat Ettiyseniz Modelde İlk Başta Dediğim Gibi En Basit Yerden Başladık Hani Biraz Daha Burada İleri Seviyede
+Yerlere Doğru Gitmiş Olduk Fakat Sadece Bunu Bilmeniz İşte Katmanların Olduğunu Bilmeniz UDP Varmış TCP Varmış diye Kulaktan Dolma Bilgilerle Modeli Hakim Olmanız Tabii ki Düşünenemez Biraz Daha Detaya Girmemiz Gerekecek Özellikle Ve Özellikle Bir Çok Sertifikada Karşımıza Çıkabilecek IP Adreslerine Çok Odaklanacağız Ondan Sonra TCP UDP Den Vesaire Konuşacağız Şimdi Bu Kafanızda Bir Yerde
+Dursun Hani Böyle Bir Model Varmış Katmanlar Layer'lar Ve Bunun İçersinde Sınıflandırılıyormuş Bu Diye Bilseniz Yeterli Bundan Sonra Detaylara Doğru İlerleyelim

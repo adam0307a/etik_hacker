@@ -1,0 +1,116 @@
+Evet arkadaşlar merhaba. Şimdi Metasploitable 2 karşımıza geldiği VMDK diye bir dosya var.
+VMDK yani Virtual Machine dosyası yani sanal makina dosyası. O yüzden zaten aslında kurduğumuz ovaların içerisinde de bu var da.
+Ova direkt VirtualBox'a yönelik olduğu için chat diye kendisi kuruyor bunu. Şimdi bunu manuel kurmamız gerekiyor.
+O sebeple şunu izleyeceğiz. Yeni diyorum yeni bir makina kuracağım diyorum. Bunun içerisine Metasploitable 2 ben 22 yazıyorum arkadaşlar.
+Çünkü Metasploitable 2 diye bir şey bende zaten var. O yüzden yazıyorum. Siz bu arada istediğinizi yazabilirsiniz.
+İkaz 22 bu ismi biz belirliyoruz. Nereye koyacağım? Makina klasörü her zaman aynı yere koyuyorum.
+True Windows kesinlikle değil Linux. Sürüm ise Ubuntu 64 bit. Devam diyorum. Bu arada bilgisayarınız 32 bitse 32 bit seçebilirsiniz tabi ki.
+RAM 1000 GB'ten 1 GB'ten fazla kesinlikle vermeyin kendi kendine. 512 bile verebilirsiniz öyle diyeyim. Devam diyorum.
+Şimdi buraya geldiğimizde daha önce bunları zaten bizim için otomatik yapıyordu. Öyle bir sıkıntı var. Hani sabit diski seçmemizi istiyor.
+Bu sabit disk içerisinde gördüğünüz gibi sanal bir sabit disk ekleme vesaire gibi farklı farklı seçenekler mevcut.
+Biz var olan bir sabit disk kullan gibisinden bir şey seçeceğiz. Bakın daha önce ben b-box diye bir şey kurmuşum.
+Bizim bir tane web pen testing yani web sızma testleri ve ödül avcılığı eğitimimiz var.
+Onun içerisinde kullanıyoruz bu şey aracı b-box dediğimizi. Onu seçmişim ama sizde boş da çıkabilir başka bir şey de çıkabilir fark etmez.
+Burada seçtikten sonra klasöre tıklarsanız şuradaki klasör yazan yere tıklarsanız burada meta-sploitable VMDK gözükebilir.
+Eğer gözükmüyorsa eklediyebilirsiniz. Ekledikten sonra nereye kurduysanız artık mesela masa üstüne mi kurdunuz.
+Masa üstünden meta-sploitable VMDK'yi seçebilirsiniz.
+Bunu yaptığımızda gördüğünüz gibi bana zaten daha önceden var diye hata veriyor. Şöyle yapayım arkadaşlar.
+Ben elimde de var gördüğünüz gibi ama bunu komple bir sileyim.
+Bunu sileyim yoksa benim için size sıkıntı çıkartacak bütün her şeyi görelim.
+Tüm dosyaları sildeyim. Tüm dosyaları sildeyim de benim masa üstümdeki duruyor mu? Duruyor. Süper. O zaman sıkıntı yok.
+Masa üstümdekini de alayım. Biraz önce açtığım şeye koyayım. Virtual machines içerisine koyayım.
+Buradan VMDK'yi falan silmiş zaten sizinle birlikte sıfırdan yapayım ki.
+Hani kafa karışıklığına sebebiyet vermesine her şeyi baştan birlikte yapalım.
+Yine diyorum ki meta-sploitable 2, Linux, Ubuntu 64-bit. Buraları zaten görmüştük. Devam. 1 GB devam.
+Devam. Var olan sabit disk kullan diyorum. Bunun içerisinde şu an gözükmüyor.
+Eklediyorum. Bunun için neredeyiz? Ben downloads'un altına koymuştum sanırsam bunu.
+Virtual machines, meta-sploitable 2 ve VMDK'yi buradan seçiyorum.
+Ve bakın bunu koyduğumda işte not attached diyor. Yani şu anda bu eklenmemiş diyor.
+Ama bunu seçtiğimde eklenecektir benim için. O yüzden de buradan seçebilirim.
+Şu an bunu seçtikten sonra arkadaşlar çok yapacak bir şey yok.
+Açıkçası direkt oluştur dediğinizde sizin için oluşturuyor.
+Ama burada iş bitmiyor. Ayarlara girmemiz gerekiyor tabi ki her zamanki gibi.
+Bir kontrol ediyorum. Demin seçtiğim Linux'u vesaire gözüküyor mu? Gözüküyor.
+Buralarda bir şey değiştirmeme gerek yok diye düşünüyorum.
+Sisteme gidiyorum. 1 GB verilmiş tamam.
+Bir işlemciden fazla vermenize kesinlikle gerek yok.
+Çok kolay bir şey tabi ki çalıştıracağımız.
+A çok önemli. Net network'ı alıyorum. Net an'ı alıyorum.
+Kali ile aynı anda olması gerekiyor.
+Karma tipine de tümüne izin ver diyorum. Daha önce yaptığım gibi.
+Burayı iki kere kontrol edin arkadaşlar. Yani burada yanlış olmaması lazım net anda.
+Şimdi tabi ki aklınıza şu gelebilir burada.
+Hani biz aktif tarama yapıyorduk ve ne bileyim işte dış ağda normal bir web sitesinin sunucusuna karşı da bunu yapabilirim değil mi?
+Yapmayın yasal değil diyorum ve gerçekten bundan ceza alıp tutuklanan bile var.
+Ama yapabilir miyim yapabilirim. O zaman niye devamlı burada yapıyoruz?
+Bir tutuklanmayalım diye.
+İki sanal bir ortamda öğrenelim.
+Güvenli bir ortamda öğrenelim.
+Onun için de Net an'ı kullanalım diye bunu yapıyoruz.
+Çünkü bunu normal bir sunucuya karşı denemek her zaman kolay olmuyor.
+Hem yasak oluyor dediğim gibi hem kendiniz o sunucuya kendimiz bir sunucu açabiliriz internetten.
+Ama onun için de para ödememiz gerekiyor vesaire.
+O sebeple burada güvenli bir şey oluşturuyoruz.
+Laboratuvar oluşturuyoruz kendimize.
+Normal bir sunucunun da bundan bir farkı yok açıkçası artık.
+Buluttaki sunucuların hepsi de bu arada sanallaştırma ile çalıştırılıyor zaten.
+Şimdi başlat diyorum ve bizim için Metasploitable 2'yi çalıştırıyor.
+Bu hani herhangi bir karşımıza GUI falan çıkmayacak yani grafik ara yüz çıkmayacak.
+Böyle terminalde çalışan bir sunucu.
+Zaten Linux öyle olur yani sunucu.
+Linux sunucu açtıysanız hiç bulutta böyle çalışırsınız sunucunuzla.
+Yani bir ara yüzü bilmem nesi olmaz.
+Ama o yüzden de terminal ile çalışmak çok önemlidir.
+Şimdi bakın giriş yeri soruyor bana Metasploitable login.
+Bizim giriş yapmamıza gerek yok aslında çünkü hani biz burayı hackleme amacı gidiyoruz değil mi?
+Bu makinayı hackleyeceğiz hiç bilgilerini bilmiyor olmamız lazım.
+Ama tabi biliyoruz nasıl biliyoruz web sitesinde yazıyor.
+MSF admin bakın şu şekilde yazılıyor.
+MSF admin kullanıcı adı bu.
+Burada Türkçe İngilizce klavye değişmeyebilir.
+I yerine I yani I yerine I'ya basıp yapabilirsiniz arkadaşlar.
+Çok da önemli değil dediğim gibi bunun içinde pek bir vakit geçirmeyeceğiz.
+Şu an sadece ve sadece hani size bunu göstereyim nasıl bir şeyi hackleyeceğiz bilginiz olsun diye gösteriyorum.
+MSF admin login'i yazıp enter'a basabilirsiniz.
+Parola da MSF admin birebir aynısı.
+Siz yazdığınızda şey gözükmez ama yazıp enter'a basarsanız çalışır.
+Bakın normal bir Linux terminalindeyim.
+Clear deyip kullanabilirim LS diyebilirim.
+İşte vulnerable diye bir şey varmış.
+LS, LA çalıştırabilirim vesaire.
+Hani sizin yapmanıza gerek yok bunun.
+Tamam mı?
+Sadece ben şu anda örnek olması amacıyla size gösteriyorum.
+Ve hani bu sonuçta benim ağımda olan bir makina.
+Yani ben herhangi bir başka bir şeyi web sunucusunu bir şeyi hacklemek isteseydim.
+Örnek veriyorum işte Google'a hacklemek isteseydim kesinlikle buradan başlamazdım.
+Ama Bing Google.com yapardım ve ne bileyim Google'un ipsini öğrenirdim.
+İşte oraya nmap atardım vesaire.
+Şimdi burada da yapacağımız işlem o.
+Metasploitable'ın ipsini öğreneceğiz.
+Nmap atacağız vesaire.
+Kesinlikle Google'a nmap atmayın bu arada.
+Hani hiç yapılacak bir şey değil.
+Ben örnek amacıyla söylüyorum.
+Bu arada bunun ipsini öğrenmek için direkt burada ifconfig çalıştırabiliriz.
+10.0.2.5 vermiş mesela şu anda buna.
+Ya da birazdan Kali Linux'u açınca orada Net Discover veya nmap çalıştırabiliriz.
+Zaten Net Discover'ı görmüştük daha önce.
+Bize 10.0.2.5'i verecektir.
+Birçok CTF'te de yani özellikle makinasını böyle indirip kurduğunuz CTF'te de.
+Hiçbir şekilde giriş yapamazsınız makine.
+Yani böyle boş bir şey.
+Siyah kutu gibi, karakutu gibi açılmayan bir şey verirler size.
+Ne parolayabilirsiniz, ne kullanacağınızı.
+O yüzden ifconfig falan da çalıştıramazsınız.
+O yüzden zaten Net Discover'ı ya da nmap kullanıp işlerinizi görürsünüz.
+Sonuçta hangi aynağa da olduğunuzu biliyorsunuz.
+Ama bakın bu mesela Kali Linux bile değil.
+Ubuntu tam Linux'ün başka bir distrosu.
+Aynı komutları yazıp kullanabiliyorum.
+İşte güzelliği bu Linux'u bir kere öğrenirseniz birçok yerde karşınıza çıkacak ve kullanacaksınız.
+Süper. Şimdi burada duralım.
+Hatta şöyle duralım.
+Kali Linux'ünüzü de çalıştırın arkadaşlar.
+Çünkü Kali Linux'u kullanacağız ve buradan sızma testimizi yapacağız.
+O sebeple burada duruyorum. Bir sonraki dersde devam ediyorum.

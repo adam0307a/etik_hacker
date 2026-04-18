@@ -1,0 +1,227 @@
+Arkadaşlar şimdi web sitemizi kurduk yine Ubuntu sunucumuz içerisine bifi yüklememiz gerekiyor.
+Şimdi bifi aslında apps.get.install.bif ile yüklemeye çalışabiliriz fakat bu sıkıntı oluşturabiliyor arkadaşlar.
+O yüzden bifi de manuel yüklemeyi göreceğiz.
+Demin yaptığımız web sitesi yüklemekten çok farklı bir durum yok aslında fakat bazı ekstra yüklemeler de gerektireceği için
+bütün dökümantasyonunu takip etmek her zaman için en iyisi olur diye düşünüyorum.
+O sebeple yine Google'a gideceğiz ve Google içerisinde install.bif diye aratacağız.
+Hatta bakın install.bif diye aratınca Ubuntu, Kali Linux'u vesaire çıkıyor ama fark etmez biz GitHub sayfasına gitmek istiyoruz bifin aslında.
+O yüzden zaten arattığınızda direkt GitHub'da bif project diye karşımıza çıkıyor.
+Beni direkt yükleme sayfasına götürdü arkadaşlar. Eğer sizi buraya götürmediyse yani GitHub.com bif project bifin içerisine geldiyseniz zaten buradan da bulabiliyorsunuz.
+Bakın gördüğünüz gibi burada bifin kendi klasörleri ve dosyaları var.
+Bu dosyaları aslında yine bilgisayarımıza yükleyeceğiz ve bifi çalıştırmaya çalışacağız.
+Ama bunu yüklemek için arkadaşlar bakın burada nasıl yükleneceği vesaire anlatılıyor ama aslında biraz daha detaylı.
+O sebeple bir yükleme sayfası yapılmış. Bu yükleme sayfasından takip etmek en güzel oluyor.
+Çünkü buraya geldiğinizde göreceksiniz ki başlamadan önce yapılması gereken bazı şeyler var.
+Mesela pre-requisite dediği çalıştırmada önce yüklenmesi gereken bazı programlar bulunuyor ki aslında burada Ruby kullanıldığı için yani Ruby programlama dili kullanıldığı için
+Ruby'nin ve Ruby developer araçlarının geliştirme araçlarının bizim repozitörlerimizde eklenmiş olması gerekiyor.
+Şimdi burada gördüğünüz gibi nasıl ekleneceğini anlatan bir tane şey mevcut komut mevcut.
+Direkt bunu kopyalıyorum arkadaşlar.
+Ad repository diye yani pre-rekuzitte gördüğünüz komutu çalıştırmanız yeterli kısacası.
+O sebeple bunu alıyorum.
+Geliyorum Kaliniküs'ü meki zaten Kaliniküs deyim.
+Kaliniküs içerisinde tabii ki Ubuntu terminalinde Ubuntu'nun açık olduğu terminale yapıştırıyorum arkadaşlar.
+Ve yapışmadı sanırsam bir daha deneyelim şuradan tam kopyalayamamış olabiliriz.
+Şöyle şurayı tekrar seçelim.
+Gelelim bu sefer kontrol C ile kopyalamaya çalışayım.
+Buraya da kontrol V ile yapıştırmaya çalışayım.
+Ve gördüğünüz gibi beni şeyden attı.
+Routtan attı.
+Tekrar SSH route diye servere bağlanmayı çalıştıracağım arkadaşlar.
+Bu zaten kolay bir şey benden şifremi isteyecek.
+Şifremi değiştirmiştim.
+Yeni şifremle giriş yapıyorum.
+Clear yapıp şuraları temizleyelim.
+Biraz önce kopyaladığım şeyi tekrar buraya yapıştırmaya çalışayım.
+Bakalım bu sefer yüklemeyi başarabilecek miyiz?
+Evet bu sefer yapıştırmayı başardım.
+Enter'a basıyorum.
+Ve gördüğünüz gibi yüklemeler başlıyor.
+Şimdi en azından ön koşulu olan prerequisite'leri halletmiş oluyoruz bununla birlikte.
+Ve Clear çalıştırabilirim.
+Super.
+Clear yazamadık.
+Tekrar Clear yazıyorum ve buraya getiriyorum.
+Sonra gelelim ikinci adıma.
+Pre-requisite hallettik arkadaşlar.
+Bunu çalıştırmamız yeterli.
+Ondan sonra buraya geliyorum.
+Şurada Beef on Ubuntu'yu görüyorum.
+Zaten Beef on Ubuntu dediğimiz şey.
+Biz de bunu istiyoruz.
+Ubuntu'ya Beef yüklemek istiyoruz.
+Öncelikle Git yüklememizi söylüyor.
+Git bizde zaten var.
+Ama olur da çalışmadıysa da zaten yüklemişsinizdir.
+Apt-get install git ile bir de curl yüklememizi istiyor.
+Büyük ihtimalle curl de vardır arkadaşlar.
+Ama deneyelim bakalım var mıymış.
+Apt-get install curl diyorum.
+Enter'a basıyorum.
+Zaten varmış arkadaşlar.
+Curl dediğimizde aslında internette işte post request, get request gibi web sunucularına bir istek yollarken kullandığımız bir araç aslında.
+Bir sunucudan bir veri indirmek için bir cevabın nasıl geleceğini görmek için kullandığımız güzel bir araç.
+Şimdi bu da yüklüyor. Git de yüklüyor zaten.
+Ondan sonra geliyorum diğerlerine.
+Şimdi burada birkaç tane aslında komut çalıştırmamızı istiyor.
+Birincisi curl ile yine şurada yazan komutu komple kopyalasak daha kolay olur diye düşünüyorum.
+Arkadaşlar curlü kopyaladım.
+Geldim buraya ve şu şekilde yapıştırıp çalıştırdım.
+Bakalım bir sıkıntı çıkacak mı?
+Çıkmadı arkadaşlar. Gördüğünüz gibi RVM dediğimiz paketleri benim için yükledi.
+Use Local RVM klasörünü oluşturdum ve buraya yükledim dedi.
+Ondan sonra bir sıkıntı olmaması lazım ama isterseniz burada yazdığı gibi bir de requirements kısmını RVM oluşturulan RVM içerisine gidip şu komutu çalıştırmayı deneyebiliriz.
+O yüzden bana mesajda gösterilen yer neresiydi bakalım.
+User Local RVM içerisine yüklediğini söylüyor.
+Hemen oraya gideyim arkadaşlar.
+CD slash user yazamadık.
+CD slash user local RVM yazayım.
+Evet oraya gittik.
+LS yapalım bakalım neler var bunun içerisinde.
+Gördüğünüz gibi LS yaptığımızda gerçekten buraya birçok şeyin yüklenmiş olduğunu görüyoruz.
+Burada ne anlatıyormuş bir daha oraya bakalım.
+Burada RVM bin ve RVM içerisinde bir işlem yapılması gerektiğini söylüyor.
+Şunu komple burada çalıştırabiliyor muyuz deneyelim.
+Bir bunu kopyalayalım bakalım buraya gelelim ve şu şekilde yapıştıralım.
+Şu şekilde yaptığımızda tabii ki RVM diye bir şey görmüyoruz şu anda burada.
+RVM diye bir program yok o yüzden bu onu çalıştırmaya çalışıyor aslında.
+Fakat şunu deneyelim.
+CD geri geliyorum arkadaşlar.
+Acaba ROOT'un içerisine mi yükledi bunu diye RVM'i diye burada bir kontrol edeceğim.
+Burada da bir şey görünmüyor arkadaşlar.
+En iyisi locate nokta RVM diye aratalım bakalım bulacak mı.
+RVM diye bir şey bulmuyor arkadaşlar.
+Bir de noktasız aratalım o zaman.
+Yine nerede olduğunu görelim.
+Böyle bir yere yüklenmiş olduğunu söylüyor ki aradığımız şey bu da değil.
+O zaman RVM diye bir aslında program şu anda yüklenmiş gözükmüyor.
+Diğer tarafta da bu RVM'i çalıştırmamızı istiyor.
+O sebeple şunu yapmak en mantıklısı olacaktır.
+Yine yüklediğini iddia ettiği yere gideceğim arkadaşlar.
+CD user local RVM diyeceğim.
+CD user local RVM dedikten sonra içerisindekilere tekrar bir göz atarsak burada bir bin klasörü görüyoruz.
+Bin klasörün içine girelim bir buraya bakalım arkadaşlar.
+Gördüğünüz gibi RVM aslında burada gözüküyor.
+Şu anda bu RVM'i çalıştırmak istersek bakalım çalışıyor mu.
+Evet gördüğünüz gibi çalışıyor.
+Yani nokta slash RVM yaptığında nokta slash RVM'i çalıştırıyor.
+RVM programını çalıştırıyor arkadaşlar.
+Buraya bakacak olursak da RVM'in available komandlarını yani komutlarını bize gösteriyor.
+Şu anda bir sıkıntı olduğunu görmüyoruz.
+Olur da yine bir sıkıntı yaşarsak diye şu diğer tarafta gördüğü gibi requirements şeyini çalıştırabiliriz.
+Yani nokta RVM requirements çalıştırırsanız bu klasöre gelip aslında dokumentasyon da bize yapmamızı istediği şeyi siz manuel olarak yapmış olursunuz.
+Gördüğünüz gibi dokumentasyon da çok güzel anlatılmamış.
+Yani kafa karıştırıcı şekilde anlatılmış.
+Halbuki siz zaten Linux kullanmayı artık bildiğiniz için bu tarz şeyleri kendiniz yapabilir hale geliyorsunuz.
+Bunu takip ederek şimdi buraya geldik.
+Bunu da yükledik.
+Her şeyi yaptık.
+Dönelim bakalım başka dokumentasyon da ne anlatıyor bize.
+Sonra bunu bitirdik.
+Ondan sonra yine Ruby'nin başka dökü şeylerini istiyor.
+Bizden çağırmamızı istiyor.
+Ruby'nin gerekli dependansı.
+O yüzden şurayı bir kopyalayalım ve gelelim arkadaşlar yine.
+Rout'un içerisinde şuradan kopyaladığımı yapıştırıp bunu bir çalıştırayım.
+Ruby ile ilgili şeyler de indirildi.
+Süper.
+Son olarak buraya dönelim.
+Yine RVM kullanıyor.
+RVM çalıştırarak Ruby'nin 2.5.3 versiyonunu yüklediyor.
+Süper.
+Onu da yükleyelim arkadaşlar.
+Bunu da alalım.
+Buraya gelelim.
+Bunu da yapıştırdık mı?
+Enter'a bastık mı?
+Evet.
+RVM bulunmadı diyor.
+Yine aynı şekilde yapmamız lazım.
+Şimdi şöyle göstereyim.
+Clear diyeyim.
+Şu anda RVM BIM'in içerisindeyim arkadaşlar.
+RVM BIM'in içerisinde RVM'in olduğunu görmüştük.
+Halbuki RVM install şeklinde çalıştırdığımızda çalışmayan şeyi buraya gelip .slash RVM install şeklinde çalıştırmamız gerekiyor.
+.slash RVM install Ruby 2.5.3 dediğimde gördüğünüz gibi bu sefer Ruby'yi bulacaktır ve benim için indirecektir.
+Bu bir uzun sürebilir arkadaşlar.
+Setupını, maptapını yapması çok da uzun sürmedi gerçi.
+Hemen bitti bende de.
+Ama en azından Ruby'yi de yükledik.
+Ruby ile ilgili gerekli şeyleri de yükledik.
+Her şeyi yaptık.
+Sonra en son geliyorum.
+Artık beef'in kendisini indirmeye.
+Yine git klon kullanarak indirmemi istiyor.
+Süper git klon tarafını kopyalayalım.
+Fakat bunu direkt RVM'in içerisine indirmek olmaz arkadaşlar.
+O sebeple buradan çıkacağım.
+CDC yapacağım.
+CD yapacağım.
+CD yapacağım.
+CD yapacağım.
+LS diyeceğim.
+Bakalım neredeyiz?
+Süper sonuna kadar gelmişiz.
+Bunu opt klasörün içerisine koymak en mantıklısı olur arkadaşlar.
+Bakalım opt klasörü var mı?
+Var.
+CD opt diyorum.
+Opt neydi?
+Opt opt.
+Şehirleri yüklediğimiz yani keyfimize kadar iyi programları, toolları, araçları
+yüklediğimiz klasördü.
+O yüzden opt içerisine beef'i yüklemek en mantıklısı.
+Buraya yüklemek zorunlu mu?
+Hayır değil.
+Ama doğru düzgün linux yönetimi için buraya yüklememiz en mantıklısı arkadaşlar.
+Git klon diyorum.
+Ve beef şeyini benim için indiriyor.
+Şimdi LS dersem beef klasörüm gözükecektir.
+CD beef deyip beef'in içerisine giriyorum.
+Tekrar LS diyorum ve beef ile ilgili dosyaları görüyorum.
+Süper.
+Şimdi Dökümen tasyonu geri dönüyorum.
+Ne diyor?
+Beef'in içerisinde install programını çalıştırın diyor.
+Ondan sonra nokta beef'i çalıştırabilirsiniz diyor.
+Süper.
+Biz hemen bir install çalıştıralım nokta slash install yazıyorum ve beef benim için
+yüklenecek.
+Yes diyorum.
+Büyük yayıyla ve yüklenmeye başlıyor ki beef kendisi de büyük bir araç.
+O yüzden bu da biraz sürecek.
+Ondan sonra nokta slash beef yapıp çalıştırın diyor.
+Ama aslında çalıştırmadan önce yapmamız gereken diğer ayarları var.
+Biz önce onları yapacağız.
+Ondan sonra çalıştıracağız arkadaşlar.
+O sebeple onu yapacağım.
+Bakın Ruby install edilmemiş diyor.
+Ondan size bir hata veriyorum diyor.
+Halbuki hatırlarsanız biz Ruby gayet de install etmiştik.
+Onunla ilgili bir hata verdi.
+Ruby'de yüklediğimize eminiz.
+Bunun üstesinden gelmemiz gerekiyor.
+Ruby'i de yüklediğimizde yapmamız gereken bir şey var.
+Ruby'i yüklediğimizden emin olmamıza rağmen çalışmamadığından ötürü.
+Bir de Ruby'i aslında apt-get install ile yükleyebilir miyiz?
+Ona bakacağım.
+Yet install Ruby deyip enter'a basıyorum.
+Bakın gördüğünüz gibi bana ilk yiçim istiyor musun diye soruyor.
+Yes'e tıklıyorum arkadaşlar.
+Yani yes yazıp enter'a basıyorum.
+Daha doğrusu Ruby benim için yükleniyor.
+Şu şekilde.
+Şimdi tekrar o yüzden .slash install'u başlatacağım.
+Tekrar yes diyeceğim.
+Ve bakalım bu sefer kabul edecek mi?
+Bu sefer evet.
+2.5.7 versiyonlu olduğunu gördü.
+Daha yeni bir versiyon olduğu için kabul etti.
+Sıkıntısız bir şekilde yüklemeye devam ediyor.
+Gördüğünüz gibi bazen dökümantasyonun bize verilen instrakşınlar da yeterli olmuyor.
+Kendimiz çözmemiz gerekebiliyor.
+Bu gibi durumlarda Linux'e ne kadar hakimseniz bu tarz sorunları çözmeniz o kadar kolay hale gelebiliyor arkadaşlar.
+Şimdi burada duralım.
+Yükleme bitecek çünkü birazdan.
+Yükleme bittikten sonra da arkadaşlar.
+Direkt kendi server'ımıza çalıştırmak üzere beef'i ayarlayacağız.
+Ve o şekilde beef'i başlatacağız.

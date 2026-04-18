@@ -1,0 +1,284 @@
+Arkadaşlar merhaba. Şimdi bu bölümde bir son bir kez artık yine bir tane daha açığa bakalım.
+Burada bir açığa bakacağız. Bunun bakmaktaki amacımız yine biraz önce öğrendiklerimizi pratik etmek ama bir amacı daha var.
+Onda ne olduğunu göstereceğim.
+Biraz daha aşağı incek olursak burada gördüğünüz gibi MySQL var bundan bahsetmiştik hani bir veri tabanı
+vesaire çalışıyor burada diyor.
+Alt tarafta bir tane daha var.
+PostgreSQL
+Aklımızda burada bunun da bir veri tabanı olduğunu tabii ki tutmamız gerekiyor.
+Ama gördüğünüz gibi bu farklı bir porttan yani MySQL çalışıyor, PostgreSQL çalışıyor.
+Tabii sunucu içerisinde bu arada birden fazla veri tabanı var ama
+birden fazla da site var. Hatırlarsanız 10.0.2.5'e gittiğimizde
+bir sürü site koymuşlar buraya web sitesi bunların hepsi.
+Hepsinin bir amacı var. Hepsi işte açıklarıma açıkları anlatıyor. Mesela Matilde
+diye bir site var.
+Bakın zaten başlığı Born to be Hacked yani hacklenmek için doğdu vesaire diye.
+Hepsinin bir amacı var ve hepsi farklı veri tabanlarını kullanıyor. Hepsini de görebiliyoruz burada.
+Şimdi burada ilk bakacağımız şey PostgreSQL olacak.
+Burada arkadaşlar yine standart bir önce versiyon kontrolünü yapacağım. Yani bunu bir
+Google'da aratacağım.
+Direkt Google'a girelim.
+Ve şu şekilde
+Google.com'a gidiyorum.
+PostgreSQL yapıştırıyorum.
+Exploit diye aratıyorum.
+Şimdi tabii ki yine karşımıza bir sürü sonuç çıkacaktır.
+Arda bu arada alakasız mesela Amazon reklamı çıktı vesaire hani onları geçiyorum. Rapid7'ı ya da
+Exploit DBI'yi.
+Bu ikisi genelde yeterli oluyor arkadaşlar.
+Şimdi bir Rapid7'dan bakalım hazır bir modülü var mı diye. Bu arada
+Her exploit'ın
+Hazır modülü olacak diye bir şey yok. Sadece meta exploit framework'u kullanarak
+Giriş yapabileceğiz diye bir şey yok.
+Çok kısa bu konularda değineceğiz başka konularda ama dediğim gibi yani bu siber güvenliği giriş eğitimi
+Sızma testleri eğitiminde vesaire
+Bu konular daha detaylı işlenecektir.
+O sebeple bu bir giriş.
+Tek yöntemler bunlar mı diye aklınızda kalmasın yani sadece
+Böyle Google'un aratıp hazır modülü bulup kullanarak girmek olmuyor tabii ki. İleri seviye işlerimizde var.
+Peki.
+Şimdi burada yine PostgreSQL ile ilgili bizim arattığımız
+2.8.3 vesaire gibi olan versiyonda 8.3.0 8.3.7 arasında olan versiyonlarda
+Bir açık varmış.
+Açık kısmına da bakacak olursak burada da
+Neden olduğunu anlatıyor.
+Temp Directory'e yani geçici olan
+Bunu görmüştük TMP Directory'e
+Yazımlarla ilgili bir açık varmış ve bunu düzgün kullandığımız takdirde yine
+Kod çalıştırabiliyormuşuz bu açığın içerisinde.
+Tabii ki isterseniz yine source koduna, kaynak koduna ulaşabiliyorsunuz.
+Ve işte yine Ruby ile yazılmış bir şey var.
+Eğer biliyorsanız burada hani kodların
+Ne yaptığını
+Kendiniz çıkartabilirsiniz. Nasıl işlediğini görebilirsiniz.
+Bilmiyorsanız direkt modülü
+Kullanmaya başlayabilirsiniz.
+Bir deneyelim bakalım.
+Neden böyle bir şey yapıyoruz ve
+Daha önce de yaptığımız şeylerde burada bir ufak bir farklık göstereceğim.
+Şimdi
+Öncelikle MSF konsola açıyorum yine.
+Her zaman yaptığımız gibi.
+Ve use dediği şey nerede bakayım?
+Use exploit linux postgres postgres payload.
+PostgreSQL için ayrı bir şey açmışlar zaten.
+Folder açmışlar onu kullanacağız.
+Paste clipboard diyorum.
+Ve use dedim.
+Şimdi burada hani biz bunu oluşturduğumuzda yani use dediğimizde
+Bakın her zaman bir şey hani payload kullanıyor.
+Şimdi bu sefer payloadumuz daha öncekilerden bir tık değişik ilk defa şu terimi görüyoruz.
+Metapriter.
+Şimdi bu meterpreter
+SessionMeterpreter
+Payload nedir onu göreceğiz zaten bu yüzden bunu yapıyoruz.
+Ve şu da aklınızda olsun genelde
+Şu term MSF konsolada özellikle ama diğer yerlerde de karşımıza çıkar.
+Burada genelde
+Hangi payloadun kullanılacağını yazarken
+Ya da hangi shellin açılacağını yazarken
+Sağ tarafta da bağlantı tipini yazar.
+Mesela reverse TCP'yi görebilirsiniz ya da bind TCP görebilirsiniz.
+Ya da işte reverse HTTP, reverse HTTPS,
+bind HTTP vesaire görebilirsiniz.
+Reverse dediği arkadaşlar ters bağlantı.
+Ters bağlantı ne demek?
+Aslında ben hacker'ım ya.
+Hacker olarak sunucuya bağlanmıyorum.
+Sunucu bana bağlanıyor.
+Bu da daha güvenli yani bizim açımızdan hacker açısından daha güvenli. Niye?
+Çünkü şimdi sunucu bana bağlantı isteği attığında
+Benim kalemin canına minnet. Ben zaten o bağlantıyı bekliyor oluyorum. MSF konsol sayesinde o bağlantıyı alıp işleyebiliyorum.
+Ama ben sunucuya bir bağlantı isteği atsam yani bind TCP yapmaya çalışsam
+Bu sefer sunucuda firewalllar daha kolay yakalar beni.
+Yani şey diyebilir ya bağlantı isteği geliyor niye kabul edeyim ki diyebilir ama diğer türlü bağlantı isteğini o bana yolluyor.
+O yüzden reverse
+Gördüğümüz zaman reverse TCP, reverse HTTP, reverse HTTPS gibi
+Terimler gördüğümüz zaman bunu anlamamız gerekiyor.
+Aynı zamanda miterpreter
+Session'ı birazdan göreceğiz.
+Bunu göstermek için zaten bu açığı yapıyoruz.
+Genelde bir de Operating System yani işletim sisteminin ne olduğunu en başta yazarız.
+Şu gibi şeyler de görebilirsiniz.
+Bu şu anki örneğimizde olmasa da mesela Windows'taki bir açık için Windows miterpreter
+işte ne bileyim reverse HTTP.
+Yani Windows'u hedefliyoruz miterpreter session açacağız ve reverse
+HTTP bağlantısı alacağız gibi.
+Tabii miterpreter ne demek hala anlamadığınız için şu an tam net gelmiyor olabilir birazdan göreceğiz merak etmeyin.
+Sonra yine Show Targets Show Options falan yapın diyor kendiniz öğrendik zaten artık Show Options
+Seçenekleri gösteriyor bana.
+Ama bakın bu sefer seçenekler biraz daha fazla.
+Birincisi
+Database çıkıyor karşımıza
+Template 1 diye bir şey çıktı.
+İkincisi password çıkıyor.
+Default password buymuş demek ki Postgres eğer
+değiştirmedilerse mesela bunu
+direkt bağlanabiliriz değiştirdilerse
+bağlanamayabiliriz kullanıcı adı direkt Postgres'miş.
+Verboz dediği bütün detayları yazdırayım mı diyor biraz önceki aracımızda gördüğümüz gibi.
+False diyor yazdırmayacak.
+Kısacası biz şu anda
+hemen bir şey deneyebiliriz bir airport Doğru mu bakalım 5432 diyor.
+Karşıda da 5432'deymiş tamam onu değiştirmeme gerek yok.
+Arhost'u tabii ki değiştireceğim Set Arhost
+10.0.2.5
+Onu zaten değiştireceğim Metasploit'in IP'si yapacağım.
+Elhost benim IP'm.
+Bakın çıkmadı.
+Biraz önce çıkmıştı.
+O zaman değiştirmem lazım Set Elhost 10.0.2.15
+Tekrar söylüyorum Elhost localhost
+Yani benim
+Arhost remotehost yani dış ağıdaki host yani hedefim.
+O yüzden Arhost'a yanlışlıkla kendi şeyinizi kendi IP'inizi yazmamanız gerekiyor.
+10.0.2.15 Kalinin IP'si ve Elhost'da duruyor.
+Arhost ise Metasploit'in ya da hacklemeye çalıştığımız
+bilgisayar neyse sunucu neyse onun IP'si.
+Show options diyelim.
+Show options dediğimde her şey düzgün duruyor şu anda.
+Exploit.jz çalıştırıyorum bakalım ne olacak.
+Öncelikle bağlantı gerçekleşti.
+Metaproteer session açıldı dedi.
+Şimdi enter'a basıyorum ve bunun normal session'lardan farkı ne onu görelim.
+Sessions
+El çalıştırıyorum.
+Daha önceki gibi burada görüyorum sadece işte Unix yazmıyor Metaproteer yazıyor.
+Sessions 1 deyip bunun içerisine giriyorum ve bakın artık burada Metaproteer yazıyor.
+Şimdi buradaki olayımız şu.
+Bu Shell arkadaşlar burada komut çalıştırabildiğimiz bu araç.
+Bize oldukça fazlasıyla karşı tarafla etkileşime geçme imkanı tanıyor.
+Help yazarsan mesela burada Metaproteer komutlarını görüyoruz.
+Bakın şu an burada görülen komutların hepsini çalıştırabiliyorum ve bu komutlar
+tahmin edebileceğiniz üzere
+karşı makinada çalışıyor yani hacklediğim yerde çalışıyor.
+Bakın ne kadar güzel komutlar var. Şimdi biraz aşağı ineyim daha
+şeyli yerlere gelelim.
+Eğlenceli yerlere.
+Ya mesela Linux komutların hepsini çalıştırabiliyoruz neredeyse. Cat, CD, Change Mode vs.
+Gördüğümüz şeyler. LS, MAKEDIR,
+Printworking Directory,
+Remove Directory. Hepsini çalıştırabiliyoruz arkadaşlar.
+Ama mesela bakın Upload.
+Yani kendi makinamdan bir şey upload edebiliyorum.
+Böylece bir backdoor, bir fidye virüsü bilmem ne yani herhangi bir şey
+upload edip karşı tarafta bunu çalıştırabilirim ve karşı tarafa büyük zararlar verebilirim.
+Onun dışında ARP, işte ARP tablolarını, AMP tablolarını, ifconfig, ipconfig,
+netstat bunların hepsini çalıştırabiliyoruz. Bunların hepsi A içerisindek, işte network komentleri.
+A'daki
+komutları bana gösteriyor.
+System komutları işte çalıştır, execute,
+efendim söyleyeyim get environment, get PID,
+process ID'leri yani
+süreçlerin ID'lerini vesaire çalıştırıp
+mesela kill deyip
+süreçleri öldürebiliyorsunuz. Ne bileyim karşı bilgisayarda bir şey çalışıyor.
+Kill deyip onu öldürebiliyorsunuz. Yani adamın yaptığı işleri durdurabiliyorsunuz. Mesela web server'ı durdurursanız
+web sitesi kapanır bir anda.
+Gibi gibi.
+Aşağı doğru iniyorum.
+Webcam. Şimdi tabi bu webcam hani normal bir bilgisayar değil de
+hani sunucuyu hacklediğimiz için çalışmayacak ama normal bir bilgisayar da metapiratür şeye de açsaydık.
+Webcam yazıp, webcam snap, webcam stream yazıp karşı tarafın webcam'ine ulaşabiliyorduk.
+Mikrofonla ulaşmak, mic list, mic start, mic stop.
+Karşı tarafın mikrofonuna ulaşabiliyoruz.
+Sosyal mühendislik bölümünde bu arada insanların bilgisayarını hackleyince de aynı şekilde
+metapiratür sesini almayı öğreneceğiz.
+Orada bunları da pratik edebilirsiniz. Yine sanal makina ile belki web camı falan çalıştırmak
+zor olur ama
+bunların gerçekten çalışan yöntemler olduğunu
+o zaman da göreceğiz.
+Aynı zamanda burada konuştuklarımızdan birçoğunu
+hackledikten sonrasında yapılacaklar bölümünde de tekrar edeceğiz arkadaşlar. Merak etmeyin şimdi
+genel bir
+buraya bakıyoruz.
+Audio Output.
+Yani işte oduyalara vesaire ulaşabiliyoruz yani şey çalabiliyoruz adamın bilgisayarında bir şey çalabiliyoruz.
+Yani kısacası metapiratür sadece sunucuyu hackledik ve linux komutları çalıştık değil.
+Çok daha interaktif, çok daha etkileşimli bir
+bize session sunuyor.
+Bu sebeple herhangi bir bilgisayara eklediğimizde metapiratür session açma imkanına sahipsek
+bu da
+hangi yöntemi kullandığımıza göre değişir.
+Ama sahipsek bütün bunları yapabiliyoruz.
+Şimdi bu tabii karşımıza böyle geldi güzel oldu ama deneyelim PWD çalıştıralım mesela.
+Gördüğünüz gibi nerede olduğumuzu gösteriyor.
+Şu anda böyle bir şeyin içerisindeymişiz.
+Who Am I burada çalışıyor mu bakayım?
+Who Am I çalışmıyormuş.
+Get
+Şöyle çalıştıralım.
+You name a falan çalışıyor mu? Çalışmıyor. Tamam o zaman nasıl mesela
+karşı tarafın
+bu sistemin bilgilerini nasıl alacağız?
+Ona bakalım.
+Şimdi buradaki şeyler içerisinde bakabiliriz zaten ona.
+İşte info.
+Infoyu çalıştırmaya çalışabiliriz bakalım resource
+run bu metapiratür içerisindeki herhangi bir kodu modu da
+çalıştırabiliyorsunuz.
+You UID
+idlerini alabiliyoruz güzel.
+Bakıyorum başka
+onun dışında
+Shell çalıştırabiliyoruz.
+Get PID vs. Tamam bir bakalım You UID çalıştıralım.
+Tamam You UID
+idisini alabiliyoruz bu seşinin.
+Onun dışında
+dediğim gibi mesela
+şöyle yapalım CD
+gidip
+LS dediğimizde yani çok geriye doğru gidersek CD, CD, CD
+var libin içerisindeymişiz.
+Tekrar gidelim tekrar gidelim.
+LS dediğimizde artık
+root klasörüne yani root içerisine gelmiş oluyoruz.
+Mesela CD root deyip
+root kullanıcısının içerisine girebiliriz ve buradaki
+farklı klasörleri görebiliriz mesela root'un desktop'ında ne varmış?
+Onu görüntüleyebiliriz bir şey yokmuş gerçi içinde de
+hepsini görüntüleyebiliriz.
+Mesela root'un içinde
+sh-dov.txt diye bir şey varmış cat
+sh-dov.txt çalıştırıp
+sh-dov dosyası bu da bunu okuyabiliriz.
+Bu da root'un parolasının şifrelenmiş halini bize verir.
+Normalde bu tabii desktop içerisinde böyle durmaz ama
+açık bir makine olduğu için, hacklenmek için yapılmış olduğu için sağında solunda
+böyle şeyler görebiliyoruz.
+Farklı farklı açıklar görebiliyoruz.
+Eğitim amaçlı bir makine sonuçta. Normalde bu kadar
+açık olan bir şeye denk gelme şansınız yok.
+Ama şunu da düşünmenizde fayda var.
+Böyle bir makineyi hackleyebilmek için sadece bir adet açık yeterli siz arkadaşlar. İlla bütün dünyanın
+açık olmasına gerek yok burada endmap olduğu gibi.
+Burada neredeyse her portta bir şey var. Yani biraz kassak oradan buradan sağdan soldan hepsinden gireriz.
+Ama burada
+normalde gerçek hayatta yaptığınız bir sızma testinde sadece bir adet açık olması yeterli oluyor bütün
+makineyi ele geçirmeniz için.
+O yüzden de bunların hepsi birer örnek.
+Kısacası MetaPirater Session'u alırsanız eğer çok daha interaktif bir şekilde kullanabiliyorsunuz.
+Şimdi burada duracağız arkadaşlar çünkü hani sızma testlerine girdik bir şekilde.
+Ama yani artık çıkmamız da lazım
+şu açıdan söylüyorum.
+Şimdi mesela burada
+şu
+şeyde gelecek olursak MetaSploitable makinesinin web sitesine gelecek olursak
+akla soru işareti gelmiş olabilir işte.
+Belki endmap yaptık portlar, modlar her şey sağlam.
+Mükemmel adam her şeyi düşünmüş.
+3-5'den port açık onlar da güvenli.
+Herhangi bir güvenlik zafiyeti yok. En azından bilinen yok.
+Belki bilinmeyen bir şey de olabilir ama bilinen bir şey yok.
+O sebeple o zaman hackleme yöntemi yok mu? Bir sürü var yani.
+Web sitesinde de açık olabilir sonuçta.
+Aynı zamanda hani web sitesinde geçtim kişisel bir bilgisayarı hacklemeye çalışıyoruz diyelim.
+Bu endmap'i bir kişinin IP'sine yaparsak ev bilgisayarı ise içerisinde böyle
+bir sürü servis açık barındıran bir
+ev bilgisayarı olma ihtimali de düşük. O yüzden orada da
+sosyal mühendislik kısmına giriş yapmamız gerekiyor.
+Yani kısacası sosyal mühendisliktir kişilerin bilgisayarını hacklemektir.
+Web sitelerindeki açıkları bulmaktır gibi konuların da
+temellerini öğrenmemiz gerekiyor bunların yanı sıra.
+O sebeple burada duracağız. Önümüzdeki derslerden itibaren oraya odaklanacağız.

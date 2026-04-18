@@ -1,0 +1,281 @@
+Arkadaşlar şimdi nmap kullandık birkaç hekleme de yaptık bu meta sploitable üstünden açıkları bulduk falan filan ama burayı daha detaylı öğrenmemiz gerekiyor.
+Çünkü gerçekte yani siber güvenlik fırsatı siber güvenlikte çalışma fırsatı yakalarsanız özellikle sızma testi uzmanı vesaire pen tester olursanız.
+Bu bölüm en önemli bölüm olacak.
+Bundan sonraki bölümler devamlı işte sosyal mühendislik yok bektor oluşturduk, trojan oluşturduk işte karşı tarafı ekledik vesaire bunlar daha çok ilgi çekiyor biliyorum ama burası sizin kariyeriniz boyunca yapacağınız işlerin bir özeti olduğu için.
+Burayı iyice bir kafada oturtmak gerekiyor açıkçası.
+O yüzden birkaç tane daha örnek yapmamız bizim için güzel olur. Özellikle de nmap kullanımını kafada oturtmamız bizim için iyi olur diye düşünüyorum.
+Şimdi arkadaşlar öncelikle ben netdiscover attım tekrar bir netdiscover çalıştırdım bütün ağat aradım neden 10.0.2.17'ye geçmiş benim meta sploitable ip'im.
+Yani bir onu gördüm çünkü işte arada değiştirdim açtım bir daha baştan başlattım bilmem ne.
+İkisi de net network'tı.
+İkisi de çalışıyor şu anda.
+Ama ip adresim 10.0.2.17 olmuş o yüzden hani bunu kullanacağım siz de ne alaka demeyin diye söylüyorum.
+Çünkü bir önceki derslerde farklı bir ip vardı.
+Şimdi dümdüz bir nmap attığımızda arkadaşlar mesela 10.0.2.17 diye dümdüz bir nmap attık tamam mı hiçbir şey yazmadan.
+Dümdüz şöyle nmap attık.
+Bize
+Ne gösteriyor?
+Bize açık portları buluyor değil mi?
+Ama kaç tane port buluyor burada?
+Hani işte kaç 23 tane falan port bulmuş.
+Nereden 23 çıkardın bakın 977 tane kapalı port var diyor.
+Tamam bir de TCP portu diyor.
+Şimdi bu TCP ne demek ve TCP UDP TCP IP nedir vesaire.
+Network bölümü var eğitimimizin en sonunda.
+Teorik olarak bütün bilgileri orada öğreneceğiz.
+Şimdi şu aklınızda kalsın.
+Bizim iletişimlerimizi sağlarken nasıl çalışıyordu?
+Ne oluyordu burada bu portlar mortlar neydi?
+Bir ip'den diğer ip'e bir istek bir
+bilgi akışı var değil mi? Bir veri gidiyor.
+Yani ne bileyim işte
+web sitesine giriyorsunuz onun verilerini görüyorsunuz falan.
+Bunlar bu veriler tabi bir sürü veri var bir tane.
+Sadece tek bir web sitesine girmek değil ki mesela 80 portundan web sitesi yayını yapıldığını biliyoruz buradan.
+Ama ne bileyim işte o sunucuya bağlanabilmek için SSH de var 22'den de o gidiyor.
+Hepsi farklı kapılardan gidiyor sonuçta ki.
+Bilgiler yapısal olarak farklı şekilde ele alınabilsin.
+Böylece karışıklık olmasın.
+Şimdi TCP de bu bilgileri yollarken kullandığımız protokolün adı.
+TCP gibi bir protokolümüz daha var. Onun adı UDP diye yazılıyor.
+Bunların teknik olarak farkını dediğim gibi son bölümde konuşuyoruz.
+Ama tek yani çok
+kısacık da olsa aklınızda kalması gereken şu an için bilmeniz gereken fark şu.
+UDP arkadaşlar
+daha böyle yüklü alışverişlerde
+örneğin video yayını gibi
+aslında verinin
+hızlı gitmesi gerektiği yerlerde daha çok kullanılır.
+Çünkü arkadaşlar TCP veri gitti mi gitmedi mi bayağı kontrollü
+her şeyi böyle sağlam bir şekilde
+yaparken veri akışını.
+UDP biraz daha verinin hızından
+mütakip yola çıkarak oluşturulmuş bir protokoldür.
+Verinin ulaşmasından öte
+daha hızlı aktarımı için kullanabiliriz.
+O yüzden şey gibi de aklınızda kalması. Madem UDP daha hızlı her şeyi UDP ile yapalım olmuyor.
+Çünkü işte bilginin ulaşıp ulaşmadığını kontrol etmek çoğu zaman bizim için daha önemli oluyor.
+Ama bazen de o kadar önemli olmuyor.
+O yüzden iki tane
+Temel olarak iki tane farklı protokolden bahsediyoruz. Tamam mı?
+Şimdi burada
+biz nmap'i yaptığımızda hiçbir argüman vermezsek aslında nmap diye direkt ip'i ararsak
+en çok kullanılan
+1000 portu tarıyor. 1000 adet.
+Ama biz 65 binden fazla port var tamam mı? Böyle binden kullanılan bu en çok 1000'ini tarıyor.
+Çünkü zaten genel olarak böyle
+herhangi bir web sitesinde veya herhangi bir sunucuda bir şey açtığınızda
+binlerce açık port olmaz tam yani
+illa birinde bir hata yapılabilir.
+Olabildiğince bunlar kapalı tutulmaya çalışılır.
+Daha önce konuştuğumuz gibi portların açık olması hacklenebileceği anlamına da gelmiyor. Her şeyi düzgün yapmış da olabilirler.
+Ama tabi ki hepsi bir güvenlik riski doğuruyor. Yani bir yanlış bir efendim burada çıkan bir hata bir
+yanlış konfigürasyon vesaire bunların hacklenmesine sebebiyet verebilir.
+O yüzden bu diyor ki ben ilk 1000'ini tarayım oradan bir şey çıkar diyor. O yüzden
+1000 tane taramış 977 tanesi kapalı diyor.
+Demek ki işte 23 tanesi de açık.
+Ama bakın TCP'leri taramış.
+Mesela UDP'yi de taratmak isteyebilirdim ben.
+Sadece TCP'yi sadece UDP'yi de
+Nmap'e taratabiliyoruz. Genelde Nmap şey taramaz. UDP'yi taramaz. Çünkü UDP taramaları çok daha uzun sürer.
+Çok daha uzun süreceği için ilk başta TCP'yi önceliklendirir.
+Şimdi burada normalde mesela Nmap yazdık ya.
+Nmap 10.0.2.17 yazdık mesela.
+Zaten eğer Tire
+S.T yazarsak
+Tire S.T yazarsak küçükse büyükse.
+Küçükse ve
+büyükse.
+Enter'a basarsak bu TCP'leri tara demek.
+Yine aynısını yaptı aslında.
+TCP'leri taradı.
+Ama mesela
+şöyle göstereyim Nmap
+10.0.2.17 yazıp
+Tire S.
+U yazarsak
+bu da UDP'leri tara demek.
+Şimdi bu birazcık yavaş olacak. Dediğim gibi uzun sürer bu UDP taraması.
+O yüzden sonuna bir de T5 ekleyeceğim.
+Hızlandırıda bildiği kadar hızlandırsın. O sırada da T5 nedir onu konuşalım. Bakın hızlıca taradı böyle yapınca.
+Bu da UDP'leri taradı. Burada da
+demin karşımıza çıkmayan farklı portlar çıktı.
+Çoğu da kapalı zaten hani
+bunlar bir işimize yaramayacakmış.
+Ama görmediğimiz bir kaç tane açık port çıktı en azından. Belki bunlar da işte gözden kaçmasın diye bakılabilir.
+Şimdi hazır zamanı gelmişken T5'ten konuşalım.
+Bizim toplamda 4-5 tane, 6 tane hatta pardon arkadaşlar zaman parametremiz var.
+Burada T0'dan başlıyor. T5'ye kadar gidiyor. 0 en yavaşı T5 en hızlısı.
+Mesela T0 ile bunu tarasaydım.
+Aynı ağa da olmamıza rağmen.
+Bakın bekliyor. Çok uzun sürecekti.
+Biz bu T0 olayına paranoyak tarama deriz arkadaşlar.
+Yavaştır.
+Neden çok yavaş yapmak isteriz taramayı?
+Gerçek bir hedefe yani işte ağa dışında bir hedefe yaptığımızda herhangi bir IP yazabilirdim buraya ben tabi.
+Ama yazmayın. Yasal değil tekrar söylüyorum. M-MAP yapmak yasal değil izniniz yoksa.
+Başınıza hakikatten derde girebilir.
+İzniniz var yani siber güvenlik şirketinde çalışıyorsunuz ve birine karşı PEN test yapıyorsunuz.
+Şimdi bu M-MAP'i bir tek biz bilmiyoruz değil mi?
+Bu sunucuyu kuran adam da biliyor. O yüzden buna karşı önlem almış olabilir.
+T5'de deli gibi hızlı yolluyor bütün istekleri.
+Ha bire istek atıyor, tarayabilmek için her şeyi tamam mı?
+T0'da da çok yavaş atıyor.
+Ne kadar yavaş atarsanız yakalanma ihtimaliniz o kadar az.
+Ne kadar hızlı atarsanız yakalanma ihtimaliniz o kadar fazla.
+O yüzden kafanızda olması gereken şeylerden bir tanesi arkadaşlar.
+T0, T1, T2 tamam mı?
+Bunlar yavaş aramalardır.
+Ve bunlar ağa dışı çalışıyorsanız eğer.
+Yani işte ağa dışındaki bir bilgisayara bir sunucuya bir tarama yapıyorsanız bunlar önerilir.
+Tamam mı? T0, T1, T2 önerilir.
+T4 ve T5 özellikle...
+A içinde önerilir. A dışında kesinlikle önerilmez. Hatta T5 önerilmez.
+Ancak işte böyle CTF'lerde, METF'lerde...
+hani kendi yaptığımız alıştırmalarda önerilir.
+O yüzden bakın ben T0 yazdım hala çalışıyor. Bir tane bile sonuç çıkarmadı bana.
+Ama T5 yaptığımda çat diye her şeyi getirmişti.
+İşte arasındaki farkı gördünüz yani.
+O yüzden arkadaşlar bazen M-MAP'i açarsınız gerçek bir sızma testinde gider yemeği yersiniz.
+Kahvenizi içersiniz birkaç saat sonra geri dönersiniz. Sonuçları belki o zaman almış olursunuz.
+Burada...
+T5 yaptığınızda veya T4 yaptığınızda...
+eğer dış ağa da yapıyorsanız bunu %99 banlanırsınız zaten o IP'den.
+Sonra uğraşıp durursunuz. O yüzden de...
+çok tavsiye edilen bir şey değildir arkadaşlar.
+CTRL-C ile durduracağım bunu çünkü de yani bitecek gibi değil.
+Gördüğünüz gibi.
+Yani SU ve ST parametreleri aklınızda kalsın. Tabii ki T4, T5 vs.
+Bunların hepsini...
+herhangi parametre ile kullanabiliyoruz. İşte ST ile de kullanabilirim ben. Yine böyle atabilirim. Sadece TCP'leri tara diye kullanabilirim. Tamam mı?
+Benim için tarıyor zaten. Bakın T4 kullandım.
+Bu arada şeyi sorabilirsiniz. Ya hiç T3 konuşmadın niye diye. T3 normaliz.
+Normal nmap yazdığımda eğer zaman belirtmiyorsam T3'de yapıyor zaten.
+Ama ben zaman belirtmek istiyorsam işte T4, T5, T1, T2, T0 bunları belirtebiliyorum arkadaşlar.
+Son olarak...
+burada yine son olarak dediğim daha bin tane şey göreceğiz de...
+şimdi nmap 10.0.2.17'ye geldiğimizde...
+diyelim ki işte ST'yi koyduk tamam mı?
+Tire O koyarsak arkadaşlar. Tire O.
+Ve şu SV'yi geçiyorum şimdi. Sadece T4'u koyuyorum zamanı da söylemek için.
+Tire O'da Operating System.
+Tamam mı? Yani işletim sistemi bilgisini tahmin etmeye çalışıyoruz.
+Ve bakın bize...
+burada işte Linux olduğunu veriyor.
+Tire O o yüzden aslında.
+Peki...
+Bir de SV vardı.
+Onu da gördünüz.
+Tire SV ve T4.
+SV ne? Bu da versiyon.
+Versiyonları bul diyoruz bununla birlikte de.
+Bakın şimdi hem TCP portunu tarayacak hem...
+işletim sistem bilgisini getirecek hem...
+versiyonları bulmaya çalışacak. Bu çalışan mesela PostgreSQL diyor ama hangi versiyonu çalışıyor?
+Hem de T4'de yapacak. Ve bakın sonuçlar geldi.
+İşte FTP çalışıyor. Hackledik zaten. VSFTP'di 2.3.4 geldi.
+Gibi gibi.
+O yüzden SV bizim için çok önemlidir. Versiyonları...
+bize çıkartacağı için...
+hani versiyonları bulmak çok önemlidir.
+Peki...
+her şeyi geçtim. Biz demin...
+bir önceki şeyimizde, ne denir ona...
+bir önceki dersimizde, bölümümüzde...
+şöyle bir şey çalışmıştık.
+Clear.
+Mmap 10.02.17. Tire A.
+Değil mi?
+Ve Tire T4 veya T5 fark etmez. Ve Tire V.
+V zaten verboz demek. Yani yapılan işlemlerin bütün detayını göster demek.
+Bunu kullanmasak da olur yani.
+Tire A, Tire 4.
+Şimdi Tire A neydi o zaman?
+Bunu çalıştırınca arkadaşlar...
+yine şeyler gözüküyor değil mi? Biraz önce yaptığım...
+yani ST, SU...
+daha doğrusu ST, SV...
+Tire O hepsini bana gösteriyordu zaten.
+Yani işletim sisteminin detayını da gösteriyor.
+Versiyonları da gösteriyor.
+Hatta ve hatta daha da fazlasını gösteriyor.
+Değil mi?
+Daha da fazlasını gösteriyor. Bakın...
+daha fazlasını nasıl gösteriyor? Şimdi oraya odaklanacağız bu bölümde zaten.
+Şimdi FTP gösteriyor.
+VSFTP de 234 çalıştığını gösteriyor ama altta daha bir sürü bilgi gösteriyor.
+Bu nasıl oluyor? Bu ne? Tire A nereden çıktı şimdi?
+Bu agresif tarama tamam mı? Ama...
+burada arkadaşlar çalıştırdığı şeyler aslında...
+Mmap'in...
+kendi skripleri var.
+Nmap Scripting Engine dediğimiz, NSE dediğimiz...
+Nmap'in script motoru var. Yani Nmap için yazılmış programlar var.
+Ve bu programlar belli başlı portları tarayıp...
+onunla ilgili daha fazla bilgi edinebiliyor.
+Tire A dediğimizde bunlar bizim için yapılıyor zaten. O yüzden bakın...
+bunların altında ekstra ekstra bilgiler görebiliyoruz.
+Ama ve lakin...
+bizim bunların nasıl yapıldığını, manuel nasıl yapılacağını da...
+öğrenmemiz gerekiyor.
+Ancak o zaman...
+Nmap'i doğru düzgün kullanmaya başlayabiliriz.
+O sebeple arkadaşlar şimdi burada duruyorum.
+Burada yaptıklarımızı da bir not alabilirsiniz işte komutları vesaire.
+Bu tarz eğitimlerde biz genelde Tire A, Tire 4 kullanıp geçiyoruz ama özellikle zamanla ilgili...
+şeyleri ya da...
+işte bütün portları taraya da sadece TCP'leri taraya ve benzeri şeyleri...
+iyice bir kafada oturtmak gerekiyor.
+Kapatmada hemen şunu da göstereyim bütün portları taramakla ilgili.
+Nmap 10.0.2.17 yaptığımızda diyelim ki işte Tire A, Tire 4 yaptım tamam mı?
+Ama bu da ilk bin portu taradığı için en çok kullanılan bin portu taradığı için...
+belki şey kalmadım çok da...
+memnun kalmadım sonuçta. Hekleyemedim hiçbir açık bulamadım.
+Dedim ki ya ilk bini geç her şeyi tarayım her şeyi böyle 65 bin tane portu tarayım onu nasıl yaparız?
+İşte diyelim ki yine ST ile tarıyorum tamam mı?
+Ve ST'ye de gerek yok ya.
+Direk her şeyi tarayalım.
+Tire P, Tire. Şunu yapıyoruz.
+Tire P, Tire.
+Bu aslında şu demek.
+Normalde mesela...
+Tire P deyip şey verebiliyoruz tamam mı?
+Mesela 22 ile 150 arasını tara diyebiliyoruz.
+Tire P dediğimizde sadece 22 ve 150 arası portları tarayabiliyor o zaman bakın gördüğünüz gibi.
+Ama...
+Tire P, Tire derseniz arkadaşlar...
+ve buna T5 de ekleyelim hani hızlı olsun diye...
+Tire P, Tire, T5 diye...
+aratırsanız arkadaşlar...
+bütün portları benim için tara...
+manasına geliyor bu.
+Yani hiçbir açık kalmasın arada atladığımız bir şey kalmasın...
+Ne varsa, Tara kardeşim karşıma getir diyebiliyorsunuz.
+Şu şekilde.
+O da aklınızda uzun bakın.
+Ama T5 dememe rağmen...
+ne kadar uzun sürdü.
+Bakın getirdi.
+Tamam mı?
+Şu anda...
+Daha fazla...
+port çıktı karşımıza.
+Ama uzun sürdü yani ki bunda UDP'ler yok. Bir de UDP isteseydiniz ekstradan belirtmeniz gerekiyordu.
+O daha da uzun sürecekti.
+Yani...
+Bunların hepsi şey işte...
+Mesela...
+Sadece TCP portlarını tararsınız.
+Bir T0 ile T1 ile T2 ile bir şeyle başlarsınız.
+Bakarsınız aradığınız sonuç bulunmuyor. İşte versiyonları alırsınız.
+Versiyonu aldınız...
+olmadı.
+NSE çalıştırıp, extra scriptler çalıştırıp bakarsınız.
+O da olmadı.
+Bütün portları tararsınız falan yani...
+Hiçbir zaman tek bir standart nmap sorgusu olamaz.
+O yüzden de hepsine...
+böyle bir hakim olmak sizin için en güzel olacaktır.
+Birkaç daha örnek yapacağız tabii ki bu hakimiyeti geliştirebilmek için. Çünkü...
+Her şeyi kafanızda tutmanıza imkan da yok.
+O yüzden bir şey ne demek istediğimi çok daha iyi anlayacaksınız.
+Ama burayı daha da uzatmayalım. Burada durun. Bir sonraki dersimizde devam edelim.

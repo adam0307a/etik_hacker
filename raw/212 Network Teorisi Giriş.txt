@@ -1,0 +1,7 @@
+Arkadaşlar herkese merhaba. Şimdi neredeyse eğitimi bitirdik. Network Teorisi diye bir bölümümüz olacak.
+Daha önce öğrendiğimiz birçok aslında network ile ilgili kavram oldu. MAC adresi, IP adresi, bununla ilgili birçok bilgi TCP, UDP.
+Bunları hep duyduk kullandık. Ama gerçekten teorisinin ne olduğunu, OSI ya da OSI model dediğimiz modelin ne olduğunu,
+IP adresleri nasıl hesaplandığını, subnetin ne olduğunu bütün bunları bilmemiz gerekiyor.
+Birçok eğitimde bunları sunum olarak daha hiç eğitime başlamadan sıkıcı bir şekilde gerçekleştirildiğini belki görmüş olabilirsiniz.
+Olabildiğince sıkıcı olmayan bir şekilde bunları yapmaya çalışacağız. O yüzden de biraz sonra kaldık ama bunları bilmeden maalesef siber güvenlik uzmanı olma yolunda güzel adımlar atamazsınız.
+O sebeple de şimdi artık vakti geldi. Teorik bilgilerimizi de güçlendirmemiz gerekiyor. O yüzden hazırsanız hemen başlayalım.

@@ -1,0 +1,230 @@
+Arkadaşlar merhaba. Şimdi bu bölümümüzde şifreleri kırmak üzerine bazı çalışmalar yapacağız.
+Fakat bu bölümde ne yapacağımızı ve neden yapacağımızı ve daha önce yaptıklarımıza göre ne gibi farklılıklar
+olduğunu iyice bir anlamamız gerekiyor.
+Öncelikle daha önceki bölümlerimizde
+Şifre kırdığımız oldu mu?
+Oldu.
+Mesela
+Kablosuz A'ların şifrelerini kırdığımızda yine bir sözlük saldırısı yoluyla
+Bir handshake ile yani bir el sıkışmayla
+Modem içerisinden aldığımız bir el sıkışmayla
+Bu
+Şifre kırma işlemini yapmıştık.
+Fakat tam olarak arka planla neler döndüğünü
+Ve daha fazla neler yapabileceğimizi anlamamız gerekiyor.
+Bu çok farklı
+Konumlarda
+Çok farklı
+Aslında bize avantajlar getirebilir.
+Neden?
+Çünkü aslında bu eğitim bittikten sonra
+Gerçekten profesyonel bir siber güvenlik uzmanı olmak isterseniz
+Gerçekten bir etik hacker
+Kariyerini kovalamak isterseniz
+Burada bol bol karşınıza çıkacak bazı konseptler var.
+Örneğin CTF dediğimiz Capture the Flag yani
+Bayrak Yakalama Oyunları
+Burada kendi sistem hekleme yeteneklerinizi geliştiriyorsunuz.
+Sistem hekleme bölümünü izlediyseniz
+Aslında orada
+Metasploitable üstünde yaptığımız çalışmaların
+Sadece bir giriş olduğunu
+Bundan çok daha fazlasını öğrenmeniz gerektiğini
+Ve ancak ve ancak eğitim bittikten sonra
+Hatta kendinizi biraz daha diğer eğitimlerle geliştirdikten sonra
+Bu konulara girmeniz gerektiğini ve onunla ilgili de ücretsiz
+YouTube'da birçok benim kaynak sunduğumu size söylemiştim.
+Belki onu dikkat etmişsinizdir.
+Hem CTF'lerde
+Hem gerçek penteslerde karşınıza bol bol bu şifre kırma muhabbeti çıkacak.
+Neden çıkacak?
+Şimdi öncelikle tek tek
+Bunların üstünden bir geçelim.
+Bir
+Şifre kırmayı online veya offline yapabiliyoruz yani online derken mesela bir web sitesinin
+Kullanıcı adı ve şifre sorduğu bir yer var diyelim.
+Kullanıcı adını biliyoruz şifreyi bilmiyoruz veya her ikisini de bilmiyoruz fark etmez.
+Burayı bir saldırı düzenleyip oradaki şifreyi kırmaya çalışabiliriz.
+Bu online olarak bir web sitesine yaptığımız takdirde online bir aslında şifre kırma işlemi olacakken
+Tamamen kendi bilgisayarımızda hali hazırda bulduğumuz bir şifrelenmiş şifreyi hash haline getirilmiş
+Bir şifreyi kırmaya çalışırsak
+Bu da offline olacak.
+Bunun için tabi ki bazı kullandığımız terimler var.
+Brute Force'u duymuşsunuzdur. Kaba Kuvvet saldırısı ya da Dictionary Attack sözlük
+saldırısı gibi.
+Bunları biz genelde aynı anlamda kullanıyoruz yani işte Brute Force yaptım.
+Dictionary'i buldum Brute Force yaptım vesaire gibi. Terimsel olarak ufak farklılıkları mevcut aslında.
+Her ikisinde de
+Biz
+Belli bir şifre listesi var
+Ve onu bir sisteme karşı deniyoruz.
+Gerek bir hash'e karşı gerek bir veri tabanına karşı gerek bir hand shake'e karşı.
+Fakat ikisi arasında bir terim farkı var. O da hani bir yerde karşınıza çıkarsa diye söylüyorum.
+Brute Force aslında mümkün olan tüm kombinasyonların denemesi demektir.
+Yani aslında şifreyi yüzde yüz ihtimalle bulabileceğiniz bir saldırıdır.
+Ama tabii ki bütün kombinasyonların denemesi demek.
+Çok büyük zaman çok büyük efor demek.
+Yani şöyle bir şey olsaydı belki mantıklı olabilirdi.
+Mesela ATM pin'i.
+4 tane hane var değil mi?
+4 tane hanenin alabileceği bütün değerleri denemek çok uzun değil yani hani
+Bunu kırabilirsiniz bütün kombinasyonları yaparak.
+Fakat herhangi bir
+Wireless şifresini düşünürseniz ya da herhangi bir
+İnternete giriş şifresinin bilgisayar şifrenizi düşünürseniz.
+Muhtemelen 4 taneden uzun daha karışık harflerin girdiği bir hale alacaktır.
+O da yıllarca bin yıllarca yüz bin yıllarca sürebilecek kombinasyonları beraberinde getirecektir.
+Burada işte dictionary attack dediğimiz sözlük saldırısına geliyoruz.
+Belli bir liste var.
+O liste deki aslında bütün kombinasyonları daha doğrusu o liste deki bütün şifreleri o sisteme karşı deniyoruz.
+Her ikisini biz
+Günlük kullanmamızda
+Aynı anlamda gibi kullansak da terimsel farkları var.
+Bütün bu söylediğim saldırıları gerçekleştirebilmek için
+Heshcat gibi John the Ripper gibi Hydra gibi
+Birçok farklı araç mevcut arkadaşlar.
+Bu bölümde de bunlara giriş yapacağız.
+En çok da hashcat üzerine yoğunlaşacağız. En çok kullanılanlardan bir tanesi.
+John the Ripper'a özellikle seviye 2 kablu zuhalar seviye 2 eğitimimizde
+Fazlasıyla değiniyoruz.
+Özellikle kablu zuhaların şifrelerini kırma konusunda bize çok
+Faydası dokunan bir araç diyebilirim.
+Şimdi Hydra da ya da Hydra nasıl okumak isterseniz artık
+Genelde WebPen testingde kullanılan
+Yani web sitelerindeki
+Aslında kullanıcı adı ve paralarını kırmak için kullandığımız bir araç.
+Fakat buna çok fazla girmeyeceğiz arkadaşlar.
+Çünkü bunu öğrenmenin
+Daha iyi de yolları var. Mesela burp suite ile çalışmak gerekiyor Hydra'yı kırmak kullanmak için.
+Ama burp suite'in zaten kendi modülleri de var intruder gibi.
+Bu burp suite işi tamamen ayrı bir iş ve
+WebPen testing, web sızma testleri ve bug bounty'ye çok fazla giriyor.
+Bunu web sızma testleri ve bug bounty eğitiminde baştan sona saatlerce boyunca görüyoruz.
+Onu söyleyebilirim.
+O sebeple biz daha çok karşımıza çıkabilecek özellikle CTF'lerde ve sızma testlerinde karşımıza çıkabilecek
+Hashtere odaklanacağız.
+Zaten bütün bunları konuşmamızda en büyük etken
+Windows'un ve Linux'un
+Kendi hash'leri arkadaşlar.
+Hash derken bir kere neyden bahsediyorum? Nedir hash?
+Aslında bir metne alıp,
+Bir değeri alıp,
+Bir algoritma uygulayıp
+Tamamen
+Bir şifrelenmiş moda geçirmek.
+Ve bunun bir çok farklı yolu var. İşte MD5, AHA-256, A512 gibi
+Farklı farklı
+Hash'leme yöntemlerimiz var arkadaşlar.
+Windows ve Linux'te şifrelerimiz
+ve kullanıcı isimlerimiz
+Bu şekilde saklanıyor.
+Yani siz
+Mesela root
+Ve işte kendi şifreniz diye Linux'e giriyorsunuz ya Kali Linux'e
+O işte şifreli bir şekilde sistemde saklanıyor.
+Aynı şekilde Windows'un
+Şu anda Windows kullanıyorsanız
+Kullanıcı adınız ve şifreniz sistemde şifreli bir şekilde saklanıyor.
+Peki
+Bunlar ne işimize yarayacak? Hadi bulduk diyelim.
+Ne yapacağız? Bir, bu şifreleri kırmaya çalışabiliriz.
+Kırarsak adminin şifresini öğrenebiliriz.
+Zaten
+O
+Hash'leri alıyorsak hackledik demek olmuyor mu? Evet oluyor.
+Ama
+Bazen şöyle şeylerle karşılaşabiliyorsunuz.
+Mesela bir CTF çözüyorsunuz.
+Bir bilgisayara giriyorsunuz.
+Orada size bir hash veriliyor.
+Ve bu hash'i kurarak kullanarak onu kırarak başka bir sisteme daha giriş yapabiliyorsunuz.
+Bir CTF'lerde bol bol karşınıza çıkacak.
+İki
+Gerçek penteslerde
+Bir şirkete
+Sızma testi yapıyorsunuz.
+Bir bilgisayarı ele geçiriyorsunuz.
+Orada admin kullanıcısının
+Şifresini alıyorsunuz.
+Hash'ini aldıktan sonra o aynı şifreyle
+Diğer bilgisayarlara da giriş yapabiliyorsunuz. Eğer admin aynı şifreyi kullandıysa.
+Gerçekten şirketlerde
+Özellikle IT Departmanı, IT yöneticileri
+Bütün bilgisayarlara erişimi vardır zaten.
+Niye? Çünkü bilgisayarları tek tek kontrol edemezler. Bunun firewall var.
+Her bilgisayara bir şeyler yükleniyor, koruyucular yükleniyor.
+Merkezi bir şekilde hallediyorlar.
+Hepsinin
+Bir yerde aynı şifreye sahip olması
+Olası bir durum.
+Ve tehlikeli bir durum.
+O sebeple aslında sizin hash'leri alıp çözmeniz
+Başka yerlerde kullanmanız gerekebilir.
+Son olarak da kişisel bir
+Pen testing vs. bir şey varsa ya da bir kişiyi hacklediyse, örneğin birinin Windows'una girdiğiniz izniniz de var.
+Onun şifresini ele geçirdiğinizde
+Zaten herkes her yerde aynı şifreyi kullanıyor.
+Yani bu adamın Facebook'u da, Instagram'ı da, bilgisayar şifresi de, Gmail'i de büyük ihtimalle hepsi aynı şifreye bağlı.
+Ya da o jifrenin çok küçük değişikliklerle
+Değiştirilmiş haline bağlı.
+O yüzden o şifreyi kırmak bir yerde işimize yarayabilir.
+Bütün bunları düşündüğümüzde
+Hash nedir, nasıl oluşturulur, nasıl biz bu hash'leri ele geçiririz,
+ve bu hash'leri nasıl kırarız bunu öğrenmemiz gerekiyor.
+Ve bu hash sadece
+Windows Linux kullanıcı adlarını almak için değil.
+Mesela zip
+Zip dosyası kırmayı da öğreneceğiz.
+En çok gelen sorulardan biri de buydu açıkçası.
+Zip dosyan var, şifresini unuttum, nasıl kırarım?
+İşte onları öğreneceğiz arkadaşlar. Onların da hash'lerini alıp,
+şifreli'nin şifrelenmiş hali gibi olan versiyonunu alıp,
+kırabiliyoruz.
+Bütün bunları öğreneceğiz. Daha çok şifreyi kırma tarafına odaklanacağız.
+Yine de ben hani bir yeri hackledikten sonra hash'ler nasıl alınır göstereceğim.
+Ama pratik etmenize bile gerek yok açıkçası.
+Zaten söyleyeceğim birazdan.
+Son olarak geçmeden aksiyonlara,
+çok küçük
+şu hash'ler kafanızda canlansın nasıl bir şey diye göstermek istiyorum.
+Herhangi bir yerden buna bakabiliriz.
+İnternette mesela
+online
+MD5
+Generator falan gibi bir şey aratıyorum. Sizin yapmanıza gerek yok bu arada.
+Böylece hash generator, online hash generator.
+Hash Generator'a geliyorum.
+Şimdi bakın ne demiştik?
+Bir tane girdi veriyoruz.
+Bir bize çıktı veriyor. Bakalım text yapanı var mı? Var.
+Mesela şifremiz
+işte ne olsun?
+Password
+Olsun tamam mı? Veya password 123 olsun.
+Bakın MD5 algoritmasını seçtiğimizde
+böyle bir şey veriyor bize.
+Böyle bir hash veriyor.
+Ş'yi seçersek bunu veriyor.
+Ş256'yi seçersek bunu veriyor.
+Gördüğünüz gibi arttırdıkça daha uzun ve daha karmaşık bir şey alıyoruz.
+İşte hash dediğimiz bu.
+Sizin şifreniz neyse.
+Aslında sistemde bu şekilde saklanıyor.
+Olur da biri bunu dosyayı ele geçirir falan.
+Hash'leri yani şifreyi direkt göremezsin diye.
+Ama ele geçirirse
+bunun da kırma yöntemi var tabii ki işte biz de onu tartışacağız.
+Bizde MD5 mi,
+Ş256 mi,
+Ş512 mi hani
+ne tarz algoritmalar kullanacağımızı
+ve Windows'un
+ve Linux'un
+ne tarz algoritmalarla
+yönetildiğini
+anlamamız gerekiyor ki.
+Bu işlemleri rahatlıkla yapalım.
+İsterseniz burada duralım.
+Bir sonraki dersimizde Windows ve Linux'un
+o algoritmalarını anlayalım.
+Ondan sonra da aksiyona geçelim.

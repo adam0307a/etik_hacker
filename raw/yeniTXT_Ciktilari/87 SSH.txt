@@ -1,0 +1,151 @@
+Arkadaşlar şimdi biraz önce konuştuğumuz gibi SSH servisine de bakalım.
+Şimdi 22 SSH portu açık tamam mı?
+Burada normalde ne olması gerekiyor?
+SSH yapıp SSH MSF admin vs. dediğimizde şöyle başka bir sayfada göstereyim.
+SSH MSF admin at ip adresini yazdığımızda tamam mı?
+Entra bastığımızda bağlanayım mı?
+Diyor yes dedim diyelim.
+Bana parola soruyor.
+Bilmiyorsam parolayı bağlanamam.
+Control C ile durduruyorum.
+Şimdi burada arkadaşlar aslında MSF konsolunu ya da Metasploit'un içinde bu arkadaşa saldırı yapmamıza olanak tanıyan bir şey mevcut.
+Modül mevcut.
+Hemen göstereyim.
+Şimdi bu saldırı bazı sunucularda işe yaramayabilir tamam mı?
+Şunu da kapayım.
+Nasıl yaramayabilir?
+Çünkü birden fazla kez aynı ip'den istek gelip şey yapınca başarısız olunca bizi bloklayabilir.
+Ama bloklama edebilir.
+Belki direkt SSH ile bunu eksploit edip içeri giremiyoruzdur ama belki deneyerek buluruz.
+Bu da olur ya olmaz.
+Orasını bilmiyorum arkadaşlar ama.
+Dediğim gibi.
+Bu bizim için bir tane örnek yani.
+Eğer karşınıza çıkarsa mesela CTF'lerde falan ya da işe alınma mülakatlarında karşımıza çıkabilir.
+Bunu biliyor olmamız lazım.
+Şimdi neyden bahsediyorum?
+Bir clear çalıştırayım.
+Search SSH diye arattığımızda arkadaşlar bir kere SSH ile ilgili bin tane modül var zaten gördüğünüz gibi.
+Hani karşımıza çok fazla seçenek çıkıyor.
+Tabii ki SSH için kendi açıklarının olduğu şeyler de olabiliyor.
+Yani ne bileyim adam 2020'de bir açık bulmuş burada onlar var falan filan.
+Bazıları da arkadaşlar.
+İşte bu biraz önce söylediğim gibi login saldırıları brute force kaba kuvvet saldırıları devamlı deneme şeyleri falan.
+Aradığımız şeyin adı şu.
+SSH login.
+Burada çıkıyor SSH login.
+Auxiliary scanner SSH SSH login.
+Bende 46'da çıkıyor sizde başka bir şey de çıkabilir o yüzden direkt bunu kopyediyorum.
+Ve use dedikten sonra arkadaşlar buraya yapıştırıyorum.
+Enter'a basıyorum ve modülün içine giriyorum.
+Show options diyelim.
+Bakın bir sürü opsiyon çıktı bu sefer show options deyince.
+Şimdi burada böyle bir tablo ile karşılaşırsanız birinci bakmanız gereken yer required.
+Yani bunu doldurmak zorunlu mu değil mi?
+Zorunlu olanlara bakalım öncelikle yes diyor brute force speed.
+Bu 0'dan 5'e kadar değişiyor.
+5 en hızlı 0 en yavaşı.
+Burada yine aslında M-Map'teki gibi ne kadar hızlı yaparsak o yakalanma ihtimalimiz o kadar artıyor.
+Burası size kalmış.
+Ancak bir CTF'deyse yarışmadaysanız büyük ihtimalle 5 ile devam etmenizde bir sakınca yoktur.
+Yes diyen başka neresi var?
+R-host var.
+R-host'u tabii ki değiştireceğiz.
+Set R-host 10.0.2.17 yapıyorum.
+Sizde kendi Metasploitable IP'nizle yapabilirsiniz.
+Sonuçta nereye saldıracağını bilmesi gerekiyor.
+R-port var 22.
+22 SSH portumuz zaten bizde de 22 o yüzden bunu değiştirmiyorum.
+Stop on success var.
+Eğer şey yaparsam işte doğruyu bulursam durayım mı diyor.
+Tamam bu false ayarlanmış ama bunu true da yapabiliriz yani bir şey bulursa dursun.
+Bana ne yani onu yapabiliriz.
+Devam etmesine gerek yok aslında.
+Değiştirmesek de olur şimdilik.
+Thread kısmı var.
+Bu da zaten verilmiş 1 olarak.
+Yes verilmiş.
+İşte bu işlemciye paralel olarak kaç tane aynı anda işlem yapılsın onu gösteriyor.
+Bunu arttırırsak arkadaşlar hızı artar aslında.
+Ama burada zaten tek bir host için bir tane yapabilirsiniz diye söylüyor.
+Sonra da şimdi bir de verbos var.
+Yani her denemeyi yazayım mı diyor mesela.
+Bunu yes yapabiliriz aslında set verbos yes yapacağım.
+Böylece her denemeyi de görelim harbiden deniyor mu diye.
+Şimdi burada 2 seçenek var.
+Diyelim ki kullanıcı adını biliyorsunuz.
+User name'i biliyorsunuz.
+Direkt set user name deyip user name'i verip password'a bir dosya verebilirsiniz.
+Tamam mı?
+Diğer seçenekte mesela password'u biliyorsunuz bir şekilde.
+Parolayı biliyorsunuz.
+Kullanıcı adına dosya verip farklı kullanıcılarda deneyebilirsiniz.
+Tabii daha gerçekçi olan kullanıcı adını bilmeniz.
+Diyelim ki set user name.
+İşte msf admin yaptım tamam mı?
+Bir yerden işte gördüm diyelim bu şeyleri enumeration yaparken.
+İşte mailden gördüm şeyden gördüm falan.
+Ama dos şeyi bilmiyorum.
+Yani şimdi show options yapayım.
+Parolayı bilmiyorum.
+Zaten bu modülde ondan kullanıyorum.
+Parolayı bileceğim ki içeri girebil.
+Parolayı bilsem zaten ssa çayıza içeri girerim.
+O yüzden bir tane pass file oluşturacağım.
+Bunu tabi ki şeyden de deneyebilirsiniz.
+Yine o size gösterdiğim word listlerden birini de verebilirsiniz.
+Ama çok uzatmayalım hani bir saat beklemeyelim burada diye.
+Herhangi bir dosya oluşturacağım burada.
+Mesela new tab yapalım.
+Gelelim burada root olayım.
+İşte home kalinin altındayım tamam mı?
+LS deyince burada bir şeyler var mı?
+Bir şeyler var ama önemli değil.
+Home kalinin altındayım ya da herhangi bir yerdeyim fark etmez.
+Touch.
+İşte diyelim ki ssh password.txt diye bir dosya oluşturdum tamam mı?
+ssh password.txt
+Nano ssh password.txt'nin içerisine gireyim.
+Ve buraya işte tahmin ettiğim parolaları yazayım.
+MSF admin 1 2 3 4 5 6 MSF admin doğru parola bu biliyorum.
+Hile yapıyoruz burada da test etmek için size gösteriyorum.
+İşte atıl yazayım samancı ol yazayım falan bunları denesin tamam mı?
+Control o yapıyorum enter'a basıyorum.
+Control x yapıyorum.
+Şimdi bu dosya nerede arkadaşlar?
+Home kalinin altında değil mi?
+Yani slash home slash kalı slash ssh password.txt'yi vermem lazım.
+Yani şu ssh password.txt'yi nedense file çalıştırın.
+File da şöyle bir komuttur.
+İşte bu dosyanın ne içerdiğini gösterir size de.
+ssh password.txt'ye erişmek için home kalı ssh password.txt yazmam lazım.
+Siz de aynı yerde oluşturduysanız birebir aynısını yazabilirsiniz.
+Aynı yerde oluşturmadıysanız nerede oluşturduysanız onu yazmanız gerekiyor.
+Yani buraya gelip set pass file, password dosyası şu parametreyi değiştiriyorum.
+Home kalı ssh password.txt yazmanız gerekiyor.
+Eğer yanlış yazarsanız bunları arkadaşlar çalışmayacaktır.
+O yüzden doğru yazdığınızdan emin olun.
+Show options dediğimizde artık bütün her şeyi doldurmuş olarak gözüküyoruz.
+Şimdi kısacası MSF admin kullanıcısı için burada yazdığım paraloları tek tek deneyecek bana.
+Exploit yazıyorum ve enter'a basıyorum.
+Exploit yazdığımda bakın kaba kuvvet saldırısına başladığını söylüyor.
+Buradaki şeyleri deneyecek benim için.
+İşte bakın denedikçe bana bilgi veriyor.
+MSF admin ile admini denedim olmadı diyor.
+Bu saldırılar da özellikle sunucuya karşı yaparken banlanabilirsiniz arkadaşlar.
+Bakın burada bile hızlı yapıyoruz güya.
+Şu anda kitlendi hani burada da muhtemelen bir koruma bir şey var.
+Hani her yaptığımızda şey yapmıyor devam etmiyor gördüğünüz gibi.
+Kitlene kitlene gidiyoruz.
+Bazen ctrl c'ye basıp durdurup şey yapmaya çalışabilirsiniz.
+Tekrar tekrar çalıştırmaya çalışabilirsiniz.
+Ama bakın MSF admin çalıştı diğerleri çalışmadı ve session'ı açtığını söylüyor.
+Sessions l deyip session olduğunu görelim.
+Sessions 1 deyip içeri girelim.
+Ve mesela yine uname a çalıştırdığımızda meta-sploitable hacklediğimizi görebiliyoruz.
+Bu dediğim gibi işe yarar yaramaz.
+Bilmiyorum ama ssh'de eğer bir rate limit konulmadıysa işte deneme limiti konulmadıysa gayet de denenebilecek konulardan biridir.
+Daha önce de bir ctf'te karşıma çıktı benim gayet.
+Burada exit yazıp buradan çıkıyorum arkadaşlar.
+Ve ssh ile ilgili açık olan bir portu da böyle de hackleyebildiğimizi görmüş olduk.
+Şimdi burada duralım başka örneklerimize geçelim.

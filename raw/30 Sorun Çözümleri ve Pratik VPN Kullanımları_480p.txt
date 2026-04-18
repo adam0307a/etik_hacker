@@ -1,0 +1,113 @@
+Arkadaşlar dediğim gibi eğer VPNlerde bir problem yaşarsınız.
+Bir kere önceki bölümlerde yaptıklarınızı tek tek deneyin.
+VPN Bookları yine VPNBook.com'dan indirdiklerinizi bütün hepsini indirin.
+Tek tek deneyin.
+Diğer sitelere gidin.
+Gördüğümüz gibi sadece VPNBook.com yok.
+Onları deneyin.
+Bunlar çalışmıyor olabilir.
+Hiçbir şey çalışmıyor olabilir.
+Bazen oluyor maalesef.
+Yapacak bir şey yok.
+Ne yapacağız o zaman?
+Bir kere VPN mantığı ve biz burada DNS değiştirmeyi falan göreyim diye biraz da bunları yapıyoruz.
+Eğitim boyunca bize VPN lazım olmayacak.
+Bir tek Dark Web'e falan girerken Tor Browser indireceğiz.
+Orada lazım olacak.
+Başka bir yerde lazım olmayacak.
+Tamam mı?
+Zorunda da değiliz aslında ama bunları öğrenelim diye yapıyoruz.
+Birincisi bir kere her şeyi eski haline getirin.
+Eğer bir şey varsa sıkıntıyla karşılaştırırsanız.
+Mesela nano etc resolve konf deyip bunları yine açıp bunları şu şekilde kapatabilirsiniz.
+İstediğiniz zaman gelip bu değişikliği yapabilirsiniz.
+Kontrol o enter kontrol x yaparsanız artık bu böyle kalacaktır.
+Şu mesela change attribute artı iyi yaparsanız yine etsi resolve konfta tekrar yazılamaz hale gelecektir.
+Çok da önemli değil yani isterseniz bunu yapabilirsiniz.
+Sonra tekrar yazmak isterseniz chattre-i etsi resolve konfa bir daha çalıştırmanız gerekir.
+Siz nasıl istiyorsanız öyle bırakabilirsiniz arkadaşlar.
+Şimdilik ben böyle bırakıyorum.
+Çok önemli değil.
+Her şeyi bir eski haline getiriyorum.
+Diyelim ki hiçbir VPN'im çalışmadı.
+Bir kere ben Kali Linux'e VirtualBox kullanarak ve net network üzerinden bağlanıyorum değil mi?
+Aslında ana bilgisayarımdan alıyorum ben interneti.
+Ana bilgisayarımda Google'a girebiliyorum.
+Ana bilgisayarımda da VPN kullanabilirim.
+Mesela ana bilgisayarımda herhangi bir VPN'i kullanabiliyorsam Windows, Mac hiçbir şey fark etmez.
+Mesela free VPN diye arattığınız herhangi birini kullandınız diyelim.
+O burada VPN çalışıyorken zaten sanal makine net network üzerinden geleceği için
+internet veya direkt net network üzerinden istekler gideceği için
+Kali Linux'de de geçerli olacaktır.
+Mesela ben kendim bilgisayarımda Hotspot Shield kullanıyorum.
+Hotspot Shield diye bir internet kullanıyorum.
+Şey VPN kullanıyorum.
+Bu ücretli bir VPN o yüzden göstermiyorum.
+Yoksa buraya Hotspot Shield yazarsanız tamam mı?
+Belki ücretsiz sürümü de vardır veya deneme versiyonu falan da vardır.
+Oradan da bakabilirsiniz.
+Oldukça hızlıdır Hotspot Shield.
+Ama ücretli yani ben bayağı kullanıyorum.
+Anonim olduğunu söylüyor güya ama hepsini söylüyor ona arkadaşlar.
+Ben hepsine maalesef aşırı güvenmiyorum.
+O yüzden de zaten yazı dışı bir şey yapmadığım için rahat rahat kullanıyorum.
+Çünkü dediğim gibi hızlı.
+Hatta göstereyim buradan mesela işte herhangi bir sunucuya bağlanmasını da seçebiliyorum.
+Ülke de seçebiliyorum.
+Şey de seçebiliyorum buradan.
+Herhangi bir yerde seçebiliyorum.
+Bağlan dediğimde bağlanıyor benim için ve buraya geldiğimde mesela arkadaşlar işte
+Hotspot Shield açılmış bu arada.
+Buradan indirip kayıt olabiliriz ama dedim ki bunlar ücretli yani yapmanıza gerek yok.
+Ben sadece şunu göstermek için yapıyorum.
+Şu an bakın 7 gün ücretsiz şeyi varmış mesela.
+Şu an ben Hotspot Shield kullandığım için bilgisayarımda yine aslında Google'a gidip şöyle pardon yine
+Aslında Google'a gidip What is my IP diye aratırsam eğer yine abuk bir IP adresi çıkması gerekiyor.
+Hatta gireyim whatismyipadres.com'a.
+Buradan işte 185 198 91 228 falan diye bir yer çıktı ve Estonya'da olduğunu söylüyor.
+Halbuki ben Estonya'da değilim.
+IP adresimde bu değil.
+Şimdi mesela KaliNyx'e geri döneyim.
+KaliNyx'da herhangi bir VPN çalışmıyor.
+DNS'i de değiştirdim.
+Hala aynı duruyor.
+İnternete girebiliyor muyum öncelikle ona bakayım.
+Girebiliyorum arkadaşlar.
+Accept diyelim şunları ve buradan da mesela whatismyip diye aratayım.
+KaliNyx'ün içerisinden de aratayım.
+Tabii işte çok şey yaptığımız için cıvını çıkarttığımız için bizi robot sandı o yüzden.
+İşte yok arabaları seç bilmem ne diye karşıma böyle şeyler çıkarıyor.
+Bunlara da uyuz oluyorum ama yapacak bir şey yok.
+Beni bir görsün.
+What is my IP dedim.
+Bakın yine aynı public IP çıkardı.
+Şöyle garip gözüküyor çünkü bu işte IPv6.
+IPv4 değil de v6 hali.
+Bunun ne olduğunu da göreceğiz ilerleyen bölümlerde.
+Eğer IP adresleri ile ilgili çok büyük bir bilginiz yoksa baya detaylı göreceğiz.
+O yüzden hızlı hızlı geçiyorum.
+Bakın burada da Estonya'da çıktım.
+Yani ben kendi bilgisayarımda bir VPN bul.
+Veya herhangi bir VPN çalıştırıp KaliNyx için de zaten onu kullanabilirim.
+Hani en kötü bunu yaparsınız arkadaşlar.
+Ücretsiz bir şey bulursunuz buradan kullanırsınız.
+Ama bunları niye gösteriyorum.
+Zaten diyorum ya zaten ihtiyacımız da yok.
+Ama olur da VPN çalıştırma ihtiyacınız olursa işte bu şekilde de halledebilirsiniz.
+Yani kendi makinanızda herhangi bir VPN çalıştırarak da halledebilirsiniz.
+Hangi VPN'i çalıştıracağınız size kalmış.
+Dediğim gibi free VPN diye arattığınızda bir sürü şey çıkıyor.
+İşte proton VPN varmış.
+İşte en iyi ücretsiz VPN'ler diye listeler var falan.
+Bir bakın artık beğendiğiniz olursa bilgisayarınıza kurun.
+Deneyin.
+Zaten dediğim gibi IP adresinizi gizlemek zorunda kalmayacaksınız eğitim boyunca.
+Ama ihtiyacınız anonimite ihtiyacınız olursa bir yerlerde kullanın diye bunları da görmüş olduk.
+Şimdi daha ciddi konulara geçeceğiz.
+Bir dark web'i falan da göreceğiz ama ondan sonra daha da ciddi konulara geçeceğiz artık.
+O yüzden burada duruyorum.
+Tekrar söylüyorum kalide çalıştırılmadıysa çok endişe etmenize gerek yok.
+Birçok bilgiyi paylaştım ama bazen olmuyor.
+İşte kendi bilgisayarından çalıştırıp arkadaşlar buraya aktarıyor.
+Hiç problem değil.
+Burada duralım bir sonraki dersde devam edelim.

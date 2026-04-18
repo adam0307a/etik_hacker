@@ -1,0 +1,200 @@
+Evet arkadaşlar şimdi beef'in yüklenmesi bitti fakat birkaç ayar daha yapmamız gerekiyor.
+Hatta ve hatta bize burada bu yapmamız gereken next step'ler yani bir sonraki adımlar
+Burada söyleniyor.
+Ne diyor bir
+Config yaml diye bir dosyamız var diyor. Konfigurasyon
+Yani ayarların olduğu aslında dosya bu. Onun içerisinden default kullanıcı adı ve şifreyi
+Değiştirmemiz gerekiyor. Bu beef beef olarak geliyor güvensiz olduğu için değiştirmemizi istiyor.
+Sonra da diyor ki işte veri tabanını vesaire güncellersen iyi olur. Yani
+Geo IP database diye bir
+Dosya varmış.
+LS diye burada hemen bir
+Komutumuzu çalıştırıp o var mı yok mu gerçekten görmeye çalışabiliriz.
+Onu güncellememizi
+İstiyor arkadaşlar.
+Şimdi şöyle tekrar buraya gelelim.
+Bir LS çalıştıralım.
+Bakın şu anda bir şeyler yazıyorum ama olmuyor. Demek ki zaten şeyim kopmuş.
+Ne denir ona bağlantım kopmuş. Routum içerisindeyim.
+Tekrar o yüzden SSH route'u çalıştırıyorum.
+Şifre mi veriyorum ve buradaki ubuntuma bağlanıyorum.
+Şimdi
+Bir kere optum içerisinde beef'in
+İçerisine girmeye çalışayım.
+Şunu beef olarak yazarsak
+Tabii ki daha iyi olacak.
+Ondan sonra arkadaşlar LS dediğimde bakalım
+Benden bahsettiği şeyler var mı. Update beef var. Update Geo IP DB diye bir
+Program mevcut.
+Bu her ikisini de çalıştırırız. Her halükardan güncellemeler olsun diye.
+Ama ondan önce
+Şu config.yml dosyasını
+Değiştirelim ve
+Kullanıcı adımızı vesaire
+Orada değiştirmeyi görelim.
+Nano kullanacağım arkadaşlar. Leafpad vesaire yoktur diye düşünüyorum.
+Nano config.yml yazdığımda dosyanın içerisine girebilirim.
+Şimdi ok tuşları ile aşağı doğru iniyorum.
+Bakın en zaten ilk başta karşıma çıkan şey
+User ve şifre.
+Şimdi User beef şifre de beef. Bu her ikisini de değiştirmem gerekiyor.
+Oldukça basit tutacağım.
+Örneğin atil 1 2 3 yapıyorum bunları arkadaşlar.
+Bunu da yine atil
+İsmim
+Şeklinde yapıyorum. Atil 1 2 3
+Aşağı doğru iniyorum.
+Normalde bunları değiştirmem yeterli ama biz aynı zamanda dış ağda çalıştıracağımız için birkaç değişiklik daha yapmamız
+Gerekebilir.
+Aşağı doğru indikçe
+Bakıyorum değiştirmem gereken bir şey var mı arkadaşlar.
+Normalde şöyle bir dosyamız vardı. Burada size göstereceğim ne olduğunu.
+Aşağı doğru iniyorum.
+Bakın database dosyası
+File beef db diyordu.
+Normalde bunun altında
+Localhost yazan ve nerede bu database'in olacağını gösteren bir yer mevcuttu.
+Fakat son versiyonu da bunu kaldırdılar.
+Olur da burada database'in altında
+Localhost diye bir şey görürseniz arkadaşlar.
+Orada localhost yazan yeri silip
+Kendi ip adresiniz neyse yani benim için 134 209 205 177
+Siz de kendi ip adresiniz oraya yazmanız gerekiyor.
+Fakat şu anda öyle bir şey yok dediğim gibi.
+Bunun olduğu halinde göstereceğim merak etmeyin.
+Şöyle aşağı doğru iniyorum yine başka ayarımız var mı diye bakıyorum.
+Metasploit
+Etkinleştirilmemiş gözüküyor.
+Olur da metasploit kullanmak istersek bir şekilde saldırılardı diye.
+Bunda true haline getiriyorum.
+Ondan sonra
+Ctrl o yapıyorum.
+Enter'a basıyorum.
+Buradakinin üstüne yazıyor. Ctrl x yapıyorum ve bu dosyadan çıkıyorum.
+Config yamalına.
+Sonra bana söylediği update beef
+Gio ip database'i çalıştıracağım.
+. slash
+Update
+Gio ip
+Db çalıştıralım bakalım bir
+Güncelleme varsa çalıştırsın yes diyorum buna.
+Sorunun cevabına ve enter'a basıyorum.
+Öncelikle veri tabanımı vesairem güncellensin.
+Bizden update beef'i çalıştırmamızı istemiyor.
+Şunu ama yine de çalıştırsak iyi olur.
+. slash update beef
+Diyorum.
+Bunu da çalıştırsın arkadaşlar.
+Olur da bir güncelleme vesaire varsa benim için bunu yapsın.
+Süper bunlar da yapılıyor.
+Bundan sonra
+Bir tane daha config yamal değiştirmemiz gerekecek. O da metasploit ile ilgili.
+Metasploit etkin hale getirdiğimiz için onun da konfigurasyon dosyasını
+Ayrıca ele almamız gerekiyor arkadaşlar.
+Bakalım bu güncelleme bitsin. Onu da nasıl yapıldığını size göstereceğim ki beef klasörlerine
+Biraz daha hakimiyetiniz
+Artsın diye düşünüyorum.
+Arkadaşlar.
+Evet güncelleme de oldu arkadaşlar.
+Şimdi burada tekrar bir LS çalıştırıyorum.
+Bakın burada bir extensions diye klasör var.
+Şimdi şuradan clear yapalım.
+Boş bir sayfamız olsun.
+Sidi extensions çalıştırıp extensions içerisine gireceğim.
+LS yaptığımızda bunları aslında bif içerisinde kullandığımız eklentiler arkadaşlar.
+Metasploit büyük bir kütüphane olduğu için kendi
+Konfigurasyon dosyası da mevcut. O yüzden Sidi Metasploit deyip
+LS çalıştırırsak arkadaşlar.
+Burada da aslında bir config yamal dosyası göreceğiz ki bu config
+Dediğim gibi Metasploit'ın konfi.
+O yüzden nano
+config yamalı tekrar çalıştırıyorum.
+Buraya geldiğimizde bakın diğerlerinden biraz daha farklı bir
+Aslında şeyimiz mevcut görünümümüz mevcut.
+Ne gibi farklı görünümümüz mevcut arkadaşlar.
+Gördüğünüz gibi burada bir host var port numarası var.
+Ondan sonra cma kullanıcı adı şifresi vesaire gibi
+Farklı farklı ayarları mevcut.
+Bu arada bunu kullanmak zorunda değiliz ama
+Kullanmak istersek Metasploit eklentileri ile bir işimiz olursa ne yapacağımızı da bilmemiz için gösteriyorum.
+Bir hostu 127.001 değil yani localhost değil kendi
+IP adresimizle değiştirmemiz gerekiyor.
+O yüzden buradan bir IP adresimizi tekrar
+Kopyalıyorum.
+Ve buraya geliyorum.
+Bu 127.001 yerine
+Kopyaladım IP adresini yazacağım arkadaşlar.
+Tabii ki şu tırnak işaretlerini silmeden yazacağım.
+Bunu buraya yazdım.
+Kullanıcı adı şifreyi falan değiştirmiyorum.
+Lazım olursa zaten msfabc123 falan olduğunu biliyorum.
+Şuraya geliyorum arkadaşlar 127.001
+yazan yeri şu şekilde
+Bunun içerisine
+Yine yapıştırıyorum süper.
+Aşağı doğru iniyorum.
+Bakın gördüğünüz gibi Metasploit'un nerede durduğunu falan yazıyor burada.
+Hani kallinin içerisinde UserShare Metasploit framework'te
+durduğunu gösteriyor.
+Aynı peti şuradaki custom yazan yere de
+yapıştıracağım arkadaşlar.
+Direkt kendiniz de şu şekilde yazabilirsiniz.
+User değil şöyle user
+share
+Metasploit
+framework
+şeklinde yazıyorum.
+Burada kalide yazan yeri custom'a da yazdım aslında çok da
+farklı bir şey yapmadım.
+Ve başka bir şey yapmama şu anda gerek yok.
+Ctrl o yapıyorum enter yazıyorum buradaki değişikliklerim kaydediliyor.
+Ctrl x yapıyorum ve buradan çıkıyorum.
+Şu ana kadar ne yaptım şu ana kadar sadece bfing konfigurasyon dosyasını değiştirdim.
+Orada Metasploit'u etkin hale getirdim.
+Metasploit'un konfigurasyon dosyasını değiştirdim.
+Ve şu anda aslında bf'i çalıştırmaya hazırız arkadaşlar.
+O sebeple
+cd
+. . cd . . deyip bf klasörüne geliyorum.
+El S çalıştırdığımda bf'in kendisinin de burada olduğunu görüyorum.
+. slash bf
+yaparak şöyle
+bf
+yaparak bf'i çalıştırır hale
+gelebilirim.
+Şimdi ilk defa çalıştırıldığı için biraz uzun sürebilir.
+Birazdan custom 10-15 saniye sürebilir.
+Ama açıldığı gibi karşımıza bu bilgiler gelecektir.
+Bakın şu anda bana Hook.js'i de verdi. UI panel'ı da verdi.
+Öncelikle UI panel çalışıyor mu ona bakacağım.
+Kendi ip adresimi yazanı buradan seçiyorum.
+Copy diyorum.
+Ve buradaki
+aslında
+Kali Linux içerisindeki yere gidip onu bir yapıştırıyorum.
+Bakın 134.209 yani aslında şeyden ulaşıyorum. Ne denir ona? Public IP'den ulaşıyorum.
+Kullanıcı adı şifre istiyor.
+Bunları atıl 1-2-3
+Atıl 1-2-3 yapmıştım.
+Login diyorum arkadaşlar.
+Ve gördüğünüz gibi
+şu anda beni bf'in ara yüzüne götürmeyi
+başardı.
+Süper.
+Şimdi bir de şuraya gelelim.
+Burada da arkadaşlar
+Hook.js'i
+Yani
+bunu çalıştırabilmemiz için yani aslında kurbanlara yollamamız için kurbanlara tıklatmamız için
+gerekli olan JavaScript dosyasını görüyoruz.
+Bunu da ne yapmamız lazım?
+Bunu da oyunumuz içerisine
+yazdırmamız lazım ki arkadaşlar oyun
+çalıştırıldığında yani web sitemize tıklandığında
+insanlarda
+kendi tarayıcılarında
+bu JavaScript kod çalıştırılsın.
+Ve biz de otomatik olarak onları
+Alt'a takmış olalım.
+Onu da bir sonraki dersimizde beraber yapalım.

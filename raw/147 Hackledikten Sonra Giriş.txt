@@ -1,0 +1,6 @@
+Arkadaşlar merhaba. Bu bölümde bir hacker, bir bilgisayar ya da bir sunucuyu ele geçirdikten sonra yapacağı işlemler neler olmalı? Bunu konuşacağız.
+İşte, Metapirter Session'ları kullanarak daha fazla yetkimizi mi arttıracağız? İşte, process migration dediğimiz şey, process gücü dediğimiz şey nedir? Ne işe yarar?
+Kendi bu bağlantılarımızı nasıl kalıcı hale getireceğiz? Bütün bunların üstünden konuşacağız arkadaşlar.
+Bu bir giriş olacak. Özellikle bunu çok çok daha ileri seviyelerini öğrenmek için ve sızma testlerini de çok daha ileri seviyelerini öğrenmek için size eğitim sonunda ayrı bir kaynak önericem.
+Dediğim gibi sızma testleri, indüstürde bir siber güvenlik uzmanı olarak sızma testi uzmanı olduğunuzda bu tarz işlemlerle bol bol içli dışlı olmak durumunda kalacaksınız.
+O yüzden yine önemli bölümlerden bir tanesi diyebilirim. Şimdi eğer hazırsanız hemen başlayalım.

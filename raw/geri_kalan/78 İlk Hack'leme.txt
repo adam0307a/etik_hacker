@@ -1,0 +1,391 @@
+Arkadaşlar merhaba. Şimdi nmap sonuçlarını da inceledik.
+Gerçekten birinde bir zafiyet var mı?
+Buna bakalım.
+En baştan başlıyorum arkadaşlar en kolayından.
+Şimdi 21 FTP açık diyor. Bir versiyona bakabiliriz.
+İki bize burada Anonymous FTP login vesaire gibisinden bir şeyler söylüyor. Buna bakabiliriz.
+Şimdi FTP'ye login olmak çok kolay.
+Yani burada
+Gelin yeni bir tab açalım.
+Sudo.
+Root olmayı da gerek yok aslında.
+Yine de göstereyim. FTP
+komutunu kullanabiliyoruz.
+FTP 10.0.2.5. Yani ben bu IP adresine FTP protokolüne bağlanacağım diyorum.
+Enter'a basıyorum.
+Ve bakın isim soruyor.
+Şimdi bu sorduğu isim işte kullanıcı ismi.
+Normalde Anonymous'ı kapatmaları lazım ama unutmuşlar.
+Bu şekilde yazıyorum.
+Enter'a basıyorum.
+Parola soruyor.
+Birebir aynısını yazıyorum arkadaşlar.
+Bakın birebir aynısını yazıp Enter'a basmanız gerekiyor. Gözükmeyecek siz yazarken. Güvenlik sebeplerinden ötürü.
+Ama yanlış yazarsanız çalışmaz.
+Ve bakın içeri girdi. FTP'ye girdi.
+Buraya girdikten oldu. Hekledik mi makinayı falan? Hayır FTP'ye bağlandık yani.
+Ama FTP'ye bağlanırsam
+Adamın dosyalarına erişim varsa ne bileyim silebilirim, indirebilirim.
+Ama daha da kötüsü
+Oraya kötü bir dosya yükleyebilirim.
+Bir virüs vs. bir şey yükleyebilirim sunucuya.
+Ya da ne bileyim kendime yine sunucudan erişim verecek bir şel bir şey atabilirim.
+O yüzden FTP'ye girmem oldukça tehlikeli onun için.
+Şu anda FTP komutları da bu arada Linux'le neredeyse aynı mesela. LSD'yi
+içeridekileri şeyleri görebiliyorsunuz dosyaları falan.
+Burada yok gibi şu anda bir şey.
+Ama normalde mesela put.
+Put diye bir komut var.
+Kendi dosyalarımdan bir şeyleri içeriye koyabilirim.
+Yükleyebilirim.
+İşte put dedikten sonra hangi dosyayı yükleyeceğimi vs. söyleyebilirim.
+Ama konumuz bu değil.
+Konumuz şu.
+Bir FTP'ye yani en mapte bulunan
+bilgilerle FTP'ye bağlanabildim.
+Şimdi de şunu görelim.
+Exitleyip çıkabiliriz buradan.
+Daha bir şey yapmadık biliyorum hani bir hekleme mekleme yapmadık birazdan yapacağız.
+Bir de versiyona bakalım. Çünkü demiştim ya.
+Hani burada mesela gerçekten bir açık varsa bu 21 portunda yani FTP servisinde daha doğrusu.
+İçeriye komple hani FTP'ye falan değil sunucuya komple girebiliriz.
+Onun için deneyeceğiz. Bunu bir kopyalayacağız.
+Sonuçta biliyoruz bunu vs. FTP'di 2.3.4.
+Şimdi bunu alıyorum.
+Ve Google'a gidiyorum.
+Google'a gittim.
+Ve bunu yapıştıralım arkadaşlar vs. FTP değil bilmem ne 2.3.4. Bakın zaten bir sürü çıkıyor.
+Bir exploit diye bayağı bir aratma var. Biz de öyle aratabiliriz.
+Hani exploit sömürmek bahanasına geliyor.
+Bu şuradan çıkan bir terim yani zafiyeti sömürmek.
+Sonuçta
+bir zafiyet varsa biz şu an tarama bölümündeyiz.
+Hani hacker metodolojiyi düşünün. Şimdi zafiyet var mı? Varsa sömürüp içeri girebiliyor muyuz? Ona bakacaktık değil mi?
+Şu an tam olarak onu yapıyoruz.
+Ve bakın
+bunu arattığımda bir sürü sonuç çıkıyor.
+Ve yine Rapid7 çıkıyor karşımıza. Bir bunu açayım.
+Bir de exploitdb çıkıyor.
+Şimdi bir sürü daha site çıkıyor tabi ki de.
+Bu ikisi önemli. Niye önemli?
+Bir Rapid7 hani meta-sploit'i yapan şirket.
+Burada ve
+buradaki exploitdb.com, exploitdb, exploitdatabase
+com'da
+iyi çıkan açıkların
+sömürülerini yani exploit kodlarını bulabiliyoruz.
+Şimdi bu ne işimize yarıyor?
+Bir açık keşfediliyor değil mi? Bu yani yıllar önce keşfedilen
+bir açık yani 10 yıldan fazla olmuştur.
+FTP açığı.
+Ama bu versiyonu hala kullanan var yani.
+İnanmayan Google'dan aratabilir. Şu an bunu kullananları bulmaya çalışabilirsiniz.
+Hala kullan bir sürü insan var.
+Peki.
+Bunu bulunuyor. Bir açık olduğu biliniyor.
+Ve tabi ki bu açığı kullanarak o sunucuya erişim kazanmak
+çok kolay bir şey değil. Bunun için bir kod yazılması gerekiyor.
+Bu açığı sömüren bir araç olması gerekiyor bizde.
+Ve bakın kodu yazılmış.
+Burada Python'la yazılmış. Python biliyorsanız burada yazılan şeyleri oldukça kolaylıkla anlayabilirsiniz.
+Bilmiyorsanız zaten eğitimin sonunda
+bunu göreceğiz.
+Ve bakın kodda da bu arada
+FTP açığı default port 21 gelmiş.
+Adam diyor ki güncelleyin bunu eğer gerekliyse diyor. Çünkü işte dediğim gibi FTP 21'de kullanmak zorunda değil.
+Herhangi bir yerde kullanabiliyoruz.
+Neyse kodun detaylarına şimdi girmeyeceğim.
+Daha kolay yöntemini göstereceğim. Çünkü
+daha önce hiç programlama ile ilgili bir şey yapmadıysanız kafanız karışabilir burada.
+Sonra Python öğrendikten sonra bu dersi hatırlayın.
+Bir geri dönüp bakabilirsiniz buraya.
+Bir de şuradan göstereyim.
+Rapid7'dan göstereyim.
+Burada da yine aynı şey anlatılıyor.
+Ve hani neden bunun çalışabildiği işte ne zaman
+oluşturulduğu vesaire gösteriliyor.
+Bu arada yani şöyle şeyleri olabiliyor. Mesela bakın işte 2011'de açık olduğu
+bulunmuş. 2018'de bu kod yazılmış falan hani
+arada seneler geçebiliyor açıkçası.
+Şimdi tabi bu açığın detaylarını vesaire
+buradan okuyabiliriz.
+Nasıl
+kullanıldığını
+ve işte hangi kodların kullanıldığını buradan bakabiliriz.
+Hatta historisi bile yani hikayesi bile var sanırsam.
+Şuradan
+hikaye tarafına girecek olursak aynen geliştirmenin
+ve
+burada commitlerin vesaire detaylarına kadar yani yazılan kodların hepsini tek tek detaylarına kadar
+görebiliyoruz.
+Ve bakın burada da
+Ruby ile yazılmış bir
+kod var.
+Direkt kod kısmından da görebiliriz bunu.
+Hatta Direkt MetaSupply framework içerisindeki yani o büyük framework içerisindeki dünyada en çok kullanılan
+pentes framework içerisindeki
+bütün kodları görebiliyoruz buradan.
+Muhteşem bir kaynak bizim için.
+Adresine git apkom rapid 7 metaSupply framework.
+Dediğim gibi yani
+Ruby bilmiyor olabilirsiniz işte
+programlama hiç bilmiyor olabilirsiniz gelip şuan bunlara bakıp kafanızı karıştırmanıza gerek yok.
+Önemli olan şunu anlayabilmek arkadaşlar önemli olan şu.
+Bir açık bulunmuş.
+Bu açık
+Backdoor command execution diyor.
+Bir backdoor
+çalıştırma
+ve sunucuya erişim verme açığıymış.
+Ve bu açığı sadece işte Ruby ile mobile değil
+Python ile vesaire bir çok farklı şeyle bir çok farklı bağlantıyla
+sömürebilip
+erişim kazanabiliyormuşuz.
+Bu servisin çalıştığı sunucuya.
+Bunun için bir bu kodları çalıştırabiliriz.
+İki
+Rapid 7'ı kullanabiliriz yani MetaSupply 2.
+MetaSupply 2'ün olayı şu.
+MetaSupply 2
+şu şekilde kullanılıyor.
+Kendi içerisinde arkadaşlar.
+Bu tarz exploit kodlarını barındırıyor.
+Hackerlar için. Neymiş ki MetaSupply 2 ya hepiniz hani programlamanın her şeyini bilmek zorunda değilsiniz.
+Bu exploit'ler yazılabilir bu kodlar yazılabilir.
+Kullanmak zorunda değilsiniz.
+Bu kodları nasıl derleyeceğinizi de bilmiyor olabilirsiniz. Ben hepsini modülleştireceğim.
+Sizin tek yapmanız gereken Linux üstünden beni kullanmak demiş ve mükemmel bir iş yapmış.
+Nasıl kullanılıyor MetaSupply 2?
+Gelelim.
+MSF Console yazıyoruz arkadaşlar şu şekilde.
+MSF Console.
+Ve Enter'a basıyoruz.
+Enter'a bastığınızda eğer ilk defa açıyorsanız biraz uzun sürebilir.
+Ama bu bizim için
+MetaSupply 2 framework'ın konsolunu çalıştırır.
+Siz açtığınızda farklı şeyler gözükebilir. Burada işte genelde bir resim mesim bir şeyler çizerler.
+Ve burada arkadaşlar bakın içerisinde ben şu an bakarken 2196 tane exploit var.
+Kim bilir siz bakarken neler olacak.
+Bu 2196 tane açık bulunmuş hizmetin ve servisin
+direkt olarak exploit kodlarını içinde barındırıyor.
+Ve ben bununla ilgili bir makine bulursam
+direkt MetaSupply 2 kullanarak
+hiç başka bir
+şey yapmadan aslında
+hiç başka bir çaba göstermeden o makineleri hackleyebiliyorum.
+O yüzden MetaSupply 2 framework gerçekten çok iyi.
+Ama tabii ki detayları bilmem lazım. MetaSupply 2 kullanmayı bilmekle de olmuyor. Hangi modülde ne var vs.
+Şimdi bir
+bunu arattım direkt burada karşıma çıktı.
+Direkt buradaki komutları kullanabilirim. Copy paste yaparsam direkt çalışacaktır.
+2 şu aklımızda olsun ya hiç bilmiyoruz veya Google'a bakmak istemiyoruz o an diyelim.
+Bunun içerisinde search de yapabiliyoruz.
+Search yaptığınızda gördüğünüz gibi
+bir sürü bize şey verdi.
+Help Dökümentasyonunu gösterdi.
+Ama search mesela
+vsftpd
+yazamadım.
+vsftpd vs diye arattığımda
+Gördüğünüz gibi içerisinde bana yine bir sürü sonuç veriyor.
+vsftpd geçen her şeyi
+bana gösteriyor.
+Yani illaha buradan
+bulmama gerek yok.
+Yani direkt
+MetaSupply içerisinde de aratabilirim.
+Ve burada çıkan
+bir sürü sonucu değerlendirebilirim. Ama gördüğünüz gibi çok çıkıyor bu arada.
+O yüzden de
+hani her zaman buradan aratmak düzgün olmayabiliyor.
+Burada clear çalışıyor mu bakalım çalışıyor aynen.
+Şu an bakın msf konsolun içerisindeyim.
+Şimdi Dökümentasyonu takip edeceğim.
+Diyor ki use komutunu kullanın diyor yani use kullan demek zaten.
+Hangi modülü kullanacağımızı gösteriyor burada.
+exploit
+Unix
+ftp
+vsftpd 234 backdoor. Yani bizim zaten vsftpd 234'tı ya
+İşte bunun modülünü böyle yazmışlar.
+Yani bunu kopyalayıp direkt terminalimde msf konsolun içerisindeyken tabii ki
+çalıştırabilirim.
+Ve bakın bunu yaptığım an
+use exploit unix ftp vsftpd 234 backdoor yaptığım an artık o modülün
+içerisine giriyoruz.
+Bakın modül gösteriyor bana burada.
+Şu anda ben bu modülün içerisindeyim ve başka bir module
+Eğer tıklarsam başka bir şeyi heklemeye çalışırsam çalışmaz şu an sadece bu modülü kullanıyorum.
+Use dediğim için.
+Peki bunu gördük şu an unix ftp'nin vs'nin içerisindeyiz sonra ne yapacakmışız bir bakalım.
+Öncelikle show targets yapın diyor. Ne demek show target? Show ne demek? Göstermek değil mi?
+Target ne demek? Hedefler.
+Aynı bettercap'teki gibi bakın show targets yaptığımızda herhangi bir hedef olmadığını görüyoruz.
+Yine aynı bettercap'teki gibi yani bettercap örneği vermemiz sebebi de onu daha önce gördük zaten birçok araç
+birbirine benziyor arkadaşa.
+O yüzden hani bir tanesini öğrenince linux'u kullanmayı öğrenince diğerlerini hiç bilmiyorsanız bile şu an olduğu gibi
+rahatlıkla kullanabilir hale geliyorsunuz.
+Örneğin tahmin edin şimdi nasıl
+hedefi vereceğiz.
+Set, Target,
+10.0.2.5 yapacağız değil mi?
+Bakın burada da onu gösteriyor.
+Zaten daha önce yaptığımız bir şey.
+Set, Target,
+10.0.2.5.
+10.0.2.5 benim
+Metasploit IP'm olduğu için Metasploitable IP'm olduğu için daha önce Net Discover'da ve nmap'te bulduğumuz
+IP'ye olduğu için bunu yapıyorum.
+Sizde başka ise tabii ki onu
+vermeniz gerekiyor.
+Mesela tekrar show targets'i çalıştırayım.
+Şu anda show targets'i çalıştırın. Mesela
+set target'i yaptım.
+Target'i de
+koydu.
+Ama burada pek de bir şey çıkmıyor.
+Gördüğünüz gibi hani
+tekrar göstermedi dedim.
+Tekrar gösterdiğimde çıkmadı.
+Show options diye bir şey varmış ona bakalım.
+Bakalım bir hata mı yapıyoruz yani oradan anlamaya çalışalım. Show options.
+Yani seçenekleri bana
+gösterdi.
+Şimdi demek ki yanlış yapmışız.
+Show targets dediğimizde
+bakın burada
+10.0.2.5 yapmamıza gerek yokmuş.
+Burada target ID ile
+seçmeniz gerekiyor diyor.
+Yani tamam burada şunu söylemek istiyor bize.
+Hiç ilk defa kullanıyor olsak bile anlarız.
+Show targets dediğimde bir otomatik diyor.
+Tamam mı? Demek ki benim
+hani tamam set target
+otomatik kullanacağım demem lazım. Set target 0.
+Show targets dediğimde
+otomatik çıkıyor. Peki otomatik ne demek?
+O da işte show options'tan çıktı.
+Show options çağırınca
+Gördüğünüz gibi
+Show options çağırınca yani opsyonları göster bana deyince
+R host ve R port diye bir şey çıktı. Bu
+remote host.
+Yani uzak host demek.
+Bu da remote port demek.
+Yani aslında hangi IP'yi hangi portu hackleyeceğimizi burada söylüyoruz.
+Ve bakın güncel setting, güncel ayar boş şu anda.
+Şimdi mesela şunu deneyelim set R host
+10.0.2.5 diyelim.
+Tekrar show options diyelim arkadaşlar.
+Bakın artık 10.0.2.5 burada gözüküyor.
+Demin yaptığımda değişmemişti şimdi burada değişti. Demek ki neymiş
+target'ı işte serbest bırakıyoruz, salıyoruz burayı zaten otomatik alıyor bunu.
+Neyi alıyor? Bunu alıyor. İşte 10.0.2.5
+Ben kendi kafama göre şu an bunları yaptım da zaten burada bana gösteriyor.
+Neler yapılacağını burada bana gösteriyor.
+Ve buraları biraz okursam
+Eğer hani İngilizcemde de bir problem yoksa en azından şu okuyunca hafiften anlıyorsam sıkıntı yok.
+Hep konuşuyoruz arkadaşlar. Sibel güvenlikte İngilizce önemlidir.
+Mutlaka öğrenmenizi tavsiye ederim.
+Paraleli olarak da öğrenilebilir. En azından bakın bu tarz şeylerde mesela set ayarlamak demek, show göstermek demek,
+use kullanmak demek
+ezbere değil ya tahmin ederek bile yapabilir hale geliyorsunuz.
+Ve en sonda da
+Ne diyor bize?
+Exploit çalıştırın diyor. Exploit komutunu çalıştırın diyor.
+Bu arada exploit'u çalıştıracağım şimdi.
+Ama bunu çalıştırmadan önce kesinlikle show options dediğinizde şunların olduğunda emin ol. Mesela
+port 21 olmasaydı başka bir şey olsaydı set
+R port deyip
+Bunu da değiştirebilirdik.
+Değiştirmeyeceğim çünkü zaten 21 bizimki de.
+Ama öyle yapabilirdik.
+En son
+Exploit değil de
+Şunu çalıştırmanızı tavsiye ederim. Exploit
+Tire J, Tire Z şu şekilde.
+Exploit Tire J, Tire Z dediğimde gördüğünüz gibi çalıştırdı arkadaşlar.
+Ve biraz beklerseniz eğer
+Gördüğünüz gibi işte şelmel oluşturuyor.
+Şu an bekleyeceğiz.
+Connection'u açacak, bağlantıyı açacak.
+Bağlantıyı açıyor. 10.0.2.15'den Kali Linux içerisinde
+10.0.2.5 içerisinde bir bağlantı açıyor.
+Exploit yerine Exploit CZ çalıştırmamızın sebebi de şu.
+Bu arkadaşlar arka planda
+Çalıştırıyor.
+Komutları.
+Genelde bunu çalıştırdıktan sonra yani sadece Exploit çalıştırdığımızda bazen işe yaramayabiliyor.
+Bu arka planda çalıştırdığımızda işe yarayabiliyor ve çalışabiliyor.
+Sadece Exploit çalıştırmayı da deneyebilirsiniz.
+Hani CZ koymanıza gerek yok ama çalışmazsa bu şekilde deneyebilirsiniz.
+Peki şimdi Shell Session falan filan diyor ama
+Entra basınca yine buraya dönüyor.
+Session'lar açıksa yani ben nasıl karşı tarafı hackledim şu anda ama nasıl bağlanacağım.
+Sessions
+Tire L
+Çalıştırırsanız eğer
+Size Session'ların yani şu an açık olan bağlantıların
+Bir listesini gösterecektir.
+Ve bakın bunun içerisinde 10.0.2.15'den 10.0.2.5'e giden
+Bir bağlantının olduğunu görüyoruz.
+Buraya Sessions
+Bir yazarsanız birinci Session olduğu için siz de burada başka bir şey yazıyorsa onu yazabilirsiniz.
+Sessions bir yazarsanız
+Şu anda bakın karşı tarafla etkileşime başladım diyor.
+Şu an
+Ben mesela LS çalıştırayım
+Bakın LS çalıştırdığımda bana bir cevaplar geliyor.
+Bu cevaplar
+Bana bir Linux sisteminden geliyor. Acaba Kali Linux'den mi geliyor?
+Yoksa
+Metasploit'dan mı geliyor?
+Hemen anlamaya çalışıyorum.
+Birkaç komut çalıştıracağım mesela
+Uname Tire A
+Uname A size güncel içerisinde bulunduğunuz Linux ile ilgili bilgileri verir.
+Bakın ne verdi bana Linux Metasploitable Server.
+Bunu normal Kali'nin içerisinde çalıştırsaydım eğer
+Uname A'yı
+Linux Kali şeklinde bilgilerimi verecekti.
+Burada çalıştırdığımda
+Linux Metasploitable'u veriyor.
+Ve gerçekten de hacklediğimi ve onun içerisinde şu an gezindiğimi anlayabiliyorum.
+PWD çalıştırdığımda
+Direkt root klasöründe yani ilk klasörde olduğumu
+Görüyorum kök klasörde.
+Buradan istediğim yere gidebilirim. Mesela
+CD Home yapayım.
+Ve LS çalıştırdığımda
+FTP MSF Admin Service ve User klasörlerini görüyorum.
+Mesela CD User diyeyim.
+İçerisinde bir şey yokmuş.
+Çıkayım. Bakın daha önce gördüğüm Linux komutlarını kullanarak hareket edebiliyorum.
+Şu an ben bu sunucun içindeyim. İstediğim komutu çalıştırabilirim.
+İstediğim şekilde dosyalarını gezebilirim.
+İstersem işte dosyaları açıp silmeli bilmem ne diye işlemler yapmaya çalışabilirim.
+Süper.
+Burada arkadaşlar önemli olan
+süreci tam olarak anlamaktı.
+Açık bulduk.
+Zafiyeti bulduk. Bunun exploit'unu sömürüsünü de bulduk ve bu sömürüyle birlikte
+içeri girmeyi başardık. Şu an hacklemeyi başardık.
+Bu arada bu tarz bir session açtığınızda arkadaşlar
+bir yandan geri dönmek isteyebilirsiniz MSF konsolunun içerisine.
+Background yazarsanız eğer
+Background Session 1 diyor.
+Yes deyip dediğinizde yine MSF'e geri döner.
+Ve sessions'ı el çalıştırdığınızda hala session'ın açık olduğunu yani bağlantının açık olduğunu görebilirsiniz.
+Exit deyip komple MSF'den çıkarsanız
+o bağlantı sizin için tamamen kapanır. Tekrar hacklemek zorunda kalabilirsiniz.
+Server'ı o da aklımızda olsun şimdiki.
+Ama şimdi burada duralım ve bundan sonraki işlere bakalım.
+Bu arada exit ile de çıkmıyor.
+Kesin çıkmak istiyorsanız exit diye yapın diyor. Çünkü yanlışlıkla bağlantıyı kapatıp tekrar eklemek zorunda kalacaksınız diyor.
+Biz öyle yapacağız çünkü
+hani başka yollarla da nasıl hackleyebiliriz ona bakacağız.
+O sebeple de gerçekten çıkışı yaptım arkadaşlar.
+O yüzden yine burada duralım. Bir sonraki dersimizde
+diğer zafiyetlerden devam edelim.
+Altyazı M.K.

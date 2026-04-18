@@ -1,0 +1,145 @@
+Merhaba arkadaşlar şimdi Metasploitable ve Linux hashlerimizi de kırmaya çalışalım.
+Metasploitable ile başlayalım.
+Çünkü o aslında oldukça kolay.
+Gerçi öbürü de kolay.
+Çok büyük farklı şeyler yapmayacağız.
+Ama hazır Linux'dan başlamışken onunla devam etmek iyidir.
+Öncelikle Dokuments'ın içerisinde durmaya devam ediyorum.
+Şimdi LS çalıştırdığımda burada görebiliyorum.
+Mylinuxh.txt'i kıracağız.
+Aslında demin çalıştırdığım komutun aynısını çalıştıracağım neredeyse.
+Şuraya gelip sadece Mykali hash yerine Mylinuxh yazacağım.
+Ama bunu yazdım.
+Mod ne arkadaşlar?
+Mod 1800 mü?
+Değil.
+Niye?
+Çünkü hatırlarsanız buradaki algoritma farklıydı.
+Ve burada ne vardı?
+MD5 vardı değil mi?
+Tabii şimdi Grab 512 yaptığım için çıkmıyor ama şöyle MD5 yapalım.
+Grab MD5 yapalım bakalım çıkacak mı?
+Şimdi Grab MD5 yaptığımda Operating System tarafına bakacak olursam işletim sistemi
+tarafında şu MD5Crypt Unix yazan kısmı arıyoruz arkadaşlar.
+MD5 olduğunu nereden anlıyorduk?
+Hash'in kendisinden anlıyorduk.
+Zaten kısaydı.
+Bir de dolar işaretinin yanında bir yazıyordu.
+Vesaire vesaire.
+Bütün bunlardan 500'ü kullanmamız gerektiğini anlıyoruz.
+O sebeple artık M1800 değil 500 yapacağım.
+Portfile Disable diyorum.
+Sanırsam bunu daha önce kırmamıştım ama yine de ne olur ne olmaz.
+Bunu çalıştıracağım arkadaşlar ve bakalım kırabilecek miyiz?
+Bildiğim kadarıyla kıramayacağız.
+Çünkü FastTrack.txt içerisinde bu Metasploitable'ın şifresinin olmaması lazım.
+En azından kıramayınca ne oluyor onu görelim.
+Bakın gördüğünüz gibi kıramıyor.
+Tek tek bakıyor hepsine ama exhausted diyor.
+İşte yorulduk olduk bittik diyor ama kıramadık diyor.
+Kıramadığını da söylüyor arkadaşlar ve kıramıyoruz.
+Burada tabii ki farklı wordlists denemek gerekecek.
+Farklı alternatifler geliştirmek gerekecek.
+Bu arada internete girip Google'dan wordlist diye aratsanız binlerce şey çıkar.
+Birçok farklı wordlists kullanabilirsiniz.
+Aynı zamanda crunch ile kendiniz de oluşturabilirsiniz.
+Sadece test etmek için çalışıyor mu çalışmıyor mu şöyle yapacağım.
+Nano Metasploitable Pass.txt diye bir kendim wordlist oluşturacağım arkadaşlar.
+Enter'a bastığımızda ve nano Metasploitable'ın password'i yani şifresini de hatırlarsanız MSF admin'di.
+Şimdi buraya birkaç tane seçenek koyuyorum.
+Şöyle anlamlı anlamsız bir şeyler yazıyorum ve bir tane de MSF admin koyuyorum.
+Sırf çalışıyor mu çalışmıyor mu görmek için şifreyi biliyoruz bu durumda.
+Control O yapıyorum.
+Enter yapıyorum.
+Control X yapıyorum arkadaşlar.
+Şimdi bunu bir daha çalıştıralım.
+Ama şöyle clear yapayım daha iyi görelim.
+Ama FastTrack.txt değil de direkt aynı klasörde içerisinde olduğum ne demiştik adına Metasploitable Pass.txt'den al diyelim ve bakalım buradan aldırmaya çalışalım.
+Zaten oldukça hızlı bulması lazım arkadaşlar ve gördüğünüz gibi buldu.
+MSF admin olarak şifrenin doğru olduğunu bize gösterdi.
+HASH'imiz buymuş şifremiz MSF adminmiş.
+Çok güzel.
+Peki burada Windows için yapsaydık ne yapacaktık?
+Yine aynı şey değil mi?
+LS dediğimde Windows'un hash'in burada olduğunu biliyorum.
+Cat my windows hash yaparsam hash'i görüyorum.
+Yine aynı şeyi çalıştıracağım arkadaşlar yani şu şekilde hashcat my değiştireceğiz tabi ki.
+Buraya mylinux.txt değil mywindows hash.txt çalıştırmam gerekiyor.
+Metasploitable Pass ile çalıştıralım.
+Orada böyle bir şifre yok.
+Ama çalışıp çalışmadığını görürüz.
+Bir de tabi NTLM'in kodunu bulmamız gerekiyor.
+HASH CAT HELP GREP NTLM diyelim bakalım bulacak mı?
+Bulmadı.
+Şöyle büyük harf ile yazalım belki büyük harf ile yazılmıştır.
+Evet NTLM'in kodu 1000 arkadaşlar oldukça kolay.
+Operating system'ın içerisinde.
+Buraya gelip bunu 1000 ile değiştirebiliriz.
+Geliyorum.
+Bin yapıyorum.
+Enter'a basıyorum.
+Bulamayacak çünkü bizim uydurduğumuz uydurma teksti yapıyoruz.
+Bakalım bulabilecek mi?
+Bu arada buradaki şifremiz neydi hatırlarsanız normal bizim sanal makina şifremizdi.
+Password'tu.
+Büyük P ile.
+Bakın bulamadı.
+Bulamaması da gayet normal.
+Şimdi şunu deneyim.
+Tabi ki biz şifreyi biliyoruz.
+Hani bunu yaptıklarımız hep hile ama artık kullanmayı da öğrendiğiniz hani biraz
+pratik olmak için yapıyorum.
+Hile yapıyorum.
+Cat.
+User.
+Share.
+Word lists ve fast track TXT.
+Piping işaretini yapıyorum.
+Grab diyorum.
+Bakalım şifre var mı?
+Gerçekten.
+Hani şifremiz bu ya.
+Bakalım fast track içerisinde bu şifre var mı?
+Yok.
+Yani ben aynı komutu fast track ile çalıştırırsam da bulamayacağım.
+Ama mesela Rock you TXT bakalım.
+Rakkyo çok genişti ya.
+Rakkyo TXT'ye bakıyorum arkadaşlar ve gördüğünüz gibi Rakkyo TXT içerisinde bu var.
+Yani Rakkyo ile çalıştırsaydım gayet de bulurdum.
+Windows şifresini kırardım.
+Şimdi Rakkyo ile gelip çalıştırıp denemek istemiyorum çünkü dediğim gibi Rakkyo
+çok çok büyük.
+Hani belki saatlerce beklememiz gerekecek onun için.
+Normalde bu sizin işinizse bunu yapmak zorundaysanız bekleyeceksiniz ya da işte
+sunucu da bir yerde artık bunu çalıştırıp yaptıracaksınız.
+Ama şu an için bunu saatlerce beklemenin bir manası yok.
+Tabi test etmek amaçlı yine
+Dökümanlarınız içerisinde mesela
+Demin oluşturduğumuz örnek neydi? Metasploitable pass.
+İşte bunun içerisine bunu yazıp
+deneyebilirsiniz. Buluyor mu bulmuyor mu? Hani NTLM
+şey çalışıyor mu algoritması diye.
+Bunu yazdıktan sonra direkt kaydedebilirsiniz. Ctrl-C ile.
+Ve
+Aynısını demin ki çalıştırdığımız aynısını
+tekrar çalıştırabilirsiniz arkadaşlar.
+Bu sefer içerisinde password olduğu için gördüğünüz gibi hemen
+Bulacak ve bize gösterecek.
+Süper.
+Şimdi biz
+Bütün aldığımız hash'leri
+kırmayı başardık ve hashketi de
+yavaştan
+öğrendik diyebiliriz.
+Tabii ki işler burada bitmiyor. Sadece hashketle de olmuyor.
+Başka araçları da kullanmamız gerekebilir arkadaşlar.
+Örneğin zip
+kırmak istersek. Zip'in
+hash'i nerede?
+Kime göre neye göre hash'i nereden bulacağız da hashketle kıracağız?
+Vesaire gibi düşünebilirsiniz.
+Biraz da onların
+üstünden geçelim ki
+Tam bir bölümümüzde her şeyi görmüş olalım.
+O sebeple burada duruyorum.
+Bir sonraki dersimizde devam edelim.

@@ -1,0 +1,229 @@
+Arkadaşlar şimdi gelelim biraz önce bahsettiğim nmap'in kendi skriplerini çalıştırmaya.
+Şimdi bunu çalıştırmanın aslında çok kolay yolları var ama iyice bir mantığını anlamamız gerekiyor.
+nmap muhteşem bir araç bu arada hani
+en güzel araçlardan bir tanesi siber güvenlik dünyasında.
+Ama web sitesi de bir o kadar kötü.
+nmap.org'a gidebilirsiniz arkadaşlar web sitesini görüntülemek için.
+Tabii kötü olacak adamlar ücretsiz bize araç yapmış daha ne yapsın açık kaynaklı yani
+her işimize yarıyor.
+Daha ne yapsınlar bize yani bir zahmet burası da biraz kötü olsun yani.
+Ama gördüğünüz gibi bayağı kötü yani.
+Burada aradığımız şeyleri bulabiliriz bütün aradığımız bilgileri bulabiliriz nmap ile ilgili arkadaşlar.
+Burada çünkü işte
+referans guide'ları var,dökümantasyonu var.
+Burada okuyup nmap'i öğrenebiliyorsunuz örnek komutlar var vesaire gösterebiliyor bizim için.
+Burada gelip şey içerisine
+arama içerisine arkadaşlar
+mesela ne bileyim nse yazıp
+ya da direkt script yazıp
+bir arama yapabiliriz.
+Bu bizim için site içerisinde script geçen şeyleri arayacaktır.
+Ve herhangi bir tanesini açıp bakabiliriz mesela FTP Anon diye bir script varmış.
+Herhangi bir tanesini açıp
+nasıl kullanıldığını vesaire görebiliriz.
+Şimdi ama bakın sitenin nasıl kötü olduğunu da bir yandan göstermek için
+şu script kısmına basarsanız
+içinde şu anda olan scriptleri gösteriyor ve bakın böyle aşağı doğru gidiyor tamam mı?
+Bütün scriptlere hakim olmamıza imkan yok çünkü gördüğünüz gibi
+yüzlerce script var bunun içerisinde.
+Ama zaten hakim olmak diye de bir
+derdimiz de yok açıkçası.
+Tamam mı?
+Çünkü ne bileyim işte mesela
+HTTP ile ilgili ya da DNS ile ilgili ya da SQL ile ilgili
+hani gördüğümüz servislerle ilgili
+bir açık arıyoruz diyelim.
+Ve aradığım açıyı bir türlü bulamıyorum yani
+ekstradan buradan bilgi almak istiyorum.
+Buradan arayıp bakabilirim bunun bir scripti var mı daha önceden yazılmış diye
+ve eğer varsa
+onu kullanmaya çalışabilirim.
+En çok kullanılanlardan bir tanesi şöyle göstereyim.
+Sizin şu an için bir şey yapmanıza gerek yok ama
+HTTP ile ilgili enumeration scripti var yani işte bilgi toplama scripti var
+bir türlü bulamadım.
+Burada HTTP enum tamam mı adı?
+Tıklayıp burada mesela HTTP enum neymiş işte nasıl bilgi topluyormuş veya
+nasıl kullanılıyormuş vesaire onların bilgilerini görebilirim.
+Şimdi diyelim ki bunu çalıştıralım.
+İşte bir web sitesi varsa ki olduğunu biliyoruz değil mi nasıl biliyoruz?
+İşte buraya geldik
+80 portunun açık olduğunu gördük.
+Zaten
+hani onu geçtim şeye gidersek
+80 portu açıkken IP adresini yazdığımda
+web sitesinin olduğunu da biliyorum tamam mı?
+Öyle de olunca arkadaşlar
+gördüğünüz gibi
+şey yapabiliyor.
+Ne denir ona?
+Bir web sitesi olduğunu biliyorum diyelim ki bununla ilgili ekstra bilgi toplamak istiyorum.
+Sadece şeyde gelen de değil yani.
+Ne denir ona? TRE A çalıştırdığımda gelen de değil. 1000 tane HTTP çünkü scripti var hepsini deneyebilirim.
+Nasıl denerim?
+nmap10.0.2.17 çalıştırdıktan sonra
+TRE TRE script diyebilirim.
+Tamam mı? TRE TRE script. Burada daha önce çalıştırdığım birkaç tane şey gözüküyor.
+Mesela SQL injection için denemişim. Daha SQL injection ne bilmiyoruz ama ilerleyen bölümlerde öğreneceğiz.
+Diyelim ki
+HTTP TRE Enum'u çalıştırdım tamam mı?
+TRE Enum çalıştırdığımda
+çalışmıyorsa sonuna .nse diye de ekleyebiliriz herhalde.
+Burada eklememiz gerekiyormuş. Daha önce eklemişim.
+Eğer böyle çalışmıyorsa .nse eklemeden de deneyebilirsiniz arkadaşlar.
+Mesela 10.0.2.17'e karşılık
+scriptimiz HTTP Enum olarak çalıştır. Bunu dedim mesela.
+Şimdi normal nmap sorgusunu bana yine verecek. Tamam mı? İşte en çok kullanılan 1000 portu tarayacak. Bana çıkartacak.
+Bir de ekstradan 80 portunda ya da HTTP nerede çalışıyorsa işte orada.
+443'te falan da olabilir. Ekstra bilgiler almaya çalışacak.
+Şimdi bakın bilgilere bakıyorum.
+Bütün portlar yine gelmiş.
+Ama web ile ilgili çalışan şeylerde ekstra tarama yapılmış.
+Bakın HTTP Enum.
+Tamam mı?
+Bilgi toplamış bu.
+Ama bakın mantıklı bilgiler diyor ki
+PHP MyAdmin sayfasını buldum diyor.
+Burada diyor bilgiler bulabilirsin diyor.
+Tamam mı?
+Şöyle ekstra web siteleri var diyor.
+Benim için bulmuş.
+Bir şeyler yapmış yani sağ olsun.
+En alta bakacak olursak da bakın. Tira Admin diye bir şey bulmuş. Admin login demiş. Demiş ki buna Admin
+büyük ihtimalle bu Admin'in login sayfası falan filan.
+Bir sürü bilgi bulmuş benim için.
+Yani ben artık bir web sitesinde olduğunu ve bunun işte
+slash admin diye bir giriş yeri olduğunu falan biliyorum bunun sayesinde.
+Web pen testing ile ilgili
+ayrı bir bölüm yapacağız. Şu an web sızma testi yapmıyoruz. Hatta web sızma testi de apayrı bir eğitim de var.
+Yine açıp bakabilirsiniz arkadaşlar benim profilimden.
+Hani çok
+kolay konular değil. Ayrı eğitim konusu yani.
+Ama sonuçta bunların hepsi birbiriyle bağlantılı.
+Bakın M-Map yaparken işimizi kolaylaştıracak şeyler bunlar.
+Şimdi hazır çalışan NSI'leri
+eyvallah T-A yaptığımızda görüyoruz.
+Ama bu tarz yapmak zorunda kaldığımız birçok şey de olabilir benim için yani.
+Şimdi
+şöyle bir şey de var.
+Komut da var. Bu da aklınızda olsun. Mesela 10.0.2.17 yaptık ya.
+Şimdi S
+T'yi gördük. S
+U'yu gördük falan filan.
+Bir de S C var. S C.
+Tamam mı?
+Bunu da T5 ile çalıştıracağımıza hızlı olsun diye.
+S C ne peki arkadaşlar? S U UDP, S DTCP filan.
+S V var.
+Versiyonları gösteriyor.
+S C ne?
+S C de arkadaşlar en çok bilinen,
+en çok kullanılan skripleri benim için çalıştır demek.
+Aslında T-A'nın yaptığı şeyle çok benzer.
+Tamam mı? S C de bu demek.
+Direkt skripleri
+bu açık bulunan portlarda ilgili skripleri bulup benim için çalıştırıyor.
+Bu tabii ki uzun sürebilecek bir şey.
+Çünkü bütün alakalı skripleri çalıştırmaya
+çalışıyor.
+O yüzden hele ki T5 ile zaten dış A'da zaten yapmayın.
+Ama
+CTF'lerde
+ve işte A içi saldırılarda vs. gayet de kullanılabilecek bir yöntem.
+Özellikle zamana karşı yarıştığınız ileride
+bir mesela Hecaton'a, Mecaton'a
+CTF'e katıldığınız diyelim siber güvenlik yarışması.
+Herkes bir şeyi heklemeye çalışıyor aynı anda.
+Hani ilk kim hekleyecek ona bakıyorsunuz falan.
+Orada T5'i yapıştırın geçin. Eğer yoksa tabii ki firewall, mywall ona bir şey koymadılarsa.
+S C'yi yapıştırın geçin hemen bütün ilgili skripler sizin için çalıştırılsın. Görülsün yani.
+Bakın T5 ile yapmama rağmen
+sadece ilk 1000 portun TCPC'ni taramasına rağmen
+ne kadar
+uzun sürüyor arkadaşlar bütün
+şeyleri çalıştırmak ve bakın geldi.
+Şimdi bakacak olursak çık diye
+yine TRI ile çalıştırdığımıza çok benzer bir çıktı görüyoruz.
+Yine
+buradaki portlarda
+en çok bilinen şeyleri getirmiş
+en çok bilinen portları getirmiş. O portlarla ilgili ekstra ekstra sorgular yapmış.
+Şu alt tarafında yazan şeylerin hepsi
+ekstra sorgular.
+Normalde
+biz sadece şunu görürüz. İşte bu açık domain bilmem ne ama şunun altında gelen bilgilerin hepsi
+bize ekstra bilgi.
+Bu yine tek bir skrip çalıştırmak kadar detaylı olmuyor. Mesela bakın
+80 de şu anda sadece HTTP title'ı verdi.
+Web sitesinin title'ını verdi.
+Deminki gibi bir sürü bilgi vermedi bana.
+O yüzden
+yine S G S C çalıştırdım ve benim yani
+işte şu komutu çalıştırdım
+ve benim bütün işimi çözdü diyemezsiniz arkadaşlar.
+Bu sadece yine bir şey.
+Ne denir ona? Yine sizin için bir seçeneklerden bir tanesi yani.
+Ama kendi şeyinize göre
+kendi durumunuza göre
+orada bir şeyi aratıp ne denir ona
+script aratıp
+bunu bulmaya çalışmanız her zaman faydalı olacaktır. Yani demin mesela şeyi gördük. Ben daha önce ne çalıştırmışım?
+İşte TRI TRI script dedikten sonra
+MySQL miydi yoksa SQL Injection mıydı? Bakalım.
+Buradan scripts kısmına gelelim.
+Control-Feyle arama yerini açabiliriz.
+SQL diye aratayım.
+Bakın HTTP SQL Injection'muş mesela adı.
+Diyelim ki HTTP SQL Injection.
+Aynen.
+Burada bir de böyle bir şey kaydetmişim bunu. Tamam mı?
+Bunu da hemen onu da konuşalım hazır yeri gelmişken.
+Herhangi bir sorgunun bu yani scriptle olup olmamasının
+önemi yok.
+Sonuna TRI ON koyarsanız bu output anlamına gelir.
+Ve bunu herhangi bir yere kaydedebilirsiniz.
+Mesela işte
+nmap.txt
+veya nmap result nmap sonucu.txt gibi bir şeye
+kaydedebilirsiniz. Tamam mı?
+İçinde bulunduğunuz
+klasör e
+bunu kaydeder.
+Şimdi SQL Injection ne demek daha öğrenmedik dediğim gibi. İlerleyen bölümlerde bayağı detaylı
+öğreneceğiz bunu. Hani SQL kodlarını falan da öğreneceğiz. Ondan sonra
+bir web sitesini
+komple baştan bütün database'i nasıl ele geçiririz göreceğiz.
+Ama diyelim ki işte şimdilik şunu bilmeniz yeterli. O web sitesinde database'e bir şey
+çalıştırabiliyor muyuz? Ekstra bir komut çalıştırabiliyor muyuz? Database'i ele geçirebilir miyiz?
+Onu benim için
+tek tek deniyor.
+Bakın 80'e geldiğinde
+şunu çalıştırdığımda SQL Injection'ı çalıştırdığımda
+bakın bir sürü bana şey verdi.
+Bunlarla büyük ihtimalle SQL Injection yapabilirsin diyor. Bir sürü bulmuş
+benim için sağ olsun.
+Normal bir web sitesinde bunu bulsaydım büyük ihtimalle zaten bütün veri tabanını ele geçirirdim.
+Bayağı bir sonuç çıkmış burada.
+Bir de sonuna O ne eklemiştik şu şekilde? O ne işe yaradı?
+Şimdi LS diye çalıştırdığımda arkadaşlar
+bakın nmap result.txt diye bir şey oluşturdu artık. Artık ben bunu cat yaparsam
+nmap result.txt diye cat yaparsam
+aynı sonucu o txt'nin içine kaydediyor kısacası.
+Niye kaydetmek isteyebiliriz? Niye bu komutu çalıştırmak isteyebiliriz?
+Gördüğünüz gibi bir sorgu uzun sürebiliyor. Bayağı bir uzun sürebiliyor yani.
+O sorgu da bayağı bir uzun sürünce arkadaşlar yanlışlıkla o terminali kapattığınızda
+bunun kaybolması çok da hoş bir şey değil açıkçası.
+O yüzden
+hani hayattan soğuyabilirsiniz. Ya 2 saat beklediğim nmap sonucu
+gitti diye.
+O yüzden de özellikle
+dışağı ve dışağı bir sızma testi yapıyorsanız
+ve uzun süren bir şey yapıyorsanız
+sonuna O ne parametresine eklemeniz
+sizin için faydalı olacaktır arkadaşlar.
+Şimdi
+buraya kadar geldiysek süper.
+Burada yeni öğrendiğimiz bilgileri
+kullanarak veya eski öğrendiğimiz bilgilerden devam ederek
+Metasploitable için de birkaç tane görmediğimiz portu da
+hacklemeye çalışalım.

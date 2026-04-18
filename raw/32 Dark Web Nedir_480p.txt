@@ -1,0 +1,96 @@
+Arkadaşlar Merhaba.
+Şimdi bu bölümümüzde Dark Web nedir?
+Nasıl girilir? Nasıl içerisinde gezilir?
+Ve bunun için hangi araçları kullanmalıyız?
+Biraz bunu göreceğiz.
+Girmeden önce, öncelikle nasıl girilirden önce nedir?
+Onu bir konuşalım istedim.
+Ve neden bunu öğreniyoruz?
+Biraz bunun üstünde konuşacağız.
+Şimdi aslında bütün webde bizim gördüğümüz alana yani
+girdiniz Google'a işte web sitelerine girdiniz herhangi bir tarayıcı açtınız.
+Facebook'a, bilmem neye geziyorsunuz, Twitter'a giriyorsunuz.
+Bunlara da genelde görünür web deniyor.
+Visible web.
+Çünkü herkes açacak, herkes bunlara girebiliyor, görebiliyor.
+Fakat bir de
+insanların erişiminin olmadığı, arka planda dönen bir sürü iş var.
+Hani bunlar admin boardları olabilir, dashboardları olabilir, sunucuların arayüzleri vs.
+Hani normal insanların erişemediği
+kısımlar olabilir.
+Genelde insanların kolaylıkla erişemediği kısımlardan oluşan
+kısma deep web deniyor.
+Halbuki bir de dark web var.
+Ve bir çoğunuzun da ilgilendiği, ne olduğunu merak ettiği kısım.
+Bu da
+yine
+insanların erişmesinin kısıtlandığı,
+farklı yöntemlerle ulaşılabilen ve genelde
+illegal, yasa dışı konuların
+görüşüldüğü yasa dışı konuların
+burada gösterildiği
+ve insanlara
+bazı yasa dışı hizmetlerin satıldığı,
+pis pis içeriklerin olduğu yerler arkadaşlar.
+Şimdi madem böyle madem yasa dışı içerikler var,
+madem kötü bir yer dark web,
+neden buraya girmeyi öğreniyoruz?
+Bir,
+eğer ki siber güvenlik işine girecek olursanız,
+istihbarat açısından
+bu tarz dark web sitelerini incelemek,
+forumlarına bakmak, işte hackerların birbiri arasındaki konuşmaları görmek,
+çalınan kredi kartlarının
+ne durumda olduklarını bilmek,
+vesaire sizin işinize yarayabiliyor.
+Gerçekten de iş için kullanılabiliyor.
+Ama bir yandan da
+özellikle çok hevesli istekli arkadaşların,
+buradaki yasa dışı işleri merakıyla girip bakması vesaire,
+kötü sonuçları da yol açabiliyor.
+Ne gibi kötü sonuçlar?
+Birincisi asla ve asla buradan herhangi bir hizmet satın alımı yapmamanız gerekiyor arkadaşlar.
+Yasa dışı hiçbir işe bulaşmamanız gerekiyor.
+Diğer bir yandan da,
+bu tabii ki güvenli siteler olmadığı için,
+bilgisayarınıza bir şey indirip hacklenmemeniz gerekiyor.
+O yüzden dosyaları vesaire indirmenizi açmanız, çalıştırmanız kesinlikle tavsiye edilmiyor.
+Şimdi,
+dark web'i iş için kullanmak, istihbarat amaçlı kullanmak okeyken,
+bu kabul edilebilirken,
+dediğim gibi,
+merak için girmek veya yasa dışı işlere bulaşmak tabii ki kabul edilemez arkadaşlar.
+Mutlaka bu çizgiyi ayırmanız gerekiyor siz de,
+bu dark web'de gezinirken.
+Burada özellikle bunu mitleştiren, popüler hale getiren yok,
+dark web'de katmanlar varmış,
+çok zor girilen web siteler varmış,
+oraya girince hayatın anlamını çözüyormuşuz gibi gibi,
+birçok şeyi daha önce duymuş olabilirsiniz.
+Şimdi arkadaşlar,
+katmanlar veya bu tarz işte şifrelerini kırıp 10 senede girilen siteler vesaire,
+tamamen aslında bunu popülerleştirmek için,
+itleştirmek için ortaya atılan bazı sallar.
+Tabii ki,
+dark web içerisinde de,
+daha zor girebileceğiniz siteler var.
+Belki bir hacker bir web sitesi yapmıştır,
+bunun şifresini kırmak için,
+gerçekten de belki aylar yılları uğraşmanız gerekiyor olabilir o siteye girmek için.
+Fakat o siteye girince de,
+hayatın anlamını bulmuyorsunuz arkadaşlar.
+Muhtemelen yasa dışı başka bir içerik oluyor.
+Eğer ki,
+siber güvenlikte çalışmıyorsanız ve,
+gerçek işiniz istihbarat toplamak değilse,
+bu dark web'e arada bir girmeniz herhalde yeterli olur.
+Öyle her gün girip,
+vakit ayırmanız gereken bir yer kesinlikle değil arkadaşlar.
+Ve mutlaka ve mutlaka,
+yasa dışı içeriklerden,
+uzak durmanız gerektiği,
+burayı gezerken ve bu bölümü izlerken,
+aklınızda olsun.
+Şimdi burada duralım, bir sonraki derste,
+nasıl dark web'e gireceğiz, hangi araçları kullanırız,
+bunun üstünden biraz konuşalım.

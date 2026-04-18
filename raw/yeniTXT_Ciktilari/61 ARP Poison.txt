@@ -1,0 +1,128 @@
+Arkadaşlar merhaba. Şimdi kaldığımız yerden devam ediyoruz.
+Ne yapmıştık? Burada bir Net Discover ya da Nmap çalıştırıp,
+A'daki bilgisayarları, Aral'daki cihazları öğrenmiştik.
+Şu anda ben Kalida Net Network'dayım, Windows'ta Net Network'dayım.
+O yüzden ikisi de aynı A'da. 10.0.2 ile başlıyor.
+O yüzden tekrar Net Discover'ı çalıştırıyorum. Bu komutla daha önce çalıştırdığımız komutla.
+Ve tekrar bir IP adresinden emin oluyorum.
+Control-C ile durduruyorum. 10.0.2.6. Tamam süper.
+10.0.2.6'ya saldırı yapacağız. Peki nasıl yapacağız?
+Şimdi kendi IP adresimi falan da biliyorum.
+Burada da bir hemen root olalım. Çünkü root'da yapmamız gereken işlemlerimiz var burada.
+Şimdi burada arkadaşlar 10.0.2.6'ya saldır.
+Benim kendimi modem olarak gösterme, modeme de kendimi bu makine olarak gösterme işlemini yapabilmek için kullanabileceğimiz bazı araçlar var.
+Öncelikle en manuel aracı kullanacağız. Adı ARP Spoof. Şu şekilde yazılıyor. ARP Spoof.
+Şimdi ARP Spoof, zaten saldırının adı da ARP Spoofing ama aracın adı da ARP Spoof.
+Direkt olarak kaleli Linux içerisinde yüklü gelmesi gerekiyor.
+Bir şekilde ARP Spoof yüklü gelmezse, app install, ds-nif çalıştırabilirsiniz.
+Şu şekilde app install, ds-nif, rootken çalıştırmanız gerekiyor.
+Gördüğünüz gibi ben de yüklü. Eğer çalışmazsa siz de bunu bir çalıştırıp deneyebilirsiniz.
+Clear diyorum. Şimdi ARP Spoof şöyle bir şey.
+Çok kolay kullanımı. Bir ara yüzü tabii ki yazmamız gerekiyor.
+A ile birlikte. E, T, sıfır benim için. Eğer ki yine mesela W'den sıfır olsaydı onu yazmam gerekirdi.
+Ben bunu yazıyorum. Sonra slash T ile target yani hedefle bir önce modemi yazıyorum.
+10.0.2.1 veya fark etmez bu arada.
+Mesela önce şeyi yazalım 10.0.2.6 yazalım. Tamam mı? Windows'u yazdım.
+Sonra bir boşluk bırakıp 10.0.2.1 yazdım. Siz de tabii ki bu adres ne gözüküyorsa, Windows'un adresine gözüküyorsa ya da kurban makineniz neyse onu yazmanız gerekiyor.
+Örneğin W'den sıfır kullanıyorsanız belki bu %192-168 bilmem kaçtır onu yazmanız gerekiyor.
+Benim için 10.0.2.6 o yüzden bunu yazıyorum.
+Şimdi burada bitmeyecek bu arada. Bu birinci terminalim. Burada birkaç terminal çalıştıracağız.
+Şöyle yapalım hatta bunu kapatalım. Bunu da küçültelim. Yan yana çalıştıralım bunları.
+Şimdi bu çalıştırdığım terminalde arkadaşlar 10.0.2.6 ya kendimizi modem olarak tanıtacağız.
+Ama bu tek başına yeterli olmuyordu hatırlarsınız. Şu an çalıştırmıyorum bu bir dursun.
+İkinci yapacağım işlem şuradan yine bir root terminali açayım.
+İkinci yapacağım işlem yine bunun bir benzeri olacak. Şöyle bunu da küçültebilirsem eğer.
+Aynısını yazacağım aslında. Sadece IP'lerin yerleri farklı.
+Bakın burada yine ArpSpoof yazıyorum. IET sıfır yazıyorum. Bu sefer başa modemi sona Windows'u yazıyorum.
+Şimdi bakın birinde 10.0.2.6 yani Windows başta birinde sonda. Bakın kendi IP adresimi herhangi bir yerde yazmıyorum.
+Benim IP adresimi zaten ArpSpoof biliyor. Hani araç benim IP adresimi sormuyor bana.
+Benim nereye saldıracağımı soruyor. Bir Windows'a saldıracağım bir modeme saldıracağım.
+Modem beni Windows sanacak. Windows beni modem sanacak.
+Fakat bunları da yapmadan hala intre basmadım iki tarafta da. Bir terminal daha açıyorum. Yine root terminali olsun.
+Bunları yapmadan önce yapmam gereken bir komut var. Bunu çalıştırıp kapayabiliriz. O yüzden direkt burada yapacağım.
+O da şu. Şimdi echo bir yazım komutu ne olduğundan bahsedeceğiz.
+Sysnet, ipv4 biraz ezber bir komut da. Şöyle.
+Şimdi çok klasörünün altında bu hatırlarsanız sistemde çalışan süreçlerin yazıldığı bir yerde.
+Şimdi sistem var. Net diye bir klasör var. IPv4 diye yani IP diye bir klasör var.
+Bunun içinde de ipforward diye bir dosya var. Tamam mı?
+Şimdi bu dosya bizim ipforwarding yani ipforwardlama ipiletme özelliğimizin etkin olup olmadığını takip ediyor.
+Hatta echo yapmadan önce cat'i biliyorsunuz sonuçta. Cat deyip bunu okuyabiliriz.
+Cat tamam mı? Şimdi cat sıfırı verdi bana.
+Benim bunu bir yapmam lazım etkin olması için.
+İki yöntemi var. Bir nano ile işin içerisine girip değiştirebilirim.
+İki, direkt şunu yapabilirim. Echo 1, işte proc, bilmem ne.
+Birebir aynı yazmanız lazım arkadaşlar. Yanlış bir şey yazarsanız en ufak bir yanlışta çalışmayacaktır.
+Mesela başında slash olması lazım falan.
+Birebir aynı yazmanız lazım.
+Echo 1 yazdığımızda echo yazdırı demek biri alıyor, biri yazdırı diyorum.
+Şu işarette bunun içine biri yazdırır.
+Yani buradaki çıktığı şuraya yazdır manasına geliyor.
+Bu işareti sonra da görürsünüz. Hep kullanacağız. Buradaki işlemin şuraya at sonucunu gibi düşünebilirsiniz.
+Ve şu an yukarı ok tuşuna basarak tekrar çalıştıracağım komutumu.
+Çalıştırdığımda bakın 1 geliyor.
+Yukarı ok tuşuna basarak tekrar çalıştır. 1 gelecektir.
+Ve 1 geldiğinde arkadaşlar, bileceksiniz ki artık IP forwardlama etkin.
+Bu etkin olmazsa ne olur?
+Windows'da internet bağlantısı kopar.
+Bu etkin olmalı ki biz hani Windows'u saldırı yaptığımızda hem istekleri alabilirim hem cevapları iletebiliriz.
+Ve bu arada bu geçici bir değişikliktir. Aynı klavye ayarı gibi.
+Tekrar açtığınızda bilgisayarınızı tekrar yapmanız gerekir.
+Yani kalinükser açtığınızda tekrar yapmanız gerekir. Eğer bu saldırıyı yapacaksanız tabi ki.
+O yüzden aklınızda olsun.
+Bunu kapatıyorum. Şimdi orası 1 oldu.
+Şimdi burada enter'a basıyorum arkadaşlar.
+Ve burada enter'a basıyorum.
+Her iki tarafta da saldırı başladı.
+Şu anda Windows'un benim modem. Modemin de beni Windows sanması gerekiyor.
+Şimdi bunun tabi ki saldırıda ne oldu?
+Ve hani parolayı nasıl çalabiliriz falan göreceğiz.
+Fakat ondan önce saldırının başarılı olup olmadığını teyit edeceğim.
+Bunun için Windows'a geri dönüyorum.
+Ve yine cmd yazıp komut istemcisini açıyorum.
+Komut istemcisinde ARP yani ARP, TREA çalıştırıyorum.
+ARP boşluk TREA Windows'un içerisinde.
+Bu ARP boşluk TREA'a çalıştırdığımda benim için ARP tablosunu yazdıracaktır.
+Bu bilgisayarın etkileşime geçtiği bilgisayarların yani istek bir yayın yapmayacak.
+Ama bu bilgisayarla etkileşime geçen herkesin IP ve MAC eşleşmesini bana çıkartacaktır.
+Ve bakın şimdi burada ilginç bir sonuç göreceğiz.
+10.0.2.1 biliyorum ki modem.
+Tamam IP konfik çalıştırarak zaten teyit edebilirim.
+Ve onun MAC adresini görüyorum sıkıntı yok.
+Ama ve lakin bakın aynı MAC adresi, birebir aynı MAC adresi.
+10.0.2.15 isimli IP adresinde de gözüküyor.
+Bu IP adresinde bu MAC adresi var.
+E aynı MAC adresi bu IP adresinde de var.
+Ne zaman ki bilgisayarınızda ARP tablosuna bakarsınız ve böyle bir tablo görürsünüz bilin ki saldırı altındasınız.
+Çünkü buradaki arkadaş modem değil ama MAC adresi bu.
+Bundan eminim.
+E bu modem, bunun da MAC adresi bu.
+Demek ki bir sıkıntı var.
+Demek ki biri kendini modem olarak tanıtmış bana.
+Bunu teyit edebilmek için yine şöyle yapalım.
+Control-C yaparsanız her iki şeye de tıklayıp,
+Control-C yaptığınızda yavaş yavaş durduracaktır.
+Hemen durdurmuyor Control-C yapınca.
+Çünkü ARP spoof'un şöyle bir özelliği var.
+Durdururken tekrar doğru bilgileri karşı tarafa iletiyor.
+Ne bileyim yakalanmayın falan filan diye.
+Karşı tarafa modemin ve şeyin kendi bilgilerini tekrar doğru olarak iletiyor.
+O yüzden saldırıyı tamamen bitiriyor.
+Ve bunu yaptığımızda tekrar Windows'a geri dönecek olursam,
+yine üst ok tuşuna basarak tekrar çalıştırabilirim.
+ARP-A'yı.
+Ve bunu yaptığımızda arkadaşlar,
+gördüğünüz gibi 0.2.1 MAC adresi farklı.
+Geri kalan herkes MAC adresi farklı.
+Yani buradaki modemin MAC adresi kendine has bir MAC adresi olması gerektiği gibi.
+Şimdi başarılı bir saldırı yapmış olduk böylece.
+Windows en azından Kali-i modem sanıyordu.
+Bundan eminiz.
+E tersinde de bir hata matı almalı.
+O yüzden tersi de geçerli olmalı.
+Süper.
+Tabii ki saldırdıkta ne oldu?
+Hani bu karşı tarafta Windows bir web sitesine girseydi,
+onun bilgilerini falan alabilir miydik?
+Onu görmemiz gerekiyor.
+Onun için de burada duruyoruz.
+Bir sonraki dersimizde devam ediyoruz.

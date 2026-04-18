@@ -1,0 +1,51 @@
+Arkadaşlar merhaba şimdi bu bölümümüzde üretken yapay zekayı siber güvenlik eğitimlerimizi nasıl kullanabiliriz?
+Eme öğrenme sürecinde eme öğrendikten sonra iş hayatında vs. birçok farklı alanla nasıl kullanabiliriz?
+Canlı denemeler yaparak bir CTF çözerek aslında pratik edeceğiz.
+Şimdi chat GPT kullanacağım ben arkadaşlar.
+İllaki bugüne kadar bir kullanmışsınızdır, duymuşsunuzdur.
+Hiç daha önce deneyim olmayanlar için bahsedeyim chat GPT gibi büyük dil modelleriyle biz bir prompt veriyoruz.
+O da bize bir çıktı üretiyor.
+Hem kod yazmakta, işte içerik üretmekte, yazı üretmekte bir şey öğrenmekte bol bol faydalanmamız gerekiyor zaten.
+Yani artık bu bir opsiyonel bir durum değil artık bizim bunları kullanmayı öğrenmemiz gerekiyor.
+Tabii ki şu an chat GPT kullanma eğitimi değil.
+Bunun için prompt engineering vs. eğitimlerim de var.
+Oraya da bakabilirsiniz eğer çok meraklı olduğunuz bir konuysa ama en azından hem yazılımı öğrenirken hem siber güvenlik öğrenirken süreçlerimize dahil etmemiz gerekiyor.
+Yoksa ne eğitim güncel olur ne siz güncel olursunuz bunları öğrenmemiz lazım.
+Tabii ki chat GPT tek aslında opsiyon değil işte Google'ın Cemina'yı var, cloud var.
+Onlardan da şöyle göstereyim.
+Hani bunları da eğer bunlara alışıksanız da kullanabilirsiniz arkadaşlar.
+İşte cloud mesela kod yazma konusunda çok iyidir hakikaten.
+Hani onu da yazılım eğitimlerinde zaten bayağı bir kullanıyoruz gösteriyorum vs.
+Ama burada en popüleri şu anda chat GPT olduğu için ben bu örnekleri en azından chat GPT üstünden yapacağım arkadaşlar.
+O yüzden eğer chat GPT'de bir hesabınız yoksa chat gpt.com'a girip bir hesap oluşturmanız gerekiyor bu bölümü takip etmeniz için ücretsiz hesapla gayet hani bu bölümde yaptığımız her şeyi yapabilirsiniz arkadaşlar.
+Hem öğrenme sürecinde hem de sonrasında nasıl faydalı olacak bize bunu göreceğiz.
+Peki ne yapacağız chat GPT kullanıp chat GPT eğitimi değil dedik ve pratik yapacağız dedik öyle teoride bırakmayacağız kullandıklarımızı dedik.
+Arkadaşlar benim kalinik'simde açık kalinik'simde hack the box.com dan bir ctf çözeceğiz.
+Hack the box.com nedir işte bizim hacklememiz için oluşturulmuş makinaların bulunduğu bir platform hack the box gibi try hack me gibi farklı platformlardan zaten daha ileri seviye eğitimlere geçerseniz sonra mesela sızma testleri ileri seviye eğitimi var.
+Sırf bunları yapıyoruz yani siber güvenlik öğrenme sürecinin en önemli konularından bir tanesi teorik pratik eğitimlerinizi belli bir yere getirdikten sonra bol bol makina hacklemektir.
+Bu da hem yasal bir yöntem hem de işte bunları yapabilmemiz için bize çok güzel olanaklar tanıyor.
+Burada tabi şey dediği düşünebilirsiniz ya bütün eğitimi niye böyle yapmıyoruz o zaman iki tane şey var arkadaşlar sebebi var.
+Bir işte daha teorik bilgileri ya da çok temel bilgileri pratik de olsa öğrenmeden buraya geçmenin bir anlamı yok.
+İkincisi hack the box gibi try hack me gibi farklı alternatif platformlarda şu an mesela çözeceğim makina gibi hackleyeceğimiz makina gibi makinalar devamlı değişiyor.
+Bazen hani ben burada bir video çekiyorum bir sene sonra kaldırıyorlar o makinayı pratik edemiyorsunuz.
+O yüzden işte meta sploit gibi makinalarla ya da işte windows açıyoruz kendimiz bir şeyler yapıyoruz falan hani daha sabit daha stabil şeylerle öğreniyoruz ama bunları da pratik etmeden olmuyor.
+Yani kısacası bu bölümde yaptığımız şeyleri mesela hack the box da birazdan göstereceğim makina ile ilgili bir problem yaşarsanız en azından hani pratik edemezsiniz not alırsınız.
+Bir saatlik bir şeyini kapsar sadece ama eğitimin geri kalan her yerinde her şeyi pratik edebilirsiniz öyle düşün yani ama bu bölüm bana kadar ise eğitimin en önemli bölümlerinden bir tanesi mutlaka her adımını izleyin.
+Eğer hack the box da bir sorun yaşamazsanız mutlaka pratik de edin ve bütün süreçleri tek tek göstereceğim.
+Hack the box'a kayıt olmak için de arkadaşlar buraya geldikten sonra hack the box nokta koma girdikten sonra işte login diyebilirsiniz get started diyebilirsiniz hesabınız yoksa hesap oluşturmanızı isteyecektir.
+Ben şimdi bu işler için kullandığım bir tane dandik mail adresi var onunla giriş yapacağım şöyle bir mail adresi normal gmail nokta kom siz de herhangi bir mail ınızla giriş yapabilirsiniz.
+Bir tane parola oluşturmamı istiyor hemen parola da oluşturuyorum gördüğünüz gibi farklı farklı şeyleri var işte büyük harf küçük harf özel karakter vesaire kullanmanız lazım onları oluşturuyorum.
+Bir tane isim istiyor işte atıl diyeyim atılsam diyeyim daha önce atıl samancıoğlu diye bir şey oluşturmuştum çünkü burada ülkemi falan seçim tar dom tarihi istiyor bunları uyduruyorum.
+Bakalım 1970 falan diyeyim kabul edecek mi bunları tamam diyorum hemen oluşturuyorum bakın user name daha önce alınmış tamam şöyle samancıoğlu atıl gibi bir şey alayım bakalım bunu olacak mı oldu süper.
+Şimdi bu bu meyli onaylamamı istiyor mailime düşecek arkadaşlar hemen gelin buradan onaylıyım şuradan onayımı yaptım hop buraya geldik süper bak nesap böyle oluşturuluyor oldukça kolay arkadaşlar gördüğünüz gibi oluşturduktan sonra da bunun içinde işte akademiler laboratuvarlar ctf'ler vesaire var zaten nereye tıklarsanız tıklayın bir şey yönlendirecektir sizi app nokta hektabox nokta kom gibi bir yere yönlendirecektir.
+Bu tarz şeyler sorabilir anket yapabilir yani işte kendiniz hakkında bir şeyler anlatın falan öğrencimisin yazılım mühendisi misin nesin diye yazılımcıyım diyeyim ben mesela uyduruyorum bunları hani bir şey yapmamıza gerek yok nelerle ilgileniyorsun diyor işte ne bileyim sızma testleri ile ilgileniyorum diyebilirim.
+İşte yeni iş imkanlarına açık mısın diyor ben değilim siz açıksanız açığım değil arkadaşlar bunu dedikten sonra bunları niye soruyor işte biraz platformu özelleştirmek için hani size uygun şeyleri seçmek için işte red team olacaksın blue team olacaksın vesaire onları soruyor arkadaşlar.
+Bunlara bizim ihtiyacımız yok ama geçemiyorum o yüzden red teaming seçtim şimdilik bir hani burada şeyler var bakın bu tarz ücretsiz yapabileceğiniz eğitimler işte makinalar vesaire var bunları da bakabilirsiniz iki ücretli versiyonları var arkadaşlar biz tabi ki eğitimlerimizde vesaire hep ücretsiz versiyonlarla göstermeye çalışıyoruz.
+Ama dedim iyi bunlar yarın öbür gün şey olabiliyor kaldırılabiliyor falan öyle bir durum olsa bile arkadaşlar şimdi bu eğitimde öğreneceğimiz yöntemlerle easy ve very easy dediği makinaları yani çok kolay ve kolay dediği makinaları çözebilecek hale geleceksiniz.
+Bizim çözeceğimiz makinanın adı cap şöyle captain'dan geliyor kaptandan geliyor cap.
+Şu an benim ana sayfama öneri olarak çıktı çıkmasaydı da buraya gelip cap diye yazabilirdim.
+Cap diye yazdığımda arama yerine bakın yine burada çıkıyor cap'in üstüne tıklayıp açabilirsiniz.
+Eğer işte bazen mesela aradığınız cap diye çıkmadı kaldırmış olabiliyorlar makinaları kaldırıyorlar yenisini ekliyorlar falan o yüzden bütün eğitimi böyle şeyler üstünden yapmıyoruz açıkçası çünkü bizim kontrolümüzde değil bunlar.
+Ama eğer öyle bir durum varsa izleyin mutlaka geçmeyin arkadaşlar ya makine kaldırılmış ben bu bölüme atlayayım demeyin bu bölüm çok çok önemli dediğim gibi diğer bir şeyde de hani öğrendiklerinizle dediğim gibi hektabaks'tan ya da try hack me gibi diğer platformlardan siz de yavaş yavaş ctf çözebilecek hale geleceksiniz zaten.
+Kısacası bir hektabaks hesabınızı oluşturun iki chat gpt hesabınız yoksa onu oluşturun ben eğitim boyunca hem chat gpt buradan kullanacağım hem işte kalinüksü buradan kullanacağım her ikisini de oluşturdum hatta chat gpt'nin masaüstü uygulamasını kullanırım büyük ihtimalle ben kolay olsun diye bilgisayarıma da indirdim buradan da bakabiliriz.
+Bunları yapın arkadaşlar bir sonraki bölümde hemen nasıl bağlanacağız bu makineyi nasıl heklemeye başlayacağız onu konuşarak başlayalım.

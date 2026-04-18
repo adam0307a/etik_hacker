@@ -1,0 +1,51 @@
+XSS'in de birkaç türü var arkadaşlar.
+İlk türü olan Reflected XSS ile başlayacağız.
+Nedir bu Reflected?
+Şu demek, biz burada JavaScript kodumuzu URL içine enjekte edeceğiz.
+Ve böylece eğer bir kişiye zarar vermek istiyorsak, bir kişinin bilgisayarında bu kodu çalıştırmak istiyorsak,
+o kişinin bu linke tıklaması gerekecek.
+Bunun için o linki tabii ki kısaltabilir.
+Farklı yönlerle sosyal mühendislik kullanarak o kişiyi kandırmaya çalışabilir.
+Ve o kişiye bu linki tıklatmak için elinizden geleni yapabilirsiniz.
+Fakat burada gerçekten bir linke tıklaması lazım ve herhangi bir sayfaya gitmesi yeterli olmayacak.
+Sizin belirttiğiniz o linke gidecek.
+Nasıl yapacağız?
+Şimdi yine geldik bir tane form bulduk.
+Tabii ki her zamanki gibi bu formla oynayacağız ve bunda bir bozukluk yaratabiliyor muyuz?
+Deneyeceğiz.
+İsminiz ne diyor? James dedim.
+Ne yapıyor? Hello James diyor bize.
+Ama URL'ye bakarsanız yine bir parametre mevcut.
+Soru işareti name diyor.
+Eşittir James diyor.
+Aynen daha önce gördüğümüz gibi soru işareti page diyordu.
+File inclusion kısmında.
+Ben tabii ki böyle bir şey gördüğümde bunu bozabilir miyim deneyeceğim.
+Ne yapacağım arkadaşlar?
+Buraya isim vermek yerine kodu yazacağım.
+Kodu yazmak için öncelikle script yazıyoruz.
+S, C, R, I, P, T.
+Sonra yine script yazıyoruz.
+Fakat bu sefer slash koyup scripti kapatıyoruz.
+Yani HTML koduyla da önce uğraştıysanız aynen başlıyoruz ve bitiriyoruz.
+Bunun içine kendi scriptimizi yazacağız.
+Artık kursumuzun sonlarına doğru buralardayız ve siz Java script kodunu kendi işinize gelen Java script kodunu Google'dan aratıp bulup buraya yazacak kadar bu işi artık öğrendiğinizi düşünüyorum.
+O yüzden ben her zaman yaptığımız gibi çok kısa bir kodu yazacağım ve bir alert yani bir uyarı mesajı bir alert verdireceğim.
+Ne diyorduk genelde bu uyarı mesajımızda?
+I hack you diyorduk ve kişiye hacklendiğini belirten bir mesaj çıkar diyorduk.
+Bunu yine aynen yapacağız.
+Merak etmeyin XSS ile ilgili daha ileri seviye şeyler de yapacağız.
+Şimdilik sadece öğrenmek için yapıyoruz ama dediğim gibi kendiniz Google'dan bakıp yapabilecek kıvama geldiniz.
+Şimdi alert diyorum ve iki tane tırnak işareti açıyorum.
+Kodumuzu daha doğrusu söylemek istediğimiz mesajı buraya yazıyorduk hatırlarsanız.
+Ne diyorduk? I hack you diyorduk.
+Şimdi buna submit diyelim.
+Gördüğünüz gibi çalıştı.
+Demek ki ben şu an bu URL'ye bu web sitesini kullanarak bir JavaScript kodu enjekte edebiliyorum.
+Bu URL'nin içinde gördüğünüz gibi kod aynen yazıldı.
+Şimdi ben bunu aldım kopyaladım ve herhangi bir kişiye yolladım.
+Daha bu web sitesinin nedir ne değildir hiçbir şey bilmeden gelip tekrar yapıştırıp.
+Eğer bunu çalıştırırsa yani gelip buraya basıp işte enter derse git derse gördüğünüz gibi yeniden baştan çalışacak.
+Şimdi bu en basit haliydi.
+Birkaç yöntem daha göreceğiz ve daha ileri seviyede XSS'i nasıl kullanabiliriz fikriniz olacak.
+Dediğim gibi merak etmeyin gidin Google'la in öğren demiyorum hepsini göstereceğim ama kendinizi daha da geliştirebilirsiniz diyorum.

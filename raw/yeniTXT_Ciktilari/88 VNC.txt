@@ -1,0 +1,96 @@
+Evet arkadaşlar şimdi yine başka bir portumuzdaki açıya bakacağız.
+Şimdi standart bir M-Map taraması yaptım bu arada sadece TRI-A ile.
+Ve karşımıza her zaman çıkan sonuçlar çıktı. Ama burada daha önce bakmadığımız bir porta bakmak istiyorum.
+O portta 59000 ya 5950, 59000, 59000, VNC portu.
+Şimdi yine bir VNC diye bir servis var diyelim ve hayatımızda hiç duymadık ne olduğu ile ilgili hiçbir bilgimiz yok.
+Ne yapacağız? Google'a gideceğiz.
+Google'a gidip bir VNC neymiş? Öncelikle bir onun ne olduğunu anlayalım.
+Daha önce arattıklarımı hala burada duruyor.
+Şuradan Google'a bir gidebilirsek.
+Hemen gelelim. Burada mesela VNC diye aratalım. Tamam.
+Şimdi VNC arkadaşlar zaten hemen çıkıyor. Virtual Network Computing diye bir şey. Bunun kısaltılması.
+Bir servis, bir araç.
+Bu arkadaşlar uzaktan bilgisayara bağlanmaya yarıyor. Aynı Teamweaver falan kullandıysanız mesela.
+Diyelim ki işte bilgisayarınızda bir sorun var. IT'den bağlanıp sizin bilgisayarınızda bir şirkette çalışıyorsanız hani
+bilgisayarın izin verdikçe ekranınızı kullanıp falan filan şey yapabiliyorlar ya, oynayabiliyorlar ya.
+O araç.
+Bu normalde sunucuda ne işi var diyebilirsiniz. Bunu kuruyorlar gerçekten adminler.
+Sonra işte Microsoft sunucularında RDP var mesela. Burada da işte VNC kurulabilir.
+Ben dışarıdayken bağlanayım sunucuma da.
+Mis gibi şeyimi yapayım.
+İşimi yapayım diye. Böylece dışarıdayken işini yapabiliyor vesaire. O yüzden hiç
+daha önce çok görülen bir şey aslında. Çok da
+böyle hani görülmeyecek bir açık değil.
+Tabii ama burada şey hani
+protokolünde vesaire bir hata yok. Yine
+Parolayı tahmin ederek brute force yaparak falan bulabileceğimiz bir açık.
+Ama bunu bulduktan sonra da bütün bilgisayarı çok rahat ele geçirebileceğimiz bir açık. O yüzden
+bu servisin ne olduğunu ve bu portta neler döndüğünü bilmemiz iyi olabilir.
+5900 görünce aklınıza bu gelebilir.
+Şimdi hemen yine VMSF konsolumuza girelim.
+Burada VNC ile ilgili neler varmış onu görelim. Bu arada tabii ki
+bu versiyonunda hata yok diye demiyorum şey
+Bir ton VNC modülü var şimdi göreceksiniz zaten. Mesela işte search VNC yazayım.
+VNC.
+Bakın bir sürü VNC modülü var zaten.
+Bunların hepsi
+zamanında çıkan açıklar, exploit'ları falan filan var.
+2021'de çıkanı da var yani. İşte daha önce çıkanı da var. Daha sonra çıkacağı da var.
+Ama eğer bir açık yoksa yine de şey denenebiliyor.
+Tek tek işte bağlantı yapmak denenebiliyor açıkçası.
+Ve burada bakayım yine login olması lazım aynen. Bakın yine SSH gibi
+Auxiliary Scanner VNC VNC login. Ben de 49'da gözüküyor. Siz de başka bir şey de gözükebilir.
+Bir de bunu deneyelim. Bir önceki derste de bir bağlantısı olsun.
+100 dedikten sonra
+bunu yapıştırayım buraya. Enter'a basayım. Hop geldi.
+Şimdi bakın Show Options diyeyim.
+Neredeyse
+Neredeyse biraz öncekinin aynısı değil mi? SSH için aynısı neredeyse.
+Hemen hemen aynı şeyler var. Hemen hemen hepsi aynı. Required'ta.
+Tamam mı?
+Bu sefer bir pass file hazır verilmiş.
+User Share Metasploit Framework'ün altında.
+VNC Password diye TXT varmış. Zaten VNC'de en çok kullanılan parolaları adamlar bulmuş.
+Bunun için bir Word List hazırlamış. O yüzden bunu benim değiştirmeme de hiç gerek yok
+açıkçası.
+Tamam mı?
+Portumuz 5900. O doğru.
+Host'umuzu yazmamız gerekiyor.
+Set
+Rhost
+Rhost
+10.0.2.17'i veriyorum buraya.
+Ve bu kadar aslında. Başka bir şey de değiştirmeyeceğim.
+Direkt exploit'i yazıp çalıştırayım bakayım. Bulabilecek mi?
+Hemen buldu arkadaşlar. Çok hızlı buldu. Çünkü niye biliyor musunuz? Login Success buluyor.
+Adamlar parolayı password koymuş.
+Tamam mı? Adamlar parolayı password koymuş.
+Normalde bu kadar kolay olmaz tabii ki. Ama normalde de yapacağınız bundan farklı bir şey değil ki zaten.
+Niye farklı değil? Çünkü parola var solistenin içinde yine siz bu kadar kolay bir şekilde bulacaksınız.
+Extra bir şey yapmanıza gerek yok açıkçası.
+O yüzden de arkadaşlar.
+Çok hızlı bir şekilde bunu buldu.
+Buldu da ne oldu? Mesela Session Açtı mı? Session Zelt çalıştırayım mı? Açmadı.
+Tamam mı?
+Ne oldu?
+Şimdi ben parolayı biliyorum. Artık aynı şeyi kullanarak, VNC kullanarak oraya bağlanabilirim.
+Mesela açayım biten.
+Sudo yapayım mı bilmiyorum. Rootsuz çalışıyor mu?
+VNC Weaver arkadaşlar. VNC Weaver. Aracın adı şu.
+Şöyle bir şey açıyor. Bir program açıyor sorduğumuzda.
+Direkt VNC Weaver 10.0.2.17 yazarsanız ve enter'a basarsanız size bir parola soracaktır.
+Parolamız password. Yani şurada yazan şu.
+Password. Tamam mı?
+Başında iki nokta var mı yok mu bilmiyorum. Galiba yok. Direkt password yazıp.
+Enter'a basıyorum. Ben yazırken gözükmüyor tabii ki. Ama enter'a bastığınızda olur. Ve hop bağlandı.
+Gördüğünüz gibi Metasploit'un makinesinde bir şey açtı. Ekran açtı bana.
+Mesela burada LS çalıştırabilirim. Who Am I çalıştırabilirim.
+U-Name'i çalıştırabilirim. Gördüğünüz gibi Metasploit'able'da çalışıyor komutlar.
+Yani yine hacklemeyi başardık.
+Bu şeyi kullanarak. Bu protokolü kullanarak.
+O yüzden bu kaba kuvvet saldırıları da hiç yabana atılacak şeyler değil. Tabii ki bulma garanti yok.
+Çok karmaşık parolalar da kullanılmış olabilir.
+Ama hiç de kullanılmamış da olabilir.
+O yüzden bu bilgileri de haiz olmanız gayet iyi olacaktır.
+Bunu kapatıyorum arkadaşlar.
+Burada duralım. Bir sonraki dersimizde devam edelim.

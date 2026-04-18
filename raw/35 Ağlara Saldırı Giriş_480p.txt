@@ -1,0 +1,9 @@
+Arkadaşlar herkese merhaba.
+Şimdi bu bölümümüzde artık kablosuz ağlara biraz giriş yapacağız.
+Kablosuz ağlara giriş yapabilmek için, kablosuz ağları hackerlerin nasıl hacklediğini görmek için
+bir USB WiFi karta bir cihaza ihtiyacımız var.
+Bu cihaz nedir? Nereden alınır? Nasıl takılır? Takmak zorunda mıyız? Almak zorunda mıyız? Bunları konuşacağız.
+Ve bundan sonraki bölümlerde kablosuz ağlara ve ağ içi saldırılarına biraz odaklanacağız.
+Birkaç bölüm sonra tabii ki yine dış dünyaya döneceğiz.
+Ama bunlar bizim ağların temelini anlamamız için bize yardımcı olacak.
+Şimdi eğer hazırsanız hemen başlayalım.

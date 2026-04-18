@@ -1,0 +1,108 @@
+Herkese merhaba arkadaşlar bu bölümde bağlantı sonrası yapacağımız işlemleri konuşacağız.
+Bağlantı sonrasından kastım artık bilgisayarı ya da hedef makinamız neyse onu hackledik ve o bilgisayara karşı bir bağlantı elde ettik.
+Erişimimiz var dosya sistemine girebiliyoruz komutlar çalıştırabiliyoruz vs.
+Zaten bundan önceki bölümlerde bunların hepsini yaptık ve bir çoğunda da meter-preter dediğimiz sessionları elde etmiştik.
+Şimdi bunu elde ettikten sonra nasıl kullanırız biraz ona bakalım.
+Öncelikle MSF konsolumu açıyorum arkadaşlar bunların hepsi artık nasıl yapılacağını biliyorsunuz.
+Sanki bir bilgisayarı hacklemiş gibi davranacağım ve direkt meter-preter session'umdan başlayarak işlemleri yapacağım bölüm boyunca.
+O yüzden multi-handler'ımı açıyorum.
+Exploit Multi Handler diyorum.
+Önceki bölümleri izlemeden buraya geldiyseniz bir şekilde lütfen geri dönüp izleyin.
+Bu bölümden çok bir şey anlamayabilirsiniz.
+Şimdi show options diyeyim.
+Optionları çıkartayım arkadaşlar.
+Gördüğünüz gibi payload yok.
+O yüzden payload'umu eşitleyeceğim.
+Nasıl yapmıştık?
+Windows Meter-preter ve Reverse HTTP kullanmıştık arkadaşlar.
+Böylece bağlantı elde etmiştik.
+HTTP Reverse yazdım yanlışlıkla.
+Reverse HTTP olması lazım.
+Hemen bir düzeltelim şunu.
+Reverse HTTP.
+Evet şimdi show options diyebiliriz.
+Burada ne yapıyorduk?
+El host'umuzu ayarlıyorduk.
+Buraya bizim güncel Kali IP'mizi yazıyorduk.
+Benim için 10.0.2.15 idi bu.
+Tekrar bir kontrol edeyim.
+Geçtiğimiz bölümde dış ağlarla çalışırken bridge adapter'a geçtik.
+Sonra tekrar net network'e döndük vesaire.
+Garanti olsun.
+Evet doğrudur.
+10.0.2.15
+Şimdi exploit diyorum.
+Böylece ne yapıyordum?
+Eğer benim hedeflerime yolladığım Trojan'lar çalışırsa...
+Bu şekilde bağlantıları dinlemeye hazır hale geliyordum.
+Böylece bir bağlantı elde edersem hemen bağlanıyorduk.
+Bu hedef bilgisayarımız Windows'da çalışan.
+Burada Trojan'ları nasıl deliver ederiz, nasıl yollarız onu konuşmuştuk.
+Şimdi herhangi bir tanesini çalıştırayım.
+Böylece bu bilgisayarı hacklemiş olalım arkadaşlar.
+Böylece session'ımızı başlatmış olalım.
+Dediğim gibi bütün bunlar nasıl yapılıyor?
+Trojan nasıl yaratılır, nasıl yollanır?
+Nasıl bağlantı edilir?
+Nasıl antivirusler geçilir?
+Böylece bu bilgisayarların hepsini geçtiğimiz bölümde işledik.
+Eğer bir şekilde onu izlemeden buraya geldiyseniz...
+Muhtemelen kaybolacaksınız derse.
+O yüzden geri dönmenizi ve izlemenizi tavsiye ederim.
+Şimdi bunu artık tam sayfaya alabiliriz.
+Çünkü hacklemeyi başardık.
+Ve Meterpreter Session 1 Opened diyor.
+Yani ilk session'ımızı Meterpreter için de açtık.
+Aynı anda birden fazla session'umuz olabilir arkadaşlar.
+Birden fazla Meterpreter'e sahip olabiliriz.
+İstediğimiz gibi bu session'lar için de gezinebiliriz.
+İlk olarak istiyorsanız bunu öğrenelim.
+Nasıl yapabiliriz bunu?
+Birden fazla session'ımız var diyelim.
+Aynı anda birkaç tane session açtık.
+Ve istersek birine girip bir şeye bakıp çıkıp diğerlerine bakabiliriz.
+Bunun için sessions.trile.lay yazıyoruz.
+Ve bu bize hali hazırda açık olan session'larımızı listeliyor.
+Yani hali hazırda kim'i hackledik, ne'yi yaptık, kim'le bağlantımız var görebiliyoruz.
+İşte burada mesela bağlantı 10.0.2.15.
+Yani 8080 portundan geliyor bize.
+Ve buradaki IP'ye yönlendiriliyor.
+Burada tabi bağlantı bilgiler de mevcut.
+İşte Windows 10'i listelemişiz vs.
+Windows 10'i hacklemişiz vs.
+Eğer sessions.1 yazarsam direkt 1. session'ı açıyorum.
+Gördüğünüz gibi meterpreter'e bağlandık.
+Eğer 2-3 tane olsaydı istediğim mesela 3. sessions'ı sessions.trile.3 yazarak oraya da girebilirdim.
+Tekrar geri gitmek istersem background yazıyorum arkadaşlar.
+Back değil background.
+Sanki arka planda session çalışmaya devam etsin.
+Ben bir yandan işlerimi yapacağım der gibi.
+Tekrar başka bir session'a geçmek istersem bu şekilde geçebilirim.
+İşimi bitirdikten sonra bu session'ı kapatmaz.
+Yani benim bağlantımı koparmaz hacklediğim bilgisayarla.
+Background da yani arka planda çalıştırmaya devam eder.
+Emin olun bu da ihtiyacınız olacak bir komut.
+Tekrar sessions.1 dersem gördüğünüz gibi geri dönebiliyorum session'ın içine.
+Şimdi bu en temel komutlardandı.
+Diğer bir temel konu sysinfo yani system information.
+Sistemle ilgili bilgileri veriyor bize.
+Neyi görebiliyoruz burada?
+Bilgisayarımız hacklediğimiz bilgisayar neymiş?
+Windows'muş.
+Windows 10 kullanıyormuş.
+64 bitmiş.
+İngilizce bir dilini kullanıyormuş.
+Vesaire vesaire.
+Bu tarz temel bilgileri ilk hacklediğinizde ya ben neyi hackledim görmek istiyorum derseniz siz info yazarak elde edebiliyorsunuz.
+Bundan sonra tabi ki hep yazarsanız sizin için burada yani meterpreter session içinde gerekli olan yapabileceğiniz tüm komutları gösterecektir.
+Örneğin burada webcam stream diye bir komut var.
+İnsanların webcam'i varsa eğer hacklediğiniz kişinin webcam'ini açabilirsiniz bu komutla.
+Örneğin webcam stream yazıyorum.
+Şu an açılmayacak.
+Neden?
+Çünkü hacklediğimiz Windows zaten bir sanal makina ve ben tabi ki uğraşıp ona bir webcam vesaire bağlamadım.
+Ama eğer gerçek bir makineyi ekleseydik ve webcam olsaydı bu komut çalışacaktı.
+Diğer bütün komutları burada görebilirsiniz.
+Tabi ki bunu gösterip bunu yüzeysel bir şekilde geçmeyeceğim.
+Çünkü gerçekten çok önemli komutlar var.
+Bunda bir sonraki dersimizde işleyeceğiz.

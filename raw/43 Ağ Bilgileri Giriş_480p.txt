@@ -1,0 +1,4 @@
+Arkadaşlar merhaba. Şimdi bu bölümümüzde ağlarla ilgili nasıl bilgi toplayabiliriz?
+Aldığımız ve taktığımız USB WiFi kartı kullanarak monitör moda geçebiliyorsak eğer,
+nasıl etrafımızdaki ağları görebiliriz, bunlarla ilgili detayları nasıl alabiliriz ve bunlar ne işimize eriyecek?
+Bütün bunları konuşacağız. Eğer hazırsanız hemen başlayalım.

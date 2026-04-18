@@ -1,0 +1,42 @@
+Evet arkadaşlar şimdi biz burada aslında artık backdoor'umuzu oluşturduk.
+Tek öğrenmemiz gereken kısımlardan bir tanesi de bundan sonra bu bağlantıyı nasıl dinleyeceğiz.
+Bağlantıyı zaten MSF konsol dinleyerek yani MSF konsol kullanarak yapacağımızı söylemiştim size.
+E onunla ilgili de bir notumuz var.
+Ama öncelikle hani bağlantıyı dinlemeye falan filan girmeden burada oluşturduğumuz şuradaki dosyayı
+My Backdoor.exe dosyasını Windows'a nasıl aktarırız onu konuşalım.
+Şimdi sosyal mühendislik bölümünde de farklı yöntemlerden konuşacağız ama
+en basitinden hani bunu herhangi bir yere yükleyerek ne bileyim vtransfere ıvra zıvra.
+E exe dosyası olarak yükleme çoğu şey izin vermez ama normal bunu bir zip'e win-zip'e winrara bir şeye koyup zipliyip de yükleyebilirsiniz tabi ki.
+Yani mail'e atmak da mailler de artık çoğu zaman işte exeleri kabul etmiyor, antivirusleri şey yapıyor falan filan sıkıntı çıkartabiliyor.
+Zip'leyip koymak en mantıklılarından bir tanesi yani.
+Ama hepsini geçtim arkadaşlar şu anda biz daha en temel en test aşamalarını yapıyoruz dediğim gibi.
+O yüzden bir de öğrenmeniz gereken şeylerden bir tanesi Kali Linux'un kendi web sunucusunu nasıl kullanmak onu öğrenmemiz gerekiyor.
+O yüzden şöyle bir şey yapacağım ben.
+My vector exe'yi buradan keseceğim arkadaşlar sağa tıklayıp cut diyeceğim ya da copy da diyebilirsiniz tabi ki.
+Ve file sisteme gideceğim var bakın var içerisinde www html dediğimiz bir yer vardır var www html.
+Bu bizim aslında Kali Linux'un içindeki web sunucusunun yani biz Kali Linux'ümüzü bir sunucu gibi kullanabiliyoruz istersek şu anda daha hiç kullanmadık ama istersek kullanabiliyoruz.
+Şimdi web sunucusunun içerisine bunu yapıştıracağım hatta şöyle yapalım yeni bir dosya oluşturacağım ama oluşturmuyor niye çünkü root değilim.
+Sağa tıklayıp open as root derseniz size şifrenizi soracaktır onu verirseniz yine root olarak açabilirsiniz burayı.
+Bunları tabi terminalden de yapabilirdik sağa tıklayıp create folder diyebilirim mesela backdoor diye bir şey oluşturabilirim klasör oluşturabilirim bunun içine.
+Buraya paste derseniz demin kestiğiniz şeyi arkadaşlar mybackdoor.exe backdoor klasörün içerisine koyulmuş oldu.
+Bu dediğim gibi bir internet sitesi gibi kendimiz kullanabiliyoruz aslında şeyi Kali Linux'ü ve kullanmak çok kolay şu kadar kolay göstereyim hemen bir tekrar şey olalım root olalım arkadaşlar bir terminal açın.
+Service apache 2 apache 2 start.
+Service apache 2 start derseniz arkadaşlar apache 2 bir web sunucusu aracıdır işte ne bileyim nginx gibi tomcat gibi sizin için hemen web sunucusunu başlatıyor şu anda aslında Kali Linux bir yayın yapıyor.
+Yaptığı yayın yer el a da hani bu bağlı olan bütün bilgisayarlar erişebilir bunu ama olsun zaten bizim şu anda tek amacımız bu dosyayı diğer tarafa aktarmak ve bu apache 2 nasıl kullanıldığını öğrenmekte ve bakın göstereyim size bizim ip adresimiz ne arkadaşlar ve if konfig yazamıyorum bugün.
+192 168 64.2 zaten normal internet de böyle çalışıyor internet sitesi nedir işte klasörlerden dosyalardan oluşan bir topluluktur yani kodu yığınıdır değil mi onu bir bilgisayara koyarsınız o bilgisayarın ip adresini yazarak herkes girer yani pink google com yaptığımızda mesela google comun işte bilgisayarının ip adresi buymuş ben aslında bu bir ip adresine giderek.
+O google sunucusunda duran dosyaların bana döndürülmüş cevabını gösteriyorum tarayıcımda yani o yüzden ben de kendim bir web sunucusundan yayın yaptığımda benim ip adresime girildiğinde 192 168 64.2 benim sunucuma koyduğum dosyaları klasörleri görebilirler.
+Mesela windowsa gireyim arkadaşlar şimdi windows aynı şeyde değil mi açayım chrome ya da edge ne kullanıyorsanız artık windows da 192 168 neydi unuttum bile şuradan bakayım tekrar 64.2 olması lazım sizde tabi bu işte 10.0.2. bilmem ne neyse onu yazmanız gerekiyor ve yazdığımda bakın apache 2 dbin default page diye bir yere götürüyor bu benim adresimde.
+Kalinin yükseğinde duran şu şeyin ne denir ona kalinin yükseğinde klasörlerde duruyor ya var html html altındaki index html yani bu index html değiştirirsem ben işte içine merhaba atıl yazarsam mesela sadece o gözükür gibi gibi hani siz de istediğiniz gibi deneyebilirsiniz bunu arkadaşlar web sitesi de böyle çalışıyor eninde sonunda yani bunu ben niye yaptım sırf şunun için yaptım arkadaşlar.
+Bunun sonuna slash backdoor yazarsam şimdi bakın my backdoor exe gözükecek şimdi my backdoor exe indirirken sıkıntılar çıkabilir o yüzden dediğim gibi antivirusleri ıvırları zıvırları sonrasında konuşacağız şimdilik en basit haliyle deniyoruz benim tavsiyem size arkadaşlar.
+Search kısmına defender yazın ya da windows security yazın neyse artık windows güvenlik ve windows defender'a girdikten sonra işte virüsmüş anti şey firewall larmış falan bunları kapattın arkadaşlar ben de kapalı şu an mesela virüslere tıkladığımda işte menit settings dersem arkadaşlar şunu kapatayım mesela bende de açıkmış birçok şey kapalı diyebilirsiniz ki gerçekçi değil evet değil şu anda test etmek amaçlı kullanılır.
+Bu konuda tanıyoruz arkadaşlar sonrasında daha gerçek şeyleri de kul göstereceğim ve en üst ürlü de profesyonel olarak nasıl bu işler yapılıyor ondan da konuşacağız şu an en temelini görüyoruz zaten o yüzden böyle açıkken de deneyebilirsiniz bu arada çalışabilir ama çalışmayabilir şu an ben çok şey yapmak istemiyorum.
+Ben vector egzeye tıkladığımda diyecek ki bakın zaten hiç antivirus falan olmasa bile herhangi bir egze indirirken yani kromu bile indirseniz size soracak ya istiyor musun bunu çalıştırmak veya tutmak falan diye tut diyeceğim ben ki diyeceğim bakın dangerous download blocked falan diyor ondan sonra bunu krom neden böyle bir şeyler yaptı vesaire diyor buradan ayarlarından değiştirebiliyorsunuz arkadaşlar buradan şeyleri kapatabiliyorsunuz.
+Yani no protection yapabiliyorsunuz mesela bu kromun kendi ayarı bu arada windows ile alakası yok herhangi bir işte ne bileyim mac os da da linux de de krom kullanıyorsanız bu şey no protection seçmeniz gerekiyor bu tarz şeyleri indirebilmek için sadece biz işte virüs yazdık diye değil yani herhangi bir şey için bu kullanılabilir ve buna baktığımızda arkadaşlar şu an indirdi.
+Nerede indirilmişlerimiz bizim download zam indiriyor nereye indiriyor bakalım bunu hemen bir klasörlerimizi açmaya çalışalım arkadaşlar download'a bakalım şurada download'lar var bakın an konfirm diyor hala bunun içerisinde büyük ihtimalle sıkıntı var download an verified file dememiz gerekiyormuş tamam onu dedikten sonra indirecektir ve bakın my back door buraya geldi bir uygulama olarak duruyor şu.
+Bir öncekini indiremedik onu silebilirim şuradan zaten inmediği için büyük ihtimalle sildirmiyor bana ama sildirdi tamam süper mesela ben bu kromu kurdum arkadaşlar kurumu indirirken de bununla karşılaştım hani herhangi bir egze indirdiğinizde şu an antivirus lük bir şey yok yani zaten standart korumalar karşımıza çıktı daha ve bunu indirmeyi başardık son olarak tabi işte dediğim gibi normalde bunu buradan indirebilmek.
+Bir olay bunu kullanıcıya indirtebilmekte bir olay yani kendi web sunucunuza koyup indirtemeyebilirsiniz veya web sunucunuzu işte bilgisayarınızı bütün dünyaya açmanız lazım onda nasıl yapıldığını göreceğiz de yapmazsınız çünkü ip adresiniz ortaya çıkar genelde bir yere yüklersiniz kullanıcı da onu indirir ve indirirken de arkadaşlar işte bu tarz sorunlar olabilir bu konuları da dediğim gibi konuşacağız ama şu anda hani internetin çalışma mantığını internetin çalışma mantığını.
+Web sitelerin çalışma mantığını falan biraz göstermek istedim size son olarak artık geldik yani karşı taraf çift tıkladığında bağlantı buraya düşsün olayına onu da beraber yapacağız arkadaşlar ama onu yapmak için dediğim gibi msf konsolu kullanmamız lazım isterseniz hazır olması açısından msf konsol yazın ente basın meta sploit sizin için açılsın ve bir sonraki derste buluşalım ve hemen buradaki ayarlarımızı yapalım.
+Bu videoda birkaç kez daha daha bir video yapacağım.
+Bir sonraki videoda görüşmek üzere.
+Bir sonraki videoda görüşmek üzere.
+Bir sonraki videoda görüşmek üzere.

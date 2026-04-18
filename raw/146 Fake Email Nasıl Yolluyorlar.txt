@@ -1,0 +1,305 @@
+Evet arkadaşlar şimdi sitemiz hazır.
+Dışarıdan da erişilebiliyor Engrok sayesinde.
+Ne yapacağız?
+Bu siteyi alıp yollayacağız.
+İşte kurban kimse.
+Burada tabi ki kendinize yapmanız gerekiyor.
+Başkasında dediğim gibi kesinlikle test etmeyin.
+Ya sadışı olacaktır.
+Bunu alacağız.
+Başkasına yollayacağız.
+Tabi ki bu alt tarafı bir link yani herhangi bir mail'den vesaire bir şeyden yollayabiliriz.
+Ama ben size bir sistem göstereceğim.
+Bu adı send email.
+Şöyle aratabilirsiniz.
+Send mail değil de send email github diye aratabilirsiniz.
+Send email bir tane SMTP email klienti yani email yollayan bir sunucu gibi düşünebilirsiniz.
+Bunu göstermemin amacı da şu.
+Saytool kit de bunu kullanıyor aslında send email'ı kullanıyor.
+Fakat doğru düzgün çalışmıyor arkadaşlar.
+Biz bunu manuel nasıl yapılacağını göreceğiz.
+Bakın githubuna girerseniz burada örnekleri var.
+Hani kullanma kılavuzu var aslında.
+Oradan bakarak şimdi bir mail atmaya çalışacağız.
+Kalide bu arada kendisi zaten direkt yüklü geliyor send email.
+Direkt send email yazıp bunu teyit edebilirsiniz.
+Eğer herhangi bir sebepten dolayı yüklü gözükmüyorsa o zaman da arkadaşlar sudo apt install send
+email yazdığınızda entrabastığınızda sizin için yüklenecektir.
+Şimdi burada ne yapmaya çalışıyoruz?
+Burada dediğim gibi aslında kurban makine yani kurban kişi kimse artık bu kime gidecekse
+bir email atacağız.
+Fakat email'ın başkasından gelmiş gibi gözükmesini sağlamaya çalışıyoruz.
+Bunun için internette de servisler var ama işte doğru düzgün çalışıyor çalışmıyor işte ücretli olanları
+var vesaire.
+Hani burada kendimiz bedava bir şekilde kalinüks içinden nasıl yapabiliriz onu göreceğiz.
+Çok önemli bir şey mi değil ama kullanılıyor mu kullanılabilir arkadaşlar.
+İşte özellikle bu setool kit'in kullanımını da zaten bu sebepten koyduk.
+Hani bu setool kit olmadan hacker olamıyor muyuz?
+Tabii ki siber güvenlik uzmanı olabiliyoruz.
+Ama işte ne kadar çok araçla haşır neşir olursak bizim için o kadar faydası oluyor diyebilirim.
+O yüzden hani istemiyorsanız bunu yapmak zorunda değilsiniz veya çalışmıyorsa uğraşmayın.
+Ama en azından üstünden geçsek süper olur.
+Şimdi kullanımınızı ona bakalım.
+Burada sol taraftaki örnekte gördüğünüz gibi send email yazdıktan sonra tire f yazıyoruz.
+Bu from demek kimden gelecek?
+Mesela admin et gmail.com'dan gelecek gibi gösterebiliriz bunu.
+Ondan sonra işte password et gmail.com'dan geliyormuş gibi de gösterebiliriz.
+Tire t dediği kime gidecek?
+Biz bunu tabii ki kendimizle deneyeceğiz.
+Ben atılsamancı olayı gmail.com'a yollayacağım.
+S dediği smtp server yani gmail'ın kullandığı smtp server yazmamız gerekiyor buraya.
+Gmail için burada yazan doğru.
+smtp.gmail.com portu da 587.
+Birebir aynısını yazacağız.
+Eğer başka bir mail kullanıyorsanız siz onun smtp serverunu araştırıp bulmanız gerekiyor.
+Sonrasında xu diye bir şey var.
+Bu gerçek mail yani hangi mailden yollanacak?
+Onu yazıyoruz buraya.
+Ben bunun için işte dediğim gibi bir mail açtım onu kullanacağım.
+Xp dediği de gerçek parolamız yani o mailin parolası.
+Tabii ki bu mail kullanmanız için iki faktörlü koruma vesaire olmaması gerekiyor.
+Onları normal bir mail açın yani gmail'den onun üstünden yollayabilirsiniz.
+Sonrasında iki tane daha parametre var.
+Biri u biri de m.
+U mailin başlığı yani işte mesela biz burada şunu yazacağız.
+Sanki adminet gmail.com'dan geliyormuş gibi.
+Hani senin parolan hacklendi.
+Hemen değiştirmen lazım.
+Bu linke tıklayarak değiştirebilirsin gibi bir şey yazacağız.
+Tire m dediği de mesaj işte yani.
+Mey ile ne yazacaksak onu yazacağız buraya.
+Şimdi bunu hızlıca yazayım.
+Siz de kendi emailinizle kendi parolanızla vesaire yazabilirsiniz.
+Beni mailime yollamayın ben yiyemem ama kendi mailinize yollayıp bunu deneyebilirsiniz.
+Ve hemen yazalım.
+Şimdi send email diyorum.
+From adminet gmail.com'dan gelmiş gibi göstereceğim.
+Atıl Samancı olayı gmail.com'a yolluyorum.
+S dediğim SMTP sunucusu gmail için bu şekilde yazabilirsiniz.
+Dediğim gibi gmail harici bir şey kullanıyorsanız bulmanız gerekiyor.
+XU Jack Krioks benim açtığım bir tane bu işler için kullandığım mail onu yazıyorum.
+XB diyerek de paralasını yazıyorum.
+Size göstermiyorum tabii ki.
+Siz de kendi parolanızı buraya yazmanız gerekiyor.
+Şimdi mail başlığına your gmail has been hacked.
+Gmail'ın hacklendiği gibi bir şey yazacağım.
+Mesaj'a da şey gibi mailin parolası hacklendiği gibi.
+Buradan değiştirebilirsiniz mesela.
+Your gmail password has been compromised.
+You need to change it from this link falan.
+Gibi bir şey yazabiliriz isterseniz.
+Link olarak tabii ki buradaki HTTPS linkini yolluyorum.
+HTTPS de en azından güvenli gözükür.
+Ve enter'a basıyorum.
+Bu kadar.
+Gördüğünüz gibi yollandı diyor.
+Send email ile bunu yolladık.
+Süper.
+Hemen yollanmayabiliyor bu arada.
+Birkaç dakika beklemeniz gerekebiliyor.
+Benim gördüğüm hemen de geliyor.
+Bazen 2-3 dakika beklettiği de oluyor.
+Yeter ki gitsin.
+Şimdi burada artık yapacak bir şey yok.
+Kurban tarafa yollandı.
+Bakalım link çalışıyor mu?
+Oraya girince bir şeyler geliyor mu?
+Onu deneyeceğiz.
+Yapacak bir şey yok.
+Bunu kapıyorum o yüzden.
+Şimdi ana makinama dönüyorum.
+Email'ıma gidiyorum.
+Ve bakın email düştü.
+Adminat gmail.com'dan düşmüş gözüküyor.
+Gayet düzgün bir şekilde.
+Tıkladığımızda your gmail has been hacked diyor.
+Ama bakarsanız sol tarafta adminat gmail.com yazmasına rağmen
+sağ tarafta gerçek yollanan da yazıyor.
+O yüzden diyorum zaten.
+Bu ara çok mu gerekli?
+Çok mu ölümcül?
+Değil.
+Yazıyor orada kimden geldiği gözüküyor.
+Bu arada site açılmadı ama benden de kaynaklı olabilir.
+Evet açıldı sıkıntı yok.
+Ve bakalım burada şey gireceğiz.
+Ne denir ona?
+Örneğin atılsam anca olay gmail.com diyorum.
+Parolay da 1-2-3-4-5-6 diyorum.
+Evet gördüğünüz gibi çalışmadı arkadaşlar.
+Çalışmayana da bakacak olursak aslında formun
+kendisi çalıştı.
+Yani forma bilgi verince gitmedi.
+Ve bizim verdiğimiz ip adresine gitmeye çalışıyor.
+Ve oraya istek yapamıyor.
+Yani burada engrok'ta bir hata yok.
+Büyük ihtimalle hata.
+Kullandığımız s-tool kit'i.
+Ama birkaç tane şey denenebilir burada.
+Birincisi engrok'un ipsini verdik.
+IP'yi vermek yerine direkt hani bu web adresini
+vermeye deneyebiliriz.
+Başındaki http isilerek.
+İkincisi bazen lokal ip'den problem çıkıyor.
+O yüzden 190-268 ile başlayan ip adresimizi bir
+değiştirip deneyebiliriz.
+Ama bütün bunları göstermemin sebebi de hani
+düzeltmeden özellikle bütün sorun yaşadığımız
+yerleri göstermemin sebebi de şu.
+Gördüğünüz gibi bu araç yani aşırı stabil değil.
+Bu tarz problemlere şey çıkartabiliyor.
+Davetiye çıkartabiliyor.
+Şimdi çözmeye çalışacağız.
+Ve hani çözüm yollarını göstereceğim ama
+hani daha önce yaptığımız,
+Instagram'da yaptığımız web server'ı açıp
+işte HTML'inin JavaScript'ini kendi yazdığımız
+ya da işte bir yerden bulup koyduğumuz yöntem
+bana göre daha iyi.
+Hani bu biraz daha problemli.
+O yüzden çalışmazsa hiç kafanızda takılmasın.
+Direkt devam edin izlemeye diğer bölümleri.
+Ama ben yine çözümünü göstereceğim.
+Bu kaliye geri dönelim.
+Evet buraya da düşmemiş bir şey.
+Şöyle bir şey deneyeceğim.
+Şu an Bridge Adapter'dayız.
+Bunu bir Net Network'e alacağım.
+Neden böyle bir şey yapıyorum söyleyeceğim.
+Şu an çalışmadı çünkü gördüğünüz gibi.
+Şeyi değiştirmem lazım.
+Net Network'e alma sebebim şu.
+Bir kere Net Network'te de çalışmaz tamam mı?
+Ctrl-C ile durdurayım bunu.
+Çıkayım mesela en baştan bir daha yapayım.
+Net Network ile niye çalışmayacağını da göstereyim.
+Mesela hızlıca yapalım.
+İşte sosyal mühendislik.
+2. Websiteleri.
+3. Credential Harvester.
+İşte mesela hangi IP'ye yollayacağınız diyor ya.
+Harbiden 10.0.2.10'a yolladım mesela.
+Ve Google'u aç dedim.
+Şu an ben buraya açarsam yine çalışacak.
+Hani yine Websitesi karşıma gelecek.
+Ama ben buraya.
+İşte bir Atıl Samancıoğlu falan bir Parola Vanrola'ya girince.
+Çalışmaz çünkü niye?
+Bakın 10.0.2.10'a yollamaya çalışıyor.
+Zaten Net Network'u oraya vererek bir şey elde edemeyiz.
+Peki o zaman ne diye ben öyle bir şey yaptım?
+Şu yüzden yaptım arkadaşlar.
+Birincisi şimdi geri döneceğim.
+Tekrar kapatacağım Ctrl-C ile bu aracı.
+En başa gideceğim.
+Sonra geleceğim.
+Virtual Box'ımı Bridge Adapter'a geri alacağım.
+Yani köprü bağdaştırıcısına geri alacağım.
+Niye öyle bir şey yaptım?
+Çünkü lokal IP adresimi değiştirmek istedim.
+Yani 192.168'i değiştirmek istedim.
+Bazen böyle bug'a girebiliyor.
+O yüzden bir değişti şimdi lokal IP adresim.
+Bakın tekrar Web Template'ı seçeyim.
+Bakın değişmiş.
+192.168.1.126
+Peki niye böyle bir şey yaptım?
+Bir kere 128.126'ı onu yine vermeyeceğim.
+Çünkü onu verirsem de yine lokalde kalır.
+Hani dışarıya istek yollayamam.
+Ama demin şu 3.134 ile başlayan şeyi vermiştim.
+Ve çalışmadı.
+Tamam mı?
+Bir değişiklik yapmam lazım.
+Birincisi lokal IP adresimi değiştirdim.
+Bir net network'e girdim.
+Bir de köprü bağdaştırıcısına girdim.
+Belki bazen dediğim gibi onda bug olabiliyor.
+Bir onu yaptım.
+İkincisi direkt bu IP adresini vermeyeceğim bu sefer.
+Daha önce de size dediğim gibi.
+HTTP ile başlayan yeri değil de.
+Sadece şu kısmı.
+Yani F7, D7, Engrock, IO sizde ne gösteriyorsa.
+O kısmı vereceğim dinlemek için.
+Bir de öyle deneyeceğim.
+Bakalım çalışıyor mu diye.
+Yani tam olarak şunu kopyalıyorum.
+Gelip buraya yapıştırıyorum.
+Bakın başında HTTP falan yazmıyor.
+Tekrar Google'ı seçiyorum.
+Şimdi geri döneceğim.
+Kapatalım.
+Eskisini kapatalım.
+Şimdi tekrar giriyorum.
+İşte Atıl Samancıoğlu.
+1, 2, 3, 4, 5, 6 yolla diyorum.
+Ve bakın bu sefer sanırsam oldu.
+502 verdi.
+Ama galiba gitti.
+Tekrar bir deneyebilirsiniz.
+İşte 1, 2, 3, 4, 5, 6 bir şey yollayabilirsiniz.
+Süper 502 veriyor ama sanırsam çalışıyor.
+Geri dönüp kaleye bir bakalım.
+Ve bakın ilk dinlediğimiz yerde gördüğünüz gibi.
+Şeyleri alıyoruz artık bilgileri almaya başladık.
+Atıl Samancıoğlu 1, 2, 3, 1, 2, 3 iki kerede de gelmiş.
+İkisinde de almış.
+Şu kırmızıyla yazılı yerlerde siz de görebiliyorsunuz.
+Ve bunu şu F7, D7 ile başlayan ya da neyle sizde başlıyorsa onu vererek becerdik.
+Bu sefer.
+IP adresinde çalışmadı.
+Bunda çalıştı.
+Olsun sonuçta e-mail'i, password'ı almayı başardık.
+Gerçekten çalışıyor mu?
+Yüzde yüz emin olmak için.
+Kontrol C yapıp ya da bunu kapatıp bir de Twitter ile deneyebilirsiniz.
+Çünkü burada aldık ama bir sürü de sorun çıktı alana kadar.
+Bir tekrar deneyeceğim.
+Hepsinden bir çıkacağım.
+Engrock hala çalışıyor.
+Bir şey değiştirmeme gerek kalmayacak zaten.
+Bir diyeceğim, iki diyeceğim, üç diyeceğim.
+Yine en başa döndüm.
+Şimdi buraya yine aynı şekilde şunu vereceğim.
+Engrock adresini bu sefer 3 diyeceğim.
+Twitter'ı seçeceğim.
+Bakalım gerçekten Twitter'dan da aynı bir adresini.
+Yine bir de 2 diyeceğim.
+Şimdi bu adresi de 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Twitter'ı seçeceğim.
+Bakalım gerçekten Twitter'dan da aynı bir adresini.
+Şimdi bu adresi de 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Şimdi bu adresi de 3 diyeceğim.
+Şimdi bu adresi de 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Twitter'ı seçeceğim.
+Bakalım gerçekten Twitter'dan da aynı bir adresini.
+Tekrar tıklıyorum linki.
+Bu sefer Twitter giriş ekranı açıldı.
+Yine Atıl Samancıoğlu diyorum kullanacağını ve bir parola veriyorum uydurma.
+Yine 502 verdi.
+Tamam sorun yok.
+Ama bakın buraya geldiğimizde tekrar Atıl Samancıoğlu 1-2-3-4-5-6'ı gördük.
+Süper demek ki çalışıyor.
+Bu adresi de 3 diyeceğim.
+Şimdi bu adresi de 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Bu sefer 3 diyeceğim.
+Şimdi bu
+adresi de 3 diyeceğim.
+web sunucuda yaptığımız yani Instagram tarafında yaptığımız örnek çok daha garantili.
+Hani daha garantili, daha inandırıcı bir örnek.
+Fakat bu aracın da kullanımı sizden çok sorulduğu için göstermek istedim.
+Bu araç da böyle kullanılıyor. Engrock'la da bu şekilde deneyebilirsiniz.
+Ama çalışmazsa ben olsam bunun üstünde hiç vakit kaybetmem.
+Çünkü dediğim gibi hani
+çok özellikle siber güvenlik uzmanı için, olmak için çok önemli bir araç değil.
+Fakat yine de hani kafanızın bir kenarında bulunması
+iyi olabilir diye
+buraya ekledik. Umarım siz de memnun kalmışsınızdır.

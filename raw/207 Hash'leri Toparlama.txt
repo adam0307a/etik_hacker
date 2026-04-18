@@ -1,0 +1,58 @@
+Arkadaşlar merhaba. Şimdi öncelikle bu bölümde bir hekleme yaptınız. Yani bir sisteme girdiğinizde hash'lerini alabilirsiniz. Onu göstereceğim.
+Bunu biraz genel kültür olsun diye gösteriyorum. Yani birebir yapmanıza gerek yok. Kendiniz burada not da alabilirsiniz.
+Fakat bilmeniz gereken tabii ki konular. Bunu gösterirken Metasploitable üstünden ve Kali Linux üstünden göstereceğim arkadaşlar.
+Metasploitable'ı daha önce hekleyeceğimiz için tek tek yine nmap'tir. Efendime söyleyeyim. Nmap'ten açığı bulduk. Exploit neydi?
+Ayrıştırdık vs. O işlere girmeyeceğim. Ama zaten bunları biliyorsunuz. Eğer sistem heklemesi bölümünü izlemeden buraya geldiyseniz tabii ki bu konuda zorluk yaşayabilirsiniz.
+O sebeple orayı izlemenizi tavsiye ederim. Şu anda Metasploitable'ım çalışıyor.
+Ve bakalım Metasploitable'ı burada. Bir giriş yapayım da MSF admin ile. IP adresini buradan alalım. Şimdi Net Discover'dır falan uğraşmayalım.
+Ifconfig çalıştırıyorum. 10.0.2.10 arkadaşlar. Siz de kendi IP adresinizi bulabilirsiniz. Buradan deneyelim 10.0.2.10. Ping'leyebiliyor muyuz? Ping'leyebiliyoruz. Süper.
+Şimdi dediğim gibi şey kısmında hekleme kısmında çok vakit kaybetmeyeceğim. Hemen Metasploitable açıyorum MSF konsolla ve işe girmeye çalışacağım arkadaşlar.
+Esas ilgilendiğimiz kısmı hash'leri nasıl alacağımız kısım. O sebeple Metasploitable açıp hemen işe girişebilirsiniz. Burada öğrendiğimiz bilgiler Windows için de geçerli olacak bu arada.
+Yani hackledikten sonraki kısmı. Şimdi şöyle bir clear yapalım. Metasploitable'da aslında bir Java sunucu açığı da var. Bunu görmemiştik.
+Bir farklı bir açığı da görmüş oluruz arkadaşlar. O sebeple onun üstünden gideceğim. Diyorum ki use exploit veya use multi.
+Exploit multi tabii ki. Multi misc ve Java RMI Server. Şimdi Java RMI Server açığı var Metasploitable'da. Bunu biliyoruz.
+Neden biliyoruz dersek tabi ki nmap'ten vesaire yapılan birçok enumerationdan sonra bu ortaya çıkıyor. Bunu bildikten sonra arkadaşlar hacklemesi çok kolay exploit'unu buluyoruz ve Metasploit sayesinde bağlantımızı kurabiliyoruz.
+Dediğim gibi bunu zaten çok fazla kez yaptık ve CTF çözerken de sadece bu işlemi yapacaksınız. Bu eğitim bittikten sonra belki işte diğer eğitimleri de alırsanız onlar da bittikten sonra.
+O sebeple biz şuan buna değil parola kırmaya odaklanacağız. Burada show payloads deyip bir payloadları gösterelim. Bunlardan herhangi birini deneyebiliriz arkadaşlar.
+Reverse HTTP çok yaptık. Hadi bir de reverse TCP yapalım. Set payload Java meterpreter reverse TCP dedim. Show options dersem bu payloadun optionlarını yani değiştirebileceğimiz seçeneklerini bize gösteriyordu hatırlarsanız.
+Show options diyorum. Gördüğünüz gibi lokal tarafa benim IP adresimi ve gerekli portları falan koymuş. Bizim koymamız gereken remote host yani Metasploitable'ın IP adresi.
+Set our host 10.0.2.10 diyorum arkadaşlar. Hatırlarsanız bu şekildeydi ve aslında şu anda hazırız. Clear diyelim exploit diyelim şu anda Metasploitable'ı hacklemiş olmamız gerekiyor ve gördüğünüz gibi session açıldı.
+Enter'a basayım. Şu an meterpreter'a giremiyoruz gibi. Bir şeyler geldi bakalım. Session'ımız duruyor mu? Session'a L yapıyorum. Evet Session'a L yapınca yani L yapınca session'ım duruyor. Session'a 1 yapıyorum. Session'a girdim süper.
+Şimdi bakalım bir şey çalıştırabiliyor muyuz? You name çalıştırayım dedim ama çalışmadım. LS çalıştırayım. Evet LS çalışıyor arkadaşlar şu anda görüyoruz. Metasploitable'ın içerisinde olduğumuzu.
+Şimdi bir yere hacklediniz. Bir Linux sistemi ya da Windows sistemi fark etmez. Session'u açtınız. Hashtar alabilmek için yapmanız gereken şey şu. Hashtump bakın bu şekilde.
+Hashtump çalıştırmanız arkadaşlar yeterli olabilir. Size hashtar almayı çalışacaktır. Ama gördüğünüz gibi ben çalıştırdığım halde bana hashtar vermedi. Hatta böyle bir komut yok diyor.
+Aslında böyle bir komut var. Peki böyle bir şey çıktı. Böyle bir durumla karşılaştınız. O zaman ne yapacaksınız? O zaman Run komutunu deneyeceğiz. Run Post Linux Gather Hashtump şu şekilde.
+Ne işe yarıyor arkadaşlar? Post hackledikten sonra Linux sistemi içerisinde Information Gathering yani daha fazla bilgi toplama işlemi yapacağımız ve bunun içerisinde de hashtump kullanacağımız bir skripti çalıştıracak.
+Enter'a bastığımda gördüğünüz gibi bu çalıştı. Windows da olsaydı aynısını yapacaktınız. Hashtump veya Hashtump çalışmadı mı? O zaman bunun bire bire aynısını yazacaktınız. Sadece Linux yerine Windows yazılacaktı.
+Süper. Şimdi mesela bunu aldık ne yapacağız? Bunların hepsini kaydedeceğiz arkadaşlar. Dediğim gibi bunu yapmanıza gerek yok. Ben zaten bu kaydettiklerimi sizinle paylaşacağım.
+Şunu kopy diyorum ve herhangi bir text dosyasının içerisine kaydedeceğim. Mesela yeni bir tab açayım. CD Downloads içerisine gideyim ve nano yapıp bir tane text dosyası oluşturacağım arkadaşlar.
+Nano mesela bu neydi? Metasploitable hash değil mi? My Metasploitable hash nokta txt. Yani herhangi bir aslında txt dosyası metin içeren dosya oluşturuyorum nanoeditor ile.
+Ve kopyaldıklarımı buraya yapıştırıyorum arkadaşlar. Başındaki bu artıları silmemiz gerekiyor. Hatta şu sonda bir tane şeyde varmış. Bir tane satır varmış.
+İşte buraya kaydettim ben zaten falan diyor herhalde. Bunu komple silelim ve gelelim diğerlerine. Bu başındaki artıların da silinmesi gerekiyor ki sadece doğru düzgün hashlerimiz olsun.
+Şimdi bakın burada bu arada hepsine bakacak olursanız. Ne var? Kullanıcı adı var. İşte msfadmin, root falan. Ondan sonra 1 yazıyor. Neydi 1? MD5. Yani bunun MD5 ile aslında şifrelendiğini hashlendiğini biliyoruz.
+Ctrl o yapıp enter'a basıyorum. Bütün yaptığım değişiklikler kaydediliyor. Ctrl x yapıyorum. Şu anda artık downloadsumda My Metasploitable hash txt diye bir dosya var.
+LS yaparsam görebiliriz. Şu bunu açarsam veya cat ile okutursam My Metasploitable hash.txt diye bunların orada kayıtlı olduğunu göreceğim. Süper.
+Bunu gördük. Clear yapalım. Şimdi My Metasploitable işimiz bitti. Veya şunu da düşünebilirsiniz. Hash dump hiç çalışmadı ama ben Linux'e girdim.
+Yani hackledim bir yeri. Sonuçta gezebiliyorum. Dostyaların içinde. Yani istesem belki etsyadavu, etsy password'u görebiliyorum.
+Öyle bir durumu yapalım. Metasploitable ile yapmayalım. Bunu kapayacağım. Kali ile yapalım ki. Kali'de 512 olduğu için, SHA-512 ile şifrelendiği için farklı bir şifrelenme şeyi de görmüş oluruz.
+Heçlenme algoritması da görmüş oluruz. Şuradan çıkalım. Clear diyorum. Neyden bahsediyorum? Şimdi cat, etsy password dediğimizde yani passwd dediğimizde ne görebiliyorduk arkadaşlar?
+Bizim sistemimizdeki tüm kullanıcıları. Ama aslında password olmasına rağmen parololar burada saklanmıyor. Nerede saklanıyor? Bakın buranın hash'ine bakacak olursak root var.
+2 nokta üst üste. Bundan sonra bir tane x yazıyor. Aslında burada olması lazım değil mi? Hash'in. Ama burada yok. Nerede? İşte o da başka bir dosyada. O da shadow içerisinde.
+Cat etsy shadow yaparsak eğer. Shadow'da da aynı aslında kullanıcıların şifrelerini görüyoruz. Yani hash'lenmiş halini görüyoruz paroloların. Bakın bu.
+Şimdi o yüzden aslında iki parça var. Bir etsy shadow, bir tane de etsy password. Bu ikisini birleştirip bir şifre haline getirmemiz gerekiyor.
+Hash dump da bunu yapmaya çalışıyor zaten. Bunu nasıl yaparız? Şöyle bir komut çalıştırmamız lazım. Bunu kalite çalıştıralım. Unshadow. Unshadow arkadaşlar.
+Şadow ne demek? Shadow gölgelemek veya gölge demek. Unshadow da gölgeyi kaldırmak. Unshadow deyip mesela etsy password yazarsak ve sonra da shadow file istiyor.
+Etsy shadow yazarsak bizim için gördüğünüz gibi her iki şeyi birleştiriyor. Her iki dosyayı birleştiriyor ve direkt root işte şu şekilde 6 yani ş512 ile şifrelenmiş ve şu şekilde hash'i burada diye karşımıza getiriyor.
+Kalite şimdi bin tane gördüğünüz gibi şey var arkadaşlar. Kullanıcı bir tek root alsak yeterli. Copy Selection diyorum. Yine biraz önce yaptığım işin aynısını yapacağım.
+Download'a gideceğim. Nano MyKaliHash.txt gibi herhangi bir yine text dosyası oluşturuyorum. Bunu da buraya yine yapıştıracağım arkadaşlar ve CTRL O, Enter, CTRL X yapacağım.
+Cat MyKaliHash.txt dediğimde bunun kaydedildiğini görüyorum. Süper. Şu anda elimde bir tane Kali hash'i var. Bir tane işte normal MD5 ile oluşturulmuş hash var. O da Metasploitable hash'i.
+Bir tane Windows hash'i koyacağım. Bunun için tek tek şimdi Windows'u hacklememize işte backdoor oluşturmamıza, Trojan yapmamıza falan gerek yok arkadaşlar. Ben size dosyayı vereceğim.
+Açıkçası internetten de oluşturabiliyorsunuz. Yani şuradan Google'a gidelim. Mesela neydi bizim yapmaya çalıştığımız şey? İşte NTLM vs LM Generator gibi.
+Yani neden böyle yapalım ki? NTLM vs LM Generator gibi bir şey dersek herhangi bir şey karşımıza çıkacaktır arkadaşlar. Mesela top2.com.
+Burada mesela herhangi bir şifre yazarsak bizim Windows şifremiz ne arkadaşlar? Sanal makinada kullandığımız mesela password.
+Şöyle yazıyoruz ya. Calculate hashes dediğimizde bizim için bu formatı verecektir. Bakın işte normalde de Windows'ta alacağımız hash dump bu.
+Bunu da kaydedebilirsiniz. Kali'ye falan yani direkt bu site Kali içerisinde girip oradan kaydedebilirsiniz. Tabi burada normalde şifrenin kendisi yazmıyor.
+Ne yazıyor? İşte kullanıcı adı neyse o yazıyor. Burada da kullanıcı grubu yazıyor. Mesela bunu kaydedip yapabilirsiniz.
+Ama yine diyorum bunların hiçbirini yapmasanız da olur. Ben sadece hani genel süreçte neye benziyor anlatmak istedim.
+Ben zaten şimdi size paylaşacağım bütün hepsini ve bunları tek tek kırmaya çalışacağız arkadaşlar. O sebeple buraya kadar geldiyseniz burada duralım.
+Bir sonraki dersimizde bunları kırma işlemine başlayalım.

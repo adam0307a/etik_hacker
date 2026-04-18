@@ -1,0 +1,15 @@
+Evet merhaba arkadaşlar şimdi bu bölümde
+bağlantı sonrası tarafa geçiyoruz yani bir hacker
+sizin avınızı hackledi, parolanızı kırdı ve
+sizinle aynı ana girdi. Şimdi bu hacker size nasıl
+saldırabilir? A içi saldırılar nelerdir?
+Ortadaki adam dediğimiz şey nedir? ARP saldırısı nedir?
+Bütün bunları göreceğiz ve hackerlar aynı
+a da ki kişilerin bilgileri nasıl çalabilir? Bunun üstünden
+pratiklerle tabi ki bizde aynı anda uygulayarak
+konuşacağız. Burada birden fazla araç göreceğiz
+man in the middle framework'u better kept dediğimiz araçları
+göreceğiz ve hepsini uygulamalı olarak kendimiz
+test edeceğiz. Tabi ki kendimizi bu saldırılardan
+nasıl koruruz bununla ilgili de tabi ki fikrimiz olacak.
+Eğer şimdi hazırsanız hemen başlayalım.

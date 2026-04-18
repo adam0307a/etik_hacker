@@ -1,0 +1,6 @@
+Arkadaşlar merhaba. Bu bölümümüzde Shoden dediğimiz bilgi toplama aracını ya da arama motorunu nasıl kullanırız? Bunu göreceğiz.
+Bu arama motoru sayesinde internet üzerinden birçok servise ulaşabiliyoruz.
+Örneğin web kameralarına, IoT cihazlara, insanların güvenlik açıkları barındırdığı ve yanlışlıkla, farklı ayarlarla internete açtığı servislere nasıl edişebildiğimizi,
+hackerların bunu kullanarak nasıl güvenlik kameralarını heckleyebileceğini kolaylıkla hepimiz öğreneceğiz.
+O yüzden bilgi toplamak ve bunları kendimize nasıl uyarlarız, nasıl kendimizi bunlardan koruruz bunun üstüne bir bölüm olacak.
+Ama keyif alacağınızı düşünüyorum. Eğer hazırsanız hemen başlayalım.

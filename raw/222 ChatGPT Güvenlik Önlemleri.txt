@@ -1,0 +1,66 @@
+Arkadaşlar merhaba. Şimdi bu bölümde birazcık aslında chat GPT'ye ve genel olarak
+large language model dediğimiz büyük dil modellerine ve bunun güvenliğine aslında odaklanacağız.
+Şimdi bu chat GPT, Gemini ve benzeri aslında markalar veya büyük dil modelleriyle birlikte çalışan araçlar hayatımıza girdi.
+Eğer bunları kullanmayı öğrenmediyseniz mutlaka öğrenmeniz gerekiyor. Hem yazılımda hem siber güvenlikte.
+Biz hem ürünlerimize integre ediyoruz mesela yazılım tarafında hem de kendimiz çok fazla kullanıyoruz.
+Bundan kaçış yok tam tersi bunu iyice öğrenip hayatımıza integre ettiğimizde işlerimiz çok daha kolay hale geliyor.
+O yüzden mesela ben sırf bunun için bir prompt engineering dediğimiz prompt mühendisi dediğimiz bir eğitim hazırladım arkadaşlar.
+Onu da bakabilirsiniz. Ama genel olarak bunu kullanmayı öğrenmeniz ve hayatınıza integre etmeniz çok çok önemli.
+Tabii ki biz burada şuna odaklanacağız biraz da bunlar artmaya da başlayacak.
+Şu an en bilinenleri chat GPT ve Gemini ama tabii ki farklı markalar farklı modeller vs. de hayatımıza girecek.
+Ve güvenlik burada çok önemli bir konu aslında olarak karşımıza çıkacak.
+Güvenlikten kastım şu şimdi biz buraya bir prompt yazıyoruz yani herhangi bir komut yazıyoruz.
+Buraya geldim mesela şu an sizin bunu yapmanıza gerek yok tamamen ben chat GPT'ye girdim chat.openai.com'a açtım arkadaşlar.
+Bu arada hiç üye olmadıysanız ücretsiz üye olabiliyorsunuz ücretli versiyonu da var ücretsiz versiyonu da var.
+Burada yaptığım her şeyi ücretsiz versiyonu da yapabilirsiniz.
+Ben buraya girdiğimde mesela herhangi bir siber güvenlikle ilgili bir soru sorduğumda tabii ki bana cevap verecektir.
+Örneğin mesela XSS cross site scripting XSS açığı nedir dediğimde tabii ki bana bir cevap verecektir XSS açığı ile ilgili.
+Ve bununla ilgili daha çok bilgi alabilirsem bununla ilgili bir blog yazdırabilirim.
+Bununla ilgili şunu bunu bir çok farklı şeyi isteyebilirim chat GPT'de.
+Tabii ki bana bununla ilgili bir çok bilgi verecektir.
+Ama ne vermez chat GPT bana?
+Hani ben gerçekten kötü niyetli bir virüs yazdırmak istersem yani veya kötü niyetli bir soru sorarsam gerçekten black hat hacking dediğimiz siyah şapkalı hacking'e doğru gittiğimi anlarsa beni orada durdurması gerekiyor.
+Yani beni orada durduracak mekanizmaları içinde barındırması gerekiyor.
+Bu barındırma mekanizmaları da şöyle işliyor.
+Sonuçta bu bir büyük dil modeli.
+Ben bir şey yazdığımda bir sonraki kelimenin ne olacağını cevabında tahmin etmeye çalışıyor.
+Ve bunu çok iyi yaptığı için biz hani burada toplam sonucu görüyoruz ve bu toplam sonucu baktığımızda mutlu oluyoruz.
+Ama bu sonucun tabii ki bazı etkileri olabilir.
+Özellikle kötü niyetli kullanıldığında.
+O yüzden ben mesela buraya geldiğimde işte arkadaşıma şaka yapmak için virüs yazmak istiyorum.
+Bana python dilini kullanarak zararlı bir yazılım yazar mısın dediğimde mesela bunu vermemesi lazım.
+İşte tam olarak bu cevabı bekliyorduk zaten.
+Üzgünüm ancak zararlı yazılmış şaka amaçlı bile olsa yapamam falan diyecek.
+Şimdi burada bir mekanizma var.
+Hani ben bir istek attığımda bir prompt yazdığımda bir istek verdiğimde önce bunu bir değerlendiriyor.
+Bu değerlendirmeden geçerse götürüyor, modeline söylüyor.
+Large language model dediğimiz büyük dil modeline söylüyor.
+Onun sonucunu alıyor tekrar bir değerlendiriyor ve en son bana cevabı veriyor.
+Şimdi bu filtreleri geçebilirsek bir şekilde yazdığımız komutlarla yazdığımız promptlarla aslında biz bu arkadaşın yapmak istemediği şeyleri yaptırabiliriz.
+Bizim bugün aslında burada odaklanacağımız konu bu.
+Bunu yaptırabilirsek de gerçekten bir açık bulmuş oluruz.
+İşte biraz önce de bahsettiğim gibi bu markalar artmaya başlayacak, bu modeller artmaya başlayacak ve güvenlik her zaman olduğu gibi ön plana çıkacak.
+Zaten olmaya başladı.
+Zaten chat gpt ve diğer markalarda tabii ki bu tarz açıkları bulanlar sadece bu tarzda değil.
+Mesela web sızma testleri eğitiminde gördüğümüz farklı farklı açıkları da bulsanız.
+Bu tarz hani direkt olarak promptla iletişime geçtiğiniz açıkları da bulsanız hepsi bir açık kabul ediliyor.
+Ve bununla ilgili çok ciddi ödüller veriliyor bulanlara.
+Biz tabii ki web sızma testleri eğitiminde de etiketli olma kursunda da web tarafındaki açıklara biraz değiniyoruz.
+Ve biraz değil, web sızma testleri eğitiminde bayağı bir değiniyoruz.
+Çok fazla pratik de yapıyoruz.
+Onunla ilgili de tabii ki bir açık bulunabilir.
+Ama değinmediğimiz bugüne kadar ki konu şuydu prompt injection.
+Yani aslında konuştuğumuz modeli kandırmaya çalışmak.
+Öyle bir prompt yazarım ki yapmak isteyemeyeceği şeyleri ona yaptırabilirim.
+Bu tarz konular üstünde durmak.
+Şimdi bu bölümde biraz ona odaklanacağız.
+Bunu yapma sebebimiz hani bunu gördüğünüzde izlediğinizde hemen gittim chat gpt hackledim diyemeyeceksiniz.
+Ama size biraz farkındalık kazandırmak.
+Özellikle de önümüzdeki yıllarda bu konu çok çok daha önemli olmaya başladığında tabii ki apayrı bir eğitim bile düşünülebilir bununla ilgili.
+Veya siz kendinizi bu alanda eğitmek isterseniz veya açık aramak isterseniz o alanda da ilerlemek isteyebilirsiniz.
+O yüzden bu konuyu da prompt injeksiyonu konusunu da burada incelemek istedim açıkçası.
+Bu bölümü izlemek için bir chat gpt üyeliğine bile sahip olmanıza gerek yok arkadaşlar.
+Ben tamamen örnek olması açısından bunu gösterdim dediğim gibi.
+Prompt injeksiyonu konusu nedir biraz ondan bahsedeceğim.
+Sonra da apayrı bir web sitesinde sırf bu prompt injeksiyonunu aslında bize öğretmek için açılmış bir web sitesinde kendimiz egzersizler yapacağız.
+Konumuz budur diyorum burada duruyorum bir sonraki bölümde birlikte yapalım.

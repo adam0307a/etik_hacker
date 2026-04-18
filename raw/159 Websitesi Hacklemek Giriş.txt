@@ -1,0 +1,6 @@
+Arkadaşlar merhaba. Bu bölümde web sitelerini artık web hackerlar nasıl hackler buna giriş yapıyoruz.
+Ama her şeyden önce web siteleri ile ilgili bilgi toplamayı göreceğiz.
+Nedir, nasıl bakılır, nelere bakılır ve bunlar ne işimize yarayacak biraz bunun üstünde konuşacağız.
+Tabii ki bilgi toplamayı geçtikten sonra diğer bölümlerde hackleme bölümüne geleceğiz.
+Ama bilgi toplamak her zaman en önemli aslında adımlardan bir tanesi olduğu için buradan başlıyoruz.
+Eğer şimdi hazırsanız hemen başlayalım.

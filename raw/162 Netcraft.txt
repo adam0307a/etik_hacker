@@ -1,0 +1,97 @@
+Şimdi bilgi toplamaya devam edelim arkadaşlar.
+Maltigo kullanarak tabii ki birçok bilgiyi elde ettik.
+Fakat online birçok kullanabileceğimiz araç var.
+Yani internet üzerinden çalışan araçlar var.
+Bir bunları takip etmeye çalışalım.
+Örneğin Google'a gidip website information gathering yazacağım.
+Yani web sitelerle ilgili, web siteleriyle ilgili bilgi toplama yazacağım.
+Ve bana bir sürü sonuç çıkaracak tabii ki.
+İlk sonucu açıyorum arkadaşlar.
+Bakalım ne gibi burada araçlar mevcut.
+Bu aslında bir tane blog gibi bir şey sanırsam.
+Fakat bizim için bazı web siteleri önermiş.
+Güzel de önerilerde bulunmuş.
+Netcraft gibi, You Get Signal gibi işimize yarayabilecek bazı araçlar önermiş bize.
+Biz de bu arkadaşın önerdiği listeyi takip edelim bakalım.
+Ve tabii ki bunu da üstüne birkaç tane araç daha koyup öğrenmeye çalışalım.
+Bilgi toplamaya çalışalım web siteleri hakkında.
+Netcraft ne işe yarıyor?
+Yine web sitesi hakkında bize detaylı bir bilgi sağlıyor arkadaşlar.
+Ve bu web sitesini zaten detaylı bilgileri Maltigo'da toplamıştık ama
+Burada bulamadığımızda bazı bilgileri bulabileceğiz.
+Aynı zamanda online çalışan bir araç bu.
+Yani internet üzerinden direkt buraya girip neymiş web sitesi toolbar.netcraft.com site report diye bir yer.
+Buraya sadece bir URL'e girmemiz yeterli.
+Ve buraya örneğin travelersgifts.com'u yine girelim.
+Ve enter'a basalım.
+Yani bir tool yüklemiyoruz, framework yüklemiyoruz.
+Direkt internet'tan birçok bilgiyi elde edebileceğimiz bu tarz siteler de mevcut.
+Ve bunlar çok işimize yarayacak.
+Bakalım ne gibi bilgiler veriyor.
+Öncelikle sitenin IP adresini verdi bize.
+Bu sefer bakın go-dedi.com'u verdi. Go-dedi'den registre edilmiş web sitesi.
+Ne işimize yarayacak diyebilirsiniz ama go-dedi admini gibi mail atabiliriz mesela.
+Bu web sitesinin sahibine.
+Diyebiliriz ki bana şu, şu, şu siteye tıkla.
+Oradan bife alırız.
+Oradan injekte ederiz.
+Ve bilgisayara hackleriz.
+Vesaire, vesaire.
+Hosting history zaten bir tek go-dedi'den elde edilmiş.
+Bakın Apache ve Linux kullanılıyor.
+Önemli bilgiler bunlar.
+Burada bir güvenlik değerlendirmesi yapılmış.
+Risk rating, riski düşük gözüküyor.
+Bir üzerinden, yani 10 üzerinden bir gözüküyor.
+Demek ki çok fazla vulnerability, çok fazla açık bulabileceğimiz bir web sitesi değil bu.
+Burada web tracker'ları görüyoruz.
+İşte hangi web tracker'ları gitmiş, bu siteyi linklemiş daha önce.
+Gezmiş, crawl etmiş vesaire.
+Onları görüyoruz.
+Sitede kullanılan teknolojik.
+Sitede kullanılan teknolojiler.
+Aslında çok önemli bir bilgi.
+Neden?
+İşte mesela PHP kullanılıyormuş.
+PHP Enabled diyor.
+Ben bu siteye bir kod injekte edebilecek bir duruma gelirse.
+Yani bu siteye bir kod yollayacağım.
+O da çalıştıracak.
+O zaman demek ki PHP kodu yollamam lazım.
+Bu kodu yollayıp ne yapabilirim?
+İşte bütün bilgilerini ele geçirebilirim.
+O siteye bana kendime admin account'u yaratmaya çalışabilirim falan filan.
+Bunların nasıl yapıldığını göreceğiz bu arada.
+Şu anda bilgi toplama kısmındayız.
+Daha bir hacking bir şey yapmıyoruz ama.
+Burada söylemek istediğim nokta.
+Eğer ben böyle bir şans elde edebilirsem.
+PHP dilini anlayan bir web sitesiyle muhatabım.
+Onu biliyorum en azından.
+Client-side JavaScript kullanıyormuş.
+Güzel.
+Ondan sonra burada bazı diğer teknolojileri görüyoruz.
+WordPress.
+WordPress'i zaten bulmuştuk.
+Ama WordPress ile bir bloğu varmış herhalde web sitesinin.
+E-commerce daha önce görmemiştik.
+Gerçi web sitesine girsek e-commerce sitesi olduğu belli ama.
+WooCommerce kullandığını görüyoruz burada.
+Sadece WordPress'in değil.
+WooCommerce'de neredeyse WordPress modülü.
+Ama çok büyük bir modül.
+WooCommerce'ın kendi açıklarını arayabiliriz.
+RSS kullanıyormuş.
+Ondan sonra HTTP diyor.
+HTTPS'i yok herhalde.
+HTML'i var vs. vs.
+Şu anda birçok yararlı bilgi elde ettik.
+Bunun için çok daha fazla bir şey yapmadık arkadaşlar.
+Sadece Netcraft'a girdik.
+Ve hedef web sitemizin URL'sini girdik.
+Bizim için bütün bu bilgileri getirdi.
+Bunları bir kenara not alarak.
+Bundan sonra yine saldırı stratejimizde kullanmak üzere.
+Rafa kaldırabiliriz.
+Şimdi burada duralım.
+Şimdi dersde diğer önerilen araçlar üstünden devam edelim.

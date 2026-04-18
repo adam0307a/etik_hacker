@@ -1,0 +1,45 @@
+Evet şimdi diğer konularımıza diğer online tool'larımıza geçelim arkadaşlar.
+Yine bu arkadaşın makalesi üstünden devam ediyorum.
+You Get Signal diye bir web sitesi öneriyor bize.
+Bakalım bu ne işe yarıyormuş.
+Bu aslında aynı IP'yi kullanan diğer web sitesleri nedir?
+Onu çıkartıyor.
+Bu ne demek?
+Bir web server'ın da, bir sunucu da birden fazla web sitesi saklanabiliyor arkadaşlar.
+Ve bu web siteslerin aslında hepsi aynı yerde duruyor.
+Bu tabii ki bizim için bir fırsat.
+Nasıl olduğunu göstereyim.
+Yine aynı web sitesi örneği üstünden gidelim.
+Travelersgifts.com
+Çek diyelim bakalım ne gibi bir sonuç alacağız.
+Bu sonuç, bu yapılan işleme reverse IP deniyor.
+Yani web sitesinden IP'ye değil IP'den diğer web sitelerine gidiyoruz.
+Şu anda bu web server üzerinde aynı sunucuyu kullanan birçok web sitesi bulduk.
+Şimdi bu ne işimize yarayacak?
+Travelersgifts'in risk değerlendirmesi neydi?
+Demin Netcraft'da görmüştük.
+1'di yani 10 üzerinden 1.
+Muhtemelen eğer biz bu admin'i mi kandıramazsak çok kolay hackleyebileceğimiz bir web sitesi değil.
+Yani açık barındırmıyor içinde.
+Ama aynı sunucu da bir sürü web sitesi var.
+Eğer ben gidip bu web sitelerinden birini hacklemeyi becerirsem.
+Belki de çok saçma sapan kurulmuş web siteleri de olabilir.
+O halde ne yapabilirim?
+Ben hacklediğimde web sitesinin bulunduğu bilgisayara sonuçta erişim sağlayacağım.
+Eğer düzgün işimi yaparsam ve şansım yaver giderse diğer bütün web sitelerine de erişim sağlayabilirim.
+Yani bunlardan herhangi birini hacklemek bana Travelersgifts.com'a da erişim verecektir.
+Böylece Travelersgifts.com'u hacklemeden onun dosyalarına erişebileceğim.
+Onun içindeki saklanmış kredi kartlarını, kullanıcı adlarını vesaire her şeyi bulabileceğim.
+Ve bu sebeple aslında Travelersgifts.com çok güvenli olsa da diğer web siteleri güvenli olmaz ise Travelersgifts.com da çok güvenli diyemeyiz arkadaşlar.
+Buna reverse IP diyoruz.
+Bu yöntem çok işe yarayabiliyor.
+Dediğim gibi her zaman web sitelerinde ve sunucularda güvenlik açığı bulmak kolay olmuyor.
+Fakat aynı web sitesinde burada 35 tane domain kullanıldığı için aynı web serverunda bunların herhangi birinde açık olma ihtimali yüksek.
+Burada tabii ki iyi bir hacker buradaki tek tek bütün web sitelerini deneyip örneğini hepsini netcraft'a yazıp onunla ilgili bilgileri almaya çalışabilirdi.
+Tabii ki başka yöntemlerde kullanacağız.
+Vulnerability'leri açıkları ararken sadece netcraft'dır, multigodur değil başka yöntemlerde de gireceğiz.
+Eğer iznimiz varsa mesela nmap kullanabiliriz ve gerçekten nmap'te açık olan portlardan tutun onların versiyonuna kadar bilgilere elde edebildiğimiz bir sistemde hatırlıyorsanız.
+O sebeple bunlardan herhangi birini mesela nmap'e tabi tutup açık var mı bakabiliriz.
+Diğer bir yöntem bu web sitesini kullanmaktan öte yougetsignal.com'u kullanmaktan öte ip adresini bulmak ve Bing'e gitmek arkadaşlar.
+Bing.com'da şöyle bir arama yapabiliyorsunuz ip yazıp iki nokta üst üste koyup istediğiniz ip adresini yazarsanız yine aynı şekilde yougetsignal'ın bize verdiği gibi o ip adresi üzerinde kayıtlı tüm web sitelerini görebilirsiniz.
+Tabii ki bu dan kurtulmanın bir yolu var kendinize ait kendi web sitenize ait bir web serveru elde ederseniz o zaman işte gerçekten güvenli bir web sitesi kurabiliyorsunuz.

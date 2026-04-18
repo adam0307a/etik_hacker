@@ -1,0 +1,98 @@
+Arkadaşlar biraz önceki derste artık arama limitimiz bittiği için başka bir hesap açtım.
+Şoden'den size bunu gösterebilmek için farklı bir email kullandım.
+Çünkü birazdan şu API key'e ihtiyacımız olacak.
+Siz de kendi hesabınızdaki API key kullanabilirsiniz.
+Hatırlıyorsanız buraya demin yani Şoden'de zaten ilk başta da bu hesabı açıp buraya gelmiştik.
+Buradaki my account'a tıklayarak gelebiliyorsunuz.
+Şimdi benim göstermek istediğim şey command line interface dediğimiz.
+Gerçekten terminalden kullanmak istersek ne yapmamız gerektiği.
+Buraya nasıl ulaşabilirsiniz? Burası dokumentasyonu bu arada.
+Açmanıza gerek yok da yine de nasıl ulaşıldığını göstereyim arkadaşlar.
+Tabii ki sitede değişiklik vesaire de yapabilirler sonradan.
+Ama en azından aklınızda olsun nasıl yapıldı.
+Şimdi şuradan normal Şoden IO'ya gidelim.
+Ve burada bir yerlerde ürünlerin olduğu bir sayfa olması gerekiyor arkadaşlar.
+Mesela şurada VWall var şu anda. Hepsini görüntü ile ona basarsam.
+Şoden'in bütün servisleri çıkacaktır.
+Burada da Şoden CLI dediğimiz yani command line interface dediğimiz dokumentasyon var.
+Dediğim gibi burayı bulmanıza veya açmanıza gerek yok.
+Sadece ben örnek amaçlı bunu gösteriyorum.
+Şimdi bunu biraz daha zoomlayayım şuradan.
+Şöyle siz daha rahat görebilirsiniz.
+Ve şuradan tekrar açayım arkadaşlar.
+Gördüğünüz gibi yüklemeyi anlatıyor.
+Diyor ki yüklemek için Easy Install Şoden'i çalıştırabilirsiniz diyor.
+Sonra Şoden Init deyip biraz önce gösterdiğim API key kullanarak başlatabilirsiniz servisi diyor.
+Şimdi Kali Linux'de Easy Install çalışmayacaktır diye düşünüyorum.
+Şuraya gelelim bir Kali Linux'u açalım.
+Şöyle gelip zoom in yapayım. Daha iyi görün arkadaşlar.
+Şunu da kapatalım.
+Şimdi Easy Install diye zaten şu şekilde yaparsanız gördüğünüz gibi command not found diyor.
+Bu diğer Linux sistemlerinde çalışabilir.
+Biz Kali'de bunu yüklerken pip install şoden olarak yükleyebiliyoruz.
+Bakın pip install şoden ve enter'a basıyoruz.
+Bu bizim için şoden kütüphanelerini vesaire indirecektir.
+Ve gördüğünüz gibi successful installed diye bir yazı çıkınca olay bitecektir.
+Eğer bir şekilde olmazsa önceden apt-get update çalıştırıp sonra pip install çalıştırmanızı tavsiye ederim.
+Benim için bir sorun çıkmadı şimdilik.
+Şimdi bunu çalıştırdıktan sonra bakalım bir clear çalıştıralım.
+Şoden diye yazıp enter'a basarsak bakalım bir şeyler olacak mı?
+Evet gördüğünüz gibi oldu arkadaşlar.
+Bana kullanımını gösterdi.
+Kullanımını başlatabilmek için
+Dökümantasyon'da yazdığı gibi init yazmamız gerekiyor.
+Şoden init şeklinde.
+Ve init yazdıktan sonra bir boşluk bırakıp
+hesabımızdaki şu API key'i alıp kopyalayıp diğer tarafa yapıştırmanız gerekiyor.
+Buraya gelip yapıştırıp enter'a basabilirsiniz.
+Bu şodeni gördüğünüz gibi başlatacaktır.
+Burada aslında diğer tarafta yaptığımız işlemleri komut satırından yapıyoruz.
+Bence buradan yapmak daha kolay.
+Yani operadan gelip yani herhangi bir browserda gelip istediğinizi aratabiliyorsunuz.
+Ama bazen gerçekten çok fazla sorgu yapılması vesaire gerekebiliyor.
+O yüzden terminali tercih eden siber güvenlik uzmanları olabiliyor.
+Burada gördüğünüz gibi hepsinin tek tek ne işe yaradığını anlatıyor arkadaşlar.
+Örneğin işte sonuçları download etmek için download komutunu kullanabiliyormuşuz.
+Veya host bilgilerini almak için herhangi bir IP'nin host bilgilerini almak için host'u kullanabiliyormuşuz.
+En çok da bu kullanır arkadaşlar.
+Burada bir tane örnek IP adresi de vermiş.
+Biz de bunu kullanalım isterseniz.
+Hem herhalde bunu kullanmanın bir sıkıncası yoktur yasal anlamda diye düşünüyorum.
+Burada örnek verdikleri için buraya gelelim ve şoden host yazıp istediğimiz IP adresini buraya yapıştıralım.
+Yapıştırdıktan sonra enter'a basarsınız.
+Eğer şoden sizin için bir sorgu atacaktır ve bu IP adresinin bir şey var mı?
+Kendi nedeni ona bilgileri var mı?
+Onu getirmeye çalışacaktır.
+Şu anda bu IP'ye sanırsam ulaşılamıyor.
+Bir ping atalım.
+Bakalım ping'i dönecek mi?
+Evet ping'e de dönmüyor.
+Belki o IP bitmiştir.
+Biz Google'u ping'lemeye çalışalım.
+İnternetimiz var mı?
+Var arkadaşlar.
+Gördüğünüz gibi internetimiz var.
+Bu IP'ye de bir sorun var.
+Başka IP'yi deneyelim arkadaşlar.
+Şimdi unicornitems.com'u ping'leyelim.
+Bu benim kendi web sitem olduğu için.
+Bunu şoden sorgusu yapmamızda sorun yok.
+Şoden host diyorum ve şuradaki mesela 107, 180, 51, 21 IP'sini kopyalıyorum ve buraya yapıştırıyorum.
+Siz de herhangi bir IP adresi ile bu sorgu yapabilirsiniz ve gördüğünüz gibi bana birçok sonuç çıkartıyor.
+İçerisinde çalıştırılan servisler, TCP çalıştırılıyormuş.
+MySQL çalıştırılıyormuş.
+Biraz daha yukarı doğru çıkarsak.
+Bakalım 143 açıkmış.
+21, 22 her şey de açıkmış.
+Maşallah.
+İçerisinde bazı vulnerabilities'ler olduğunu söylüyor.
+GoDaddy de host ettiğimi söylüyor.
+Siz de bunun en mapten bir farkı yok da dediğim gibi şodan çalıştırırken komut satırından çalışmak zorunda kalırsanız aynı şekilde benim burada yaptığım gibi bu işlemleri yapabilirsiniz.
+Şodan help yazarsanız arkadaşlar yine en başta verdiği komutları size verecektir.
+Şodan kısmı böyleydi.
+Umarım merak edenler için merakları giderilmiştir.
+Buradan kendiniz boş zamanlarınızda sorgular yapıp bunu daha iyi anlamaya çalışabilirsiniz.
+Kendi web caminiz bir şeyiniz varsa servis çalıştırdığınız burada tagleniyor mu bir açık var mı insanlar buraya gelip benim cihazımı hackleyebilir mi diye kontrol edebilirsiniz.
+Böylece daha güvenli bir internet yaşamı sürebilirsiniz.
+Umarım bu bölümden de memnun kalmışsınızdır arkadaşlar.
+Bir sonraki bölümde görüşmek üzere.

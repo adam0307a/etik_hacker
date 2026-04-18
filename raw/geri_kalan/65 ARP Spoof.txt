@@ -1,0 +1,131 @@
+Evet şimdi Better Cap'imiz açık.
+Better Cap'imle HAT dediğimde hangi modüllerin olduğunu gördüm.
+Şimdi ilk göreceğimiz modülün ismi, kullanacağımız modülün ismi Net.Probe.
+Net.Probe arkadaşlar ve Net.Recon aslında şu ikisi.
+Bu ikisi arkadaşlar A'ı problayan, A'ı dürten, A'a istekler atan ve o A'ı haritalamaya olanak tanıyan modüllerimiz.
+Böylelikle Net.Discover veya Nmap'i çalıştırmadan direkt buranın içerisinde de bunları alabiliyoruz.
+Herhangi bir modül kullanırken öncelikle mesela Help.Net.Probe yazabiliriz.
+Help.Net.Probe, Help.Net.Synif, Help.Net.Supuv falan neyse artık modülün adını yazarsak Help'ten sonra direkt o module ait dokumentasyonu gösterir bize.
+O modüle nasıl çalıştıracağımızı başta gösterir.
+Sonra da o modüle ilgili değiştirebileceğimiz parametreleri gösterir.
+Bu modüle baktığımızda çalıştırmak genel olarak neredeyse hepsinde aynı.
+Net.Probe on yaparsak açılıyor, off yaparsak kapanıyor.
+Ve bakın diyor ki on yaparsan işte arka planda ben network'ın ağın içerisindeki bütün hostları tek tek dürtmeye başlayacağım diyor.
+Burada da ayarları gözüküyor.
+Açıkçası bunun ayarları için herhangi bir şey değiştirmemize gerek yok.
+Direkt olarak Net.Probe'u açıp bir deneyebiliriz.
+Net.Probe, daha doğrusu Net.Probe, boşluk on yazdığımda şu anda bir dürtmeye başladı.
+Ve bakın dürtmeye başladığı gibi yani istekleri atıp hani işte mesela broadcast'leri, ARP broadcast'leri vs. yapmaya başladığı gibi.
+10.0.2.6'yı buldu ve daha da güzel burada bilgisayar ismini vs. de getiriyor.
+Bakın MS Edge Win 10 diyor.
+Yani buradan hani tabii ki bilgisayarın ismi şu anda Windows 10 olduğunu çok belli ediyor ama genel olarak mesela telefonlarda da.
+Atus, iPhone, Zainaps falan filan gibi çıktığı için hani telefon mu bilgisayar mı ve benzeri durumları algılamak daha kolay olabilir.
+Çünkü gerçekte yaptığımız bir wireless pen testinde, sızma testinde yani sağda solda hangi telefon, hangi bilgisayarın bağlı olduğu bilgisi bizde olmadığında hangi cihaza saldırdığımızı da anlayamıyoruz.
+Ama en azından buradan bir ipucu getirebiliriz diye düşünüyorum.
+Şimdi hep tekrar çalıştırıp, hep yazıp enter'a basarsam.
+Bakın prob açtığımda recon yani işte reconnaissance'dan geliyor bu.
+Yani bilgi toplamaktan geliyor. Bu modül de kendi kendine çalıştı.
+Şimdi zaten bizim sızma testlerimizin şeyine bakacak olursak, genel olarak yapısına bakacak olursak işte bilgi toplama,
+bu topladığımız bilgilerde bir açık var mı, o açığı sömürebilir miyiz, sömürürsek sonra ne yapmalıyız ve benzeri gibi yollar izlememiz gerekiyor.
+O yüzden de şu anda bilgi topluyoruz. Bu topladığımız bilgileri istediğimiz zaman görüntüleyebiliyoruz aslında.
+Bir help.net.recon'a da bakalım.
+Gördüğünüz gibi help.net.recon dediğimde recon modülü kendi kendine çalışmıştı zaten.
+Ama neler var içerisinde onlara da bakabiliyoruz.
+Örneğin net.recon on veya off yapmak dışında net.clear yaparsak şu ana kadar topladığı bütün bilgileri temizliyor.
+net.show yaparsak topladığı bilgileri bize gösteriyor.
+Yani istediğimiz zaman net.show yapıp aynı burada net.discover veya nmap'te aldığımız gibi bir özet halinde bilgileri alabiliyoruz.
+Ve bakın burada 10.0.2.6'nın MAC adresini ve bunun Windows makine olduğunu çok bariz bir şekilde görebiliyoruz.
+O yüzden de arkadaşlar bunları da hatırlarsanız 10.0.2.15 benim kendi bilgisayarım.
+Bu ikisi de VirtualBox'ın kendi çalıştırdığı servisler.
+Ve bu da Windows'umuz. Siz de IP adresleri tabii ki farklı olacaktır.
+Denk gelebilir aynı şekilde ama farklı da olabilir.
+Fark etmez siz de kendi IP adresinizi zaten bildiğinize göre diğerlerini de çıkarım yapabilirsiniz diye düşünüyorum.
+Zaten şu anda bile işe yaramaya başladı.
+Peki gelelim ARP saldırısına.
+Şimdi help diye çalıştırdığımda bakın net.probu net.recon'u gördük.
+Yukarı doğru çıkarsam ARP.spoof'un da burada olduğunu görüyoruz.
+Nasıl bir yapacağız bilmiyoruz diyelim.
+Tabii ki help,arp.spoof çalıştırarak yine ARP.spoof'un değiştirilebilecek özelliklerini ve açmayı kapamayı görüyoruz.
+Mesela ARP.spoof 10 dersek direkt çalıştırıyor.
+Ama bir de burada ARP.ben diye bir şey varmış.
+Bu banlamaktan geliyor aslında.
+Bu ne işe yarıyor?
+Bakın karşı tarafı banlıyorum diyor.
+Yani aslında bir deauthentication bir dos saldırısı.
+Yani bizim ta işte ilk wireless kartımızı denerken yaptığımız deauthentication saldırısı vardı ya.
+Onu bununla da yapabiliyoruz.
+Yani bettercap sadece bir ARP.spoof'in aracı değil.
+Genel olarak wireless sızma testi yaparken,kablosuz ağlara girmeye çalışırken veya onun içerisinde,
+ağ içerisinde bir saldırı yaparken kullanabileceğimiz büyük bir araç.
+Ama tabii ki biz bunu zaten daha önce de yapmayı görmüştük.
+Farklı farklı airplay ve benzeri araçlarla bunu gerçekleştirmiştik.
+Bizim şu anda burayı öğrenmemiz gerekiyor.
+Burada da bakacağımız ilk şey ARP.spoof 10.
+Fakat ARP.spoof'da aşağıda çıkan parametreler de bizim ilgimizi çekecektir.
+Neden? Çünkü birincisi bakın hedef var.
+Hani hangi IP'ye yapacağımızı bunu söylemedik.
+Sonuçta Windows'un IP'sini bulduk ama bir sürü IP'ye olabilirdi.
+İkincisi burada farklı araçlar,farklı özellikler de var.
+Bunları bir okuyup anlamamız gerekiyor.
+Şimdi ARP.spoof full duplex önemli bir parametre.
+Şimdi bu buraya okuyacak olursak eğer İngilizce konsunda bir sıkıntınız yoksa
+siz de zaten net bir şekilde anlarsınız ama ben açıklayayım.
+Full duplex şu demek. Eğer bu doğruysa hem modeme hem de hedefe bu kandırma işini yapıyor.
+Zaten bizim yaptığımız tanımda böyleydi değil mi? Bu şekilde olması lazım.
+Ama default olarak false geliyormuş.Bunu bizim true'ya çevirmemiz lazım.
+Yani evet böyle yap dememiz lazım.
+Peki bunu neden yapıyor olabilir? Çünkü şöyle bir durum var.
+Bazen modemlerin içerisinde veya firewall'larda falan korumalar olabiliyor.
+Ve bu korumalar bu saldırıları anlayabiliyor.
+Şimdi özellikle de modemi kandırmaya çalışırken anlayabiliyor ve bizi bloklayabiliyor.
+Bu ev ve restoran bilmem ne oralarda kafelerde olacak bir şey değil.
+Genelde bu oradaki korumalar başarısız olur.
+Ama büyük şirketlerde firewall'ların olduğu yerlerde vesaire bu yakalanabilir.
+O yüzden de bunu şöyle yapmışlar.
+Burada sadece hedefi kandırıyorsunuz modemi kandırmıyorsunuz.
+Eğer bu false giderse false giderse peki o ne işe yarıyor?
+Yani hedefi kandırdık modemi kandıramadık.
+Bu sefer hedefin sadece attığı istekleri görebiliyoruz.
+Yani hedefe dönen cevapları göremiyoruz internetten.
+O da tek yönlü bir ARP saldırısı oluyor.
+Bu bizim için yeterli değil.
+Ama bazen de tek yapabileceğiniz tek şey bu oluyor açıkçası.
+Saldırı bu oluyor.
+Ama böyle bir durumla karşılaşırsanız tabi ki bunu false olarak da deneyebilirsiniz.
+Ama biz şimdi bunu true'ya çevireceğiz.
+Aşağı doğru indiğimizde ARP spoof internal'a baktığımızda bu hani internal ne demek iç.
+İç A'la ilgili.
+Eğer bu doğruysa buraya baktığımızda
+kompütürlerin yani bilgisayarların kendi içerisindeki network'u da açıkçası şey olacakmış.
+Ne denir ona spoof edilecekmiş kandırılacakmış.
+Eğer false olursa sadece dış A'a giden gelen cevaplarla ilgili sıkıntıları
+daha doğrusu bağlantıları spoof edecekmişiz.
+Bunu true da tutabiliriz false da tutabiliriz arkadaşlar.
+Yani A içerisindeki bağlantılar çok şey değil bizim için.
+Her halükarda true'ya çevireceğim bunu da.
+Bir öyle deneyelim bakalım.
+Skip restore buraya bakalım.
+Targets ARP cache won't be restored when spoofing is stopped.
+Şimdi bunu eğer true yaparsak
+Biz bağlantıyı daha doğrusu saldırıyı durdurduğumuzda yani ARP spoofing saldırısını durdurduğumuzda
+tekrardan doğru olanları bildirmeyecek.
+Hani nasıl ARP spoof ile manuel yaparken onu doğru olanları bildiriyordu.
+Burada bunu yaparsak doğru olanları bildirmeyecek.
+Bence bunu değiştirmeye gerek yok arkadaşlar.
+O yüzden default ne geliyorsa bu şekilde bırakabiliriz.
+Burada da hedefleri giriyoruz.
+Tek bir hedef girmemize gerek yok.
+Virgülle ayırıp birden fazla bilgisayara aynı anda saldırı yapabiliriz.
+Ya da bilden fazla cihaza.
+Böylelikle mesela üç tane IP var.
+Hangisi olduğundan emin değilsiniz.
+Üçüne de aynı anda bu kandırma işlemini uygulayabilirsiniz.
+Burada da white list var.
+Bu white liste de koyduğunuz şeyler IP adresleri saldırıya uğramıyor hiçbir şekilde.
+Ne bileyim kendi bilgisayarınız kendi cihazınız bir şey vardır A'da.
+Onu white liste alırsınız.
+Böylelikle onlara saldırı yapılmaz.
+Şimdi burada ne işe yaradıklarını öğrendik.
+O yüzden burada duracağım.
+Bir sonraki dersimizde hemen bu ayarları nasıl değiştirildiğinde göreceğiz.
+Ve saldırımızı başlatacağız.

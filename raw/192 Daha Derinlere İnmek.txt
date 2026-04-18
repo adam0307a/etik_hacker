@@ -1,0 +1,61 @@
+Şimdi veri tabanı ismini artık biliyoruz arkadaşlar. Ovasp 10.
+Bu veri tabanımızın içinde olan table name'leri bulmaya çalışalım.
+Bunun da yine database, user, version gibi hazır kalıpları var.
+Genel olarak kullandığımız. Onları kullanacağız. Siz de bunları öğrenmiş olacaksınız.
+Şimdi 5 tane değer seçmiştik. Bir kopyalayım.
+Ve geliyorum yine burada textimin içine yapıştırayım arkadaşlar.
+Şu şekilde. Ne seçmiştik burada?
+Zaten 1 ve 5 bir şey vermiyordu bize. Bir değer vermiyordu.
+Onlar boş bir şekilde duruyordu.
+Biz sadece 2, 3 ve 4. stunlarımıza birer değer yazmıştık.
+Şimdi database'imizi öğrendik. User'ımızı öğrendik. Version'ımızı öğrendik.
+Ne istiyoruz? Account table name'i istiyoruz.
+Account'su bulmaya çalışıyoruz.
+Hata mesajıyla bulmuştuk ama her zaman hata mesajıyla karşımıza çıkmaz.
+O yüzden Ovasp 10 içindeki table name'leri öğrenmek istiyoruz.
+O yüzden table name yazıyorum. Arasında gördüğünüz gibi alt çizgi var.
+Table name.
+Ondan sonra user falan başka bir bilgiye ihtiyacım yok.
+O yüzden 3'e null yazıyorum. Yani boşluk demek. Nil demek.
+4'e de null yazıyorum. 1 ve 5 zaten bana bir sonuç döndürmüyor.
+O yüzden ona bir şey yazmıyorum.
+Nereden bulacağım bunu? From diyorum.
+Information alt çizgi schema.tables diye bir dosya var arkadaşlar.
+Bu information schema aslında siz veri tabanını oluşturduğunuzda otomatik olarak oluşan bir dosya.
+Bunun içinde bilgiler saklı.
+Şimdi Linux veri tabanını yani MySQL veri tabanını ve Linux server'ını kullandığını biliyoruz.
+O yüzden bunun olacağına iddiaya erebiliriz.
+Yani bu olacak diye düşünüp bir işlem yapabiliriz.
+O yüzden aynen bu kodu kopyalıyorum ve enter'a basıyorum.
+Bakalım ne elde edeceğiz.
+Gördüğünüz gibi yine kullanıcı adını falan verdi admin'den sonra ve benim sorgumun sonuçlarını yerine getirdi.
+Şimdi bu gördüğümüz her kayıt her user name denilen kayıt aslında bir table name.
+Table name.
+Şimdi character set, işte bu ne collections, columns, column privileges, key column usage bir sürü table name görüyoruz burada.
+Ve bunların hepsi de gerçekten veri tabanları içindeki isimler.
+Table isimleri, tablo isimleri.
+Fakat burada sadece Ovasp 10 içindekileri görmüyoruz.
+237 tane kayıt bulunmuş.
+Şimdi diğer web server'ımızda kayıtlı diğer veri tabanlarını da görüyoruz burada.
+Tabii çok fazla bilgi göz çıkarmaz.
+Bunların hepsini kaydedebiliriz ve ne güzel hani biz birini arıyorduk hepsini bulduk diyebiliriz.
+Eğer binlerce tablo bulursak bir şekilde binlerce tabloya ulaşırsak ve biz gerçekten bir tanesini istiyorsak yine filtreleyebiliriz.
+Neydi filtreleme kodumuz?
+Kodumuz ver.
+Ver dedikten sonra kendi veri tabanımızı belirtebiliriz.
+Ne diyeceğiz buna da?
+Table schema diyeceğiz arkadaşlar.
+Eşittir diyoruz ve yine tırnak işareti içinde Ovasp 10 yazıyoruz.
+Bu ne demek?
+Ovasp 10 veri tabanı içindeki table isimlerini bana göster demek.
+Şimdi burada yazdığım kodu bulayım ve hash işaretine kadar yani %23'e kadar olanları seçip sileyim ve yerine seçtiğim yeni kodu yapıştırayım.
+Enter'a basayım.
+Aşağı doğru gelirseniz aldığımız sonucu göreceksiniz.
+Accounts, Blocks Table, Capture Data gibi bunu hatırlıyorsanız zaten daha bölümün en başında Metasploit'un içine kendimiz girip bakmıştık.
+Neler var neler yok diye.
+İşte credit kartı falan hatta çekmiştik.
+Şimdi aynı sonuçları görüyoruz.
+Yani hiç bunları bilmeseydik eğer tamamen SQL injeksiyonlarını kullanarak bu bilgileri bu şekilde ele geçirebilirdik.
+Artık accounts'a kadar geldik.
+Bu sefer gerçekten ne Table name olduğunu biliyoruz.
+Şimdi devam edelim burada.

@@ -1,0 +1,113 @@
+Şimdi arkadaşlar BIF'i kullanmaya ve saldırılara geçmeden önce aklınıza şu soru gelebilir.
+Ya ben linki hdf'ye yolladım ama hdf nasıl yollayacağım?
+Tamam mail adresi yok.
+A dışı saldırı olsa belki hani daha mantıklı sonuçta birine saldıracaksınız işte email adresi var yollayabilirsiniz.
+Tamamen farklı bir ağadadır.
+Ama siz şu an aynı ağadaki adama bu saldırıyı yapıyorsunuz.
+Peki bu hdf nasıl yollayacaksınız ki bu linki nasıl tıklatacaksınız?
+Çok doğru bir aslında bakış açısı arkadaşlar.
+Peki böyle bir durumda ne yapılabilir?
+Şimdi işin güzelliği bu hook da bir javascript değil mi?
+Yani adama bizim bu web sitesine tıklatmadaki amacımız bu javascript kodunun zaten burada bir kere de olsa çalıştırılmış olması.
+Bunun için daha güzel bir yöntem var.
+Belki aklınıza gelmiş olabilir.
+Biz ne gördük arkadaşlar?
+Ortadaki adam saldırısında javascript enjeksiyonu yapmayı öğrendik değil mi?
+Aslında şu anda A içi saldırılarında bu web sitesini yapmamıza bile gerek yok.
+Bunu zaten biz better cap veya man in the middle framework ile adama enjekte edebiliriz.
+Ve böylece hiç haberi olmadan direkt biz adamı gelip şey bağlamış olabiliriz.
+Browsera bağlamış olabiliriz.
+Ve böylece aslında başka web sitelerine girmişken de istediğimiz saldırıları gerçekleştirebiliriz.
+Şimdi süper o zaman nasıl yapacağız?
+Bunu yapmayı zaten biliyorsunuz arkadaşlar şimdilik şunu küçültüyorum.
+Better cap kullanacağız bunun için daha önce de kullanmıştık zaten.
+O yüzden şunu da kapatayım ve buraya geleyim.
+Şimdi öncelikle bir better cap çalıştıralım.
+Better cap interface et0 diyorum.
+et0'u kullandığım için.
+Eğer ki vlan0 kullansaydım wlan o yazacaktım.
+Better cap'te ne yapıyorduk arkadaşlar?
+Hat dersek burada çalışan çalışmayan şeyleri görüyorduk.
+Hatta ondan sonra net.probe10 vs yazarak kendi modüllerimizi çalıştırabiliyorduk.
+Şimdi bunları yapmayacağız.
+Çünkü ben zaten bunların hepsini otomatik yapmak için bir tane caplet oluşturdum.
+Onu göstereceğim.
+Ama caplet neydi bir de ona bakalım.
+caplets.show yazarsak eğer bize kendi sistemimizde kayıtlı capletleri yani better cap ile birlikte çalıştırabileceğimiz hazır kodları ve skriptleri gösteriyordu.
+Daha önce biz hstshyjack capletini kullanmıştık.
+Bununla birlikte hd tps siteleri kırmıştık.
+Hsts'leri de kırmaya yeltenmiştik.
+Hatırlarsanız tabi ki eğer better cap izlemediyseniz o bölümleri atladıysanız şu an ne dediğimi anlamıyor olabilirsiniz.
+O yüzden geri dönüp izlemenizi tavsiye ederim.
+Fakat sizin sisteminizde bulunmayan beef custom diye bir caplet var şu anda.
+Bunu zaten sizinle paylaşacağım arkadaşlar ama ne olduğunu bakalım gösterelim.
+Bu dersin kaynaklar bölümünde bu beef custom cap'i bulabilirsiniz ve indirdikten sonra arkadaşlar biraz editlemeniz gerekiyor.
+Daha doğrusu sadece bir satırı.
+Şimdi bir açayım bunun ne olduğunu göstereyim.
+Bakın nerede duruyormuş.
+User share tamam mı better cap'e gidiyor gidelim.
+Better cap capletse gittik.
+Şimdi capletin altında daha önce hstshyjack ile uğraşmıştık.
+Şimdi ise benim hazır sizin için yazdığım bir beef custom caplet ile uğraşacağız.
+Burada iki tane şey görüyorsunuz bir beef custom cap bir de beef custom javascript.
+Size zip dosyasını koyduktan sonra direkt şu user share better cap capletin altına zip'ten çıkartıp bu klasörü koymanız yeterli olacak arkadaşlar.
+Tamam aynen buraya koyun.
+Ondan sonra şu şekilde açıyorum.
+Bakın size içeriğini göstereyim.
+Sizin bunu yapmanıza gerek yok.
+İçerik aslında şu ilk başladığında arpspoof full duplexi true yapıyor.
+Arpspoof targets'i 10.0.2.4 yapıyor.
+Yani windows hedefliyor.
+Tabii ki sizin windows ip'iniz neyse buraya onu yazmanız lazım.
+Hatta buraya not alalım.
+Şu şekilde not alabiliyoruz.
+Mesela change target ip diyorum not olarak dursun diye tamam mı şunu koyduğum için yorum satır bu arkadaşlar bu kod çalıştırılmayacak bir sıkıntı çıkmayacak.
+Sonra beef custom javascript kodunu çalıştır diyorum birazdan onu da göstereceğim proxy aç diyorum bir saniye bekle diyorum ve arpspoof'u artık başlat diyorum.
+Şimdi bunların hepsini aslında better cap açtıktan sonra da yapabiliriz.
+Fakat bu bizim için direkt standart chat diye yapmamıza olanak sağlayacak.
+Bunu kapattım şimdi gelelim burada sadece bu ip adresini değiştirmeniz ve sonra yes'e basmanız yeterli.
+Kendi ip'iniz değil windows ip'sini yazacaksınız unutmayın.
+Beef custom javascript açıyorum tamam mı?
+Burada da tek bir şey değiştireceksiniz.
+Burada şöyle bir şey var arkadaşlar şu yorum satırlarını da sileyim kafanızı karıştırmasın.
+İki tane fonksiyonumuz var tabi ki programla mı bilmiyorsanız bunlar çok yabancı geliyordur.
+Biri ilk açıldığında yapılacak işlemler biri de htp request yapıyoruz ya web sitesinden bir istek yapıyoruz.
+Web sitesine git şurayı getir diyoruz o da bize bir cevap veriyor yani response.
+Bu cevap aldığında yapılacak işler tamam mı?
+Şunu da sileyim bu da gereksiz cevap aldığımızda ise diyorum ki kodda şu kodu çalıştır kardeş huk.javascript kodunu al ve o browser'da çalıştır diyorum.
+Böylece karşı taraftaki adam hangi siteye giderse gitsin bu kod çalıştırılacak ve biz onu huka takacağız.
+Şimdi burada tek değiştirmeniz gereken bu ipi buraya da kendi ipinizi yani kali linux ipi bif nerede çalışıyorsa onu yazmanız lazım.
+Bunu zaten bif bize veriyordu hatırlarsanız şu kodu ben de aldım buraya yapıştırdım arkadaşlar sadece kendi ipinizi değiştirmeyi unutmayın.
+Şimdi bunu da kapatıyorum bakın şimdi caplet'ı nasıl çalıştıracağım bunu da kapatayım hatta.
+Şimdi buradan exit diyorum tamam mı?
+Better Cap'i baştan çalıştıracağım arkadaşlar nasıl çalıştıracağım?
+Better Cap e-face et0 diyorum sonra bir tane yine şu şekilde tire koyup caplet yazıyorum ve hangi caplet'ı çalıştıracağımı yazıyorum.
+Bakın çalıştıracağım caplet nerede duruyorsa benimki şurada duruyor user share better cap tamam mı?
+İşte caplet tek tek yazıyorum beef custom ve beef custom.cap sonuna kadar yazdım.
+Aslında demin ben size user share better cap caplet'in altına çıkartıp koyun klasörü dedim de hani bunu herhangi bir yere ruta falan da koysanız buraya nereye koyduysanız onu yazmanız yeterli olacaktır.
+Sonra enter'e basıyorum ve gördüğünüz gibi benim için tüm işlemleri şu anda yaptı.
+Şimdi gelelim Windows'umuza Windows'umda yine Chrome'u açıyorum ve geliyorum yine unicorn item'ıza gireyim.
+Şimdi burada HTTP siteye girmeniz önemli arkadaşlar çünkü HSTS hijack'i başlatmadım onu da tabiki başlatıp HTTPS sitelerde de deneyebilirsiniz.
+Sadece zaten HTTPS nasıl kırılır çok uzun öğrendik tartıştık hepsini uyguladık bir önceki men in the middle bölümünde tekrar üstüne gitmeye gerek yok.
+Şu anda o yüzden HTTP web sitelerinden birinde deneyebilirsiniz.
+Unicorn items nokta koma girdiğim şimdi gördüğünüz gibi internet çalışıyor farklı yerlere tıklayabiliyorum.
+Hatta my account'a vesaire de tıklayıp başka sayfalara da gideyim tamam mı bakın yükleniyor bir sorun yok.
+Şimdi Kali Linux'üme dönüyorum ve beef'imi açıyorum.
+Şimdi beef'i açtım ve gördüğünüz gibi online browser'larda tekrar 10.0.2.4'ü görüyorum.
+Eğer bu noktada bir hata alırsanız arkadaşlar veya bedirkepici bir şekilde çalışmazsa JavaScript injeksiyonunu yapmazsa belki men in the middle framework ile denemek isteyebilirsiniz.
+Aslında men in the middle framework ile bunu yapmak daha da kolay yani uzun uzun keplet oluşturmamıza JavaScript kodu yazmamıza vesaire bile gerek yok.
+Yani normalde biz men in the middle'ı nasıl çalıştırıyoruz işte eğer pspoof gateway yani modem ipsini belirtiyoruz hedef ipsini belirtiyoruz ve tabii ki interface'imizi belirtiyoruz.
+Sonuna iki tre injekt iki tre JavaScript URL diye eklerseniz hangi URL eklemenizi istediğinizi yani daha doğrusu injekte etmek istediğinizi bu şekilde yazabilirsiniz arkadaşlar.
+Bunu yazdıktan sonra aslında saldırı başarıyla gerçekleştirilecektir.
+Ama tabii ki artık daha önce açıkladığım sebeplerle yani men in the middle framework güncellenmediği için ve bedirkep şu anda daha güncel daha yenilenen bir framework olduğu için eğitimde bu şekilde gördük.
+Ama isterseniz ki işte men in the middle framework ile de deneyim ya da bu çalışmadı ne yapayım.
+Bununla deneyebilirsiniz.
+Ha tabii ortadaki adam olmanıza da gerek yok.
+Bif'i öğrenmek için Bif saldırılarını öğrenmek için aynı bir önceki bölümde yaptığımız gibi normalde linki yollayıp karşı tarafa tıklatmanız da yeterli olacaktır.
+Ama eğer çalıştıysa saldırınız şimdi hemen devam edelim.
+Daha önceden offline'e gittiğimizde yani bir önceki derste offline aldığımız için orada da gözüküyor.
+Ama şu anda online'da bunu net bir şekilde görüyoruz.
+Bu şekilde kendi yazdığım kaplıtı kullanarak arkadaşlar istediğiniz gibi bir JavaScript enjeksiyonu yapabiliyorsunuz.
+Şimdi burada duralım bir sonraki derste gerçekten Bif'i artık kullanmaya başlayalım.
+Bif enjeksiyonlarını öğrendik yönlerini.
+Bif ne işe yarıyor artık aksiyon da görelim.

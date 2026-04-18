@@ -1,0 +1,69 @@
+Arkadaşlar merhaba. Şimdi bu bölümümüzde kablosuz ağların parolalarını hackerler nasıl kırıyor ve ne gibi farklı önlemleri alabiliriz bunlar olmaması için ve kırarken nelere dikkat etmeliyiz vs. gibi bütün inceliklerin detaylarını, teorisini, pratini her şeyini konuşacağız.
+Şimdi başlamadan önce şunu bilmemizde fayda var. Bizim aslında wifi ağlarımızın işte internete bağlandığımız kablosuz ağlarımızın kullandığı bazı şifreleme yöntemleri var.
+Bu şifreleme yöntemlerine göre hareket edeceğimiz şeyler değişebilir.
+Örneğin, VEP ve VPA veya VPA2 isimli üç tane farklı algoritma üstünden aslında konuşacağız. Belki daha önceden görmüş olabilirsiniz işte özellikle VPA şu anda fazlasıyla kullanılıyor.
+Bunları nasıl kırarız ve bunları üstünden nasıl işlemler yaparız bunun üstünde konuşacağız. Öncelikle VEP'ten başlayacağız.
+Bu daha kolay kırılması daha kolay olan aynı zamanda çok güvenli olmayan bir algoritma bir şifreleme yöntemi takdir edersiniz ki o yüzden de çok da fazla kullanılmıyor şu anda dünyada.
+Peki neden o zaman hani kullanılmıyorsa niye bunu görüyoruz? Birincisi hala bazı yerlerde kullanılıyor. Özellikle Balkan ülkelerinde ve Asya'da ben farklı yerlerde gerçekten kullanıldığını gördüm.
+İkincisi bunu kırması kolay bunu öğrenirsek bize pratik verecek ve WPA ve WPA2'ye geçtiğimizde daha rahat hissedeceğiz kendimizi.
+Üçüncüsü de siber güvenlikle ilgili sınavlarda vesaire çıkabiliyor. O sebeple hani bunu da bilmemiz gerekiyor.
+Ama normalde büyük ihtimalle şu anda bağlı olduğunuz yerde çok büyük ihtimalle WPA ya da ikisini kullanıyor olacaksınız.
+O sebeple WP aslında pratik etmek için şifreleme yönteminizi değiştirmeniz gerekiyor.
+Ben kendi eva mı şu anda WP göre ayarladım. Nasıl yapıldığını size de göstereceğim.
+Pratik etmek isterseniz sizin de bunu yapmanız gerekir. Etmek zorunda değilsiniz. Tabii ki zipnot alabilirsiniz.
+Ama pratik etmek isteyenler için WP geçiş yapacağız. Ondan sonra da WP nasıl çalıştığı ile ilgili bazı bilgileri alacağız.
+Çünkü işte nasıl kıracağımızı da buradan zaten bileceğiz. Öncelikle şunu göstereyim şu an kendi bilgisayarımdayım.
+Windows Mac Linux fark etmez kendi bilgisayarınızda ne kullanıyorsanız herhangi bir tarayıcıyı açıp 192.168.11'e giderseniz eğer bu sizin modeminizin arayüzünü verir.
+Zaten hani daha önce de görmüştük mesela Net Network kullandığımızda işte IP adreslerimiz 10.0.2 gibi bir şeyle başlıyor.
+Veya direkt modeme bağlanırsak işte 192.168 ile başlıyor. Bu IP adresleri neye göre oluşuyor?
+Subnet nedir? IP adreslerin mantığı nedir? Hepsini bu arada ilerleyen bölümlerde göreceğiz.
+Ama şu an için iki tane temel farklığı görmüş olduk.
+Ve buralarda genelde sonu bir ile biten IP adresi modeme aittir.
+Yani 10.0.2.1 Net Network'da modeme aittir. E tabi orada modem diye bir şey yok aslında.
+Ama sanal bir ağ var. Yine de hani modem olarak kullanabiliriz o IP'yi. Bir sonraki bölümde göreceğiz.
+E aynı şekilde 192.168 ile başlayan IP'imizde de 1.1 bizim modemimize ait olacaktır.
+Ve bunu bir tarayıcıya yazarsak bizim arayüzümüzü verecektir.
+1.1 de olabilir, 0.1 de olabilir.
+Şimdi herkesin arayüzü farklı olacaktır. Çünkü herkesin kullandığı internet sağlayacağı, modem markası vesairesi hepsi farklı olacaktır.
+Örneğin ben Super Online kullanıyorum. Super Online için genelde kullanacağı da admin, password da Super Online şeklinde oluyor.
+Ama bunu değişmiş olabilir ya da böyle olmayabilir.
+Ya da sizde apayrı bir arayüz gözüküyor olabilir. Ama illa bir şifre ve paroloyla bağlanmanız gerekir.
+Eğer ki bilmiyorsanız şifre ve kullanacağı da parolonuzu internet sağlayacağınızı aramanız gerekiyor.
+Yani siz bu arayüzü nasıl gireceğim diye sormanız gerekiyor.
+Siz bu şifreyi, parolayı öğrendikten sonra login dediğinizde sizin için bir giriş yapacaktır.
+Buraya girdiğimizde normalde diğer insanlarla çok paylaşmamanız gereken bazı bilgiler çıkıyor burada.
+İşte IP adresi gibi. Burada çıkan IP adresi public IP'iniz oluyor.
+Yani 10.0.2 veya 192 gibi yerel ağa içerisinde bilgisayara atanmış bir IP adresi değil.
+Gerçekten kamuya açık IP adresi yani modeminizin IP adresi oluyor.
+Bununla ilgili farklılıkları da detaylarında dediğim gibi sonradan konuşacağız.
+Ama en azından şu anda bu adresi kimseyle paylaşmamanız gerektiğini söyleyebilirim.
+Ben de o yüzden blürlüyorum.
+Benim şu andaki gördüğüm arayüzde yapmam gereken şey home network'e gitmek, ev ağına gitmek.
+Burada bazı değişiklikler yapacağım.
+Ama sizin arayüzünüz tamamen farklı olabilir dediğim gibi.
+Çünkü bir ton modem markası var, bir ton internet sağlayıcı var.
+Belki sormak zorunda kalabilirsiniz internet sağlayıcınıza.
+Ya ben WPA kullanıyorum da web'e geçeceğim kısa bir süredir nereden yapacağım diye size göstereceklerdir.
+Eğer benimle aynı arayüze bir şekilde sahipseniz, Huawei'nin kinliği kullanıyorum ben.
+Burada VLAN settings yani kablosuz ağlar ayarları olan bir yer var ve bunun içerisinde de encryption yani şifreleme kısımları var.
+Burada bakın kendi modeminizin şeyini değiştirebiliyorsunuz ismini.
+Ben hani academic lab yapmıştım hatırlıyorsanız birkaç ders önce işte buradan yaptım.
+Ve burada encryption settings altında şu anda normalde işte WPA vs seçilirken ben geldim ve web'i seçtim.
+Yani bu güvensiz dediğim gibi kırılması kolay birazdan kıracağız beraber göreceğiz zaten.
+O yüzden bazı internet sağlayıcıları izin bile vermiyor hani kullanmayın kardeşim güvensiz işte diyor.
+Ama bu tarz testler için arada kullanabiliyoruz bir problem yok.
+Şimdi ben WEP'yi seçince burada da bir anahtar soruyor bize parolamızı soruyor.
+Ne olduğunu burada yazabiliyoruz. Örneğin ne yazmışım ben.
+Şu andaki şifrem A1 B2 C'miş.
+Bu yine güvensizliklerinden bir tanesi de işte mesela 64 bit şifreme seçersek şeyse yapıyor 5 karakterden fazla olamıyor.
+O yüzden 5 karakter yaptım ben.
+128 seçersek de en fazla 13 karakter olabiliyor.
+Şimdi 5 karakter yaptım 13 olsa da aynı şekilde kırılacak bu arada fark etmez.
+Nasıl kolay kırıldığını göreceğiz zaten birazdan.
+Ama en baştan bu ayarları yaptım ve save'e basıp kaydettim ki artık benim A'm web kullansın ve hakikaten de kendi bilgisayarımda işte bu A bağlanırken yeni girdiğim şifreyi parolayı vesaire girip öyle bağlanmak durumunda kaldım.
+Şimdi bunun çalışma mantığını anlayacağız ve nasıl kırıldığını anlayacağız.
+Sonra da zaten hemen uygulamaya geçeceğiz.
+Bundan sonra bu eğitim bittik.
+Yani bu bölümler bittikten sonra WP'ye geri getirmeyi unutmayın arkadaşlar ki güvensiz kalmasın ağanız.
+Zaten bu bölümün en sonunda da hani güvenlik önlemleriyle ilgili tekrardan konuşacağız.
+Ama şimdilik burada duralım hemen önümüzdeki derste WP nasıl çalışıyor onun üstünde konuşalım.

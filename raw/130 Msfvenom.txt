@@ -1,0 +1,102 @@
+Evet arkadaşlar gördüğünüz gibi şu anda Engrock çalışıyor.
+Bu terminalimi kapatmamam gerekiyor bu servisin çalışması için.
+Ctrlc yaparsam kapanacaktır ama bu sefer bilgi dinlemem duracaktır.
+Ve bir daha açtığımda buradaki port numaraları vs. değişecektir.
+O yüzden bu backdoor dinleme süreci boyunca bunun tabii ki açık durması gerekiyor.
+O yüzden burayı kapatmıyoruz.
+Ama ben yeni bir file newtap diyerek yeni bir terminal açıyorum.
+Şimdi bu terminalimde backdoor oluşturacağım.
+Tabii ki daha önce kullandığımız gibi Weal'ı kullanabiliriz.
+Fakat Weal dediğim gibi 2020 ortası itibariyle bazı kodları güncelledi.
+Ve bu tünel servislerini aslında kullandırtmıyor.
+Ya yanlışlıkla yaptılar bunu ya bilerek yaptılar.
+Ama sonuç olarak şu anda girip de oraya tünel servisinin IP adresini veremiyorsunuz.
+Bunun nasıl düzeltileceğini ben göstereceğim.
+Ama sonuçta kodları editleyeceğiz.
+Adamlar kodları bir daha değiştirebilir vs.
+Orada biraz zor bir işlem var.
+Aslında çok kolay bir işlem ama kodlamayla daha önce uğraşmadıysanız biraz kafa karıştırıcı bir işlem olabilir.
+O sebeple hem size bunu daha kolay bir şekilde yapabilmeniz için hem de yeni bir backdoor oluşturma aracını gösterebilmek için
+MSF Venom dediğimiz bir aracı kullanacağım.
+MSF Venom aynı MSF konsol gibi zaten burada Kalinux içerisinde hazır gelen bir araç.
+MSF Venom yazıp enter'a basarsak bizim için help'i gösterecektir bu şekilde.
+Şimdi clear yaptım.
+MSF Venom diyorum.
+MSF Venom'da böyle Weal gibi çok adalı şeyler yok.
+Sadece birkaç tane payload var ya daha doğrusu bir sürü payload var bir sürü seçenek var da.
+Öyle yüzlerce farklı programlama diliyle vesaire çıkmıyor.
+Payload'u seçiyorsunuz.
+Elhost, Elport seçiyorsunuz sizin için oluşturuyor.
+Birçok hacker aslında bunu tercih bile ediyor.
+Zira Weal gibi araçlara göre daha az yakalanabiliyor Windows makinalarda.
+O sebeple bu da yine testleriniz içerisinde olması gereken araçlardan bir tanesi.
+Nasıl kullanılıyor?
+Bir MSF Venom dedikten sonra dash p yani t-repe yapıyorsunuz payload'u belirtmek için.
+Payload'umuz neydi?
+Daha önce de görmüştük mesela Windows slash Meter Printer şu şekilde Meter Printer hani bizim aldığımız Session'ın adıydı hatırlarsanız.
+Sılaç işte reverse alt çizgi TCP mesela.
+Bunu yine aynı düzene takip ederek Android için bile oluşturabiliyoruz ki mobile etik hacker olma kursunda bunun da üstünde duruyoruz.
+Mesela Android, Meter Printer, Reverse TCP vesaire gibi şeyler yapabiliyoruz.
+Tabii ki o ayrı bir konu orada EGZ oluşturulmuyor başka şeyler oluşturuluyor.
+APK dediğimiz şeyler oluşturuluyor ama yine MSF Venom sadece Windows için değil diğer işletim sistemleri için de geçerli.
+Sadece onu söylemek istiyorum.
+Sonra architecture yani mimari yapıyı yazıyoruz ve x86 yazıyoruz.
+Bu hem 64 bit hem 32 bit de çalışabiliyor.
+Çoğu zaman hiçbir problem çıkarmıyor bize.
+O sebeple belirtmekte fayda var.
+Sonra platformu belirtmemiz gerekiyor.
+Payload'da Windows belirtmemize rağmen burada yine ayrıca Windows diye söylememiz önemli.
+Platformda iki tane t-re var gördüğünüz gibi.
+Büyük şeylerde iki t-re olur küçük şeylerde tek t-re olur parametrelerde.
+En azından MSF Venom için öyle.
+Sonra Lhost ve Lport'u gireceğiz.
+Şimdi normalde Wheel'da da yapacağız bunu da.
+Wheel'da girerken mesela Lhost'ta ne girmiştik?
+Normalde lokal IP'miz neyse mesela ifconfig yazdığımda ne çıkıyorsa onu girmiştik.
+Yani ben buraya geldiğimde ifconfig yazayım.
+Şu anda 10.0.2.4.
+Fakat artık buraya dediğim gibi public IP'yi girmem gerekiyor.
+Normalde Google'a What is my IP yazınca çıkan IP'yi de girebilirim.
+Eğer ki modemden bir yönlendirme yapacaksam.
+Ama burada ben tam olarak burada bana verilen IP'yi girmem gerekiyor.
+Başında TCP yazmadan 0.tcp.angrok.io.
+Bu zaten çok değişmez.
+En azından birkaç yıldır değişmiyor.
+Sizde de muhtemelen o şekilde gözükecektir ama yine kontrol etmenizde fayda var.
+0.tcp.angrok.io diyorum ve devam ediyorum.
+El portu girmem gerekiyor.
+Bu değişir her seferinde.
+O yüzden sizin kendinizinkini girmesi gerekiyor.
+Şu an bendeki 11.620.
+Buradakini girmiyorum.
+Buradakini giriyorum.
+Neden?
+Public sunucuya yönlendiriyoruz kendimize değil.
+11.620.
+11.620 olarak giriyorum.
+Ondan sonra formatının ne olacağını söylüyorum.
+Dash F ile egze diyorum.
+Windows için oluşturduğumuz için.
+En sonda da Tire O yapıp output yani en son çıktığı nereye kaydedeceğimizi söylüyorum.
+Kolaylık olması açısından slash root slash işte mesela root klasörün içerisinde yeni backdoor veya işte new backdoor.
+Backdoor nokta egze gibi bir isim verebiliriz.
+Entra bastığımızda bizim için bu oluşturulacaktır.
+Tabii ki siz olur da root olarak kullanmıyorsunuzdur.
+Root klasörünüz yoktur.
+Bu output'u root değil işte kali bilmem ne gibi yazabilirsiniz.
+Bu sadece nereye kaydedileceğini söylüyor.
+Ve bakın şu an bunu oluşturduktan sonra şunu kapatalım.
+Hatta artık bununla da işimiz bitti.
+Dökümantasyonu okuyabilirsiniz tabii ki kendi zamanınızda.
+Ama şu an bir şeyimiz yok.
+Burada root'a girecek olursam gördüğünüz gibi new backdoor nokta egze burada benim için oluşturuldu.
+Hatta ve hatta buna sağ tıklayıp cut deyip bunu alıp ben şu var ww html'in içine koyayım ki birazdan windows aktarırken kolaylık olsun.
+O yüzden buradan var w html içerisine giriyorum.
+Hatırlarsanız burada backdoor klasör açıp onun içerisine koymuştuk testlerimizi yaparken buradan windows aktarmak için tabi bu mail'e falan da atılabilir.
+Veya işte artık servis mervis çalıştırmayı öğrendik kendi apache server'ımızı internete açabiliriz ama gerek yok yani.
+Şu anda sonuçta bunları hep test amaçlı yapıyoruz.
+Gerçek bir saldırı da tabii ki bunu zipleyip miplayıp bir drop box'a bir mail'la yollamaya falan çalışmamız gerekiyor.
+Zira sosyal mühendislik bölümünde de bunları işliyoruz.
+Süper şimdi artık biz bunu şeyde oluşturduk yani backdoor'umuzu oluşturduk ve engrok'un bilgilerini verdik.
+Tek yapmamız gereken bunu dinlemek ve dinlerken de aslında dinledikten sonra da windows'da çalıştırıp çalışıp çalışmadığını kontrol etmek.
+Onu da bir sonraki dersimizle beraber yapalım.

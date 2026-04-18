@@ -1,0 +1,119 @@
+Evet arkadaşlar şimdi HSTS Hivejack Kaplıtı değiştirdik.
+Burada öncelikle yine BetterCAP'i baştan bir başlatıyorum.
+E-Face ET0 diyeceğim.
+Şimdi bu zaman kar yaptıklarımızı hatırlayalım.
+Help çalıştıralım.
+Bir kere Net.Probe'u çalıştırmamız gerekiyor.
+Net.Probe 10.
+Bunu çalıştırıyoruz.
+Sonra ARP Spoof'taki şeyleri değiştireceğiz.
+Help, ARP.Spoof diyorum.
+ARP Spoof içerisindeki her şeyi bir daha baştan yapıyorum.
+Set, ARP.Spoof.FullDuplex.
+Bunu true yapıyorum.
+Set, ARP.Spoof.Internal.
+Bunu true yapıyorum.
+Set, ARP.Spoof.Target.
+Bunu da 10.0.2.6 yapıyorum.
+Ve ARP.Spoof 10 yapıyorum.
+Sonra Net.Sniff miydi?
+Neydi bakalım?
+Help diyelim.
+Bakalım Net.Sniff.
+Net.Sniff'i 10 yapıyorum.
+En son Kaplıtı çalıştıracağım.
+Kaplıtı çalıştırmada hemen bir daha şu LS dediğimiz yerde şu an yeni koyduğumuz HSTS Hivejack Kaplıtı var.
+Onu tekrar bir nano ile açacağım.
+Sizin açmanıza gerek yok.
+Bir şey anlatmak için açıyorum.
+Bunun içerisinde arkadaşlar benim internetten indirdiğim şeyi gösteriyorum şu anda.
+Mantık şu şekilde.
+Bir, Target, iki Replacement.
+Yani hedefler ve bu hedefleri neyle replace?
+Neyi de değiştireceğimiz yazıyor.
+Yani buraya şu anda Twitter.com, Twitter.com, Twitter.com, Twitter.com
+Bunların da hani yıldız nokta diye koyduğu da sub domainler.
+Mesela mail.twitter.com, account.twitter.com falan varsa onlarda da işe yarasın diye bu şekilde konulmuş.
+İşte Facebook.com, Facebook.com, Apple.com, Apple.com falan filan diye gitmiş.
+Ve sonunda sağa doğru gidiyorum.
+Bir sürü farklı uzantı içinde bunları yapacağımız söylenmiş.
+D, G, R, N, L, I, N bütün ülkelerin ki tek tek eklenmiş neredeyse.
+Buraya bir şey eklemek isterseniz yani sonuna normalde.
+Direkt şu şekilde virgülü bırakıp mesela atilsamancıoglu.com koyup en aşağıda yine bir virgül koyup atilsamancıoglu.corn olarak değiştirebiliyorsunuz.
+Ve bunlar da artık saldırılara dahil edilmiş oluyor.
+Aynı sırada yapmanız gerekiyor.
+Hani bir Target yazıyorsunuz, bir Replacement, bir Target, bir Replacement, bir hedef, bir onun yerine ne koyacağımız.
+Geri kalanları değiştirmenize gerek yok arkadaşlar şu anda.
+En aşağıda yine DNS spoof da yapılacak yere de yine atilsamancıoglu.com yazabiliriz.
+Daha doğrusu cornu yazabiliriz.
+Onun dışında da bir şey değiştirmemize gerek yok.
+Yani bunu yazmayabiliriz bu arada hani nasıl çalışıyor onu göstermek için ben bunu yaptım.
+Aslında bu Kaplet dediğimiz işte bu komutları bu komutların aynısını biz şeyde de çalıştırabiliriz.
+Yani bettercap içerisinde de çalıştırabiliriz.
+İşte set, bilmem ne bilmem ne set, şunu şuna çevir set, şunu şuna çevir diye hepsini çalıştırıyor.
+Kaplet dediğimiz bu aslında.
+Control o, enter yapıyorum, Control x yapıp buradan çıkıyorum.
+Ve buraya geldiğimde artık hstshjk kaplet, hstshjk yazınca şu şekilde table tamamlayabiliriz.
+Bunu çalıştırabiliriz arkadaşlar.
+Bunu çalıştırdığımızda yine net nokta sınıf çalıştırmış mıydık bakayım?
+Aynen çalıştırmışız.
+Şimdi yine karşı tarafa saldırı yapılmış oldu.
+Bunları bir tekrar kapatayım.
+Microsoft Edge'de de deneyebiliriz, Chrome'da da deneyebiliriz, her ikisinde de deneyebiliriz.
+Hani gerçekten çalışıyor mu falan diye.
+Mesela Google'a gideyim Chrome'da.
+Burada da ne bileyim yine LinkedIn'e gitmeye çalışayım.
+Farklı farklı yerlere gidelim.
+Yine aynısı oldu yani evet, HTTPS'i kırdı ama garip grup çalışmaya başladı.
+Burada Google hiç açılmadı.
+Burada mesela kendi web siteme gitmeye çalışayım.
+Benim web sitesi düşüremeydi.
+Açtı doğru düzgün hiçbir şey yokmuş gibi.
+Twitter, Com'a gireyim.
+Farklı farklı birkaç yerde deneyeyim arkadaşlar.
+Ama hani gördüğünüz gibi mesela Hotmail, Hotmail'i de kırdı.
+HTTPS'i, HTTPS'e çevirdi.
+Ama bu böyle abuk sabuk çevirdi.
+Hani bir kişi buraya girdiğinde, buradan arayıp da kullanıcı adı parolasını bulup girmesi çok zor arkadaşa.
+O yüzden de hani çok güzel çalışmıyor kısacası.
+Ama şu anda en iyi alternatif bu.
+Better Cap ile yapabileceğimiz en iyi şey bu.
+Yani HTTPS kırmak konusuna geldiğimizde çok da fazla alternatifimiz yok açıkçası.
+Burada deneyim mesela Hotmail'ı bakalım.
+Farklı browserlarda farklı tepkiler de verebilir.
+Burada hiç açmadı mesela.
+Burada kendi web sitemi deneyim.
+Benim siteyi hiçbir şekilde şey yapamadı, düşüremedi.
+Gibi gibi.
+Yani bunları gösterme amacım dediğim gibi.
+Şimdi HTTPS, HTTPS farkını biliyorsunuz.
+ARP nedir biliyorsunuz.
+Man in the middle nedir biliyorsunuz.
+Better Cap nedir biliyorsunuz.
+Linux'i kullanmayı öğrendiniz.
+Wireshark kullanmayı öğrendiniz.
+Birçok farklı terimi öğrendiniz arkadaşlar.
+Bunların hepsi siber güvenli, kekirli kariyeri boyunca karşınıza çıkacak.
+Mülakatlarda karşınıza çıkacak.
+Bunlar bilmeniz gereken şeylerdi zaten.
+Bunu kıramadıysanız veya çalışmadıysa sıkıntı yok.
+Veya işte burada LinkedIn'e biri bir şey girdi ise
+Şöyle bu şifreyi alabildiyseniz, alamadıysanız sıkıntı yok.
+Ben açıkçası arada deniyorum.
+Hakikaten bazen çalışıyor.
+Yani LinkedIn'i de kırıyorsunuz, Altmail'i de kırıyorsunuz, bilmem ne.
+Bazen de çalışmıyor.
+Hani bu işte %100 şeyi yok maalesef.
+Çalışacak diye bir şey yok.
+Ama bizim de hacker olmak için veya siber güvenlik uzmanı olmak için %100 çalıştırmamıza gerek yok.
+Dediğim gibi bu bilgileri öğrenmemiz gerekli.
+Şimdi daha önemli konulara geçeceğiz buradan.
+Bundan sonra yapacağımız işlemlerin hepsi dış ağalarda da geçerli olacak bir kere.
+Ama tabii ki bir çok farklı sebep döntülü.
+Yine biz hani VirtualBox'ımızı, Net Network'ı, kendi oluşturduğumuz sanal ağaları kullanmaya devam edeceğiz.
+Ama dış ağalarda da geçerli saldırıları göreceğiz.
+Onlar mesela daha kritik arkadaşlar hani gerçek hayatta uygulama açısında.
+Bunlar da teoriyi öğrenme açısında çok daha kritik diye düşünebilirsiniz.
+Çok da uzatmayalım.
+Burada duracağım arkadaşlar.
+Bir sonraki bölümde devam edelim.

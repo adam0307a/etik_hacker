@@ -1,0 +1,70 @@
+Reflected XSS'i gördük.
+Şimdi bir de başka bir tip olan
+Stored XSS'e bakacağız.
+Ne der Stored?
+Depolanmış, saklanmış manasına geliyor.
+Burada artık XSS kodumuzu,
+JavaScript kodumuzu
+veri tabanına ya da web sitesinde herhangi bir yere
+saklayacağız arkadaşlar.
+Bu daha tehlikeli neden?
+Çünkü biz buraya sakladığımızda
+bu sayfanın için artık bunu embed ettiğimizde
+bu web sitesine giren, bu sayfaya tıklayan
+herkes bu kodu çalıştıracaktır.
+Tabii ki browser buna izin veriyorsa.
+Bir öncekinde biz linkimizi
+zorla tıklatmak durumunda kalıyorduk.
+Yani onu kandıracağız, o linke tıklayacak da
+gidecek de falan.
+Fakat burada eğer Stored XSS
+fırsatı bulabilirsek, bu sefer
+zaten web sitesine giren herkese
+otomatikman ulaşmış olacağız.
+Dediğim gibi bu daha ileri seviye, daha
+kullanışlı bir yöntem.
+Burada bir tane mesaj bordu var arkadaşlar.
+İsim var ve bir mesaj bırakıyoruz.
+Yani normal bir aslında sosyal asitesi gibi.
+James diyorum, message diyorum ve tıklıyorum.
+Ve buraya adını yazdırıyor.
+Aynı şekilde eğer
+geri gidip bir daha gelirsem bu mesajı görüyorum.
+O yüzden buraya kaydedilmiş. Yani çok primitif
+bir Facebook gibi düşün ve Twitter gibi bir
+mesaj paylaşıyor. Başka siteden
+kim hangi kullanıcı girerse girsin burada
+mesajları görüyor.
+Eğer bu web sitesinde bir
+Stored XSS açığı var ise
+ben gelip burada mesaj kısmına bir
+script yazabilirim her zaman denediğim gibi.
+O yüzden ne yapıyorum?
+Biraz önce yaptığım gibi
+script diyerek kendim kodu yazacağımı
+belirtiyorum. Tabii düzgün
+yazarsam script ve slash script
+diyerek kodu bitireceğim yeri de
+belirtiyorum. Aynı zamanda yine
+içeriye alert diyorum ve bir
+mesaj diyaloğu yayınlayacağım.
+Uyarı kutusu yayınlayacağım. I hack
+diyorum ve sign guestbook diyorum.
+Bunu dedikten sonra mesajım çıktı zaten daha önce de yapmıştık.
+Fakat esas önemli olan nokta
+şu ki ben bunu kapatırsam
+yani bu sayfada okeylerim ve
+başka bir sayfaya giderim, geri giderim.
+Bir daha geldiğimde veya başka bir kullanıcı da
+gelse sadece ben değil herhangi bir
+kişi tekrar bu sayfaya
+tıkladığında bu mesaj yine
+gözükecektir. Çünkü kod yine çalışacaktır.
+Artık kodu biz buraya store ettik,
+kaydettik, giren herkesi
+ilgilendirecek bir yöne, yönteme
+ulaşmış olduk. Şimdi burada
+duralım. Bir sonraki dersimizde gerçekten
+XSS'i kullanarak gerçek bir hacking
+nasıl yapılır? Biraz da onun üstünde
+duralım.

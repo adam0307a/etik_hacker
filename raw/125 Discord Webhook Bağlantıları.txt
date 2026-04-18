@@ -1,0 +1,97 @@
+Evet arkadaşlar şimdi bu sistem nasıl çalışıyor ondan bahsedeyim bu yazılan sistem.
+Şimdi bir kere bu kodu daha önceden github üstünden paylaşıyordum arkadaşlar ama github da
+hani ya bu etik olarak kullanılmaz diyerek kaldırdı.
+O yüzden buradan paylaşıyoruz.
+En son eğitim asistanımız Tuna kodu baştan yazdı.
+Ben de direk onu zipliyip koydum buraya.
+Ne var kodun içinde hemen bir göstereyim.
+Öncelikle girdiğimizde normal işte logolar ikonlar falan var.
+Bir de HTML sayfası var.
+Çok basit bir HTML sayfası var.
+Bunu sağa tıklayıp herhangi bir şeyle açabiliriz.
+Ya da en güzel şöyle yapabiliriz arkadaşlar daha kolay olsun diye.
+Yine hemen bir root olayım.
+cd slash var slash www slash html.
+Şuraya giderseniz eğer slash koymayı unutmayın başına.
+Bunun için de işte insta webhook klasörümüzün içine girebiliriz arkadaşlar.
+Ve ls dediğimizde işte logoları bilmem neleri görüyoruz.
+CSS de normal bu işte görünümün doğru düzgün görünmesi için fontlar nasıl olacak büyüklükler nasıl olacak logolar nasıl görünecek vesaire.
+O tarz işlemleri yapıyoruz.
+O yüzden CSS tarafına çok fazla girmiyorum.
+Yani bakmak isterseniz eğer nano style noktasıya sesleyebilirsiniz.
+Eğer web geliştirme bilginiz varsa frontend bilginiz varsa buradan bakabilirsiniz.
+Burada bir şey değiştirmemize gerek yok.
+Genel olarak işte formların bordırları yukarıdan aşağıdan ne kadar boşluk bırakacağı.
+Efendime söyleyeyim parola girileceği yerin fontu bilmem nesi hani bu tarz basit bir şeyleri görüyoruz burada.
+O yüzden bunlara herhangi bir değişiklik yapmamıza gerek yok.
+Ctrl X yapıp buradan çıkıyorum.
+Ama esas index HTML de neler oluyor ona bir bakalım.
+Şimdi nano index HTML dersem arkadaşlar normal bir HTML dosyamız var yani normal bir işte frontend internet sayfasının yapıldığı dosya var.
+Ve içinde standart HTML kodları var.
+Bu standart HTML kodlarında arkadaşlar çok büyük bir değişiklik yapmanıza gerek yok.
+Örneğin ne bileyim o sırada logo çalışmıyorsa mesela instagram logoyu şu web sitesinden alıyormuş.
+Genel olarak bu yıllardır duran bir şey yani ama siz açtığınızda mesela instagram logosu gözükmüyorsa instagram logosunun olduğu bir link bulup buraya koyabilirsiniz.
+Ama HTML ile daha önce çalışmadıysanız şu an hiçbir şey değiştirmenize gerek yok arkadaşlar tek bir şey değiştireceğiz yani.
+Bu arada bizim özellikle web sızma testleri eğitimimizde basit anlamda en azından bu tarz şeyleri çok rahat anlayabileceğiniz HTML ve CSS konularına giriyoruz.
+Biraz da javascript konularına giriyoruz.
+Hani bir web geliştirme eğitimi kadar olmasa da web sızma testlerini öğrenebilmek için giriyoruz.
+Başka zamanda o eğitimi aldıysanız bakarsınız.
+Şimdi bu formun daha doğrusu bu sayfanın en en altına iniyoruz.
+Şöyle mouse ile inebilirsiniz en alta gelin arkadaşlar.
+Çünkü buraların hepsi dediğim gibi şeyle ilgili tasarımla ilgili en altta bir tane script ile başlayan bir yer var.
+Bu script javascript kodu çalıştırıyor ve içerisinde tek bir adet javascript scriptu bulunuyor.
+Javascript kodu bulunuyor.
+Çok basit bu kodda ne yapıyor söyleyeyim.
+Send message diye bir fonksiyon.
+Siz yani kullanıcı giriş yaptığında kullanıcı adı ve parolasını girdiğinde internete bir istek yolluyor.
+Bu isteği biz bir adrese yollayacağız.
+Ve adrese yollarken yolladığımız isteğin detaylarına da bakacak olursak kullanıcının girdiği kullanıcı adını alıyor.
+Ve biraz da şuradan sağa doğru gidebilirsem kullanıcının kullanıcı adını alıyor.
+Burada bakın gördüğünüz gibi parametrelerde username alıyor.
+Sonrasında da kullanıcının girdiği şifreyi alıyor yani parolayı alıyor.
+Ve bu ikisini internette bizim söyleyeceğimiz bir adrese yolluyor.
+Böylelikle ben eğer bir adres oluşturabilirsem oraya istek gelecek ve bu gelen istekle ben bütün gelmiş bana şeyleri görebileceğim.
+Yani oraya girilen bütün parolaları ve kullanıcı adını görebileceğim.
+Sonra da kullanıcıyı gerçekten instagram.com'a yönlendiriyor.
+Yani kullanıcıya diyelim ki bu bir oltalama saldırısı.
+Bir mail attınız dediniz ki işte kullanıcı adını parola ver sana sonrasında biz şey vereceğiz.
+BlueTik vereceğiz, BlueBedge vereceğiz senin hesabını doğruluyoruz.
+Adam giriyor oraya şeyi sonra instagram.com'a yönleniyor.
+Zaten girdikten sonra geçmiş olsun kullanıcı adı ve parolasını çaldırmış oluyor yani.
+Kodun yaptığı tek şey bu yani 3-5 satır kod var burada çok basit bir şey.
+Peki nereye yollayacağız arkadaşlar?
+Bu isteği yani kullanıcı adı ve parolasını nereye yollayacağız?
+Onu da genelde hackerlar discord üzerinden yapıyor.
+O yüzden discord üzerinden yapmayı göstereceğim.
+Yani tek değiştireceğimiz yer aslında burada nano ile girdikten sonra şuradaki request.open yazan, post yazan ve sağında webhook yazan yer.
+Şurada webhook yazan yeri sileceğiz ve buraya bir adres gireceğiz.
+Bu webhook olayı şöyle çalışıyor arkadaşlar.
+Slack'te de olur, discord'da da olur.
+Discord daha çok kullanıldığı için bazen yasaklıyorlar ve o yüzden VPN'le vesaire girmeniz gerekebiliyor ama.
+Daha çok hani siber güvenlikçi kişiler discord'u kullanıyor o yüzden discord'u göstereceğim.
+Bizimde Academy Club discord kanalımız var biliyorsunuz belki zaten kullanıyorsunuzdur.
+Burada herhangi bir sunucu oluşturduğunuzda bunu gerçek sunucunuzda değil de herhangi bir test sunucusu oluşturup yapabilirsiniz arkadaşlar.
+Daha iyi olur hani yasaklanırsa falan.
+Ede server deyip sol taraftan yeni bir sunucu açacağım deyip işte arkadaşlarımla takılacağım deyip mesela herhangi bir test server'ı açabilirsiniz.
+Burada ben bir tane test server'ı açmıştım zaten bakın atıl test diye.
+Burada burada da bakın deneme var şu işe yarıyor.
+Mesela sunucu ayarlarına girerseniz eğer şuradan nerede sunucu ayarları sunucu ayarları server settings.
+Burada integrasyonlar vardır integrations.
+Burada webhook'lar vardır webhook'lar şu işe yarar işte mesela slack'i de discord'u da kendi sunucunuz kendi kanalınız varsa size bir adres oluşturur webhook'lar.
+Ve bu adrese başka bir platforma istek atmanızı sağlar.
+Bu tabi yasal şeyler için kullanılır ne bileyim mesela biz yazılım tarafında şey için kullanıyoruz.
+Kendi mesela yazılım ürünü çıkartıyoruz bir tane orada kullanıcı bir şey yaptığında mesela diyelim ki işte ticket oluşturdu yardım desteğe başvurdu desteğe başvurunca kullanıcı.
+Bizim slack'e otomatikman şey düşüyor işte kullanıcının biri ticket açtı yazılımcılardan biri gitsin baksın diye mesaj düşüyor.
+İşte o tarz işleri yapmanız için oluşturulmuş aslında.
+Ama hackerlar nasıl kullanıyor tabi hemen bunun cıvığını çıkartıp kötü amaçlı kullanabiliyorlar.
+Nasıl mesela integration'a tıkladınız webhook'a tıkladınız yeni bir webhook oluştur dediniz yeni bir webhook oluşturduğuna bakın hemen oluşuyor arkadaşlar yani şöyle bir şey yapmanıza gerek yok.
+Buradan daha önce de oluşturduklarım var bakın benim kopi ve bu ure le demeniz yeterli size bir ure le verecek bu ure leyi de gelip mesela işte zaten kimse yok ya sunucunun içinde general'a gelin yapıştırın mesela bir görün bakalım nasıl bir şeymiş işte böyle bir şey.
+Bu linke dışarıdan istek atılabiliyor bakın burada da daha önce denemişim ben şunu da sileyim kafayı karıştırmasın buraya dışarıdan istek atılabiliyor.
+Tek yapmamız gereken bunu almak arkadaşlar kopyalamak ve diğer tarafta utm'de daha doğrusu şeyde kalenin yükse burada şuraya postun yanına webhook yazıyordu ya oraya gelip bunu yapıştırmak eğer bilgisayarlarınız arasında copy paste'i desteklemiyorsa dediğim gibi en kötü o linki kendinize mail atın arkadaşlar gelin sonra buradan mailinize girin buradan copy paste yapın.
+Ama her halükarda o link aldığınızdan emin olun yani hani şuraya gelip sağa tıkladığınızda yapıştır dediğinizde arkadaşlar şöyle paste clip portu aynen bu linki böyle yapıştırmanız lazım ve yapıştırken dikkat edin şu şeyleri silmiyorum arkadaşlar tırnak işaretlerini silmiyorum sonunda parantez var noktalı virgül var bunları silmiyorum yani birebir şu an bende nasıl gözüküyorsa sizde de öyle gözükmesi lazım mesela post duruyor virgül var tırnak işareti
+ile başlıyor ve bu yazıyoruz sonra ve bu bitiyor yine tırnak işareti ile kapıyoruz parantez var noktalı virgül var o yüzden birebir aynısını koyduğunuza emin olun koyduktan sonra
+kontrol o yapıp entıra basabilirsiniz bu kaydedecektir kontrol x yaparsanız da buradan çıkacaktır ve bunu yaptıktan sonra arkadaşlar yine şu anda ve apaçıyı başlatmıştık gerçi de apaçı iki restart
+yapabilirsiniz çünkü kodu değiştirdik service apaçı tu restart yaparsanız arkadaşlar gelip buradan yine deneyebilirsiniz artık mesela 127 001 insta webhooka girdiğimizde bir refresh atarsınız sağa tıklayıp view page source derseniz eğer kaynak kodu görüntüleyebilirsiniz kaynak kodda şu şekilde birebir aynısını girdiğinize emin olun birebir aynısı derken sizin kendi webhookunuz olacak tabii ki ama benim de
+burada gözüküyor bakın gördüğünüz gibi artık mesela kullanıcı buraya geldiğinde işte diyelim ki şeyini giriyor parolasını kullanıcı adını giriyor atıl diyor parolaya da test 123 diyor mesela login derse beni alacak instagram koma yönlendirecek sanki hani gerçekten bir şeyler olmuş vesaire gibi halbuki arka tarafta discorda gidersem bakın hop atıl test 123 diye buraya düştü gördüğünüz gibi işte
+sistem böyle işliyor yani bunu canlıya aldığınızda kim girerse girsin hacker buradan şeyleri görüyor kullanıcı adı parolalarını görüyor peki hackerlar bunu nasıl yapıyor yani biz şu anda sonuçta kendi kalinüksümüzde bunu yapıyoruz kalinüksümüzde çalıştırıyoruz yani normal bir insan gidip 127 001 buraya girdiğinde tabii ki bunu görmeyecek yani bu bizim lokalimizde çalışıyor bunu canlıya alıyorlar arkadaşlar onda yapman bir çok yöntemi var
+ve onda bir sonraki derste tartışalım.

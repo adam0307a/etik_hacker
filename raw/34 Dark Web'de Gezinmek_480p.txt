@@ -1,0 +1,267 @@
+Evet arkadaşlar şimdi Tor Browser'ımızı açtık.
+Burada genelde DuckDuckGo ile
+Search etme yeri size gösterilir.
+Ama belki de burada ileride değiştirirler.
+Hani burası çıkmaz diye şunu göstereceğim.
+DuckDuckGo nedir? Öncelikle ona bakalım.
+DuckDuckGo aslında bir tane
+Search Engine arkadaşlar. Yani arama motoru
+bildiğiniz Google'ın aynısı aslında.
+Fakat daha
+kendisinin farklı sağladığı
+imkanlar var. DuckDuckGo.com'a giderek
+buna girebiliyorsunuz arkadaşlar.
+Nedir bu imkanlar? DuckDuckGo diyor ki
+ben Google gibi senin verilerini kaydetmiyorum kardeşim diyor.
+Yani sen bir arama yaptığında
+o aramanı kaydetmiyorum ve senin için
+aslında çok daha güvenli seni
+takip etmeyen ve senin güvenliğine
+özelliğine, privacy'ine önem veren
+bir arama motoruyum diyor.
+Şimdi burayı bir açalım.
+DuckDuckGo.com'a gidelim.
+DuckDuckGo'nun diğer bir güzelliği biz
+özellikle dark web ile ilgili aramalar yaparken
+bize yardımcı olması, Google'da çıkmayan
+sonuçları göstermesi. Bildiğiniz DuckDuckGo.com'a
+gittim. Bunu bu arada normal hayatınızda da
+kullanabilirsiniz herhangi bir search engine olarak.
+Şimdi burada şunu aratacağım.
+HiddenWiki diye bir
+arama yapacağım arkadaşlar. HiddenWiki
+diye arama yaparsam karşıma bazı aramalar
+bazı seçenekler çıkacaktır. Şimdi şöyle
+şunları kapatalım ve birazcık zoomlayayım ki
+siz daha rahat görebilin. Şöyle
+giriyorum. Bakın
+HiddenWiki.org çıktı.
+Bunu farklı bir tabde açıyorum.
+Sonra burada birkaç tane daha HiddenWiki
+ile ilgili bir kaynak var. Hepsini
+farklı tabde açmayı deneyeceğim. Neden bunu
+deniyorum? HiddenWiki arkadaşlar
+maalesef ki adresi değişebilen bir web sitesi.
+Belki bir kere aradığınızda değil
+birden fazla aradığınızda ulaşabileceğiniz
+bir web sitesi. O yüzden şu
+inspek çıkmış yanlışlıkla onu da kapatalım.
+İlk çıkan birkaç sonucu test etmeniz
+gerekebilir. Yani ilk seferinde
+ulaşamayabilirsiniz arkadaşlar. Çalışmayabilir.
+Normaldir. Benim
+TheHiddenWiki.org açılmadı. Ama
+hiddenwiki.me açıldı. Olur mu?
+Olur arkadaşlar. Yani herhangi birini
+açmanız yeterli bunlardan. Bunların hepsini
+test etmeniz gerekebilir. O yüzden şu
+hiddenwiki.me, hiddenwiki.tor, hiddenwiki.org
+vs gibi çıkan tüm sonuçları
+şurada farklı tabler içerisinde
+açıyorum. Ondan sonra açtıktan sonra
+arkadaşlar gelip üstüne tıklayıp
+bunun açılan yeni tablerime bir bakmaya
+çalışacağım. Evet gördüğünüz gibi
+ilk bulduğumuz TheHiddenWiki.org şimdilik
+açıldı. Diğerleri de sanırsam
+açıldı. Hepsini deneyebiliriz. Hepsinde
+farklı sonuçlar elde edebiliriz. Ne demek
+istediğimi göstereceğim. Bir, ne demiştik?
+.com değil, .onion uzantılı.
+İşte normal tarayıcılarla,
+safariyle, chrome ile giremeyeceğiniz ama
+tor browser ile girebileceğiniz dark web siteleri çıkmaya başladı bile.
+Bunlara denemeden, bunlara girmeye çalışmadan önce
+burada arkadaşlar tor browser'ın
+genelde bir ayarlar sekmesi oluyor.
+Bunun yeri değişebiliyor. İşte solda oluyor,
+sağda oluyor. Mesela şu anda sanırsam burada
+gördüğünüz gibi security level diye
+bir yer var. Security level bizim
+aslında güvenlik seviyemiz.
+Buradan advanced security'e tıklarsak
+arkadaşlar gördüğünüz gibi şu şekilde bir yer
+karşımıza çıkıyor. Burada bilmeniz
+gereken şey şu. Standartta kullanırsanız
+arkadaşlar normal web sitelerini
+normal gezdiğiniz gibi gezebiliyorsunuz.
+Fakat safer'a gelecek olursanız,
+örneğin javascript'i etkin olmaktan
+çıkartıyor. Şimdi javascript'i normalde
+etkin olmaktan çıkartmak çok normal bir şey değil.
+Web siteleri tam istediğimiz gibi çalışmayabilir.
+Fakat dark web de gezerken,
+işte farklı farklı güvensiz web sitelerine
+gireceğimiz için bizim kendi bilgisayarımızda
+bir javascript kodu çalıştırıp bizim
+kendi bilgisayarımıza zarar verecek bir kod
+çalıştırmayı engellemek için bunu
+safer'a veya daha önce easy, medium, hard
+gibi farklı farklı isimleri vardı.
+Orta seviyeye getirmek
+mantıklı olabilir. Olur da hiçbir
+site çalışmazsa standartta da deneyebilirsiniz.
+Javascript koduyla çalıştırılıp da nasıl zarar
+verilir ilerki bölümlerde göreceğiz bu arada.
+Bu saldırıları biz de test edeceğiz.
+Ama bu saldırılar zaten
+genelde browser'ınızı kapattığınızda durur.
+O yüzden hani kalıcı bir zarar vs. vermez.
+Ne yapar sizin işlemcinizi kullanıp
+ne bileyim bitcoin mining yapmaya çalışır.
+Ne yapar size beef dediğimiz bir saldırı
+yapmaya çalışır. Şimdi dark web de ki bütün web siteleri
+bunu yapıyor demek tabii ki doğru değil.
+Yani hepsi yapmıyor. Ama olur da gezinirken
+abuk subuk bir yerlere girerseniz bu tarz
+şeylerle uğraşmamak için bunu safer'a getirebilirsiniz.
+Çok önemli değil dediğim gibi öyle bir zarar
+falan vermezsiniz ama aklınızda olsun diye
+göstermek istedim. Şimdilik bu security bu
+şekilde kalsın. Sonradan gelip değiştiririz.
+Olmadı. Şimdi burayı bir zoomlayalım.
+Bakalım neler var hidden wiki içerisinde.
+Birincisi dediğim gibi nokta onion
+sitelerini veriyor. Örneğin duck duck go'nun
+nokta onion ile gidilebilecek bir adresi varmış.
+Oraya gidebilirsin diyor.
+Bu çok mu önemli değil. Çünkü zaten duck duck go'ya
+biz normalde de gidebiliyoruz arkadaşlar.
+Ama onun dışında bir sürü
+gördüğünüz gibi site var. Mesela hidden wiki'nin
+yine farklı farklı nokta onion
+uzantılarının olduğunu görüyorsunuz.
+Örneğin işte nokta onion ile girdiğimiz duck duck go
+bu şekilde görünüyor. Nokta com ile girdiğimizden
+bir farkı yok. O yüzden bunu kapatıyorum.
+Ama belki hidden wikilere bakmak isteyebilirsiniz.
+İşte onion ureler
+buralarda da var. Tor linkler buralarda da var.
+İşte tüm buraları gezerek dark web içerisinde
+gezinebiliyorsunuz aslında. O sebeple
+burada çıkan bütün listeye bir göz
+gezdirmek mantıklı olabilir arkadaşlar. Dark web'i
+gezmek istiyorsak. Ben birkaç
+tanesini açıyorum şimdilik. Tabi bakalım
+direkt bunun içerisindekiler de çalışıyorsa buradan da
+devam edebiliriz arkadaşlar. Çalışmıyorsa dediğim gibi
+işte gelip buradan falan bakmaya çalışırız.
+Şimdi buraya gelelim. Bakın burada
+kategorize etmişler. Örneğin marketplace
+financial diyor. Yani finansal hizmetler için
+pazar yeri diyor. Neler varmış içerisinde?
+İşte bitcoin alma satma. Bakın
+counterfeit USD yani sahte dolar satıyor
+adamlar. İşte bu tarz yasa dışı şeylere
+bunun varlığını bilmek güzel.
+Örneğin ne bileyim bankada çalışıyorsunuz veya
+banka için hizmet veren bir şeyde çalışıyorsunuz.
+Burada çalıntı kredi kartlarıyla ilgili
+yerler bulabilirsiniz. Bununla ilgili kendi
+bankanızı haber verebilirsiniz. Ya da ne bileyim
+sahte dolar satıyormuş adam. İşte kaç paraya
+nasıl sattığını vesaire burada söylüyor.
+Bununla ilgili bilgiler verebilirsiniz.
+Fakat gelip buradan sahte dolar almamanız
+gerekiyor. Bunu söylemeye bile gerek yok herhalde.
+Burada gerçekten bu hizmeti sunan
+tipler var. Bir de sanki hizmeti sunuyormuş
+gibi sahte bir şekilde web sitesi
+oluşturup sizden para çalmaya çalışanlar da
+olabilir. Ama mesela bu siteyi biliyorum. Yıllardır
+burada, 20 yıldır burada kendi sahte dolar
+satıyor. Büyük ihtimalle yolluyordur
+sahte dolarları ama ne iyice yarıyor bilmiyorum. Mesela
+kredi kart satıyor bu adamda. Muhtemelen
+çalıntı kredi kartlarını burada görebiliyoruz.
+Aşağı doğru iniyoruz arkadaşlar. İşte
+commercial services yani ticari hizmetler.
+Bakın burada İngiltere'de silah satan tipler
+varmış. Tor Girls diye bir şey varmış.
+Aşağı doğru iniyorum. Bakalım daha başka
+ne çıkacak karşımıza. Bir çok
+ticari hizmet sunan mesela pasaport
+satıyormuş. İngiltere pasaportu. İşte
+Amerika fake ID, sahte kimlik satıyormuş.
+Şurada Amerika vatandaşlığı
+sattığını iddia eden birileri var.
+Bunlara bakabiliriz.
+Gerçekten açılıyor mu vesaire diye.
+Şunlara giriyorum arkadaşlar.
+Burada işte Help Guy diye bir şey var.
+Ne işe yaradığını bilmiyorum. Girip bakabiliriz.
+Muhtemelen yine illegal servisler
+satıyordur. Şuraya girelim.
+Citizenship'i de açalım.
+Ondan sonra arkadaşlar mesela açtıklarımız
+gerçekten açılıyor mu? Onlara bakabiliriz. Bu arada
+dediğim gibi bu dark web çok stabil bir şey değil.
+Ben de şu anda açılan bazı linkler sizde
+alabilirsiniz. O anda çalışmıyor olabilir. O linkler
+güncelleniyor olabilir. Bu hidden wikiler falan
+kendilerini devamlı değiştiriyorlar.
+Güncel linkleri koymaya çalışıyorlar. Ama her tıkladığınız link
+açılacak diye bir şey maalesef yok.
+O yüzden hepsini denemeniz gerekiyor.
+Bakın mesela işte İngiltere pasaportu
+sattığını söylüyor. Binster'linmiş
+İngiltere pasaportu. Bakalım
+işte US için yani Amerika için
+fake ehliyet falan filan
+bunları sattığını söylüyor. Hatta
+eyalet ayırmış 200 dolara
+sahte ehliyet veriyor.
+Amerika citizenship, Amerika
+vatandaşlığı verdiğini söylüyor.
+Bin dolara hallettiğini söylüyor.
+Şimdi bunların hepsi tabii ki gerçek olabilir.
+Gerçekten birileri bu hizmeti sunuyor olabilir.
+Ama hepsi gördüğünüz gibi yasa dışı.
+Burada uyuşturucuyla ilgili gördüğünüz gibi bazı
+pazar yerleri var. Bunları açmıyorum bile.
+Hani gezmek amaçlı bile girmiyorum.
+Buradan tabi ki herhangi bir alışveriş yapmak
+kesinlikle yasak. Ondan sonra
+arkadaşlar bloglar var. Şimdi esas
+bizim ilgimizi çekecek kısımlar bunlar olabilir.
+Bir de bloglar var. Bir de forumlar var.
+Şimdi bu forumlarda özellikle
+hackerlar işte en son saldırıları
+en son yaptıkları pis pis işleri burada paylaşabiliyorlar.
+Ve işte bazı kodları satmaya çalışabiliyorlar.
+İşte yeni bir saldırı yöntemi buldum.
+Bunu size 100 dolara satıyorum.
+Bununla şu kişileri hackleyebilirsiniz vs. gibi.
+Farklı farklı bilgilere buradan sahip
+olabilirsiniz ki bu önemli.
+Esas dark web'e birçok istihbarat
+uzmanının girmesinin sebebi buralar.
+Buradaki işte forumlar açılıyorsa takip etmek lazım.
+Hani hangileri açılıyor denemek lazım.
+O an hackerlar ne konuşuyor?
+Yasa dışı ne işler dönüyor? Buradan takip edebiliyoruz
+arkadaşlar. Özellikle ben şu an bile açtığım
+şeyleri hani filtrelemeye çalışıyorum.
+Her önüme geleni açıp size göstermek istemiyorum.
+Dediğim gibi yasal çerçevede kalmamız çok önemli.
+Siz boş bir zamanınızda dark web'de
+buradaki bütün linkleri gezip ne var ne yok bakabilirsiniz.
+Dediğim gibi aklınızda olsun.
+Hiçbir zaman yasa dışı bir işleme bulaşmayın arkadaşlar.
+Sadece bilgi toplama amaçlı bunları kullanabilirsiniz.
+Onun dışında yapacağınız işlemler başınıza
+dert açabilir.
+Tor browser dediğim gibi zaten kendi
+Tor ağlarıyla çalışıyor.
+Ve bu Tor ağlarıyla çalışırken arkadaşlar size
+burada yaptığınız işlemleri
+aslında anonim olarak yapmanıza olanak tanıyor.
+Yine de bütün bunları yaparken
+%100 anonimlik diye bir şey olmadığını ve
+yasa dışı bir şey yaparsanız başınızın derde
+gireceğini aklınızdan çıkartmayın derim.
+Burada anlatacaklarım bu kadar dediğim gibi çok fazla
+üstünde zaman kaybetmemize gerek olan bir konu değil.
+Fakat aklınızda bulunsun genel kültür olarak
+kullanı dediğim bir konu arkadaşlar.
+O sebeple burada duruyorum bir sonraki dersimizde devam edelim.

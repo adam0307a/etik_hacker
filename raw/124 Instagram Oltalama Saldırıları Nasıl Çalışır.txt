@@ -1,0 +1,86 @@
+Arkadaşlar merhaba. Bu bölümümüzde hackerların sosyal medya hesaplarını ele geçirmek için kullandığı yöntemlere değineceğiz.
+Öncelikle yine her zamanki gibi belirteyim bu bölümde öğrendiklerimizi denemeyin bile arkadaşlar.
+Yani şaka amaçlı bile olsa bir arkadaşınızın sosyal medya hesabını falan çalmaya bile çalışsanız başınız derde girer.
+TCK'da bunun cezası vardır.
+Bunun yüzünden hapse girenler var.
+Bizim burada gördüğümüz şeyler kendimizi koruma amaçlı ve sızma testi uzmanı olmak veya siber güvenlik uzmanı olmak gibi konularda kariyerinize size yardımcı olacak şeyler.
+Hani şu ana kadar gördüklerimizde sistemi, hackleme ve benzeri şeylerde gerçek hayatta, günlük hayatta kullanacağınız şeyler aslında.
+Etik amaçlı kullanabileceğiniz şeyler, bir şirketle sözleşmeniz olduğunda kullanabileceğiniz şeyler.
+Fakat sosyal medya hesabını hacklemek çoğu zaman bir şirketle bir sözleşme vesaire de yapsanız çalışanlarının sosyal medya hesaplarını hacklemenizi vesaire istemezler sizde.
+O yüzden biraz daha kendimizi koruma amaçlı ve işte bu saldırıların nasıl yapıldığını, oltalama saldırılarının ne olduğunu öğrenme amaçlı bunu yapıyoruz.
+O yüzden ben yaparken denemenize bile gerek yok.
+İzlemeniz yeterli. Ama yine denemek isteyenler için tekrar söylüyorum.
+Tamamen test amaçlı yapın. Bir arkadaşınıza şaka olarak bile yapsanız bunları hani arkadaşımın instagramını çalayım falan gibi düşünceleriniz varsa kesinlikle başınız derde girecektir arkadaşı.
+Bundan emin olun. O yüzden buraya ihtiyatlı yaklaşalım.
+Şimdi nasıl oltalama saldırısı nedir, nasıl yapıyorlar?
+Öncelikle bir karşı taraftaki yani hacklemeye çalıştığı insanları aslında kandırıyorlar. Ne yapıyorlar? Bir şey inandırmaya çalışıyorlar. Ne gibi?
+İşte bunun daha önce google'da bir aratalım mesela çok fazla şey örneği vardır arkadaşlar.
+İşte instagramı hacklemek için mesela ücretsiz mavi tık yani ücretsiz doğrulama veriyoruz. İşte emailinizi, paralarınızı buraya girin.
+Ücretsiz mavi tıkınızı alın gibi bir sürü bir sürü saldırılar var hatta bu sadece Türkiye'de değil Türkiye'de de çok oldu.
+Ama genel olarak hani şeyde de var yurt dışında da var mesela blue tick verification instagram phishing diye aratayım.
+Hani sizin bir şey yapmanıza gerek yok. Sadece göstermek için gösteriyorum. Bakın işte dolandırıcılar instagramın doğrulama programını kullanıyor.
+Binlerce kişi blue badge alacağım diye oltalama saldırılarına kurban oldu vesaire gibi bir sürü haberi görebilirsiniz.
+Sadece bizim ülkemizde değil dediğim gibi bu hani 2015'ten sonra özellikle çok popüler oldu.
+Mesela bu haber 2022'de girilmiş 2025'de de gördük bunun kullanıldığını. Devamlı geliyor işte diyor ki bak işte badge form bunu doldur ücretsiz gir.
+Böyle reklam veriyorlar ya da insanlara email atıyorlar girdiklerinde işte kullanacağı parolasını vesairesini istiyor.
+Siz sanıyorsunuz ki ya işte bu şeye girdi nedenle ona ücretsiz şeyim gelecek doğrulamam gelecek halbuki o veriler hackerların eline düşüyor.
+Bu sadece bir şey farklı örneklerini de görebilirsiniz. Ne bileyim işte bu hesaptan instagramınıza girin bu web sitesinden instagramınıza girin.
+Böylece işte sizi takip etmeyen ama devamlı profilinizi görüntüleyen kişileri görün falan gibi bir sürü böyle kandırma yöntemi var.
+Yaptıkları şey kısacası instagramın ana sayfasına benzeyen kullanıcı adı parolasını isteyen web sayfaları yapmak arkadaşlar ve bu web sayfalarına girilen bilgileri kendilerine forwardlamak.
+Genel olarak hackerların burada yaptığı işlem bu.
+Şimdi bu dersin kaynaklarında bir şey var arkadaşlar bir zip dosyası var.
+O zip dosyasınızı indirmenizi rica edeceğim.
+Şöyle göstereyim hani neye benziyor diye.
+Insta webhook nokta zip diye bir dosya var arkadaş.
+Direkt bu dosyayı indirebilirsiniz.
+Yudem üzerinden indirdiğinizde sizin için şöyle bir şey yani kaliye indirmeniz daha iyi olur.
+Kali üstünden yapıyoruz diye normal kendi bilgisayarınıza indirebiliyorsanız kendi bilgisayarınıza indirdikten sonra zipi kendinize posta olarak da yollayabilirsiniz ve kali dan açıp tekrar bunu alabilirsiniz.
+Ya da sanal makine ile kendi makinemiz arasında bir copy paste yapabiliyorsanız onu yapabilirsiniz.
+Fark etmez.
+Genel olarak hani yudemide benim koyduğum zip dosyasını bilgisayarınıza indirmeniz gerekiyor.
+Ne işe yarıyor?
+Nasıl bir şey olduğunu göstereyim diye yapacağım arkadaşı.
+Bunu indirdikten sonra extract here diyerek sağa tıklayıp buraya çıkar diyerek insta webhook denilen klesörü çıkartabilirsiniz.
+Bu klesörün içinde arkadaşlar aynı biraz önce söylediğim gibi hackerların kullandığı yöntemlerden biri olan.
+İşte bir Instagram'ın ana giriş sayfasına benzeyen bir sayfa bulunuyor.
+Hatta hemen göstereyim sağa tıklayayım firefox ile açtırayım.
+İşte bakın bu kullanıcı adını ya da email'ını istiyoruz.
+Parolasını istiyoruz ve login sayfası var.
+Gördüğünüz gibi bunun bir bunun gibi bir sayfa.
+Şimdi bu sayfayı kullanarak nasıl işlemler yapıyorlar onu göstereceğim.
+Öncelikle arkadaşlar dediğim gibi şu andan itibaren yapacağım şeyi hani yasal sınırlar içerisinde yapmanız zor.
+Çünkü bunun hakkında sizden siber güvenlik hizmeti alacak bir kişi bulmak çok zor.
+Kimse gel benim Instagram hesabımı hekle diye size çok fazla bir para vereceğini sanmıyorum.
+Bu yurt dışında özellikle Avrupa'da Amerika'da sosyal mühendisliğinde sızma testleri yapılıyor bu arada.
+Ama yapılsa da yapılmasa da genel olarak izinsiz hiçbir şekilde bunu canlıya bile almamanız ve insanlara bunu kesinlikle yapmamanız gerekiyor.
+Tekrar söylediğim gibi bunu yapabilmek için arkadaşlar şöyle bir şey yapacağız.
+Öncelikle Kalinüks'te bunu lokal ortamda çalıştıracağım göstereceğim.
+Sonra da hani ne gibi yöntemlerle bunu canlıya alıyor şeyler hackerlar ondan bahsedeceğim.
+O yüzden bu dosyayı indirin download klasörüne koyun.
+Hatta şöyle download klasöründe de değil kat yapıp bunu şeyin içerisine alabiliriz.
+Web sunucumuz içerisine alabiliriz.
+Oradan kullanacağız çünkü.
+Gelin file sisteme var.
+WWW HTML buraya yapıştırabilirsiniz.
+Arkadaşlar sağ tıklayınca yapıştır tıklanmıyorsa open as route diyebilirsiniz.
+Sizden bilgisayar parola isteyecektir.
+Kalinin parolasını isteyecektir.
+Onu verdikten sonra route olarak açabilirsiniz ve o zaman paste diyebilirsiniz.
+Bu klasörü burada kullanacağız nasıl olsa.
+O yüzden buraya koyabilirsiniz.
+Bunu da yaptığımızda şöyle bir terminal açalım.
+Hemen bir route olalım burada tekrar.
+Eğer service Apache to start başlatırsanız şu şekilde service Apache 2 start.
+Bunu başlatırsanız kalide bir web sunucu başlatmış oluyorsunuz ve biraz önce koyduğumuz şu klasörün içerisinde var.
+WWW HTML içerisinde olan dosyalara artık o web sunucunuz üstünden ulaşabiliyorsunuz.
+Yani aslında firefox açtığınızda şu an 127.001 yaparsanız bu yerel lokal hostunuzdur sizin.
+127.001 slash işte mesela Insta webhook klasörüne koyduk.
+Buraya girerseniz arkadaşlar Insta webhook'u burada görürsünüz.
+Burada kullanmaya başlayacağız.
+Ama şimdi bu detaylarını anlatacağım bir sonraki derste.
+Mesela nereye giriyoruz?
+Buraya girdiğimizde nereye düşüyor parolalar?
+Ne yapılıyor vesaire bunun üstünden konuşacağız.
+Biraz kodların üstünden geçeceğiz.
+O yüzden bunu indirip kendi şeyinizin içerisine şuraya attığınızda emin olun arkadaşlar.
+Ondan sonrası kolay burada duruyorum. Bir sonraki derste görüşürüz.

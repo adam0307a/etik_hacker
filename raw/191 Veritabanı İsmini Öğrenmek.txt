@@ -1,0 +1,85 @@
+Evet şimdi SQL enjeksiyonu aramalarımızda daha ileri seviye bir metoda geçeceğiz arkadaşlar.
+Ne demiştik? TableName'i her zaman bilemeyebiliriz.
+Bu kadar detaylı bir hata mesajı almayabiliriz.
+Biz de o zaman tek tek öncelikle veri tabonunun ismini, sonra Table'ın ismini,
+ondan sonra verileri, kolumların isimleri gibi tek tek kendimiz manuel olarak bulup deneyebiliriz.
+Nasıl yapacağız?
+Öncelikle yine bu line'ı yani bu satırdaki kodları kullanacağız arkadaşlar.
+Kopyalayayım ben bunu yine bir alta yapıştırayım.
+Onun üstünden değişikliklerimi yapayım.
+Siz de daha iyi bu şekilde takip edebilirsiniz.
+Biraz daha büyütelim ve şu şekilde yazmaya başlayalım.
+Şimdi ne diyorduk burada?
+UserName'i Admin olanları bul.
+Account Table'ının içinde bul.
+Ondan sonra bir Union yapıyorduk ve geri kalanını seçiyorduk.
+Şimdi ne yapacağım?
+Burayı şu kısmı sileceğim Union'ı ve diyeceğim ki Order by One.
+Şimdi bunu direkt alıp linke koyacağım.
+Ve ne demek istediğimi belki anlayacaksınız.
+Şöyle koyayım hatta bunu kopyalamakla olmayacak.
+Gelip direkt buraya Union Select'ten sonrasını sileyim ve Order by One diyeyim.
+Order by One, Order by komutunu kullanarak biz aslında kaydedilmiş sütün değerlerini bulmaya çalışacağız.
+Ve bu işte birinci sütünün değerini getir demek.
+Kaç sütün olduğunu anlamak için deneme yanılma yapacağız arkadaşlar.
+10 yazıyorum ve gördüğünüz gibi 10 tane sütün yok diyor.
+Diyor ki unknown column 10.
+Yani 10. sütün yok.
+Öyle bir değerimiz mevcut değil diyor.
+Bu hep gördüğünüz gibi tam olarak da yazdığımız kodu çalıştırıyor burada.
+O yüzden şimdi tek tek deneyeceğim.
+Ondan geri gideceğim.
+8 olur 6 olur.
+6 da hala bana hata veriyor.
+5'i deneyelim bakalım ne olacak.
+Gördüğünüz gibi 5 çalıştı.
+Fakat ekstra bir değer almadım.
+Ama 5 tane sütünlümün olduğunu en azından anladım.
+Bunu kullanacağım ben.
+Nasıl kullanacağım?
+Order by 1'de de bir değer almamıştım.
+5'te de almadım.
+En iyisi ben 5 tane olduğunu da biliyorum.
+Diğim ki union select diyeyim.
+Ve 1 virgül boşluk, 2 virgül boşluk, 3 virgül boşluk, 4 virgül boşluk, 5.
+Yani hepsinin arasında virgül ve boşluk var.
+Bu şekilde yine bir union yapayım.
+Ondan sonra diyim ki 1. sütün, 2. sütün, 3. sütün hepsini buraya yazayım.
+Bakalım ne değerleri alacağım.
+Şimdi aşağı doğru inelim.
+Benim admin istediğim kullanıcı adının değerlerini verdikten sonra bunu da zaten istediğim verdi.
+Bir de altta 2, 3, 4 diye 3 tane değer aldım.
+Burada anlamam gereken 2, 3 ve 4. sütünlerimde yani order by dediğim 2, 3 ve 4'te bir değer istersem bulabileceğim.
+Bana verecek.
+1 ve 5'de hiçbir şey vermeyecek.
+O yüzden 1 ve 5 çok manalı sonuçlar vermiyor.
+2, 3 ve 4'de istediğim değerin ne olduğunu yazarsam bana verecek.
+Biz ne arıyorduk arkadaşlar?
+Data tabanımızı arıyorduk değil mi?
+Yani database'imizi arıyorduk.
+Öncelikle onu öğrenmemiz lazım.
+O yüzden buraya bazı isimler yazacağım.
+İşte user gibi ve database gibi.
+Öncelikle database'i koyalım.
+Sıralaması düzgün olsun.
+İlk database yazıyorum.
+İki yerine database yazdım.
+Üçüncü sütun da veri tabanımızı.
+Üçüncü sütun da kullanıcı adımızı.
+User yazıyorum.
+Dördüncü sütun da veri tabanı alacağız.
+Database, User ve Version yazdıklarımı iyi bir parantez açıp kapıyoruz.
+Burada veri tabanı ismi olarak Ovasp 10.
+Kullanıcı adı Root at localhost.
+Ve Version olarak hangi Linux versiyonu olduğunu gösterdi.
+Burada username, password ve signature yazmasına bakmayın.
+Yani sol tarafta yazanlar artık anlamsız.
+Bunlar benim istediğim değerleri bana getirdi.
+Sadece bu üst taraf için gerçekten işte username, admin, şifre, admin pass, signature, monkey...
+Ama burada yazanlar tamamen benim istediğim değerlerin,
+benim istediğim anahtar kelimelerin bana getirdiği değerler.
+Siz de database, user ve version anahtar kelimelerini kullanarak bu değerleri bulmaya çalışabilirsiniz.
+Bu veri tabanını bulduktan sonra bir adım daha öteye gideceğiz arkadaşlar.
+Bir adım daha ileri gideceğiz ve bu bulduğumuz veri tabanından bu sefer table name'leri yani oluşturulmuş tablo isimlerini bulacağız.
+Onu bulduktan sonra da verileri elde etmeye çalışacağız.
+Onda nasıl yapıldığını bir sonraki dersimizde hep beraber yine görelim.

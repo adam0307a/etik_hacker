@@ -1,0 +1,77 @@
+Arkadaşlar herkese merhaba.
+Şimdi bu bölümümüzde bahsettiğim gibi dış ağalarda backdoorlar ya da trojanlar nasıl çalıştırılır
+biraz bunun üzerinde duracağız.
+Bunu yapabilmek için de aslında birden fazla seçeneğimiz var.
+Şimdi bu iki seçenekten bahsedeceğim ondan sonra uygulamaya başlayacağız.
+Birincisi port forwarding dediğimiz portu iletme ya da dinleme isimli seçenek.
+İkincisi de tunneling dediğimiz tünel servislerinden faydalanarak yaptığımız işlemler.
+Şimdi aslında bu eğitimin orijinal versiyonunda biz sadece ve sadece şu port forwarding dediğimiz
+işlemi gördük.
+Bu aslında arka planda ne olduğunu daha iyi anlayabilmemiz için ve aynı zamanda işin
+temelini öğrenebilmemiz için kullandığımız bir seçenek.
+Fakat bunun bazı dezavantajları var.
+O yüzden sizlerden gelen istekler doğrultusunda tunneling dediğimiz tünel servislerini de
+işin içerisine katarak nasıl yapabileceğimizi göstermeye çalıştık.
+Tabii ki bunun başka aslında yaptırımları da var.
+Yani tünel servislerini daha önceden kolaylıkla kullanabiliyorken artık veal'ın 2020'nin
+ortasında aldığı kararlarla yeni kodlar eklemesiyle bunu kullanmak biraz daha zor
+bir hale geldi.
+O sebeple hem bunları nasıl geçeceğimizi nasıl bypass edeceğimizi konuşacağız.
+Hem de aynı zamanda farklı araçlarla bekle nasıl oluşturulur biraz da bunun üstünde
+duracağız.
+Ama öncelikle şu iki seçenek nedir ve nasıl kullanılır biraz bundan teorik olarak bahsedeceğim
+sonra hemen pratiğe dökeceğiz.
+Dediğim gibi aslında biz ilk başta port forwarding dediğimiz portu dinlemek veya
+kendi public ip'imize yönlendirme işlemini yaparak bu sorunu çözüyorduk.
+Ne yapıyorduk.
+Aslında bir backdoor oluştururken örneğin veal'ın içerisine girdik bir backdoor oluşturacağız.
+İstediğimizi seçtik.
+Burada el hosta public ip'imizi yani kamuya açık ip'imizi yani google'a gidince benim
+ip adresim nedir veya what is my ip yazınca çıkan ip adresini vererek yapabiliyoruz.
+Bu ne yapıyor.
+Tabii ki bizim buradaki kurban bilgisayarımızda çalıştırıldığı takdirde bu bilgi bu bağlantıyı
+bizim aslında modemimize yönlendiriyor.
+Modem ne yapıyor.
+Modem de şöyle yani gelen bilgiye bakıyor ve biz modeme dersek ki eğer bu porttan
+sana bir bilgi verirse mesela porta işte 40 40 yazdık 50 50 yazdık hani bir port
+seçiyorduk ya backdoor oluştururken 40 40'dan 50 50'den 80 80'den artık nereden
+gelirse bu bilgi bana ilet yani kalin ünü makinasına ilet diyebiliyoruz.
+Böylece bu bilgi kalin ünü makinasına iletiliyor modem tarafından.
+Fakat burada birkaç tane dezavantaj var.
+Bir bunu yapabilmek için kalin ünü direkt olarak kablosuzağa bağlı olması gerekiyor
+ve usb wifi kartınızın olması gerekiyor.
+Bazı arkadaşlarımız bunu almamayı tercih edebiliyor.
+2 kendi public ipimizi yazmak zorundayız.
+Burada backdoor oluştururken bu da çok fazla tercih edilen yöntemlerden bir tanesi değil.
+Ve 3 burada modemin ara yüzü herkes de farklı her modemde her modelde her internet
+sağlığıcısında farklı.
+Bazı arkadaşlarımız bunu çalıştıramayabiliyorlar.
+Bütün bunları göz önüne alınca ben bu port forwarding kısmını yine silmeyeceğim eğitimden
+yine tutacağım.
+Hani nasıl yapıldığını görün.
+Fakat diğer tercihimiz yani tunneling tercihi daha bir ön plana çıkıyor.
+Bazen tunneling'i de çalıştıramayıp bunu çalıştırabilen arkadaşlarımız da oluyor.
+Ve her ikisini denemek isteyenler de olabiliyor.
+O yüzden zaten eğitimde duracak.
+Bunu ama sonra yatacağız.
+Bizim esas göreceğimiz tünel servisleri dediğimiz servisler.
+Burada da engrok gibi duck DNS gibi farklı farklı seçenekler mevcut.
+Birazdan detaylarına gireceğiz.
+Herhangi birini kullanabiliyoruz.
+Ben eğitimde engrok dediğimiz bu yapıyı kullanacağım.
+Ne olduğundan bahsedeceğim.
+Burada bize bir IP adresi veriliyor.
+Tamamen bizden bağımsız hani dış bir IP adresi ve bağlantıyı kurban makinadan buraya yönlendiriyoruz.
+Ve buradaki arkadaşlar da buradaki sunucu da bize yönlendiriyor.
+Bize yönlendirirken zaten Kali Linux'te biz bu servisi çalıştırıyoruz.
+O yüzden aslında lokal A'da pivoting dediğimiz işlem gibi bunu alabiliyoruz.
+Bu tabii ki çok güzel avantajlar sağlıyor.
+Birincisi Kali Linux ister net network de çalışsın, ister direk Wi-Fi'ye bağlı olsun fark etmez.
+İstediğimiz gibi bunu alabiliyoruz.
+İkincisi public IP'mizi vermiyoruz.
+Burada engrok'un IP'sini.
+Buradaki sunucunun IP'sini aslında Kali Linux içerisinde çalıştırdığımız servisin IP'sini yazıyoruz backdoor oluştururken.
+Şimdi tabii ki böyle anlatınca teorik olarak anlamış olabilirsiniz.
+Ama burada duracağız.
+Hemen bunu pratiğe dökeceğiz.
+Ve nasıl yapıldığını hep beraber göreceğiz.

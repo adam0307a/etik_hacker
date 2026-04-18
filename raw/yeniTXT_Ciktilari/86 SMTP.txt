@@ -1,0 +1,34 @@
+Merhaba arkadaşlar merhaba. Şimdi burada n-web sonuçlarında aldığımız her şey her sonuç bir heklemeye bizi götürecek diye bir durum yok.
+Tamam mı? Şimdi bir tane çok kısa bir şey atalım yine tira tira t4 tira v veya tira t5 fark etmez.
+Şu an nasıl olsa lokaldeyiz. Hemen bir sonuç atalım hatta v'ye de gerek yok. A v t5 ile atalım bunu.
+Sonuçlara bakalım. Burada arkadaşlar daha önce zaten bu sonuçları çok gördük, inceledik, heklemedik falan ama böyle üstünde çok fazla durmadığımız birkaç tane port oldu.
+Çünkü ben biliyorum ki oradan hekleme yapmak zor tamam mı? Yani açık port ama versiyonunda da bir sıkıntı yok belki.
+Belki de bilmediğimiz bir konfigürasyon hatası var. Neyden bahsediyorum? Mesela en temel şuradan portlara gelecek olursak.
+Mesela ssh. Tamam mı? SSH ile ilgili ne işe yarıyordu? Ben kendi bilgisayarımdan sunucuya bağlanabiliyorum diyelim ki.
+Veya onu da geçtim. SMTP mail sunucusu mail servisi. Mail servisinin olması demek ben bunu hekleyebileceğim ve oraya girebileceğim anlamına gelmiyor.
+Bazen de arkadaşlar ya işte farklı yöntemler deneyebiliyorsunuz. Ne bileyim mesela ssh'de kullanıcıyı tahmin edip root diye bir kullanıcı vardır nasıl olsa deyip.
+Çünkü işte linux sistemi onun parolasını deneyecek bir brute force bir şey yapabiliyorsunuz.
+Ya da efendim söyleyeyim şey işte smtp'den maillerden hangi kullanıcı adları var vs. onlara bakabiliyorsunuz.
+Öyle ekstradan bilgi toplayabiliyorsunuz. Belki o topladığınız bilgi ya mesela smtp'den bilgileri topladığınız ve işte root diye bir kullanıcı olduğunu gördünüz.
+Sonra ssh'de root kullanıcısının parolarını deneyerek bulmaya çalıştığınız gibi gibi hani hiç beklemediğiniz yerden de bir hekleme olabiliyor.
+O yüzden de arkadaşlar aslında şeyi bilmemiz gerekiyor. Bunları da nasıl yapacağımızı bilmemiz gerekiyor. Bu tarz sızma testlerinde.
+Mesela 25'den başlayalım mail tamam mı mail sunucusu mail servisi smtp var burada şimdi kalite bir araç vardır arkadaşlar adı smtp user enum tamam mı daha önce de kullanmışım zaten bakın burada görülüyor.
+Şimdi de tek adını göstereyim bu yüklü olabilir sizde olmayabilir eğer yüklü değilse böyle yeşil olmuyorsa apt install smtp user enum çalıştırabilirsiniz.
+Eğer bunda bir sıkıntı çıkıyorsa hep de update çalıştırabilirsiniz. Önce sonradan apt install smtp user enum çalıştırabilirsiniz.
+Yükleme sırasında bir şey sorarsa yes diyebilirsiniz ya da ye basıp enter basabilirsiniz. Şimdi bu smtp user enum nasıl kullanılıyormuş bir ona bakalım.
+Enter bastığınızda yani direk şunu yazıp enter bastığınızda zaten size şeyi gösteriyor. Şimdi bunun arkadaşlar modları var tamam mı?
+Tamam mı? Tremme deyip modları verebiliyorsunuz. Burada birkaç tane mod var mesela işte vrfy doğrulama işte böyle bir kullanıcı var mı doğruluyor mesela onu.
+İşte tre u var mesela hangi yani bir dosya veriyorsunuz buna işte içinde şeyler olan olabilecek kullanıcı adları olan bunları tek tek deniyor doğrulamaya çalışıyor mesela.
+Hatta en aşağıda hemen çok uzatmadan örneklere bakabiliriz mesela çok güzel örnekler var burada kullanımı da çok kolay.
+Smtp user enum işte verify modunda yani de işte doğrulama modunda users.txt diye bir dosya vermiş tabi böyle bir dosyamız yok bunu bizim oluşturmamız lazım ya da daha önce mesela wifi hackleme bölümünde falan gördüğümüz şeyi kullanmak lazım.
+Birde target veriyorsunuz. Target de şey işte tret target host hangi ip'e karşı bu saldırıyı yapacağımız onu gösteriyor. Şimdi bunu yapalım mesela smtp user enum diyorum tremme diyorum vrfy yazıyorum arkadaşlar tre u diyorum.
+Bakın daha önce de ben kullanmışım zaten şimdi burada kendim bir user oluşturabilirim user list oluşturabilirim denemek istediğim kullanıcı isimleri varsa onları kullanabilirim ya da tabii ki şuradan open folder yapalım mesela daha önce de sizi bahsettiğim usr klasörünün içinde şehrin altında en altta wordlist diye bir klasör vardır kalede.
+Burada işte bizim şeylerimiz var wordlistlerimiz var yani içinde bilgiler olan dosyalar var işte sağlıyorum fern wifi girelim burada common parolalar ya da kullanıcı adlarını falan görebiliyorsunuz tamam mı ya da efendime söyleyeyim işte başka dirbaster'ın kendi şeyleri var metasploit'un kendi txt dosyaları var herhangi birini kullanabilirsiniz bunların.
+Ben bir tane yani örnek olması açısından fern wifi'dekini kullanmışım burada mesela siz de direkt onu kullanabilirsiniz ya da oradan beğendiğiniz başka bir txt varsa onu kullanabilirsiniz.
+Tabi en sonunda bir de trette yazıp ip adresi neyse onu yazmanız gerekiyor arkadaşlar benimme 10.0.2.17 metasploit ip adresim burada herhangi bir şeyi yanlış yazmadığınızda emin olun ve enter'a basın.
+Bakın sonra taramaya başlıyor toplamda benim verdiğim şeyde txt 478 tane şey varmış mesela onları tarıyor ve bakın buldu işte lp diye bir kullanıcı varmış ruud diye kullanıcı varmış service diye kullanıcı varmış.
+Bunlar bunun içinde olanlar tabi ki abayrı bir listeyle denersem onları da bulabilirim yani başka kullanıcılar da belki bulabilirim bunun içinde yani mesela şunu göstereyim bu belki çalışmadı diyelim wordlist'in içinde metasploit olması lazım aynen metasploit burada da user miydi neydi user username miydi username.
+Dokta txt miydi acaba bir deneyelim yok öyle bir şey yokmuş en iyisi açıp bakalım böyle sallamakla olmadı file system user share wordlist'e giriyorum metasploit'ın altında user ha nameless nameless mesela username değil de nameless nokta txt olması lazım nameless nokta txt nameless de çalıştırdığımda şimdi biraz önce bulduklarımdan farklı sonuçlar.
+El de edebilirim yani başka başka dosyalara göre de çalıştırabilirim arkadaşlar bakın burada da başka şeyler çıkıyor işte games ftp dhcp vesaire burada çıkıyor ama mesela route olduğunu gördüm başka şeyler olduğunu gördüm bunu gördüm de ne oldu bu kullanıcıları ne yapacağım mail mi atacağım yani tamamen varmış şeyleri diyorum belli olmaz arkadaşlar bu şimdi burada kullandığım buradaki bulduğum şeyi alıp başka bir şey içerisinde başka bir şey.
+Başka bir servis içerisinde bunu kullanmaya çalışabilirim yani ne bileyim işte biraz önce konuştuğum gibi ssh belki şey yaparım ssh bununla saldırırım route'la saldırırım başka bir şeyle saldırırım sonuçta ekstradan bilgi edinmeme olanak tanıyan şeyler bunlar süper burada bir duralım bunun gibi yine bir örneği olacak olan daha önce de çalıştırdığımızda gördüğümüz yani şu isteği attığımızda gördüğümüz ssh.
+Portuna da bakalım belki onunla ilgili de bir şeyimiz vardır ayrı bir modülümüz vardır ki var ne olduğunu göstereceğim ona saldırmaya çalışalım o yüzden burada duruyorum bir sonraki dersimizde devam edelim.

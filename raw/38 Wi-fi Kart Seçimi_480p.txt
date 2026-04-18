@@ -1,0 +1,124 @@
+Arkadaşlar merhaba. Şimdi bu bölümde Wi-Fi kartı niye alıyoruz? Neden alıyoruz? Hangisini alıyoruz?
+Almazsak ne olur? Biraz bunlar üstünden konuşacağız.
+Şimdi öncelikle biliyorsunuz ki biz Kali Linux'ü sanal bir makine olarak kullanıyoruz.
+Sanal makine kullanmanın çok çok çok büyük avantajları var.
+Daha önce de konuştuk hani birincisi Linux'e hakim değilseniz yanlış şeyler yapabilirsiniz.
+Bozabilirsiniz, kırabilirsiniz, çalıştıramayabilirsiniz.
+Sanal makinede bunlar çok kolay. Siliyorsunuz, yenisini kuruyorsunuz, oluyor bitiyor hiçbir riski yok.
+Onun dışında birçok farklı sanal makineyi de kullanmak durumundayız.
+Sanal Windows kuracağız, sanal Metasploitable dediğimiz app ayrı bir işletim sistemi kuracağız.
+Onu hackleyeceğiz beraber vesaire.
+Hani sanal makine kullanmanın avantajları çok fazla.
+Dezavantajı ise ayrı bir makine olduğu için bizim ayrı bir USB Wi-Fi kartına ihtiyacımız olacak.
+Bazen şöyle sorular geliyor. Arkadaşlar diyor ki ya ben diyor Linux'te çok ileri seviyeyim.
+Hani ben VirtualBox'ta falan kullanmıyorum.
+Alıyorum Kali Linux'ü ana işletim sistemi olarak yükliyorum.
+O zaman mesela USB Wi-Fi kartı almama gerek var mı?
+Hakikaten o zaman gerek kalmayabilir arkadaşlar.
+Sanal makine olduğu için biz ekstradan alıyoruz.
+Ama bunu yapmak için yani yeni başladığınızda sanal makine olarak değil de fiziksel bir makine olarak Linux'u kullanmak için çok tecrübesiz oluyorsunuz.
+Ve bunu kesinlikle tavsiye etmiyoruz.
+Yani gerçek bilgisayarınıza zarar verebilirsiniz.
+Birçok sürücüye donanımı çalıştıramayabilirsiniz.
+Hani bu eğitimler biter birkaç tane daha eğitim alırsınız.
+Çok iyi gidersiniz vesaire ondan sonra yapılabilir.
+Ama ilk başta bütün testleriniz için bu işleri daha iyi öğrenebilmek için mutlaka sanal makinede devam etmeniz gerekiyor.
+Ki fiziksel olarak Linux'u yükleseniz bile kendi bilgisayarınız içerisindeki Wi-Fi kart ona uyumlu olmayabiliyor.
+Ve çoğu zamanda uyumlu olmuyor.
+Neden olmuyor şimdi onu konuşacağız.
+Şimdi bizim ihtiyacımız olan bazı şeyler var.
+USB Wi-Fi kartı alırken yani kablosuz A'lara bağlanan bir cihaz alırken ihtiyacımız olan bazı şeyler var.
+Birincisi monitör mod diye bir şey var.
+Monitor modu.
+Monitor etme modu.
+Birazdan bunu göreceğiz.
+Monitor modu alacağız cihazımızı vesaire.
+Monitor modu almamızın sebebi şu.
+Bağlı olmadığımız A'lar hakkında bilgi toplayabilmek.
+Mesela işte bir parolayı bilmiyorsunuz.
+Bir kablosuza an ve onunla ilgili bilgi toplamak istiyorsunuz.
+Yani ne bileyim işte o modemin MAC adresidir.
+Oraya bağlı olan cihazlar hangileridir vesaire kaç cihaz bağlı.
+Bu bilgilerin hepsi işimize yarıyor.
+Birazdan göreceğiz.
+Bunu yapabilmek için monitör modu uyumlu olması gerekiyor.
+Bir kere monitör mod özelliği olması gerekiyor.
+İkincisi paket enjeksiyon dediğimiz.
+Packet yazabilirsem eğer.
+Packet enjeksiyon dediğimiz bir özelliğinin olması gerekiyor.
+Ve bütün bunların yanında paket enjeksiyon da nerede kullanıldığını göreceğiz.
+Merak etmeyin.
+Bir de Linux uyumlu olması gerekiyor.
+Yani bütün bu özellikleri bağlayan bir bütün bu özellikleri sahip bir wifi kartınız.
+Laptopunuzda varsa fiziksel olarak linux yüklüyü kapak kattan da kullanabilirsiniz.
+Ama tekrar söylüyorum bunu tavsiye etmiyoruz.
+Bunun yerine biraz daha uygun fiyatlı bir usb wifi kart bulup bunu alıp bunun şekilde çalışmanızı tavsiye ediyoruz.
+Bütün bunları almak istemezseniz de ya kardeşim benim işim gücüm yok.
+Bir de ekstradan buna para mı harcayacağım.
+İstemiyorum derseniz de yine sorun değil.
+Bakın biz usb wifi kartı bu eğitimin sadece 6 7 ve 8. bölümlerinde.
+A içi saldırıları ve kablosuz ağların parolalarını kırmak için vesaire kullanacağız.
+Hatta ağ içi saldırılar ortadaki adam ve benzeri bölümlerde ise usb wifi kartımızı çıkartacağız.
+Yine net network üzerinden işlemlerimize devam edeceğiz.
+Tamamen işleri kolaylaştırmak için ve usb wifi kart alamayan arkadaşlarımız için.
+O yüzden 3 bölüm için belki de 2 saatlik bir kısım için bunu almak istemeyebilirsiniz.
+Ama almak isteyenler şimdi nereden alacak onu göstereceğim.
+Almak istemeyenler de mutlaka bu bölümleri izlesin ve not alsın arkadaşlar.
+Bir şey kaybetmezsiniz emin olun çok şey kazanırsınız.
+Hani not alarak devam edin illa pratik yapacağız diye bir şey yok.
+Bazı bölümlerde not alırsın sonra devam edebilirsiniz.
+Şimdi almak isteyenlerin yapacağı şey şu aslında.
+Chipset dediğimiz bir olay var.
+USB wifi kartların içerisinde olan çipler bunlar.
+Bir kere öncelikle usb wifi kart nedir neye benziyor bir ar atalım.
+USB wifi kart ya da usb wireless adaptör olarak da geçebilir ismi.
+Herhangi bir şekilde bir ar atayım bakın zaten milyonlarca sonuç çıkıyor ve Türkiye'deki birçok eticaret sitesinde satılıyor.
+Sadece neye benziyor onu göstereceğim işte bunlara benziyor.
+Bunların hepsi kablosuza bağlanmak için kullanabileceğiniz cihazlardan bazıları.
+Ama sadece işte herhangi birini almak bize yeterli olmuyor.
+Kali Linux'ün uyumlu olduğu bazı chipsetler var.
+Markalar farklı olabilir işte farklı markalar olabilir farklı modeller olabilir ama içindeki chip önemli.
+O yüzden ben mesela ilk alırken şöyle yapmıştım.
+USB wifi kart Kali Linux diye aratmıştım şu şekilde ya da usb wifi adaptör Kali Linux diye de aratabilirsiniz.
+USB wifi kart Kali Linux diye arattım tamam mı Google'da aratayım bunu.
+Karşıma hemen birçok aslında Kali Linux ile uyumlu usb wifi kart önerisi çıktı.
+Şimdi ben zaten bazı öneriler paylaşacağım ama nasıl kendim nasıl yapmıştım ilk öğrenirken artık seneler seneler önce onu göstereyim.
+Şimdi mesela burada gösteriyor yıl yıl bunları güncelliyorlar işte ben şu an 2021'de bunu tekrar kaydediyorum.
+Ve burada paylaştıkları bazı şeyler var.
+İşte Ateros, AR9271, Rallynk, RTE 3070, 3572 falan gibi.
+Bunlar marka değil bunlar chip'in markası yani o kablosuz ağa cihazının içerisindeki chip'ler.
+Buna sahip herhangi bir marka olabilir işte Alfa var TP-Link var Rallynk var farklı farklı bir sürü marka var bunları üreten.
+Bu chipsetlere sahip olabilirler hatta markasız bile satıyorlar artık ucuzlatmak için.
+Benim kullandığıma göstereyim ben Amazon'dan almıştım reklam yapmamak için hani direkt linkleri vesaire çok paylaşmamayı çalışıyorum.
+Ama şöyle bir şey göreceksiniz bu ders sonrasında Türkiye'den alınabilecek kablosuz ağa önerileri diye bir ders olacak.
+Onun içerisinde de modeller ve markalar yazacak o model ve markaları aratarak işte Amazon mudur hepsi bura mıdır gitti gidiyor mudur artık trend yol mudur nereden alıyorsanız.
+İstediğinizi alabilirsiniz.
+Bunu da link paylaşamıyoruz birincisi reklama giriyor yani ben hiçbiriyle anlaşmalı değilim ben de satmıyorum bunları ikincisi linkler devamlı değişiyor güncel kalmıyor.
+O yüzden marka ve model önerileri paylaşıyoruz.
+Bu marka ve model önerileri de hani bende iki tane farklı USB WiFi kart var onları zaten gönül rahatlığıyla paylaşabiliyorum ama diğer sizden gelen önerilerle paylaşıyoruz.
+Bazı arkadaşlarımız diyor ki ya ben bunu aldım çok güzel çalışıyor hani öneriyorum koy bunda liste hemen koyuyoruz.
+Maalesef ki yüzde yüz şey garantisi yok hani bu USB WiFi kart burada kesin çalışır diye bir şey yok çünkü işte herkesin işletim sistemi farklı herkesin bilgisayarı farklı sürücüsü farklı vesaire.
+O yüzden en olası en çok kişiden gelen geri bildiren yeni bildirimlerle birlikte paylaştığımız listeyi göreceksiniz bu ders sonrasında onlardan bir tanesini alabilirsiniz.
+Bunu bulduktan sonra mesela herhangi bir USB WiFi kartı bulduktan sonra mesela ben bunu kullanıyorum dediğim gibi alfa,avus,0,36,nh diye bir şeyi kullanıyorum.
+Bunu bulduktan sonra işte chipsetini kontrol etmek gerekiyor ya chipset'i bunlardan bir tanesi mi acaba diye birazcık araştırma yapmanız gerekiyor.
+Dediğim gibi eğer sıfırdan başlamak istiyorsanız işte bir yere girip hepsi buradaydı artık nereye istiyorsanız girip burada USB WiFi kart diye aratma yapıp ondan sonra
+WiFi adaptörü diye yazmışlar WiFi adaptörü diye aratma yapıp burada çıkan bütün şeyler içerisinde tek tek chipsetlerini inceleyebilirsiniz.
+Acaba şurada gördüğümüz chipsetlerle uyumlu mu diye ikincisi benim sizinle paylaştığım listeden hepsini direkt copy paste yapıp Google'da aratıp onların direk birebir aynı modelini almaya çalışabilirsiniz.
+Bakın bunların fiyatları çok değişiyor dediğim gibi 30 liraya 40 liraya da var 300 400 liraya da var ve mesela AliExpress'ten alın bir tane sırf denemek için çalışıyor mu diye 40 liraydı ben alırken.
+RT3070,RT3070 diye gayet de çalışıyor hem Kali Linux'de hem işte monitor modu destekliyor hem paket enjeksiyonunu destekliyor.
+Yani çok pahalı bir cihaz değil çok üstünüzde düşünülecek bir şey de değil öğrenmeniz için de faydalı bir şey.
+Sibel güvenlik uzmanı olmak istiyorsanız illa elinizin buna değmesi bir yerde fayda sağlayacaktır diye düşünüyorum.
+Ama ilk başta birazcık şey yapmak araştırmak gerekiyor.
+Bazen arkadaşlarımız diyor ki ya bize link ver oradan alalım ama olmuyor işte arkadaşlar hem linkler değişiyor hem de reklama giriyor öyle Udemy'de kafaya göre şey paylaşamıyorsunuz.
+Al bu linkten buradan satın al diyemiyorsunuz.
+O sebeple direkt link veremesek de markaların isimlerini ve modellerini yazdığımız listeyi göreceksiniz.
+Bütün bunların dışında bizim Discord grubumuzdan Discord Server'mızdan ya da Facebook grubumuzdan mutlaka yardım alabilirsiniz.
+Hani ben bu bunu almak istiyorum kullanan var mı çalışıyor mudur vesaire diye.
+Eğer ki listede görmediğiniz bir ürün varsa onunla ilgili yardım isteyebilirsiniz.
+Bazı arkadaşlarımız da şunu söylüyor ya ben buldum aldım ama işte 3 hafta sonra elimde olacak o zamana kadar ne yapayım tekrar söylüyorum arkadaşlar bu bölümleri işte pratik etmeden öğrenemezsiniz diye bir şey yok.
+Not alın devam edin şimdi izlemeye bakın çok keyifli bölümlere geliyoruz işte wifi paralolarını vesaire kıracağız.
+Ondan sonra geri dönüp denersiniz olmadı şu an bunu aldığınız diye işte siber güvenlik alamadığınız diye siber güvenlik kariyeriniz bitti diye bir şey yok.
+Yine belirtmeden geçemeyeceğim tabii ki almanızı öneriyoruz böyle bir şey özellikle ikinci seviye bir eğitimimiz var etiket kari seviye 2 A içi saldırılara odaklanıyor.
+A içi saldırıları genelde arkadaşlarımız çok merak ediyor daha ileri seviye öğrenmek istiyorlar ki hani siber güvenlik yeteneklere de daha çok gelişsin illa hani modem hacklemek için veya ortadaki adam saldırısı yapmak için değil daha çok öğrenebilmek için orada wifi kartı zorunlu o eğitimde bütün eğitim boyunca wifi kartı kullanıyoruz mesela.
+Kısacası bu wifi kartlarını bir bakın arkadaşlar özellikle kalilinüks uyumlu olmasına monitör modu uyumlu olmasına paket enjeksiyonu desteklemesine yayın yapabilir olmasına biz zaten paylaştığımız liste de bunlara uygun öneriler paylaşacağız ama siz de almadan önce bir kontrol etmenizde fayda var diyorum.
+Burada duruyorum arkadaşlar o yüzden nasıl yapmanız gerektiğini anladığınız diye düşünüyorum bundan sonraki derslerde devam edelim.

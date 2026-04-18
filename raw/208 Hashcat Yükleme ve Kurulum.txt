@@ -1,0 +1,226 @@
+Arkadaşlar merhaba şimdi hashleri kırabilmemiz için en çok öğrenmemiz gereken yani çok kullanacağımız araç hashcat.
+Öncelikle hashcat nedir nasıl kullanılır bir ona bakalım.
+Firefox'u açıyorum şöyle büyütelim birazcık bunu da alta getirelim ve google.com'a gidelim arkadaşlar.
+Şimdi hashcat olarak açıyorum arkadaşlar ve hashcat.net zaten bakın ne diyor advance password recovery.
+Yani ileri seviye şifrelerinizi kurtarma aracı diyor.
+Tabii şifreleri kurtarma derken veya parolaları kurtarma derken burada kırmaktan bahsediyoruz.
+Zaten burada da hemen yazıyor dünyanın en hızlı parola kırıcısı.
+Peki süper öncelikle ücretsiz ve açık kaynaklı yönetiliyor.
+O sebeple oldukça faydalı bir araç çok teşekkür ediyoruz kendilerine Linux'e de Windows'a da MacOS'a da çalışıyor.
+Biz şu anda kalinikse alışık olduğumuz için kalinikse göreceğiz ama bu aslında buraya mahsus olarak yani bu bölümün özelinde
+Windows'ta da bunu kullanmak sizin için faydalı olabilir arkadaşlar.
+Neden? Çünkü biz yapacağımız işlemde ne yapıyoruz?
+Sonuçta belli bir şifre listesini deneyeceğiz ve o listeye göre kırmaya çalışacağız buradaki hashleri.
+Bu işlem çok uzun sürebilir.
+Yani biz örneklerimizde kısa listeler 200 300 tane şifre içeren listeler üstünden işlem yapacağız.
+Belki de 1 milyon tane şifre denemeniz gerekebilecek parola denemeniz gerekebilecek bunun için.
+Öyle olunca da işler karışır.
+Niye? Belki 5 gün sürecek belki 10 dakika sürecek bilmiyorsunuz ki nerede biteceğini.
+Öyle de olunca arkadaşlar mesela kendi bilgisayarınızda bunu yapmanız Windows'la çalışıyorsanız eğer
+Yani kendi işletim sisteminiz Windows ise Windows'ta bunu yapmanız daha hızlı olacaktır.
+Yani bu işlemciyle ya da grafik kartıyla gördüğünüz gibi çalışabiliyor.
+Grafik kartıyla çalışırsanız ve grafik kartı sürücülerin vesaire yüklendiği yerde bunu yaparsanız daha hızlı çalışacaktır.
+Şifreleri daha hızlı kıracaktır.
+Biz burada sanal makinada bu işlemi yapınca o kadar hızlı olmaz.
+Bu şu an için yani şu dakika itibariyle çok büyük derdiniz olmasın.
+Hani şu anki yapacağımız egzersizlerde çok büyük bir şey yaratmayacak bir sorun oluşturmayacak.
+Fakat normalde oluşturabilir.
+Bu arada CTF'lerde de genelde öyle hiç bulunmayacak parolar vesaire kullanmazlar daha kolaylaştırırlar işleri.
+Ama normalde bir sızma testi yaptığınızda herhangi bir parola konmuş olabilir.
+Onu da kırmak size kalıyor.
+O dakika itibariyle biraz daha hızlı bir sisteme ihtiyaç duyabilirsiniz.
+O sebeple de sadece kendi bilgisayarınızda yapmanız sanal bilgisayara göre daha iyi performans sağlayacaktır.
+Bu bir aklımızda olsun.
+Ama biz burada Kali Linux içerisinde kullanacağız.
+Normalde buradan download edebiliyoruz ama Kali Linux için zaten paketlerde ekli o yüzden bunu indireceğiz.
+Ept-get install ile.
+O sebeple arkadaşlar.
+Ne yapıyorum bunu bir kapıyorum.
+Terminalimi açıyorum.
+Ept-get install hashcat diyorum.
+Bunu dediğimde benim için hashcat yüklenecek.
+Yes mi No mu diye soruyor.
+Yes diyorum.
+Benim için yüklemelere başlıyor arkadaşlar.
+Hashtag direkt bir yüklü de olabilir bu arada bilgisayarınızda.
+Kali Linux'ün içerisinde ama en azından güncellemiş oluruz.
+Bir sorun yaşarsanız Ept-get update çalıştırıp güncelleme yapıp öyle yükleyebilirsiniz arkadaşlar.
+O şekilde de yüklenecektir.
+Hashtag çok çok çok büyük bir araç.
+Tabii ki bütün özelliklerini göremeyeceğiz maalesef.
+Yüklendikten sonra hashcat help yazarsak şu şekilde tire tire help yazarsak.
+Enter'a basarsak hashcat'ın nasıl kullanıldığını görebiliriz.
+Ve sırf Dökümantasyonuna bakarak ne kadar büyük bir araç olduğunu anlayabilirsiniz.
+Yani gördüğünüz gibi sayfalarca Dökümantasyon var.
+Ama ben en önemlilerini ve en popülerlerini göstereceğim size.
+Bunların hepsinin üstünden geçmemize mümkünat yok.
+En önemli şey aslında şu.
+Bir kullanımı kullanımında işte vermek istediğimiz parametreleri veriyoruz.
+Hangi hash'i kıracağımızı söylüyoruz ve hangi sözlüğü kullanacağımızı söylüyoruz.
+Süper.
+Peki neyi kıracağız biz?
+Bir bu dersin kaynaklarında size verdiğim üç tane dosyayı indirmeniz gerekiyor arkadaşlar.
+Hangi dosyalar göstereyim?
+Ben Dökümanların içerisine koydum.
+Bir mykali hash nokta txt bu kalinüks'den biraz önce aldığımız ve benim şifrem içerisinde
+barındıran hash.
+Siz kendi şifrenizle de deneyebilirsiniz.
+Tabii ki ama ben koydum benim şifrem.
+Tabii şifreyi değiştirdim.
+Basit bir hale getirdim.
+İkincisi mylinux hash.
+Bu da meta sploit buldan aldığımız ve burada gördüğümüz gibi.
+Bunları zaten nasıl aldığımızı görmüştük.
+Bir de mywindows hash.
+Üçüncüsü de bu üçünü de deneyeceğiz.
+Bu da elem ve ntlm'in nasıl kırıldığını görmek için.
+Üçü de farklı algoritma.
+Üçünü de öğreneceğiz arkadaşlar.
+Ve üçünü de bilgisayarınızda bulunması gerekiyor.
+Zaten geçen derste bunları oluşturmuştuk ama direkt dersin kaynaklar bölümünden de
+indirebilirsiniz.
+Kalinüks'ünize sonra peki sözlük olarak ne kullanacağız.
+Şimdi aslında kalinüks içerisinde bir sürü wordlist var.
+Bir sürü sözlük var.
+Nereden buluyoruz bunları?
+File sisteminize giderseniz.
+Yuzerin altında şair var.
+Şehrin en altına giderseniz arkadaşlar.
+Wordlist diye bir klasör olması gerekiyor.
+Şu şu.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Bu klasör.
+Şu şu.
+Wordlist'ler.
+Şimdi aslında biz WPA kırarken vesaire crunch ile kendi sözlüklerimizi oluşturmaya
+çalıştık.
+Ama orada da bunları kullanabilirdik.
+Yine crunch ile oluşturabiliriz.
+Kendimiz bir sözlük yazabiliriz.
+Yani herhangi bir şeyi yazabiliriz.
+Ve bu şekilde bir TXT dosyası olması yeterli olacaktır.
+Bakın burada açtığımızda bir sürü sözlük var.
+Tabii ki aracına göre de değişebiliyor.
+Mesela derb için ve dirbbuster için.
+Bunlar web sitesinde pen testing yaparken işte subdomainleri ve gizli sayfaları bulmak
+için kullanabileceğimiz sözlükler.
+Buraya gelecek olursak mesela bunun içerisinde big nokta TXT diye bir şey var.
+Şifrelerde çok işimize yaramaz bu.
+Daha çok işte gerçekten web sitelerinde işimize yarar.
+Mesela hd access, history bilmem ne buraya bakıyoruz.
+Bu tarz sayfalar var mı?
+Tek tek deniyor bu.
+Bu tarz işleri web pen testing ve bug bounty kursunda bol bol yapıyoruz arkadaşlar.
+Orada etik ekrılıktan nasıl para kazanılır bakarken dirbuster da zira öyle işte en
+çok kullandığımız directory medium mesela yine web sitelerine yönelik bir sözlük.
+Bunları password veya işte parolo kırarken kullanmamıza gerek yok.
+Bunlar parololara göre hazırlanmış şeyler değil.
+Ama daha bir sürü gördüğünüz gibi seçenek var.
+İşte wifi şifreleri için var.
+Metasploit'ın var.
+Metasploit'ın kendi bir sürü burada hazır word listleri mevcut.
+Gördüğünüz gibi temalar için ayrı oluşturmuş.
+Burada işte default path diye bir şey var.
+Bu tarz bir sürü text dosyası bulabilirsiniz arkadaşlar.
+En çok özellikle ctf'lerde falan aklınızda olsun.
+Bir fast track bir de rakyo txt var.
+Rakyo txt çok büyük.
+Çift tıklarsak açılacak mı onu bile bilmiyorum.
+İçerisinde birçok şifre var.
+Gördüğünüz gibi başlıyor.
+Hani en basitinden 1 2 3 4 5 6'dan başlıyor ve burada binlerce şifre var arkadaşlar.
+Dünyada en çok kullanılan şifrelerden oluşturulmuş bir aslında sözlük.
+Mesela burada kendi şifrelerinizi aratabilirsiniz.
+Eğer kendi şifreleriniz varsa hemen değiştirin.
+Burada olan bir şey kullanmak istemezsiniz.
+Çünkü hackerlar genelde bu rakyo txt kullanır.
+Bir de fast track txt var.
+Bunun içinde sadece 200 250 tane civarı parola var arkadaşlar.
+Bu da yine en çok kullanılan şifrelerden oluşturulmuş ama çok daha küçük bir şey aslında.
+Çok daha küçük bir metin içeriyor.
+Buraya kendiniz de ekleme yapabilirsiniz.
+Yani gelip herhangi bir şeyi ekleyip çıkartabilirsiniz.
+Ama hazır bunları kullanmakta fayda var.
+O yüzden bunları kullanacağız.
+Ama istediğiniz herhangi bir text dosyasını kullanabilirsiniz.
+Ondan sonra geri dönüyorum.
+Kullanım kılavuzuna.
+Bizde ne demişti.
+Hasket yaz.
+İşte hangi opsiyonları kullanacağını söyle.
+Has dosyanı söyle ve sözlüğünü söyle.
+Biz şu anda has dosyamızı biliyoruz.
+Sözlüğümüz ne derdi artık öğrendik.
+Bizim öğrenmemiz gereken opsiyonlar.
+Oksiyonlardan arkadaşlar zorunlu olarak.
+Hashtype'ı seçip kullanmamız gerekecek.
+Hashtype nokta mail'e mod modül vesaire gibi kullanabilirsiniz.
+Kullanılıyor.
+Bir tane Trem M yazıyoruz.
+Ve bir tane rakam yazıyoruz.
+Bu rakam hangi algoritmaya göre kırılım yapacağımızı söylüyor.
+Aşağı doğru inecek olursak tek tek bunların detayları anlatılıyor.
+Buraya bakacak olursak mesela diyor ki.
+İşte MD5 kıracaksan 0 seç.
+MD4 kıracaksan 900 seç.
+Gibi gibi.
+Ve sağ tarafında arkadaşlar kategorileri var.
+Mesela biz MD5 kıracağız ama.
+Hani Metasploitable'ınki MD5 demiştik ama bu raw hash diyor.
+Yani bizimki raw hash değil ki.
+Raw hash dediği sadece o hash değerini koysaydık eğer.
+Raw hash olurdu.
+Bizde aslında bir işletim sistemine göre önce kullanacağı yazıyor.
+2 nokta üst üste var.
+Sonra bir tane 1 yazıyor.
+Dolar işareti var falan.
+Sadece hash yok yani.
+Mesela aşağı doğru inecek olursam yine raw hash'lerden devam ediyor ediyor ediyor.
+Bir yerlerde Operating System olması lazım ve bakın ne kadar çok şey var.
+Ne kadar çok seçenek var görüyorsunuz.
+Yani çok büyük bir araç aslında.
+Bütün bu algoritmalar içerisinde barındırıyor.
+Ve bakın Operating System'a geliyorum.
+Yani işletim sistemine.
+İşletim sistemine bakacak olursak NTLM kıracaksam.
+Windows'ta mesela bunu kullanacağım.
+Bin rakamını kullanacağım.
+Efendime söyleyeyim.
+Linux'un kilileri bulmaya çalışalım buradan bir yerden.
+Operating System içerisinde nerede?
+Mesela MD5 Crypt Unix.
+Şimdi bu dediğimiz işte bizimki.
+Yani MD5 ile kriplenmiş.
+Şifrelenmiş.
+Ve Unix sisteminde.
+İşte bu budur.
+Bunu kullanacağız arkadaşlar.
+Yine aynı şekilde.
+SHA-512.
+Gördüğünüz gibi Unix için 1800 yazacakmışız demek ki.
+Yani kırdığımız şeye göre gelip buradan rakamlarını numaralarına bakıp kullanmamız gerekiyor mutlaka.
+Yani bu Dökumentasyon size çok uzun gelebilir help.
+Hiç bu kadar büyük bir help dosyası Dökumentasyonu görmemiş olabilirsiniz.
+Ama denemenizde fayda var.
+Mesela işte Bitcoin Wallet'ı bile kırmaya çalışabilirsiniz.
+Blockchain Wallet'ı kırmaya çalışabilirsiniz.
+İşte Zip dosyaları göreceğiz.
+iTunes, Winzip, Android Backup.
+Hani aklınıza ne gelirse onunla ilgili Hashget'te size bir çözüm sunuluyor arkadaşlar.
+Ve burada çok daha farklı da özelliklerim mevcut.
+Süper.
+Ve bakın Device Type falan da seçebiliyoruz.
+Biz şu an maalesef GPU seçemeyiz.
+Bu kali Linux'te yaptığımız için ama kendi bilgisayarınızda olsaydı seçilebilirdi.
+Şimdi burada duralım.
+Bir sonraki dersimizde hemen bu öğrendiklerimizi kullanarak birkaç tane örnek yapalım ve şifrelerimizi kıralım.

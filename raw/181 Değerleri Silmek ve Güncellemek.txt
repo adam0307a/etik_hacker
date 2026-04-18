@@ -1,0 +1,38 @@
+Arkadaşlar şimdi veri tabanımıza yeni bir eleman nasıl eklenir yeni veriler nasıl kaydedilir
+öğrendik şimdi bir de istediğimiz zaman nasıl bu verileri silebiliriz veya nasıl
+güncelleyebiliriz bunu öğrenmemiz gerekiyor tabii ki bunu da komutla yapacağız o yüzden
+yine buraya geri dönüyorum ve şuraya gelelim şimdi yine komut yazma yerimize geldik silme
+bu çok kolay bildiğiniz delete komutunu kullanacağız hani bildiğiniz derken daha önce
+delete duymuş olabilirsiniz İngilizce silmek demek nereden sileceğiz ve nasıl sileceğiz onu
+söylememiz gerekiyor arkadaşlar çünkü hangi değerleri sileceğimizde biraz spesifik olalım ki
+gidip bütün değerleri silmeyelim yanlışlıkla o yüzden bazı filtreleme işlemleri yapacağım
+öncelikle delete from demo diyorum demo'daki bazı verileri sileceğim ama neyi sileceğim
+kısmını da söylemem lazım bir şeyi filtrelerken sonra filtrelemeleri ayrıca da göreceğiz ver diye
+bir şey kullanıyoruz ne zaman sileceğim eğer şu şuna eşitse sil gibi bir işlem yapacağız
+bir sütun da diyorum ki mesela neyim yani isim sütünü eşittir James ise ne demek bu
+arkadaşlar ismi James olan değerleri bul ve sil tabii ki neyim yerine adide kullanabilirdim
+hinti de kullanabilirdim fark etmez bir sütun da bir değer seçmem gerekiyor diyorum ki bu
+içerisinde değeri bu olan verileri bul ve sil bir kere çalıştırırlar atıklayıp arkadaşlar ve
+şu an silindi ama yine aşağıda göremiyoruz neden göremiyorduk çünkü selek everything from
+demo'yu sadece bir kere çağırıyoruz sonra siliyoruz sonra bir daha çağırmıyoruz o yüzden yine
+buradan kat ediyorum kontrol x ile buraya yapıştırıyorum ve bunu tekrar çalıştırıyorum
+arkadaşlar bakın en attaki kaydım gitti en attaki verileri sildi gerçekten de ismi James eşit
+olanları buldu ve benim için sildi arkadaşlar şimdi çok güzel kayıt etmeyi öğrendik silmeyi
+öğrendik peki ya silmek değil de sadece güncellemek istiyorsam güncellemek komutu nasıl
+olur öncelikle yeni bir kayıt daha ekleyin buradaki orjinal uydurma kayıtları değiştirmeyelim
+kendi kaydımız üstünden gidelim hem pratik olur nasıl yapıyorduk arkadaşlar insert into diyorduk
+id name ve hinti kullanacağız diyorduk values da şunlar olacak yani değerlerimiz de şunlar
+olacak diyorduk bu sefer id 17 diyeyim değişiklik olsun isme atıl diyorum ve hint kısmına da test
+diyorum arkadaşlar noktalı virgül mü koyuyorum çalıştırıyorum ve bunu kesiyorum buradan tekrar
+çalıştırıyorum gördüğünüz gördüğünüz gibi en altta benim son kaydım buraya gelmiş oldu şimdi
+bu kaydı güncelleyelim ne yapalım örneğin idsini değiştirmeye çalışabilir 17 diye kaydettim bu
+sefer 18 yapalım veya ismini de değiştirebilirsiniz fark etmez değiştirme komutu update yani
+güncelle manasına geliyor şimdi neyi güncelleyeceğiz nerede güncelleyeceğiz update demo diyorum
+şimdi demo tablosunda çalışacağım demo tablonda çalışacağım arkadaşlar set diyorum set ne demek
+ayarlamak id 18 olarak ayarla diyorum nerede id 18 olarak ayarlayacağız ver name is atıl tabii ki
+aşağıda atılınız yazdıysam atil yazdıysam atil yazması lazım run diyorum bunu kesersem buradan
+ve tekrar çalıştırırsam gördüğünüz gibi en alttaki satırımın id 18 olarak değişti ne yaptı
+ismi atılı olan sütunu buldu onun id sütunu değiştirdi arkadaşlar id değerini değiştirdi
+bunu da buraya kaydediyorum en son bu komutları bu arada paylaşacağım sizle böylece bu derste
+yazılan kodlar da sizin elinizde olacak merak etmeyin ama kendinizde not alıyorsanız iyi olur
+şimdi burada duralım bir sonraki dersimizde diğer işlemleri görerek devam edelim

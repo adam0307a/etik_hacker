@@ -1,0 +1,285 @@
+Merhaba arkadaşlar.
+Bir önceki dersle konuştuğumuz gibi,
+HTTPS web sitelerinde,
+yani herhangi bir web sitesine giderseniz çoğu HTTPS kullanır.
+Örneğin kendi web siteme gideyim.
+atilsamancıoğlu.com
+Şimdi bu HTTPS ile başlayan web sitelerinde dediğimiz gibi
+güvenli bir ortam var.
+Bu güvenli ortam şu yüzden güvenli.
+Yollanan paketlerin ve alınan cevapların içeriğinin şifrelenmesiyle ortaya çıkıyor.
+Böylelikle karşı tarafta
+hani nereye gidildiğini görsek de
+mesela atilsamancıoğlu.com'a gidiyor şu an hacklediğimiz kişi.
+Sonuçta ben bunu hackledim.
+Ben in the middle'ım.
+Bütün istekleri ve cevapları görebiliyorum.
+Ama bu site içerisinde yapılan
+spesifik şeyler, aramalar veya
+işte yollanan parolalar vs. görünmüyor.
+Çünkü şifreli olarak gidiyor bunlar.
+O yüzden de hani bu tarz durumlarda
+yapılacak bir şey var.
+O da her zaman çalışmıyor.
+Baştan söyleyeyim yani
+garantili bir yöntem değil maalesef.
+HTTPS'i HTTPS'e çevirmeye çalışmak.
+Şimdi bu daha önceden dediğim gibi
+çok rahat çalışan, çok kolay yaptığımız bir işlemdi.
+Ama zaman geçtikçe web sitelerin aldığı birçok farklı önlem sonucunda
+bu yapması çok daha zor bir hale geldi.
+Bizim amacımız zaten hani siber güvenlik görevlisi veya hacker olarak
+veya işte ne derseniz deyin artık.
+İnsanların parolalarını çalmak değil.
+Bunları öğrenmek arkadaşlar.
+Şu anda biz bu bölümde A öğreniyoruz,
+network öğreniyoruz ve en çok öğrenmeniz gereken şeylerden bir tanesi.
+Aynı zamanda Linux öğreniyoruz,
+aynı zamanda birçok şeyi öğreniyoruz.
+Man in the middle saldırısını,
+bunun teorisini bilmeden herhangi bir yerde bir hacker olarak çalışamazsınız
+ya da kendi şirketinizle kuramazsınız.
+Mutlaka bilmeniz gereken şeyler.
+O yüzden de hani şimdi şey diye düşünebilirsiniz.
+Ya madem her zaman çalışmıyor kardeşim veya bunu yapmak çok da kolay değil.
+Ne diye bize bir saat bunları anlatıyorsun diye.
+Bunları bilmeniz gerekiyor.
+O yüzden de arkadaşlar mutlaka eğitimin içerisine dahil ediyoruz.
+İlla her şey kafeye oturup bilmem kimin şifresini çalmak değil yani.
+Şimdi burada olayımız şu.
+Httpsi http'ye çevirmemiz gerekiyor ki bu verileri okuyabilelim.
+Bu da bazen mümkün bazen mümkün değil.
+Özellikle şu tarz durumlarda mümkün.
+Şimdi https neyse.
+Ama bir de hsts var.
+Hsts.
+Şimdi hsts dediğimiz yani hsts dediğimiz olay da şu.
+Biraz zoomlayayım daha iyi görürsünüz yazılımı.
+Https dediğimiz olay da şu.
+Bu da https ama strict https yani ne olursa olsun https olarak aç kardeşim.
+Diyor browser'a web siteleri.
+Yani ne yapılırsa yapılsın.
+Ne olursa olsun mutlaka https ile kullanacaksın.
+Google comu diyor mesela.
+Şimdi bu da bizim işimizi iyice zorlaştıran bir teknoloji.
+Bu şekilde https koruması uygulandıysa https düşürmek mümkün olmuyor.
+Bununla ilgili de bazı çözümler üretmiş.
+Hackerlar, badir cap üretenler mesela nasıl üretmiş gelin bakalım.
+Şimdi tekrar Kali Linux'ümü açayım.
+Eğer caplets yazarsanız.
+Joplet şu şekilde.
+Joplet.
+Caplets.show olması lazım.
+Bakalım.
+Caplets.show.
+Aynen.
+Şimdi caplets dediği aslında badir cap içerisinde çalıştırılabilen küçük komutlar, kodlar.
+Tamam mı?
+Caplets.show çalıştırdığınızda sizin bilgisayarınızda nerede kayıtlı olduğu gösterilecektir.
+Genelde user share badir cap içerisinde caplets içerisinde kaydedilir bunlar.
+Ama başka bir yere koyulduysa da buradan görebilirsiniz.
+Şimdi buradan bir şeyi açalım.
+Dosya yönetimcimizi açalım ve user share'e gidelim.
+User share badir cap'i buluyorum bunun içerisinde.
+Badir cap, badir cap, badir cap nerede?
+Burada.
+Badir cap, caplets ve bakın burada kodlar var.
+Şimdi bu kodların hepsi farklı farklı amaçlara hizmet ediyor.
+Dediğim gibi aslında badir cap geniş kapsamlı bir araç.
+İşte farklı farklı crypto miner modülü varmış.
+Ne bileyim HSTS hijack diye bir şey varmış.
+Şimdi buna bakacağız.
+JavaScript enjektiyonu yapmak için bir modülü varmış gibi gibi.
+Şimdi bizim bakacağımız şey HSTS hijack.
+HSTS hijack'e girdiğimizde bu HSTS hijack'in amacı aslında hani HTTPS'i
+HTTP gibi gösterip buradan bilgileri edinmek.
+Şimdi sıkıntı şu.
+Burada genelde ilk açtığınızda yani badir cap'i ilk yüklediğinizde genel HSTS hijack çok şey olmayabiliyor.
+Çok güzel çalışmayabiliyor.
+Şimdi bunu nereden biliyorum?
+Ben denedim oradan biliyorum ama yine de şöyle bir içeriğini size göstermek istiyorum.
+Şuradan yeni bir tab açacağım.
+Bu tabin içerisinde CD slash user slash share slash badir cap slash caplets'a bir gireceğim.
+Bunun içerisinde CD HSTS burada bir şeyler oldu.
+Şuraya geri dönüyorum.
+CD HSTS hijack'e gireceğim.
+LS dediğimde HSTS hijack nokta cap'i göreceğim.
+Bu cap dosyası aslında nano ile açılabilen bir dosya.
+HSTS hijack nokta cap'i nano ile aç diyorum.
+Şimdi bu nano ile açtığımızda bakın bu ne işe yarıyor onu göstereceğim.
+Sizinki buna benzer bir şey gözükecektir.
+Aynısı gözükmüyorsa sıkıntı değil.
+Ben mantığını anlatmak için bunu açtım.
+Aynı hale getireceğiz zaten.
+Şimdi baktığımızda burada mesela twitter.com var.
+Twitter.com'u twitter.com olarak yazmaya çalışıyor.
+Tamam mı?
+Yani com'u bir şekilde corn olarak browser'a yedirmeye çalışıyor.
+Bu da browser'ı düşünürseniz eğer.
+Mesela buradaki bir browser'ı açayım.
+Twitter.com yazmak corn yazınca da biraz com'a benziyor ya.
+Kullanıcıya com'u açıp corn gibi gösterirseniz.
+Hem browser'a hd tp açmayı ikna etmiş gibi olursunuz hem de kullanıcıyı kandırmış olursunuz.
+Gibisinden bir mantık yürütmüşler.
+Yani com'u hiçbir şekilde hd tp'ye downgrade edemiyoruz indiremiyoruz.
+En azından bunu bari becerelim diye düşünmüşler.
+Şimdi bu çalışabilir de çalışma edebilir de.
+Sizin de takdir edeceğiniz gibi.
+Bunu denemenin yolu şu.
+Bir control x ile bunu kapatıyorum.
+Öncelikle bu dediğim gibi better cap'in kendi içerisinde gelen hsts hijack.
+Hiçbir şey değiştirmeden direkt buraya gelip hsts hijack slash hsts hijack yazarsınız.
+Ya da hsts hijack yazıp tp basarsınız.
+O tamamlayacaktır.
+Enter'a bastığınızda sizin için bu hsts hijack'i çalıştıracaktır.
+Bunu çalıştırdığınızda arkadaşlar.
+Tekrar Windows'a döndüğünüzde ya da hacklediğiniz yere döndüğünüzde.
+Orada yazan sitelerden bazılarını deneyebilirsiniz.
+LinkedIn var mıydı bilmiyorum ama.
+LinkedIn, Twitter vs. deneyebilirsiniz.
+Bakın LinkedIn'i açtığım gibi NAT secure açıldı.
+Yani hd tp olarak açıldı.
+Hd tp'ye sorarak açılmadı.
+Ama bakın karma karışık bir şekilde açıldı.
+Hani çalışıyor gibi.
+Ama o kadar da çalışmıyor bana sorarsanız.
+Çünkü hani millet diyecek ya bu ne?
+Deyip refresh etmek zorunda kalacak.
+Yine bu açılacak falan.
+İnsanlar buraya giriş yapmaz.
+Yani email'i parolasını falan soruyor.
+Girse de çalışır mı bilmiyorum.
+Mesela atlet gmail.com diye bir şey gireyim buraya.
+123123 diye.
+Sign in olmaya çalışayım.
+Bu istek gidiyor mu gitmiyor mu bilmiyorum.
+Bu taraftan bakalım.
+Burada LinkedIn'dan hani veriler gelmeye başlamış.
+Alabildik mi bilmiyorum.
+Hemen bir check edeyim.
+Ama zaten alabilsek de.
+Yani sizin de takdir edeceğiniz gibi.
+Bir kişi oraya girip kolay kolay kullanıcı adı ve parolasını girmez.
+Ki zaten alamamışız gibi duruyor.
+Belki gözümden kaçmıştır ama.
+Çok normal bir şey değil kısacası.
+Şimdi buraya geri geliyorum.
+Tekrar Windows'a geri geliyorum.
+İşte mesela Google comu deneyelim.
+Google comu denedim arkadaşlar.
+Başka birkaç tane daha kendi web sitemi deneyim.
+Mesela kendi web sitem listede olmadığı için HTTPS açıldı.
+Google com hiç açılmadı.
+Sıkıntı çıkardı.
+İşte ne bileyim hotmail.com o sitede neler vardı onu da unuttum.
+Ama Twitter vardı mesela.
+Twitter en baştaydı.
+Twitter'ı deneyelim.
+Twitter.com diye denedim.
+Gördüğünüz gibi sıkıntı çıkartıyor.
+Bazıları hiç açmayı reddediyor.
+Bir sıkıntı olduğunu anlayıp bazıları açılıyor.
+Garip grup açılıyor.
+Çok normal çalışmıyor.
+Şimdi çok normal çalışmadığı durumda deneyecek tek bir şey var.
+Eğer olursa olur olmazsa dediğim gibi olmaz.
+Şimdi ben internetten araştırıp bazen bunun çalışan capletlerini bulmaya çalışıyorum.
+Şunu mesela en son şeyde gördüm.
+Bir forumda gördüm.
+O yüzden sizinle paylaşacağım.
+github.com
+Tamam mı?
+Benim github sitem bu github profilim.
+Buradan gelip beni takip edebilirsiniz.
+Yayınladıklarımı görebilirsiniz falan.
+github.com
+Buraya girdiğimizde ben bu linki tabi ki şeyde paylaşacağım.
+Dersin açıklamalar kısmında paylaşacağım ama.
+github.com
+HSTS hijack caplet diye bir caplet paylaştım.
+Şimdi bunu ben internetten bir forumda buldum dediğim gibi.
+Hani çalışıyor gibiydi.
+Çalışmıyordu kendim biraz revize ederek biraz daha çalışır hale getirdim.
+O yüzden githubuma koydum.
+Arada da güncelliyorum daha ilerini buldukça.
+Dediğim gibi bunu yapınca da yüzde yüz çalışacak diye bir şey yok.
+Çalışmazsa hiçbir şey kaçırmıyorsunuz arkadaşlar.
+Bunları öğrenmek zorundasınız.
+Ama bir denemekte fayda var.
+O yüzden bu kodu indireceğiz.
+Bu kodu indirmek için kod kısmına tıklayıp bu adresi kopyalayabilirsiniz.
+Burada kopyaladığımız adres zaten burada gördüğümüz adresin aynısı.
+Sadece sonunda nokta git var.
+Bunu şöyle yapacağız.
+Terminali açacağız.
+Yine başka bir yere açabiliriz.
+Mesela bir tane daha tabi açalım.
+Terminalde herhangi bir yere gideceğiz.
+Dökümantısının içerisine falan gideceğiz.
+Root'ta iseniz CD.Nokta.
+CD Home falan.
+CD Kali.
+Hani herhangi bir şeye koyabilirsiniz açıkçası.
+Dökümantısının içerisine koyalım dedim.
+Ama herhangi bir yere koyabilirsiniz.
+Veya download'a falan.
+Git klon çalıştıracağım.
+Ve bu kopyaladığım şeyi buraya yapıştıracağım.
+Biraz önce linki kopyalamıştım ya.
+Sağa tıklayıp yapıştırayım bakayım.
+Aynen.
+Git klon.
+Direkt durdurup bu kodu da çalıştırabilirsiniz.
+Herhangi bir klasörde illa dökümanlar içinde değil.
+Git klon.
+https.github.com.http.com
+slash atilsamancıoğlu.slash hstsi.geck.caplet.git
+Bunu çalıştırdığımızda oradaki caplet'ı alıp bilgisayarımıza indiriyor.
+Artık ls dediğimizde hstsi.geck.caplet klasörünün olduğunu görüyorum.
+Şimdi aslında yaptığımız işlem ne oldu?
+Burada da açayım dökümanların içerisini.
+HSTS.hj.caplet diye bir şey indirdik.
+Biraz önce açtığımız hstsi.geck.caplet vardı ya.
+Şurası yani.
+Bunları sileceğiz.
+Yerine onu koyacağız kısacası.
+Şimdi sıfırdan yapayım.
+Kafa karışıklığı olmasın.
+Şunu da küçültüyorum.
+Bunu da kapatabiliriz artık.
+Şunu da açıyorum.
+Şimdi bu dökümanların içerisinde bizim indirdiğimiz hstsi.geck.caplet.
+Bunu küçültelim.
+Bir tane de arkadaşlar başka açalım.
+Başka bir şey açalım.
+Burada da yine user, share, better cap.
+Nerede better cap?
+Caplets ve hstsi.geck.caplet'e gittim.
+Burdakileri siliyorum.
+Kısacası bunu tabi ki şeyde de yapabilirsiniz.
+Nedenir ona.
+Terminalde de yapabilirsiniz.
+Bunları yerine koyacağım.
+Ama tabi bunu yapmadan önce saldırıları falan durdurmam lazım.
+Çünkü şu anda kullanılıyor zaten bunlar.
+Exit deyip bütün saldırılardan çıkıyorum arkadaşlar.
+Exit deyip her şeyi kapanmasını bekliyorum.
+Her şey bittikten emin olduktan sonra tekrar geri döneceğim.
+Yanlışlıkla benim indirdiğimi değil.
+Hali hazırda user, share, better cap, caplet, hstsi.geck'in altında olanları silmemiz gerekiyor.
+Şu an sildirmiyor.
+Şöyle yapabiliriz.
+Open as root deyip root olarak açıp silebiliriz buradan.
+Şöyle göstereyim.
+Aynen.
+Şimdi sağ tıklayayım.
+Delete deyip hepsini sildim.
+Süper.
+Şimdi benim indirdiklerimi alıp kopyalayıp sağ tıklayıp kopyaladayıp buraya sağ tıklayıp yapıştır deyip yapıştırabiliriz.
+Root olarak yaptığımızda emin olduğumuz sürece sıkıntı yok.
+Artık hsts.geck benim indirdiklerim oldu.
+Dediğim gibi aynı olabilir çalışabilir çalışmayabilir sıkıntı değil.
+Ama denemekte fayda var.
+Şimdi bunu yaptıysanız burada bir duralım.
+Önümüzdeki derste hem better cap'i baştan açalım hem de bu hsts.geck caplet'i kendimize göre nasıl değiştirebiliriz onu konuşalım.
+Hem de bir deneyelim bakalım çalışıyor mu diye.

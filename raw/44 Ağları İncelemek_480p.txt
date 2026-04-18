@@ -1,0 +1,95 @@
+Arkadaşlar merhaba. Şimdi bir önceki bölümde bizim Wi-Fi kartımızı nasıl bağlayacağımızı ve monitör moduna nasıl alacağımızı konuşmuştuk.
+Ve monitör modu alma sebebimizle bağlı olmadığımız ağlar hakkında bilgi toplamak olduğunu söylemiştik.
+Yani örneğin bir kablosuz ağın işte parolasını bilmiyorsunuz, giriş yapamıyorsunuz ama o ağ ile ilgili birçok bilgiye sahip olabilirsiniz.
+Hatta o ağ bazı saldırılar da yapabilirsiniz. Tabii ki bunları izinli yapmanız gerekiyor. O yüzden kendi modeminizde denemeniz en doğrusu olacaktır yasal sınırlar içerisinde.
+Ama en azından bütün bu işlemlerin nasıl yapılacağını, hackerların ne yaptığını vesaire burada öğreneceğiz.
+Bunu yapmadan önce bizim yine monitör moda geçmemiz gerekiyor.
+Ve bu monitör moda geçtikten sonra ne demiştim işte sonunda ng ile biten birçok aracı kullanacağız demiştim.
+Aero dump dediğimiz bilgileri dump eden yani bize gösteren bir aracı kullanmamız gerekecek.
+Süper. Şimdi bütün bunları nasıl yapacağız görelim. Burayı bir kapatıyorum bir kere sonra da geliyorum.
+Kalinüksüme geçiyorum. Şu anda ifconfig derse ya yine VLAN sıfırımın bağlı olduğunu yani USB wifi kartım takılı.
+Tamam mı? Hatta bridge adapter'dayım. Yani köprü bağdaştırıcısındayım. Net network'ta olmanız da çok bir sorun olmaz.
+İnternete bağlı değilim çünkü internetle ilgili bazı şeyleri değiştirdim. Bağlı olmamada gerek yok.
+Bu akademi klub yaptım internet adımı. Bunları nasıl değiştireceğinizi de göstereceğim olur da ev adresi işte evdeki modem adımınızı falan değiştirmek istiyorsanız.
+Ve şu anda diyelim ki parolayı bilmiyoruz ve bu A hakkında bilgi toplamamız gerekiyor.
+Ne bizim amacımız ne olabilir bu arada hani milletin internetine girmek değil.
+Ama kablosuz işte kablu uzağlarla ya da ağ içi sızma testlerinde bir kere bir hedef bilgisayarla aynı ağda olmak ona saldırı yapmayı çok kolay hale getiriyor.
+O sebeple de hackerlar sizinle aynı ağda olmak için işte kablosuz ağ paralolarını kırmaya çalışabilirler.
+Zaten bu bölümlerde onları görüyoruz. Sonra kırdıktan sonra ne olacak? Oturup onu göreceğiz.
+Birkaç saat de onun üstünde vakit harcayacağız. Sonra da dediğim gibi ağ içi saldırıları komple bırakacağız. Ağ dışı saldırılara yönelicez.
+Ama en azından burada yaptığımız bütün işlemler bize network temellerini daha iyi anlayabilmek için bir çok fırsat sunacak.
+Şimdi kablosuz ağım bağlı kablosuz USB wifi adaptörün bağlı. O yüzden ben şu anda Airmon NG start VLAN 0 çalıştırabilirim.
+Çalıştırdığımda yine bunu benim için monitor moda alacaktım. If konfik çalıştırdığımda adının VLAN 0 mon olduğunu görüyorum.
+Sizde başka bir şey gözüküyor olabilir. Önemli olan şu. IV konfik çalıştırdığınızda, IW konfik çalıştırdığınızda mod monitor de gözüküyor.
+Yani ben monitor moda geçebilmiş miyim? Süper şimdi monitor moda geçtik. Çalıştıracağımız şeyin adı neydi?
+Aero dump NG. Bunu böyle çalıştırırsak hiçbir şey yapmadan çalıştırırsak zaten bize help dökümantasyonunu verecektir.
+Help dökümantasyonunda işte neleri çalıştırabileceğimizle ilgili bir çok farklı parametre vesaire gözüküyor.
+Ve bizim şu an yapacağımız şey şu. Clear yapayım. Aero dump NG'yi çalıştırmak ve işte şeyimizin adını ara yüzümüzün adını yazmak.
+Monitor moda aldıktan sonra yapıyoruz. Bunu tekrarlıyorum. Enter'a basıyorum bunu yaptıktan sonra ve ekran komple değişiyor.
+Şimdi bakın şu şu anda benim WiFi kartım etrafında ne kadar kablosuzağı varsa ne kadar yayın yapan modem varsa hepsini bana buluyor.
+Şu an bu devamlı devam ediyor bu arada beklememiz gerekiyor. Devamlı devam ediyor ediyor ediyor. Arada buradaki veriler değişiyor vesaire vesaire.
+Ve devamlı bizim için bu bilgileri güncel tutmaya başlıyor süper şimdi bunları biliyoruz da ne oluyor oraya gelelim.
+Şimdi ne veriler geliyor elimize onun üstünden geçeceğiz. İstediğimiz zaman kontrol ve C'ye basıp bu işlemi durdurabiliriz.
+Ben bastım durdurdum zaten bir sürü veri geldi biraz hani buradaki veriler neyi gösteriyor bunun üstünden geçeceğiz.
+Şimdi birincisi en başta bir SSID diye bir şey var. Bu bir SSID bizim aslında ilgili modemin MAC adresi.
+Yani Academy Club modemime bakacak olursak şu işte benim modemin MAC adresiymiş.
+Bir kere burada MAC adreslerini görüyoruz ve bu bizim için önemli bir bilgi. Bu modemle ilgili bir işlem yaparken bu MAC adresleri ihtiyacımız olacak.
+Ve işte birazdan şey göreceğiz mesela bu modemdeki herhangi bir insanı o ağdan düşürmeyi bunun için parolasını bilmemize gerek yok.
+Nasıl hackerlar saldırı yapıp bizi ağdan atabilir onu göreceğiz.
+Ve burada arkadaşlar direkt bu MAC adresleri vesaire işimize yarayacak.
+Sonra ikincisi power denilen bir yer var burada. Bu power gördüğünüz gibi x'lardan başlıyor x'i birden başlıyor ve x'i o olarak büyüyor.
+Bu x'i olarak ne kadar küçükse o kadar yakınız aslında.
+Şu an bana çok yakın olan şunu görüyoruz.
+Academy Club. Bu işte benim modemim o yüzden en üstlerde.
+Yakın bir kaç bir şey daha varmış herhalde ondan sonrakiler uzak. Diğer evlerde gözüken modemler bunlar büyük ihtimalle.
+O sebeple de ben hani kendime daha yakın olanı daha en azından hedefi belirlerken yani sonuçta adını görüyoruz.
+En sonundaki de isis. Ben belki ismini biliyor olabilirim saldıracağım modemin ya da bilgi toplamam gereken modemin.
+Ama bilmiyor da olabilirim.
+Yani ne bileyim bir restorandasınız adam çok jenerik bir isim koymuş.
+İşte şunlar gibi.
+Hangisi daha yakınsa evet ya benim hedef bu herhalde diye şey çıkartabilirsiniz.
+Bir sonuç çıkartabilirsiniz buradan.
+Bunların dışında işte beacons da data da işte kaç ne kadar cihaz bağlı ne kadar veri o şeyi paketi orada gidiyor geliyor onları görebiliyoruz.
+Önemli şeylerden bir tanesi Çenel ch hangi kanalda kullanıldığını görüyoruz bu modem.
+Bu bazı yerlerde parametre olarak isteniyor bizden.
+Bir sürü kanal var yani bir sürü dediğim genel olarak 1 ile 13 arasında değişen kanallar var.
+Burada farklı kanallardan yayın yapılabiliyor ve şu işlem şu işe yarayabiliyor.
+Mesela bazen siz diyorsunuz ki ya benim internetim çok yavaş arıyorsunuz şeyi internet sağlayıcınızı adam kanalı değiştiriyor.
+8 yerine ne bileyim 10 12'ye koyuyor veya 1'e koyuyor 4'e koyuyor ve o kanaldan birçok farklı kişi aynı anda yükleniyorsa o kanalı o kanalı yavaşlayabiliyor.
+Başka kanal alıyor vesaire.
+O yüzden hangi kanal üstünden yayın yaptığı hem modem için önemli hem bizim için önemli ve o bilgilerin hepsini gördüğünüz gibi burada alabiliyoruz.
+Ondan sonra en önemli yerinden biri de encryption.
+Bakın hepsinde WPA gözüküyor.
+Bunun ne olduğunu göreceğiz.
+Burada gözüken encryption bilgisine göre yani şifreleme işleminin bilgisine göre bizim bunun paraloyu kırma şeyimiz değişecek.
+Yani şuralar bunların hepsi zaten aynı olur ama encryption değişebilir.
+Burada WPA gördüğümüzü bilmemiz gerekiyor ve onu not almamız gerekiyor.
+En sonunda da dediğim gibi zaten ismi çıkıyor.
+İşte ben academic lab yaptığım için şu anda academic lab olarak burada gözüküyor.
+Diğer bilmemiz gereken bir şey bazen USB wifi kartınızın aslında özelliklerine göre 5G şeyleri de görebilirsiniz burada ya da görmeyi de bilirsiniz.
+5G'de ya da 2.4 GHz'de yayın yapan modemler olabilir.
+Genelde şu anda günümüzde modemler her ikisinden de yayın yapar.
+Hem 5G'den hem 2.4'den.
+Çünkü 5G ile her cihaz uyumlu olmayabiliyor.
+Aynı zamanda 2.4 ile daha uzaktan bağlanabilirken 5G ile o kadar uzaktan bağlanamayabiliyorsunuz.
+Cihazların kapasitesine vesaireye göre.
+O sebeple kendi USB wifi kartınızın 5G'leri okuyup okuyamıyor olmasının çok büyük bir önemi yok.
+Örneğin benim kullandığım USB wifi kart şu anda 5G'leri görmüyor.
+Sorun değil gördüğünüz gibi her şeyi görüyor.
+Ben kendi evimde hem 5G hem 2.4 üzerinden yayın yaptırıyorum.
+Şu anda bu gördüğüm karşıma çıkıyor.
+Diğer adı da academic lab 5G olması lazım onu görememişiz.
+Hiç problem değil.
+Önemli olan şu anda biz etrafımızdaki bütün wifi bilgilerini aldık.
+İşte MAC adreslerini aldık.
+Hangisi bizden ne kadar uzak onu aldık.
+İsimlerini gördük kanallarını gördük.
+Çok güzel.
+Bunu birazdan ilerleyen bölümlerde buradaki verileri kullanmak durumunda kalacağız.
+O sebeple mesela bu terminalde bunu mu yaptınız?
+Yeni bir terminal tebi açıp oradan devam edebilirsiniz.
+Bu bilgiler burada kalsın ki bunları sonradan kullanalım vesaire diye.
+Tabii ki yeni bir terminal açabilirsiniz.
+Bunları alır bir yere kaydedersiniz not tutarsınız falan.
+Ama şimdilik bu yaptıklarınız kalsın arkadaşlar.
+Burada duralım bir sonraki bölümümüzle devam edelim.

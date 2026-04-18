@@ -1,0 +1,34 @@
+Evet arkadaşlar şimdi burada bunu test etmeye hazırız. Öncelikle bunu clear diyorum artık burayla bir işimiz kalmadı ve MSF konsola giriyorum.
+Bir kere Metasploit üzerinden zaten daha önce yaptığımız gibi Multi Handler kullanarak işlemlerimizi yapacağız.
+Orada bir değişiklik yok sadece Lport ile Lhost değişecek. Bakalım nasıl kullanacağız.
+Öncelikle Use exploit Multi Handler diyorum yine burada bir değişiklik yok. Hatta Set payload Windows slash meterpreter slash reverse TCP de diyorum.
+Burada da bir değişiklik yok ve Show options diyorum.
+Bunu dediğimde gördüğünüz gibi benden bir Lhost istiyor bir tane de Lport istiyor.
+Şimdi Lhost nere ne vereceğiz. Bir kere burada ne yapıyor. Lokal hosta yönlendiriyor.
+Yani biz ne demiştik payload oluştururken daha doğrusu backdoor oluştururken sol taraftaki bu dış sunucunun bilgilerini dinlerken ise zaten bu servis kendi bilgisayarımızda çalıştığı için sağ taraftaki bilgileri kullanacağız.
+Lokal host dediği benim bilgisayarımda çalışıyor. O yüzden buna sıfır sıfır sıfır sıfır diyeceğim. Porta ise 42 42 diyeceğim.
+Direkt buraya gelip Set el host sıfır sıfır sıfır sıfır yazabilirsiniz. Porta da Set el port 42 42.
+Tabii ki eğer 42 42 çalışmadıysa başka bir şey de deneyebilirsiniz. Tabii ki ona göre Engel Rock'u baştan çalıştırmanız gerekir.
+Şimdi bunları yaptım. Bir clear yapayım. Show options dediğimde burada gözüküyor. Hepsi işlenmiş buraya exploit diyeceğim.
+Hatta exploit şu şekilde yaparsanız exploit tire j tire z şeklinde arka planda bu dinleyiciyi çalıştıracaktır.
+Arka planda dinleyici çalışırken bir şey geldiği takdirde buraya bir bağlantı geldiği takdirde tekrar yakalanacaktır.
+Şimdi de Windows'umuzu çalıştıralım. Windows'uma dönüyorum. Siz de tabii ki Windows'unuzu çalıştırmanız gerekiyor.
+Öncelikle şifremi gireyim ve bunu tabii ki şeyin altına koyduğumuz için işte Apache Server'ımızın altına koyduğumuz için oradan açabiliriz.
+Sadece Apache Server'ın çalıştığından emin olmamız lazım. O yüzden yeni bir tab açayım. Burada service Apache to start diyeyim ki web servisimizde çalışsın.
+Belki zaten çalışıyordur sizde de ama çalıştırmakta fayda var. Şimdi ne yapacağız? Tabii ki burada herhangi bir tarayıcıyı açacağız.
+İşte Chrome'dur Explorer'dır falan. Kali IP'mize gideceğiz. 10.0.2.4 backdoors benim için. Siz de kendi koyduğunuz klesörü ve IP adresini yazarak buraya gidebilirsiniz.
+Burada tabii ki hangi isim verdiyseniz onu göreceksiniz. Direkt burada üstüne tıklayarak bunu indirmeye başlarsınız.
+İndikten sonra hemen buraya geliyorum. Şu şekilde açıyorum ve çalıştıracağım tabii ki.
+Bunu çalıştırdığım takdirde tekrar buradan Kali Linux'e dönecek olursam gördüğünüz gibi session'ın geldiğini burada görüyoruz.
+Entra bastığımızda sessions l çalıştırırsam sessions trelle şeklinde çalıştırırsam burada session id'si yazar. Bir iki üç ne çıktıysa fark etmez.
+Sağ tarafta da açık sessions yazar. Örneğin şu an bende iki gözüküyor. Clear yapayım şunu. Sessions trelle iki yazarsam eğer o session içerisine girecektir.
+Tekrar deneyelim. Session trelle iki yazdığım takdirde sessions trelle iki yazdığım takdirde girecektir. Şu anda girmiyor. Bir ile deneyelim.
+Evet sessions bir dedim ikiye girdi. Tabii ki böyle şeyler olabiliyor. Gördüğünüz gibi bu tarz bir bug ile karşılaşırsanız sessions l deyip işte burada gördükten sonra iki yazıyordu.
+İkiyi denedim ama iki ile olmadı. Biri denedim bir ile oldu. Şu anda mesela siz info yazarsam Windows on olduğunu yani Windows'u hacklediğimi ve içeri girdiğimi görebiliyorum.
+Örneğin dir çalıştırırsam içerisindeki şu anda içerisinde bulunduğum klesörle ilgili bilgilerin geldiğini görüyorum.
+Süper burada bir problem yok arkadaşlar. Gördüğünüz gibi gayet de bek torumuz çalışıyor. Artık Windows'u hacklemeyi başardık.
+Bundan sonra yapılacak işleri ekledikten sonraki diye bir bölüm var. Orada meter pretor session'ı nasıl kullanılır onun üstünde biraz daha fazla duracağız.
+Şimdilik sadece hacklememiz yeterli ve dış ağadaki bir bilgisayarı hacklemeyi bu şekilde başardık. Şu anda Windows tamamen ayrı bir IP adresine de sahip olabilir.
+Hiç problem değil. Tamamen farklı bir A'da tamamen farklı bir bilgisayar da olabilir. Hiç önemli değil. Zira zaten kendi Kali Linux'ümüzün 10.0.2.4 IP adresini hiçbir yerde kullanmadık.
+Yani list list listin ırda ne buradaki bek tor oluştururken hiçbir yerde vermedik. Bu şekilde dış ağadaki bilgisayarları da hackleyebiliyorsunuz.
+Buraya kadar geldiyseniz süper arkadaşlar burada duruyoruz. Bir sonraki bölümde devam ediyoruz.

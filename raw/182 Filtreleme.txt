@@ -1,0 +1,71 @@
+Evet arkadaşlar son olarak da SQL'de filtrelemelerle ilgili biraz konuşalım.
+Zaten ver kelimesini kullanarak bazı filtrelemeler yaptık değil mi?
+Ne dedik?
+İsmi James olanları bul değiştir.
+İşte ismi atıl olanları değiştir.
+James olanları sil vesaire gibi ver kelimesini ver.
+Keyword'ünü kullanmayı öğrendik.
+Fakat bunu sadece güncellerken veya silerken değil seçerken de yapabiliyoruz.
+Şimdi biraz onu görelim.
+Çünkü birkaç tane farklı değişik bir şeyler de göreceğiz.
+Ne diyorduk burada?
+Demodan her şeyi seç.
+Select yıldız from demo.
+Demo tablosundaki her şeyi getir.
+Ama ben şunu da diyelim.
+Diyebilirim ver name is atıl mesela.
+Bunu çalıştırayım.
+Gördüğünüz gibi neyim sütununa gitti.
+Değeri atıl olanları buldu ve sadece bunu bana gösteriyor.
+Böylece örneğin bir tane bununla ilgili şey buldunuz.
+Açık buldunuz ve veri tabanına girdiniz.
+100 bin tane kayıt var.
+Sadece aydisi işte bilmem kaç olanı getirmek istiyorsunuz.
+15 veya ismi admin olanı getirmek istiyorsunuz.
+Gördüğünüz gibi bunu rahatlıkla kullanabilirsiniz.
+Her zaman karşınıza bu kadar basit bir veri tabanı çıkmayabilir.
+Şu an işte id1 getir diyorum getiriyor.
+Ama zaten bende 20 tane satır var.
+3 tane sütun var.
+Normalde dediğim gibi 100 bin tane de satır olabilirdi.
+O yüzden bu filtre elemeleri düzgün kullanmamız gerekiyor.
+Çok işimize yarayabilir.
+Biz ve penetrasyon testleri yaparken.
+Şimdi tabii ki ver id eşittir 1 ver name eşittir şu gibi işlemler yapmayı öğrendik.
+Fakat sadece direk eşittir işlemi değil de şuna benziyorsa.
+Bununla başlıyorsa gibi işlemlerde yapmayı öğrenmemiz gerekebilir.
+Ne bileyim ilk harfi a olanları getir gibi onu da şöyle yapıyoruz.
+Ver ney like yani ismi şuna benzeyen diyoruz tamam mı ismi şunun gibi olanları getir diyoruz.
+Like dedikten sonra iki tane yine gördüğünüz gibi tırnak işareti açıyorum ve a yüzde diyorum.
+Bakın a yüzde dediğimde yüzde işareti sonrasını gösteriyor.
+A ile başlayan tüm değerleri bana göster.
+Şimdi a ile biteni de göster diyebilirim.
+O zaman yüzde işaretini sonuna değil başına koymam gerek.
+Mesela başına yüzde koyayım sonuna a koyayım.
+Çalıştırdığim a ile biten bir değerim yokmuş.
+Hiçbir şey getirmedi gördüğünüz gibi alt tarafı.
+Ne yapalım başka bunun gibi işlemler yapmaya çalışalım.
+Bir şeyler bulalım rastgele çağırayım.
+Mesela 1 ile bitenleri göster.
+Yokmuş öyle bir şey.
+Efendime söyleyeyim.
+S ile bitenleri göster.
+O da yokmuş arkadaşlar.
+A ile başlayanları veya S ile başlayanları göster gibi bir şey yapalım.
+Evet S ile başlayan varmış gördüğünüz gibi size SQL bir şeyler yazıyor.
+Mesela yine yüzde e yapalım.
+E ile bitenleri göster.
+Gördüğünüz gibi e ile biten bir sürü değerimiz varmış.
+Böylece aslında dediğim gibi bir veri tabanına ulaşırsanız veya kendi veri tabanızınızla da oluşturmak zorunda kalabilirsiniz.
+Herhangi bir amaç içinde SQL ile bu şekilde çalışabiliyorsunuz arkadaşlar.
+Bu komutları kullanarak verimli bir şekilde verileri çekebilirsiniz.
+Veriyi oluşturabilirsiniz.
+Güncel diyebilirsiniz.
+Silebilirsiniz.
+Filtreleyebilirsiniz.
+Artık birçok temel işlemi öğrendiniz.
+Şimdi bir sonraki bölümde SQL Injection dediğimiz SQLi web sitesini enjekte etme ve veri tabanına bir şekilde etkileşime geçme işlemlerini yapacağız.
+Onu yapmak için yeterli bilgiye sahipsiniz.
+Tabii ki bunun üstüne daha birçok şey öğreneceğiz ama şu anda bu temel sizi bir sonraki bölüme hazır etti diyebilirim.
+O yüzden burada duralım.
+Bir sonraki bölümde devam edelim.

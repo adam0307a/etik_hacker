@@ -1,0 +1,3 @@
+Arkadaşlar merhaba. Şimdi bu bölümde XSS yani Cross Site Scripting dediğimiz bir açığın nasıl bulunacağını ve bunu nasıl kullanabileceğimizi göreceğiz.
+Özellikle Bug Bounty yani web sitelerinde bir açık bulup bunlardan ödül almayı çalışan arkadaşlar için oldukça faydalı bir kaynak olacağını, güzel bir giriş olacağını düşünüyorum.
+Eğer hazırsanız hemen başlayalım.

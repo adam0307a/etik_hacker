@@ -1,0 +1,20 @@
+Evet arkadaşlar iki bölümdür kullanıcıları nasıl kandırırız onların bilgisayarlarına nasıl erişim elde ederiz
+nasıl trojan yollarız gibi gibi konular hakkında konuşuyoruz.
+Bunlardan kendimizi nasıl koruruz konusuna gelecek olursak aslında iki bölümdür yaptığımız derslerde yavaş yavaş bu konuları işledik.
+Yani zaten bu saldırıları yaparken nasıl korunacağımızı da hemen hemen anlayabiliyoruz.
+Fakat kısaca yine bir üstünden geçelim.
+Örneğin bir kullanıcısınız ve belki tanımadığınız belki tanıdığınızı sandığınız bir kişiden bir dosya aldınız.
+Bu dosyada ilgili belli şüpheleriniz var.
+Dosyamız burada.
+Gpk dosyası gibi duruyor görsel dosyası gibi duruyor.
+Ama çok da emin değilsiniz.
+Ne yapabilirsiniz.
+Öncelikle ismine tıklayıp ismi değiştir deyip left right over right var mı yani bu karakterleri değiştirilmiş mi gerçekten cpk dosyası mı ona bakabilirsiniz.
+Özelliklerini açabilirsiniz.
+Özelliği açarsak hani bu görsel gibi duruyor ama bir egze dosyası yani bir program dosyası bunu görebiliyoruz burada.
+Bunu görebilirsiniz ve anlarsınız ki yani bana eğer gelen mail de bu görsel diyorsa ve dosya yolladıysa demek ki bir sıkıntı var.
+Aynı zamanda zaten bunu men in the middle bölümünde daha doğrusu bağlantılar bölümünde network penetration incelerken çok gördük.
+E komant prompt an eğer pi tablolarınıza bakabilirsiniz eğer pi tablolarınıza eğer pi e yaparsanız eğer mek adresi aynı olan iki tane ip görüyorsanız birincisi daha doğrusu modemle aynı olan bir ip görüyorsanız.
+Demek ki bir cihaz kendini size modem olarak tanıtmış demektir.
+Yani saldırı altındasınız belki bife sizi bağlayabilirler istediğini sizin gördüğünüz girdiğiniz istelerde şifrelerinizi kullanacağı isimlerinizi çalabilirler.
+Bütün bunlara karşı dikkatli olmanız ve kendinizi bu saldırılardan korumanız gerekiyor.

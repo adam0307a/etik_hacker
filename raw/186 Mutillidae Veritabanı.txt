@@ -1,0 +1,153 @@
+Evet arkadaşlar şimdi SQL ile ilgili yeterli bilgiyi artık elde ettik.
+İsterseniz artık Vulnerable.t yani açık aramamıza
+yavaştan başlayabiliriz.
+O sebeple Firefox'u açıyorum ve
+her zamanki gibi Metasploitable IP'ni yazıp
+oradaki
+Dashboard'uma gideceğim. Şunu biraz daha büyük yapabilirsem iyi olacak.
+Neydi?
+Metasploitable IP'niz 10.0.2.5 benim için.
+Sizin için neyse ifconfig'den bakıp
+yazabilirsiniz.
+Burada
+daha önce DVWA ile
+bazı örnekler yaptık. Aslında SQL orada da var ama
+Matlide ile ilgili hiç çalışma yapmadık. Şimdi onunla çalışalım.
+Şurada login kısmına gelin.
+Burada biliyorsunuz admin ve password diyerek
+bağlanabiliyorduk.
+Kullanıcı adı admin, çifre, password fakat aşağıda
+yeni bir kullanıcı yaratı atıklıyorum, register atıklıyorum ve yeni bir kullanıcı yaratacağım.
+Bunu yapmamın nedeni
+veri tabanım şu anda çalışıyor mu onu görmek.
+Yeni bir kullanıcı yaratıyorum. Normal bir kullanıcı olacak bu admin olmayacak.
+James diyorum.
+Herhangi bir şifre veriyorum. 1 2 3 4 5 6 olabilir.
+Aynı şekilde yine onu veriyorum.
+İmza kısmına da istediğinizi
+yazabilirsiniz. Fark etmez.
+Tamamen örnek için bunlar karışıklık olmasın. Aynı şeyi yazmayayım.
+Create account diyorum ve gördüğünüz gibi hata aldık.
+Şimdi normalde bu hatayı alsaydık bu arada hacking için kullanabilirdik. Çünkü detaylı bir
+hata alıyoruz.
+Ne diyor?
+Metasploitable accounts diye bir
+dosyamız, rekordumuz yok diyor.
+Hatta şuraya bakarsanız eğer insert into account
+username, password ve my signature kullanmış.
+Yani daha önceki derste öğrendiğimiz kodu, çalıştırmaya çalıştığı kodu burada yazıyor.
+Gördüğünüz gibi aynı kalıp,
+aynı şekilde yazdığımız değerleri
+veri tabanına kaydetmeye çalışmış fakat öyle bir veri tabanı yokmuş.
+Aslında bu
+gerçek bir hata yani
+bir hacking sonucunda veya
+bir yanlış bilerek yapılmış bir yanlış değil. Hakikaten ortada bir yanlış var.
+Ve bu yanlışı
+düzeltebiliriz.
+Eğer sizde böyle bir hata almadıysanız bu arada başka bir versiyonu da düzeltmiş de olabilirler.
+Eğer bu mesajı görmüyorsanız
+işlemlerinize devam edebilirsiniz.
+Eğer bu mesajı alıyorsanız
+değiştirmemiz gereken meta-sploitable içinde
+yapmamız gereken
+küçük bir ayar var.
+Fakat
+sonraki işlemlerimizle de yani düzelttikten sonra da zaten bunun gibi bir mesaj üstünden
+çalışacağız.
+Ve bunun gibi bir mesaj üstünden işlemlerimizi
+yapmaya çalışacağız. Hatta
+hata mesajı almaya çalışacağız. Yani burada aldığımız mesajı almaya çalışacağız ama
+bu gerçekten bir hata ve bunu düzeltmemiz lazım.
+O yüzden
+şuradaki hatayı gördükten sonra şu meta-sploit.accounts'u
+düzeltmemiz gerekiyor.
+O yüzden meta-sploitable makinama geri dönüyorum.
+Ve burada bir
+config dosyasını
+değiştireceğiz arkadaşlar.
+Değiştireceğimiz config dosyası
+var.
+www.matelide.config.inc
+Şimdi bunu sudo nano olarak yazıyorum.
+Ne bu sudo nano? sudo ayrı bir komut süper user için yani admin
+user için kullandığımız root user için kullandığımız bir komut.
+Nano da
+aslında bir tane text editor.
+Bunun diğer bir karşılığı WIM olabilir.
+Bu nano bildiğiniz şu dosyayı
+hani lifepad içinde açar gibi açacak
+ve
+değiştireceğiz.
+sudo dediğimiz için bizden şifre istiyor. Neydi şifre? MSF admin.
+Girdikten sonra bizi dosyaya götürüyor.
+Gördüğünüz gibi PHP kodu bu.
+Ve bunun içinde
+bir
+user'ımız var yani database host'umuz var.
+Veri tabanı kullanıcımız var, şifresi var ve
+bir tane de
+veri tabanı ismi var.
+Metasploit'ta bir
+yanlışlık alıyoruz.
+Burada da gördüğünüz gibi database name Metasploit.
+Bunun aslında OWASP 10 olması gerekiyor arkadaşlar.
+Yanlış yazılmış.
+OWASP 10 yazıyorum. W ile OWASP 10 yazıyorum.
+Ve
+CTRL X yapıyorum. Yes diyorum.
+Kaydediyorum arkadaşlar.
+Kaydettikten sonra da artık isterseniz clear diyerek temizleyebilirsiniz.
+Burada bu sorunu çözmüş olduk.
+OWASP 10 yerine Metasploit yazılmış.
+Şimdi bu işlemleri istiyorsanız baştan yapalım.
+Yine login'e tıkladım.
+Register'a tıkladım.
+Yeni bir kullanıcıya da alıştıracağım.
+James diyorum. Yine şifre vereyim. 1 2 3 4 5 6 gibi bir şey vereyim.
+Bir tane de imza seçeyim.
+Kirk diyeyim. Yine Create Account'a basıyorum.
+Gördüğünüz gibi bu sefer
+benim
+kullanıcı adım oluşturuldu.
+Artık
+bir tane James diye bir kullanıcı adım mevcut.
+Şimdi James ile girmeye çalışalım.
+İsme James diyelim.
+Şifreye gelelim.
+Gerçek şifremizi verelim. 1 2 3 4 5 6'yı verdim.
+Login diyorum. Gördüğünüz gibi
+içeri girdim.
+Şu anda içerideyim. Log out deyip tekrar çıkabilirim.
+Şimdi istiyorsanız bir bozmaya çalışalım.
+Nasıl bozacağız?
+İsme James yazalım.
+Şifre kısmına ise
+bir tane tek tırnak işareti yapıyorum. Single quotation mark.
+Şurayı yazayım göreceksiniz. Tek tırnak.
+Burayı yazınca gözükmeyecek.
+Ve login'e basıyorum.
+Gördüğünüz gibi bir hata aldık. Bu sefer benim yaptığım bir işlem sonucu bu hatayı aldık.
+Neden bu hatayı aldık?
+Gördüğünüz gibi yine çalıştırmaya çalıştığı kod burada yazıyor.
+Select everything from accounts where username is James and password is diyor ve sonunda
+2 tane değil şu anda 3 tane
+burada tırnak işareti oluştu.
+Benim koyduğum tırnak işareti burayı biraz bozdu.
+Normalde
+bir hata mesajı alınca
+verdiği detaya göre hacking için kullanabiliriz. Açıkları bulmak için kullanabiliriz.
+Gerçek hayatta bu kadar detaylı bir mesaj almak zor.
+Bu arada aldığınızı göreceksiniz. Birçok yerde
+SQL ile ilgili bir hata keşfederseniz göreceksiniz.
+Alt taraftaki kadar mesela bir hatayı
+görebilirsiniz.
+Üstte belki dosya ismini gösteren yerler olabilir ama
+hangi kodu çalıştırdığı kadarına da detaylı bir şekilde her yerde göremeyebilirsiniz.
+Fakat biz bu örnekte
+burada verilen tüm bilgileri kullanacağız. Mesela accounts diye bir table var demek ki.
+Accounts ne demek hesaplar.
+Hesaplar üstünde yapıyor işlemlerini.
+Şimdi bunları nasıl sömürürüz?
+Burada duralım.
+Bir sonraki dersimizde devam edelim.

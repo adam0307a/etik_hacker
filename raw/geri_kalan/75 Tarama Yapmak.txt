@@ -1,0 +1,180 @@
+Evet arkadaşlar şimdi gelelim ilk nmap taramamızı yapalım.
+Açıkçası burada kullandığımız komutlar çok fark etmez.
+Mesela ilk seçenektekilere hemen kullanmaya çalışabiliriz.
+Bu diğer tarafta bulduğumuzda biraz daha adım adım anlatıyor ve ne iş yaptığını da gösteriyor.
+Hiçbir şey yapmadan da bunu da yazabiliriz. Nmap işte 10.0.2.5 yazabiliriz ve
+istediğimiz sonuçları alırız. Sadece tek bir IP'yi yapabiliriz açıkçası.
+İşte iki IP'yi aynı anda yapabiliyoruz. Bir range'i aynı anda yapabiliyoruz ki daha önce yapmıştık hatırlarsanız net discovery'ı
+alternatif olarak.
+Direkt domain'i
+yapabiliyoruz.
+nmap bu arada scanlememiz için, taramamız için bir tane domain yapmış scanme.nmap.org diye onu taratabiliriz mesela.
+Cider notation kullanabiliyoruz.
+Daha önce kullanmıştık zaten 0.24'lüsünü.
+İşte şu IP'leri exclude et yani bunları için içerisine katma vesaire diyebiliyoruz.
+Dosyalardan çalıştırabiliyoruz.
+Rastgele yapabiliyoruz.
+Hiç tavsiye etmem.
+Yine bu tarafa bakacak olursak biraz daha
+hani tek tek adım adım açıklıyor dediğim gibi. O yüzden bu station ex naton'larınki de güzelmiş.
+İşte mesela TCP'sin
+TCP port scanlerini yapıyor direkt SS şeklinde yaparsanız.
+Buralara bakalım mesela SU UDP'leri yapıyor gibi.
+Bakalım başka güzel bir şey var mı burada?
+No scan, tarama yapmadan sadece hedefleri gösteriyor. Güzel.
+Buradan bakalım daha garip şeyler var mı? İşte DNS
+resolution, DNS çözümlemesi yapma diyor.
+Gerek var mı bilmiyorum. Sadece port yani sabit bir portu işte mesela sadece 21'i tara.
+Diyebiliyoruz.
+İşte TREP 21 veya TREP 21 ile 100 arasını tara diyebiliyoruz.
+Bunu söylemiştim mesela bir önceki derste TREP TRE hepsini tara demek manasına geliyor.
+Dashdash yani TRE TRE top port sadece top
+portları tara. Mesela bu da top port 2000 demiş. İlk 2000'deki
+top portları tara manasına geliyor.
+Top 2000 portu tara.
+Service Detection bizim için çok önemli. Oyrudayız değil mi? Aynen.
+İşte mesela servislerin versiyonlarını
+anlamaya çalışıyor.
+Burada mesela intensity level yani
+derinlik seviyesi kullanabiliyoruz.
+Derinlik seviyesi arttıkça
+buradaki daha hızlı daha doğrusu daha doğru
+sonuç gelme olasılığı artıyor.
+O zaman niye hep
+version intensity 9 yapmıyoruz mesela. Çünkü bunun da JIV'ını çıkarsak bu sefer
+sunucu bizi banlayabiliyor dediğim gibi.
+O sebeple de
+hani ortayı bulmak gerekebiliyor.
+OS Detection yani Operating System yani işletim sisteminin de
+versiyonunu ıvırını zıvırını detekt edebiliyoruz.
+Dash O, TRE O kullanılabiliyor.
+Mesela TRE A
+bu güzel bir seçenek TRE A.
+Hem OS Detection
+hem version detection
+hem işte script scanning yani ne varsa aklınızda
+hepsini yapıyor.
+TRE A genelde buna
+Intense Scan yani yoğun tarayıcı denir.
+Her zaman kullanmak çok doğru olmayabilir dediğim gibi. Eğer bir sunucu banlıyorsa falan
+TRE A'yı kullanmak doğru olmaz.
+TRE A, TRE 4, TRE T4 mesela çok kullanılır
+eğer banlanma şeyimiz yoksa.
+Ne denir ona banlanma ihtimalimiz çok yoksa.
+Bakın buraya baktığımızda timingleri de hani konuşmuştuk T0, T1, T2, T3, T5.
+İşte dedim ki mesela bu ayrı bir eğitim, nmap eğitimi olsa bunları tek tek deneyip
+1 saat boyunca da konuşabilirdik timingleri.
+Ama zaten buraya bakınca anlıyorsunuz.
+İşte T0 mesela
+paranoid diyor tam paranoia bir şekilde
+bu şeyi çok yavaş bir şekilde
+çalıştırıyor.
+Yani karşı tarafın sunucunu anlama ihtimali olmasını istiyorsanız T0'u yapabilirsiniz diyor ama T5 yaparsanız
+deli gibi hızlı çalıştırırım diyor.
+Ve hani o da sizin derdiniz diyor eğer yakalanırsanız.
+Gibi gibi.
+Burada bir de şöyle şeyler var çok fazla girmeyeceğiz bu eğitim içerisinde
+script çalıştırabiliyoruz. Direkt nmap'in içerisinde.
+Ve bu scriptlerle yani kod çalıştırabiliyoruz açıkçası.
+Bu kodlarla ne bileyim işte HTTP veya web
+server ile ilgili şeyleri getir onları tarağı vs. yani ekstra taramalar yaptırabiliyoruz.
+Şu an için bizim çok açıkçası
+kullanmamıza gerek yok.
+Burada mesela yazıyor işte HTTP sitemap generator.
+Yani karşı tarafta bir web sitesi çalışıyorsa ki bizimkinde çalışıyor mesela.
+İşte onun site haritasını çıkartmaya çalışıyor. Domain şeylerinin folderlarını vs.
+bulmaya çalışıyor hosting içerisindeki.
+Mesela bu diyor ki rastgele web serverları bulmak için güzel bir yöntem diyor. Yapmanızı tavsiye etmem dediğim gibi izniniz olmayan hiçbir yere rastgele falan bir saldırı bir şey yapmayın.
+Brute force yapabiliriz. Kabakuvet saldırıları yapabiliriz.
+İşte who's query bile yapabiliyormuşuz gördüğünüz gibi bunu
+daha önce pasif tarama kısmında zaten görmüştük.
+SQL injection veya SQL enjeksiyonlarına karşı
+bir tarama vs. yapabiliyormuşuz.
+Gibi gibi yani ekstra kodlar da çalıştırabiliyoruz. Kısacası orada gördüğümüz örneklerde hazır çalıştırılmış örnekler hazır yazılmış kodlar aslında.
+Burada şunları yapabiliyoruz arkadaşlar evasion and spoofing tarafı yani evasion evaded mekyan kaçınmak.
+İşte beni
+yakalamasından kaçmaya çalışıyoruz sunucunun.
+Ya spoofed IP başka IP'den geliyormuş gibi göster.
+Bu tarayı GD her zaman çalışmaz ama
+çalışırsa işinize yarayabilir belki VPN VPN açmadan ya da sadece proxy kullanarak bu işlemleri yapabilirsiniz.
+Gibi gibi.
+Bu tarz işlemleri var bir de output var hani bir yere kaydedebiliyorsunuz sonuçları.
+İşte herhangi bir dosya ya işte XML dosyasını al.
+Text dosyasına bile kaydedebilirsiniz açıkçası.
+Gibi gibi arkadaşlar bu burada baktığımız işte station x'deki çıkan şeye de bakabilirsiniz cheat sheet'e.
+Hepsini kesinlikle aklınızda tutamazsınız dediğim gibi ve yavaş yavaş kendi favori
+nmap tarayıcınızı daha doğrusu nmap
+buradaki
+komutunuzu oluşturursunuz.
+Zamanla bunlar sizde oturacaktır ama şimdi en azından mesela burada yaptıklarımızı nota alabilirsiniz.
+Mesela şunu yapalım.
+Ne diyor Prince verboz output run stat sin scan yani stat bir şekilde gizli bir şekilde
+sin taraması yapar yine TCP'leri atıyor
+T4 timing ile yapıyor.
+Hem OS hem de version detection yani hem sistemde çalışanları hem de işte işletim sistemini
+detekt etmeye çalışıyor.
+Bunu bir deneyelim.
+Sizde hani bir direkt bulmak zorunda değilsiniz bunu ama benim yazdığım şekilde kopyalayabilirsiniz.
+Tabi target yazan yere
+Target'ımız neyse onu yazacağız sizde hangi şeyi kullanıyorsanız
+IP kullanıyorsanız meta-sploitable'de onu yazmanız gerekiyor.
+Entra basıyorum.
+Bu arada normalde bu hani şu anda aynı adayız falan hızlı bir şekilde biter büyük ihtimalle.
+Ama normalde uzun sürebilir yani bazen nmap'i çalıştırırsınız
+Gidersiniz bayağı bir çayınızı kahvenizi alır gelirsiniz hani
+Uzun sürebilir çalıştırdığınız yoğunluğa falan göre de.
+Bakın mesela ne yaptı hemen her şeyi gösteriyor yaptığı şeyleri bize.
+İşte başlattı tek tek portları denildi portları buldu.
+Port belirttik mi belirtmedik. Burada portları tarıyor.
+Gördüğünüz gibi bir sürü açık port var bu arada.
+Normal bir sunucu da bu kadar çok normal bir şey değil bu kadar açık port olması.
+Burada bir sürü port görüyorsunuz sonra
+Hani başka bir sunucu da denerseniz izniniz olan bir şey bulursanız falan.
+Görürsünüz ki 3-5 tane var.
+Şimdi nmap içerisi daha doğrusu meta-sploitable içerisinden bir sürü var.
+Bu arada gerçekten de olabilir 100 tane de açık port olabilir belki çok büyük bir portallan bir şeyden bahsediyorsunuzdur.
+Ama burada birazdan göreceğiz ki bunlar hem açık hem de çok da güvenli değil açıkçası.
+Aşağı doğru indikçe bakın OS Detection'ı deniyor.
+Her zaman başarılı olmayabilir bu arada.
+Deniyor bir şeyler buluyor.
+Sonra tek tek portların detaylarını göstermeye başlıyor bize.
+Şimdi bakacağız bunların üstünden geçeceğiz bu arada.
+Sadece hani şu an bende neler gözüküyor onları gösteriyorum size.
+Bakın bayağı hani bayağı uzun bir rapor verdi bize.
+Bunu işte mesela başka dosyalara falan kaydedebiliyoruz dedim ya yani çıktığı bir yere kaydedebiliyoruz dedim ya.
+İşte bundan gerekli yani bu kadar şey veriyor bunu yanlışlıkla silsek.
+Bir ton sıkıntı bizim için.
+Bu gibi durumlarda ne yapıyoruz? Bunu kaydetmeyi unuttuk mu?
+Yani gerçekten kopyalayabilirsiniz sonuçta.
+Ne bileyim şöyle gelip her şeyi seçip kopyalayabilirsiniz en baştan yapmayı unuttuysanız.
+Ve bir nmap sonucunun içerisinde bir txt dosyasına falan kaydedebilirsiniz. Sonra gelip buradan okursunuz.
+En başındaki şeyi de alırsınız.
+Copy dersiniz mesela.
+Sonra en aşağı inersiniz.
+Örneğin neredeyiz?
+İşte home kaliteyiz. Route olarak oluşturuyorum bu arada. Bunu sadece route olarak görebileceğiz.
+Örneğin dökümantsın içerisine gidiyorum.
+Şu an daha önceden oluşturduğum bir şey var.
+Mesela touch.
+nmap sonuç.txt diye bir şey oluşturdum.
+Direkt Entra bastığımda bu benim için oluşturulacak.
+nano.nmap sonuç.txt ile içine girebilirim. Bunun nasıl olduğunu görmüştük.
+Ve buraya kopyaladıklarımı yapıştırabilirim.
+Şimdi her şey yapıştı buraya. Bakın hepsi burada.
+Ctrl O, Enter, Ctrl Xt buradan çıkartabilirim.
+Artık cat.nmap.sonuç.txt dediğimde benim için
+direk sonuçları yazdıracaktır arkadaşlar.
+Çünkü kesin unuturuz.
+50 kere nmap çalıştırmamak için
+yapılabilecek en iyi şeylerden bir tanesi bu.
+Bir bu. Hani bunu kaydetmek.
+İki, buradan birkaç tane ilginizi çeken komutu kaydedebilirsiniz arkadaşlar.
+Ve ihtiyaç oldukça
+buradan kullanabilirsiniz.
+Yani burada açıklamalarıyla falan da kaydedebilirsiniz veya benim demin
+üstünden geçtiğimde not aldıysanız onları da kaydedebilirsiniz.
+Burada bunlar indirilebiliyor vs. de aynı şekilde.
+Buradan bir kayıt yapabilirsiniz. Kendi favori nmap komutlarını oluşturmaya çalışabilirsiniz.
+Ama şimdilik bizim için bu yeterli.
+O sebeple burada duruyorum.
+Önümüzdeki derse buradan çıkan sonuçları biraz incelemeye alalım.

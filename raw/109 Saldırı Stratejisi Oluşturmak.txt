@@ -1,0 +1,126 @@
+Evet arkadaşlar bende Maltigo kurulumu bitti.
+Açıkçası kurulumda sıkıntı falan çıktıysa dediğim gibi çok da uğraşacağınız bir şey değil durum değil hani bir şey yapmayın yani kurmak için uğraşmayın.
+Ben göstereceğim yine Sherlock'u da aynı şekilde.
+Apt install Sherlock yapacağım.
+Şimdi biraz önce yapamamıştık diğeri yükleniyor diye.
+Yes diyorum yine yes mi no mu diye soruyor.
+Sherlock'u da yüklesin.
+Biz o sırada Maltigo'ya bakalım arkadaşlar.
+Şimdi Kalin'in şeyine tıklarsak yine ikonuna Maltigo diye aratırsak artık Maltigo'nun installıları değil kendisi çıkacaktır.
+Çünkü biraz önce kendi yükledi.
+Bakın community edition'ı yüklemiş burada gördüğümüz gibi.
+Ve buraya baktığımızda hemen karşımıza çıkıyor.
+Diyor ki kardeşim hangisini kullanacaksın diyor.
+Biz free olanı ücretsiz olanı kullanacağız arkadaşlar.
+CE dediği community edition.
+Bunların hepsi ücretli olanlar arkadaşlar.
+Aktivate diye çıkanlar.
+Ücretsiz olanı kullan diye açıyorum.
+Bunu açtığımda da karşıma işte böyle bir şey çıkıyor.
+Lisansı kabul etmen lazım falan filan diye.
+Next diyorum.
+Burada email adresi ve parolanla giriş yapmanı istiyor arkadaşlar.
+Eğer yoksa email adresiniz parolanız.
+Şuradan register here yazan yere tıklayıp kayıt olabiliyorsunuz.
+Sizi Maltigo'nun web sitesine yönlendiriyor.
+Burada email'ı parolası vesaireyi söyleyerek giriş yapabiliyorsunuz.
+Telefonunuzu vesaire istiyor.
+Açıkçası burada birçok arkadaşımız işte gelip de buraya email'ını telefonunu ülkesini bilmem nesini vermek istemiyor.
+Haklı olarak.
+Bu yüzden hani denemek de çok önemli değil.
+İsterseniz şey yapabilirsiniz yani buradan verebilirsiniz.
+Benim bir daha önceden verdiğim bir hesabım olmuş olması gerekiyor.
+Onunla giriş yapmayı deneyeceğim.
+Buraya email'ımı parola mı vererek.
+Eğer onunla giriş yaptığımızda neye benzediğini en azından siz de görebilirsiniz.
+Hemen giriş yapıyorum.
+Evet giriş yaptım arkadaşlar.
+Ben daha önce oluşturduğum o email ile zaten aynı menüden oluşturmuştum.
+Dediğim gibi telefon numarası falan filan vermeye çalışıyorsunuz.
+O yüzden de belki vermek istemezseniz diye ben verdim gösteriyorum nasıl bir şey olduğunu.
+Transform dediğimiz bazı şeyleri yüklüyor şu anda indiriyor benim için.
+Bunları geçiyorum kendisi default olarak ne istiyorsa hepsini yapsın diyorum arkadaşlar.
+Ve finişliyorum.
+Bu transform dediğimiz şeylerde işte yani sağlıyorum Twitter'a bakması için işte sağa sola bakması için.
+Gerekli olan kodlar aslında bunun içerisinde.
+O yüzden bunları indiriyor arkadaşlar.
+Dediğim gibi burada sol tarafta palet diye bir yer çıkıyor arkadaşlar.
+Bu paletin içerisinde aşağı doğru inecek olursanız bakın birçok şeyi araştırabiliyorsunuz.
+İşte ne bileyim bir şehri de araştırabiliyorsunuz ülkeyi de araştırabiliyorsunuz.
+Ne bileyim hapishaneyi de araştırabiliyorsunuz.
+Bir kişiyi de araştırabiliyorsunuz.
+Görseli de araştırabiliyorsunuz.
+İnsanı da araştırabiliyorsunuz.
+Nickname'i de araştırabiliyorsunuz.
+Telefon numarasında falan.
+Bir kişiyi bulmak ve o kişiyi maplemek için bayağı bir fazla yer ve seçenek araç bunun içerisinde mevcut.
+Yani telefon numarasını aldınız mesela buraya attınız diyelim.
+Kişinin telefon numarasını buraya girdikten sonra sağa tıklayıp bunu çalıştırabiliyorsunuz.
+Telefon numarası ile yapmayalım.
+Yani kendi insanların birebir farklı şeylerini burada görmeyelim de.
+Delete diyeyim bunu.
+Bir insan üstünden gitmeye çalışalım arkadaşlar.
+Search kısmına person yazacağım.
+Direkt bir person'u alacağım buraya.
+Bu person'un adını soyadını değiştirelim.
+İşte Atıl Samancıoğlu diye yazıyorum mesela buraya.
+İsmini yazmış olduk.
+İsmi Atıl, soyadı, Samancıoğlu.
+Sağa tıkladığımda arkadaşlar burada bir Run ol diye bir tuş vardır.
+Ona bastığımızda bize seçeneklerini sunar.
+İşte email'ı var mı, telefon numarası var mı vesairesi var mı falan diye.
+Hiçbir şey yoksa Run dediğinizde Atıl Samancıoğlu ile ilgili bulabildiği bilgileri buraya getirmeye çalışır arkadaşlar.
+Şu an baktığımda çok bir şey bulamadı gibi benimle ilgili yani bulduğu bilgileri buraya getirmesi lazım.
+Fark etmez başka bir şey deneyelim.
+Mesela Twitter.
+Twitter denemeye çalışalım arkadaşlar.
+Twitter'ı getirdim.
+Twitter'da da yine sağ tarafa bakacak olursak şurada isim kısmına Atıl Samancıoğlu yazıyorum şöyle.
+Küçük harflerle normal Atıl Samancıoğlu kullanacağı da olduğu için.
+Onu çalıştır diyorum arkadaşlar.
+Run diyorum ve yine çalıştırıyor.
+Atıl Samancıoğlu ile ilgili bir şeyler bulmaya çalışıyor buradan.
+Bakalım neler bulacak.
+Ve Atıl Samancıoğlu'nun işte Twitter'ın da ki arkadaşlarını bilmem nesini, ıvırını falan filan buradan elde etmeye çalışıyor arkadaşlar.
+Ve bu grafik üstünde işte Atıl Samancıoğlu'nun Twitter kullanımları kişinin telefonu, ıvırını, zıvırlarını bilmem neleri tutabiliyoruz.
+Burada hala bulamadığı bakalım bir hata mata var mı çalıştırdığımızda.
+Diyor ki işte bunları tekst olarak çıkaracağım diyor.
+Tamam çıkar kardeşim bir şey demiyoruz.
+Atıl Samancıoğlu diye yazayım bakayım buraya böyle bir şey mi istiyor acaba.
+Run diyelim bakalım bulmaya çalışalım.
+Çok da bir şey bulamıyor.
+Büyük ihtimalle dediğim gibi ücretsiz versiyonunda bu tarz şeyler doğru düzgün çalışmıyor.
+O yüzden de bu hataları şey yapıyor olabiliriz.
+Ama örnek veriyorum şimdi biz Sherlock'u indirdik değil mi buraya.
+Sherlock dediğimde artık çıkıyor.
+Mesela Sherlock Atıl Samancıoğlu şöyle bir şey arattığımda arkadaşlar kullanıcı adıyla Atıl Samancıoğlu'nun üyü olduğu bütün sosyal medyaları, ıvırları, zıvırları çıkartmaya çalışıyor bana gördüğünüz gibi.
+Bitbucket hesabımda varmış benim bilmediğim şeyler filan çıkıyor insanlar tabi ki açmış olabilir.
+Duolingo'su çıkıyor, github'ı çıkıyor, gitlab'ı çıkıyor.
+Gravatar ne işe yarıyor onu bile bilmiyorum.
+Bir sürü şey buradan direkt Sherlock daha basit dedim ya.
+Direkt tıkladım da çat diye bulabiliyorum yani.
+Ve Maltigodada işte bu tarz şeylerle, sorgularla zaten hemen hemen aynı şeyleri bulacaktık o yüzden de çok da önemli değil.
+Yanlış bir şey bastım bu arada yanlışlıkla şöyle şeyler yazmaya başladı.
+Arıyor sonuçta bu aramaya devam etsin bakalım bulmaya devam etsin.
+Ama yani en basitinden zaten biraz önce de konuştuğumuz gibi ben mesela buradan bir saldırı bulmaya çalışsam saldırı stratejisi geliştirmeye çalışsam ne yaparım arkadaşlar Atıl Samancıoğlu'yu diye arattım ve hani o kişiyle ilgili bazı bilgiler edindim.
+Bence basit mesela bana ne diye bir mail gelse inandırıcı olmaya çalışır.
+Diyeyim ki baktım işte Udemy'de eğitimler veriyor, bestseller falan filan.
+Bu adam derim Udemy'den bir email gelse harbiden açar büyük ihtimalle.
+En azından email gelmiş gibi görünse.
+Mesela bu kursuyla ilgili işte görsellere gireyim Atıl Samancıoğlu'nun.
+Kurslarından birini bulayım.
+Şu mesela işte Android kursuyla ilgili bir mail atayım Atıl Samancıoğlu'ya tamam mı tabi mailini falan bulmanız lazım da bir şekilde iletişime geçip onda bulabilirsiniz ilgili kişiyle ilgili.
+Böyle bir strateji izlerim yani Atıl Samancıoğlu'na gidip Udemy'den email geliyormuş gibi bir email atıp içerisinde de zararlı bir dosya yollayıp işte bir bektor bilmem ne yollayıp.
+Onunla şey yapmaya çalışırım iletişime geçmeye çalışırım onu yükletmeye çalışırım arkadaşlar diyebilirsiniz ki bu ne kadar gerçekçi gayet gerçekçi arkadaşlar.
+Yani son zamanlarda olan şeyleri takip ettiyseniz nedenir ona işte youtuberlarım falan filan heklenme hikayelerini böyle hepsi yok sponsorlardan gelen mailleri açmış içinde gelen dosyaları çalıştırmışlar falan filan.
+Onlarda öyle bir strateji izlemişler adamın youtube kanalı var milyonlarca takipçisi var büyük ihtimalle işte devamlı sponsorlar yazıyordur şöyle bir video çek para verelim şöyle bir şey yap para verelim falan diye.
+Onlarda ciddi bir sponsormuş gibi videolar şeyler email falan atıp öyle bir strateji izleyip hekleyebilmişler.
+Burada da aynı mantık bunu da yudemiden sanki geliyormuş gibi bir email atıp onu indirtmeye çalışabiliriz yani.
+Şimdi mesela bu strateji üstünden gitsek biraz önce gördüğümüz işte stormbreak vesaire gibi link atma olaylarını zaten yapabiliriz bu stratejiyle ve o linke tıklanma ihtimalini çok daha arttırır zaten.
+Bu bölümün sonunda mesela farklı bir emailden geliyormuş gibi nasıl email attırıyoruz onu da göreceğiz ama işimizi biraz da zorlaştıralım çok da kolay olmasın gerçekten bir backdoor atacakmışız gibi yapalım arkadaşlar mesela.
+Sallıyorum şu görsel var ya bir tane görsel seçelim backdoor atıp tıkladığımızda bu görsel açılsın mesela ve ikonu da bu olsun falan filan hani o tarz şeyleri yapmaya çalışalım arkadaşlar beraber en azından onları da öğrenmiş olalım.
+Çünkü dediğim gibi hani bu tool'lar eğer profesyonel anlamda kullanmıyorsanız çok da önemli değil yani şerli okuymuş şey falan filan önemli olan sizin stratejiniz bir stratejimizi geliştirdik.
+Ben şimdi şu şeyi de alacağım hakikaten save image'i diyeceğim Android diyeyim bunun adına mesela Android eğitiminin görseli bu siz başka bir görselle de deneyebilirsiniz.
+Tabii ki illa bana saldıracaksınız diye bir şey yok yani herhangi bir şeyle deneyebilirsiniz.
+Bir tane görsel alacağım egzemize çift tıkladığında bu görsel açılsın ve egzeyi görselmiş gibi göstermeye çalışalım mesela o tarz şeyleri öğrenin.
+Burada duruyorum bir sonraki derste devam edelim.

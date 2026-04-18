@@ -1,0 +1,59 @@
+Evet arkadaşlar şu anda bu oltalama saldırısının nasıl çalıştığını, genel mantığını gördünüz.
+Şundan da bahsetmek istiyorum.
+Hani hackerlar bunu nasıl camlaya alıyorlar veya bunu nasıl koyuyorlar sunuculara vesaire diye düşünebilirsiniz.
+Bunu yapmanın bir ton yöntemi var.
+Bizim eğitim içerisinde farklı yerlerde bunu gözlemleyeceğiz.
+Mesela işte bir digital ocean da sunucu açıp oraya baştan sona bir oyun yükleme sınısı yapılıyor görüyoruz.
+Efendimize söyleyeyim ücretsiz bir web hosting görürseniz orayı yükleyebiliyorsunuz.
+Kendi web sunucumuz da şu an burada çalıştırdığımız web sunucusunun dünyayı açabiliyoruz.
+Öyle görüntüleyebilir.
+Yani birçok yolu var.
+Ama şunu söylemek istiyorum.
+Bu şimdi dediğim gibi bunu yasal herhangi bir dayanağı bir şey olmayacağı için hani sizin kesinlikle yapmamanız gereken bir şey olduğu için mesela digital ocean'a gidip de bir sunucu alıp bunu yükleyebiliriz.
+Zaten ben eğitimde digital ocean'a size ücretsiz kredi de veriyorum hani bu tarz şeyleri deneyebilin diye ama bunu yaparsınız arkadaşlar büyük ihtimalle digital ocean sizi banlar.
+Yani hesabınızı banlar bir daha da girip şey yapamazsınız sunucu mucu oluşturamazsınız böyle ucuz sunuculardan farhita alamazsınız.
+O yüzden bunu burada öğrenmeyeceğiz başka bölümlerde kullanacağız.
+Ücretsiz direk dosyaları yani çok basit bir web sitesi olduğu için bu arkadaşlar alt tarafı bir hdml var bir css var iki üç logo var.
+Aslında ücretsiz şeylerde de oluyor.
+Mesela gelip işte free web hosting diye aratırsanız bir sürü ücretsiz web sitesi yükleyebildiğiniz kaynak görebilirsiniz belki eskiden mesela işte 0000 web host vardı onu kapadılar.
+Onun gibi bir sürü infinity free.com var mesela buraya girip bir web sitesi bir şey oluşturabiliyorsunuz yani hani buralara da yükleyebilirsiniz şeylerinizi.
+Ama bunlarda da arkadaşlar genelde bu tarz web siteleri de hani böyle bir şey yüklediğiniz görürse sizi banlayacaktır.
+O yüzden ben bunu kendi web sunucumuzu en grok kullanarak nasıl dünyayı açabiliriz onu göstereceğim size en grok da banlayabilir tabii ki de sonuçta onu çok daha kolay başka bir hesapla da kayıt olabilirsiniz.
+Bir de dedim gibi zaten bunu mutlaka şey yani kapatmanız gerekiyor kimseye yollamamanız gerekiyor.
+Ben hani burada hackerların farklı kullandığı şeyleri gösteriyorum size farklı kullandığı yöntemleri gösteriyorum en grok olayında bunu en grok en grok birçok farklı en ci rok falan diye okuyan telaffuz eden bir sürü farklı eğitimlerde duyabilirsiniz arkadaşlar.
+Ben kolay olsun diye en grok diyorum.
+Bu ne işe yarıyor sizin örneğin işte bir kendi lokalinizde çalıştırdığınız bir servis var aynı bizim şu an çalıştırdığımız web servis gibi bunu internette herkesin ulaşabileceği hale getirebiliyor.
+Mesela ne bileyim bir backdoor yapıyoruz yani bir işte trojan virüsü vesaire yapıyoruz orada port forwarding işlemlerini bunun sayesinde yapabiliyor.
+Süper bir araç tamamen yasal şeyler için kullanılıyor aslında hatta ücretli versiyonları da var.
+Yani biz şimdi çok küçük bir iş yapacağımız için ücretsiz versiyonuyla bunu yapabiliriz.
+Tek yapmanız gereken arkadaşlar bunu kullanabilmek için en grok'a girdiğinizde ki buradaki işte ekran görüntüleri bilmem ne hep değişiyor ama sign up kısmı vardır kayıt olma kısmı vardır.
+Sign up kısmına gelirseniz arkadaşlar adınızı e-posta ve parola vermeniz sonra e-posta doğrulama e-mail düşebiliyor onu onaylamanız gerekiyor.
+Benim bir banlanmayan bir hesabım vardır herhalde bir şununla deneyim mesela farklı e-maillerle şey yapabilirsiniz deneyebilirsiniz arkadaşı.
+Girdiğinizde sizi böyle bir yere getiriyor bunu linux da kullanmak için zaten genelde girdiğinizde hemen nasıl kullanacağınızı gösteren bir şey çıkar karşınıza bunun gibi bir gayet çıkar.
+Çıkmazsa da setup sol taraftan ya da menüden bir yerden setup kısmını bulmanız yeterli olacaktır.
+Bunu kullanabilmek için şöyle yapacağız arkadaşlar bir burada şu insta webhook kısmında index html instagram bilmem ne şunlar var ya bunların hepsini alacağım arkadaşlar kat diyeceğim geleceğim buraya normal var www html içerisindeyim şu anda.
+Yani file sistemden gelecek olsaydım var www html buraya gelmiştim ve bütün içeriği buraya yapıştıracağım paste diyeceğim indexi şey yapayım mı diyor replace edeyim mi diyor replace etsin fark etmez.
+Şu şekilde koydum yani bütün şeyleri buraya koydum aslında artık şu anda işte apaçitu çalışırken restart yapayım mesela yani artık 127 001 insta webhook dememe gerek yok direk 127 001 zaten buraya götürecek beni lokalostum burada çalışacak yani onun için yaptım yani aslında şu an bu klasör boş bu klasörü komple silebilirim bile.
+Nerede delete delete'liyim gitsin bu buranın içerisine koydum bunu peki sonra ne yapacağım geleceğim buraya burada bana verilen bütün komutları çalıştıracağım arkadaşlar birincisi engrok'un kendi bainer isini kendi programını linux'a kurmamız lazım nasıl kuracağımız burada gösteriliyor.
+Bu verilen direk şu komutu alıp gelip direk kalide rootken çalıştırabilirsiniz enter yapabilirsiniz arkadaşlar bu engrok'u yükleyecektir sizin için gördüğünüz gibi ama hızlıca yükliyor bir şey sorarsa yes'e basıp y'ye basıp falan yükleyebilirsiniz.
+Sonrasında yine önemli bir konu burada bakın bize bir token veriyor arkadaşlar bu token herkesin kendisine özel token'ı bunu kopyalayıp yine terminalde çalıştırmamız gerekiyor bu terminale yani yapıştırıp enter'a basabilirsiniz.
+Eğer burada bir hata verirse terminali kapatıp baştan bir çalıştırma faydalı olabilir ilk defa yüklediğinizde buradaki engrok'u ondan sonra da arkadaşlar dediğim gibi bu arada kendi token'ınızı koymanız gerekiyor ben bu token'ları siliyorum eğitimlerden sonra.
+Sonrasında diyor ki engrok HTTP localos 8080 gibi bir komut veriyor bu ne işe yarıyor ona da bakalım yapıştıralım bu da HTTP portundan sizin işte lokallarda çalıştırdığınız bir servis varsa herhangi bir portta onu yazıp internet'a açmak istiyorum diyebiliyorsunuz.
+8080 değil bizimki 80 portunda çalışıyor HTTP web servisleri 80 portunda çalışıyor değiştirmezsek arkadaşlar apaçik'i direkt orada 80'de çalıştırıyor o yüzden HTTP localos 80 diye şöyle çalıştırmamız yeterli olacaktır.
+Enter'a bastığımızda bu artık bakın böyle bir çalıştırma yapacak ve bize burada bir adres verecek şu adres bu adres de şöyle arkadaşa direkt kopyalarsanız size verdiği adresi size özel bir adres verecek burada şu adresi kopyalarsanız artık internette herhangi bir yerden internette herhangi bir yerden bu linke girildiğinde sizin web servisinizde ne çalışıyorsa burada gözükecektir.
+Şu an açtığımızda şöyle bir sayfa gözüküyor önce bu isteği işte ziyaret etmek ister misin diye bunu göstermesinin sebebi bizim engrok ücretsiz versiyonunu kullanmamız para verirsek bunu göstermiyor arkadaşlar ya da şeyleri ayarlamamız gerekiyor.
+Ayarlarını vesairemizi yapmamız gerekiyor bakın zaten gösteriyor diyor ki engrok account'unuzu ücretli yaparsanız bu gözükmez diyor ama tıklandığında bakın burası çıkıyor yani şu an tabi ben bunu kapıyacağım sonra da ben bu linki birine atsam tam direkt olarak bu sayfa karşısına çıkacaktır hatta şöyle bir internete girip şöyle yapsam mesela tinyurl gibi URL kısaltıcılardan birini kullansam tinyurl.com
+mesela işte şu şeyi alsam bu linki alsam ama buraya girsem ondan sonra da işte bunu mesela instagram help sayfası gibi bir şey desem bunun adına customize shorten URL desem bu şeymiş atıl test değil mi fark etmez yani ne olduğu şu anda da shorten diyelim mesela işte tinyurl.com
+atıl test ya da işte hackerlar ne yapıyor tinyurl.com instagram mavi tık alma gibi bir şekilde bunu kısaltıyor bu linki atıyorlar millet o linke girdiğinde şöyle geldiğinde mesela hop burası açılıyor eğer çok dikkatli biri değilse geliyor buraya giriyor işte kullanıcı adımı atıl par olan 123 123 123 hop login'i oluyor login'i olduğunda da normal instagram'a yönlendiriyor ama o sırada geçmiş olsun bakın hop
+discord'a düştü atıl 123 123 123 diye gördünüz mü yani bunu inandırıcı yapmak için elinden geleni yapıyorlar arkadaşlar burada dediğim gibi işte bu urela'yı kısaltmakta olabilir efendime söyleyeyim buradaki bütün sistemi şu an biz bunu lokalimizde çalıştırıyoruz ve engrok ile çalıştırıyoruz buradaki bütün sistemi bir sunucuya yükleyip genelde işte gidip bir yerden domain satın alıp onunla bağlamaya kadar gidiyor yani işte gode diye
+gidip de şey gibi işte gode.com'dan mesela domain adresi alan hackerlar var ne bileyim işte instagram hesabı alma vesaire gibi aratıp şey gibi instagram kurtarma domain sorgula diye aratayım mesela burada domain domain search diye aratalım mesela gode diye giremedim nedense de herhangi bir yerden yani şey falan diye aratıyorlar işte instagram blue page.com
+var mı instagram blue page şöyle aratayım instagram blue page verifier.com falan gibi hani o tarz şeylerle arkadaşlar alıyorlar işte bakın instagram blue page verifier.com 5 dolara alınıyormuş zaten yani
+direk bunu alıp işte bir web sitesine bir sunucuya bu tarz bir şey yükleyip bağlayıp direk buradan da yollayabiliyorlar daha inandırıcı olsun diye bunlarda hiç uğraşmayın dediğim gibi bunu yapmak yasal değil başınız derde giren ama bu tarz yöntemlerle gayet işte instagram hesaplarını çalabiliyorlar ve bunu tekrar söylüyorum şaka olsun diye bile arkadaşınıza yollamayın bu tarz şeyleri yani başınız derde girer ama işte böyle çalışıyor ve
+bu şu anda çalışan bir web sitesi gayet şey yapılabilir kullanılabilir yani o yüzden de arkadaşlar bu aklınızda olsun böyle bir yöntem var yani bir mail aldınız bu mail de işte instagramınızı kurtarmak için şuraya girelim buraya girelim diyor veya efendime söyleyeyim size şey diyor ne denir ona işte parola ızı bize verin diyor herhangi bir şey için yani kesinlikle vermeyin yani kullanıcı adı ve
+parola ızı girecekseniz sadece instagram.com üzerinden girin buralar üstünden girmeyin o yüzden de bu instagram örnektir tabi bu twitter hesabı x hesabı olur işte başka sosyal medyalar olur başka hesaplar olur parola ızı kullandığınız ne bileyim şirket hesapları olur falan bu taze olta olta olma yöntemleriyle çalabiliyorlar işte artık bir de olta olma yöntemleri için sadece sizin email ızı bulup atmak da değil
+mesela adamlar x e veya instagrama bir yere reklam veriyor yani reklama tıklıyorsunuz da gidiyor daha güvenilir gibi gözüküyor veya işte telefondan giriyorsunuz bu sonuçta telefondan girince de açılıyor yani telefondan girince buradaki web sitesinin şeyine de çok dikkat etmiyorsunuz ure ls ne hop giriyorsunuz buradan ve çaldırıyorsunuz o yüzden bu çok kullanılan bir yöntemdir bunlara karşı mutlaka ayık olmak lazım ve kesinlikle
+instagram ızı örneğinden gidecek olursak instagram parola ızı vesaireniz girerken instagram com harici bir yere girmediğinizden emin olmanız gerekiyor hatta bir de sosyal medya güvenliğinde bütün bunların yanında instagramda da bütün sosyal medyalarda da iki faktörlü koruma etkin hale getirilebiliyor yani siz kullanıcı adı ve parola ızı kaptırsanız bile örneğin size bir sms düşüyor ya da işte ekstra bir onay düşüyor telefonunuza
+onay verilmediği sürece hacker giremiyor eğer iki faktörlü korumalarınız etkin değilse arkadaşlar mutlaka etkin hale getirin bütün yani e-postalarda sosyal medyalarda hepsi ücretsiz olarak sunuyor artık bunu mutlaka buna dikkat etmeniz gerekiyor ve bu arada burada şu da aklınızda olabilir şu şu an çalışıyor ya bende kontrol c basınca duracak ve kontrol c basınca arkadaşlar artık o servis duracak yani o
+bir geçersiz hale gelecek bunu da dediğim gibi hackerlar ya burada hep açık tutabilir ya da dediğim gibi bir web suncusuna yükleyip domainle bağlayıp öyle kullanabilir illa
+engrola kullanılacak diye bir şey yok ben hani hızlıca size bunu göstermek amaçlı bunu yaptım o yüzden bu da aklınızda olsun süper buraya kar geldiyseniz arkadaşlar gayet bir şeyler öğrendik diye düşünüyorum burada
+bu konuda konuşalım bir sonraki dersimizde devam edelim

@@ -1,0 +1,296 @@
+Evet arkadaşlar şimdi chat.gpt'ye yine geleceğiz. Niye?
+Dediğim gibi şimdi hazır bir enumeration script bulduk. Yani bizim için
+yetki yükseltebilecek bir açık var mı? Bütün Linux sistemini tarayacak çok güzel bir
+scriptimiz var. limpiz.sh
+Ve bakın bunu bu arada
+Yani gerçekten çalıştığını görmek için şöyle göstereyim
+Bunu kopyalayayım tamam mı? Açayım kendi tarayıcımdan
+Geliyim şuraya yapıştırayım mesela gitmeye çalışayım şöyle
+Bakın indiriyor
+Gördünüz mü indirdim. Hatta siz de indirin
+Eğer birebir aynısını deniyorsanız hatta her halükarda indirin arkadaşlar
+limpiz.sh
+Sizin download klasyonunuzda her zaman bir dursun. Tamam varmış zaten ben de şunu sileyim
+Bunlarla da işim bitti bunları da sileyim
+Bakın limpiz.sh
+Burada dursun. Niye?
+İşte dediğim gibi bunu kullanmamız hep gerekiyor
+Şimdi bunu benim indirip
+İşte 5 deyip çalıştırıp kendi Linux'ümde
+Bakabilirim bir açık var mı diye
+Ama ben Kali Linux'de bakmak istemiyorum
+Nerede bakmak istiyorum?
+Burada bakmak. Hekleyeceğim yerde bakmak istiyorum
+O zaman benim şu anki problemim nereye geldi?
+Benim makinemdeki bir dosyayı buraya aktarmak istiyorum
+Bunu gelip hemen chat.gp diye sorabilirim
+Diyebilirim ki
+I downloaded
+limpiz.sh
+in my Kali Linux
+However I cannot download it
+from
+hacked machine
+How can I transfer
+transfer that
+into
+the hacked machine
+Çok basit yazıyorum bakın çok böyle Tarzan'ın İngilizcesi gibi yazıyorum
+Şimdi diyorum ki yani ben nasıl vereceğim benim makinemde orayı nasıl atacağım
+Bakın diyor ki aç diyor Terminali diyor
+Bir tane diyor sunucu çalıştır diyor tamam mı şöyle bir komut çalıştır diyor
+Sonra da diğer tarafla
+VGET ile ya da curl ile
+alabilirsin diyor bu kadar basit diyor onu da ben mi öğreteceğim sonra diyor resmen
+Çok güzel fikir arkadaşlar bakın bu ne diyorsa onu yapacağım ne yapacağım biliyor musunuz
+Bir kere diyor ki bana
+Kendi şeyinde
+Kendi makinemde bir şey açalım
+Öncelikle Terminal açalım yine
+Root olalım
+Downloads'un altına git diyor veya işte nereye kaydettiysek şeyi
+LSD'ye bakın limpiz.sh burada
+O klasörün içinde
+Şu komutu çalıştırıyor Python 3, Trim,
+HTTP Server
+8080
+Şimdi bunu çalıştır demesinin sebebi şu arkadaşlar
+Bunu çalıştırdığınızda
+içinde bulunduğunuz klasörde bir web sunucusu çalıştırır
+Aynı Apache'yi çalıştırmak gibi hani backdoor'ları atarken falan kullandınız
+Ama bu
+Çok basit bir web sunucusudur
+Sadece bunun gibi çok hızlı bir
+Dosya transferi yapıp kapamak için kullanırız genelde
+Şimdi bu
+Burada çalışıyorsa
+Tamam mı 8080 ile çalıştırdın diyor
+Kalinin IP'sini al diyor ne bizim IP'miz
+Yani IP'miz tabi ki işte normal IP değil şöyle arkadaşlar ifconfig çalıştırayım
+1010'lu olan 1010-16-8 yani Hectabox'un ulaşabileceği IP
+Aslında Nathan'da
+1010-16-8 olan bu IP'me erişebilir
+Ve
+Şu an burada limpiz.sh böyle gözüktüğü için
+Ya curl ile ya weget ile bunu alabilirsin diyor
+Yani buraya gelip şunu çalıştırmam yeterli olması lazım mesela curl
+İşte
+HTTP 2.0 üst üste
+Slash Slash
+1010-16-8
+Siz de kendi IP'nizi yazmanız lazım oraya
+Mesela limpiz.sh
+Şöyle bakalım alabiliyor muyuz bir deneyelim Entra basalım
+Olmadı diyor neden olmadı söyleyeyim çünkü
+Portu yazmayı unuttuk
+1010-16-8 yazdıktan sonra 2.0 üst üste 8080
+Yazmam lazım bir daha arkadaşlar portu belirtmedim
+Ve bakın alıyor
+Gördünüz mü şu an
+Bütün o dosyayı buraya alıyor
+Dosyayı buraya almasının hiçbir amacı yoktu aslında sadece çalışıyor mu diye deneyim dedim
+Şöyle çalıştırmamız lazım komutu
+Bunu verdikten sonra arkadaşlar chat gp'de de öyle diyordu zaten
+Bir piping işareti yapıp yani alt ve
+ve Tire'ye basarak yapabilirsiniz bunu
+Şöyle boru işareti diyoruz bunu
+Sonuna da SH yazmamız gerekiyor bu şu demek
+Buradan aldığın
+Şeyin sonucunu
+Şuraya ver pipe'ın sonrasına ver burada da
+Çalıştır diyorum
+Bakın SH ile çalıştır diyorum
+Yani kısacası bunu indirecek benim kali makinemden
+Sonra da çalıştıracak
+Ve enter'a basıyorum
+Ve bakın çalıştırmaya başladı
+Şu an arkadaşlar
+Heklediğimiz makina içerisindeki
+Bütün açıkları açık derken
+Yetki yükseltme açığı olabilecek her şeyi
+Bizim için listelemeye başlıyor
+Ve bakın normalde işte
+Bunların hepsini tek tek bakmamız lazım manuel olarak
+Bu limpiiz bizim için bunu
+Şey yapıyor otomatize ediyor
+Bunun
+Kafanıza çok oturmamış olabilir ya tek tek ben öğrenmediğim sürece işte otomatik
+Şeyi yapan bir şey
+Çok mantıklı değil diyebilirsiniz doğru
+Ama bu konuma gelmek için arkadaşlar dediğim gibi en az 3-4 tane eğitim tamamlamanız lazım
+Sonra ileri seviye sızma testleri eğitimini alıp
+Bol bol bunu öğrenebilirsiniz benden
+Ama şu anda
+En azından chat gpt'nin yönlendirmesi ile
+Bunu nasıl yapacağımızı öğrenmiş olduk
+Bakın körlü yaptık çalıştırdık falan filan
+Bu arada bir sürü farklı
+Öneri vermiş bize biz ilkinde yaptık netcatle yap demiş işte
+V getle indir demiş falan filan hiçbirini denemedik sadece
+Körlü ile çalıştırdık zaten
+Ama gördüğünüz gibi çalıştı yani
+Buraya geldi
+Şimdi gelelim hektabox'a ipucumuz neydi onu görelim
+Çünkü çok fazla şey çıkıyor burada
+Ne nedeni ona olabilecek şey çıkıyor diyor ki
+Bakın special capabilities olan
+Special capabilities olan binaylar var diyor
+Special capabilities dosyalar var diyor
+Hangisi ile root olabilirsiniz diyor
+Şimdi ne demek bu bilmiyoruz
+Gelelim bakalım buradan şöyle çok uzun bir rapor veriyor bize yukarı doğru gideceğim
+Arkadaşlar bunun içerisinde dediğim gibi
+Özellikle şöyle yukarı doğru çıkıp göstereyim bu raporunuz okumamız gerektiği ile alakalı da bir ipucu olsun
+Şöyle arkadaşlar eğer bir şey şöyle çiziyorsa highlight ediyorsa
+Sarı kırmızıyla falan filan
+Oraya bakmanız lazım açık olabilecek kısımlardan bir tanesidir bu
+Ve bakın fire with capabilities tam olarak bize verildiği ipuçtaki gibi
+Hani bu dosyaların
+Şu dosyaların bir şeyi var
+Yetkisi var root olabilecek yetkisi var demek
+Yukarı doğru çıkarsak belki onun gibi birkaç tane daha şey görebiliriz yani tek yetki yükseltme yöntemi olmayabilir
+Hani her şeyi bak vermiş burada ama hepsini okumamıza gerek yok böyle highlight ettiklerini hızlıca
+Baksak yeterli bakın bir tane daha
+CV 2021 3560
+2021'de bulunan bir açı
+Şeymiş bu duyarlıymış böylelikle bu CV kullanarak da
+İnternetten bakıp
+Bu CV kullanarak da yine yetkimizi yükseltebiliriz
+Yukarı doğru gidiyorum
+Gidiyorum gidiyorum gidiyorum
+Başka da bir şey görmedim çok önemli
+2 tane gördüm arkadaşlar bir CV gördüm bir tane de dosya gördüm
+Bana dosyayı soruyordu ipucu olarak bir onu deneyeceğim
+Dosyada bildiğiniz python 3.8
+User 1000 python 3.8 şunu bir kopyalayayım
+Geleyim buraya
+Neredeydi bizim şeyimiz
+Hectabox
+Diyor ki hangi dosya bu diyor bakalım doğru şey mi bulduk user 1000 python 3.8
+Tamam mı
+Doğru bulmuşuz arkadaşlar diyor ki artık root olabilirsin diyor ama ben bilmiyorum yine root nasıl olacağım diye hemen chat cpt
+Geliyorum
+Diğim ki
+It found
+User 1000
+Python 3.8
+As
+File with
+Capability
+How can I become
+Root
+With that file
+Dedim ki yani Python 3.8'ı buldu da ben nasıl root olacağım
+Dedim yani bunu şey kullanarak arkadaşlar bakın yine
+Bir sürü
+Bana burada şey veriyor
+Seçenek veriyor bir sürü bir sürü bir sürü bir sürü seçenek veriyor
+En kolayını deneyelim arkadaşlar
+Buradan kopex yapacağımız
+Bakın diyor ki kısacası python 3.8'ı kullanarak
+OS kütüphanesini yani Operating System kütüphanesini import edebilirsin diyor
+Set UID 0 yapabilirsin diyor System 1005 yapabilirsin diyor
+Yani şu aslında şunu çalıştırmamız lazım
+Çok basit bir kod zaten ben hemen geliyorum şurada çalıştırmaya çalışayım
+Deneyelim bakalım gerçekten bunun olacak mı yani
+Nerede bizim hacklediğimiz makina
+Burada
+User
+Şurayı bir clear yapalım çok kastı burası
+Neydi arkadaşlar user 1000
+Python 3.8
+Tamam mı
+Çalıştıracak scripti yazıyorum buraya
+Import
+Birazcık çalışırsa
+Import OS
+Diyorum
+Noktalı virgülü koyuyorum
+OS nokta Set UID 0 yapıyorduk herhalde
+Bakalım hemen yine kontrol edelim
+Import OS
+OS nokta Set UID 0
+OS nokta System 1005 çalıştırın diyor bir de tamam
+OS nokta System 1005 onu da çalıştıralım
+Ama şunları tek tırnakla yapmış arkadaşlar biz de
+Öyle yapalım hani birebir aynı kod olsun tabi kopex yapaydık iyiydi de ben
+Şu an kendi makinamda
+Gidip şeyi Mac'de açtım
+GPD Mac'de açtım
+Bunu Kali Linux'da açtım
+Ve arasındaki kopex özelliğini de kapatmışım o yüzden oradan kopey yapıp burayı paste edemediğim için
+Her şeyi
+Kendim çalıştırıyorum kendim yazıyorum böyle manuel siz eğer
+Copy paste yapabiliyorsanız arkadaşlar
+Daha kolay olur sizin için
+Şöyle diyor ki 1005 çalıştırın bir de burada diyor
+Bunu da alın diyor
+Ondan sonra bunu da kapatalım
+Ve ondan sonra şöyle son tırnakı işaretini de ekleyelim
+Bunu copy paste yapsanız daha iyi olur tabi ama deneyeceğim bakalım arkadaşlar
+Ve bakın çalıştırdığım gibi
+Root
+Olduğum root olmayı başardım
+Hemen teyit edelim hoemi çalıştıralım
+Rootsun diyor id çalıştıralım bir değişiklik bir şey yok zaten root oldun diyor
+LS yapalım bakalım
+Hala user görüyoruz
+Muhtemelen root klasörün içindedir
+Root TXT
+Hemen girelim
+Şöyle çalıştıralım
+CD CD nokta nokta deyip ruta doğru gitmeye çalışalım
+CD root diyelim arkadaşlar
+LS diyelim bakın root TXT burada
+Cat
+Root TXT diyorum
+Şurayı görüyorsunuz bu arkadaşı alıyorum copy alıyorum
+Buraya getiriyorum yapıştırıyorum
+Ve submit ediyorum ve
+Bu makineyi komple
+Çözdük bitirdik parçaladık
+Kırdık
+Süper
+Şimdi arkadaşlar
+Buradaki çıkarımlar şunlar bakın root olabildik
+Buradaki adımların hepsini bilmeyebilirsiniz
+Burada chat gpt ile gösterdiğim kısımlar şey demek değil
+Hiçbir şey öğrenmeseniz olur chat gpt zaten her şeyi çözüyor gelin buraya yazın copy paste yapın değil
+Kesinlikle değil
+Buradaki her şeyi öğrenmeniz lazım
+Yetki yükseltme daha önce yapmadıysanız şu an yaptıklarım
+Çok karışık gelmiş olabilir
+Ama yetki yükseltme yaptıktan sonra da
+Her şey aklınızda kalmıyor bütün gün limpyz aklınızda limpyz adını bile unutabilirsiniz
+Ya da işte
+Suid dinerleri nasıl kullanılıyordu vs unutabilirsiniz ama öğrendikten sonra temelleri iyi biliyorsanız
+Üretken yapay zekayı kullanarak arkadaşlar
+Yardım alıp çok daha hızlanabilirsiniz
+Ben bunların hepsini yaptım burada zaten biliyordum çoğu konuyu yani hiç ben
+Chat gpt de olmasa bunu çok rahat hacklerdim
+Ama işte bunu kullanarak daha hızlı yaptım
+Ve işte aklıma gelmeyen yeni şeyler önerdi bana
+Kısacası daha öğrenecek çok şeyiniz var ama öğrenme sürecine chat gpt dahil ederseniz daha
+Faydalı olabilir aynı zamanda
+Sonra her şey bitti sızma testi uzmanı olarak çalışıyorsunuz bir yerde ya da siber güvenlik uzmanı olarak
+Yine chat gpt işte böyle fikir almak için kullanmaya devam edebilirsiniz
+Sadece chat gpt de değil yani işte geri kalan her şeyi de
+Söylüyorum işte gemini'dir cloud'dur bilmem nesidir falan filan
+Bu arada arkadaşlar şu da aklınızda olsun bittikten sonra
+Buraya gelirseniz eğer şu makinayı çözdükten sonra
+Makine hala çalışıyor oluyor
+Buraya şey cap makinesi
+Bitirmiş oluyorsunuz bitirdiğinizde
+Şu sağda genelde bir kapat butonu vardır kapat butonuna basarsanız sizin için burası kapanır
+Kapatın ki adamlar boşu boşuna açık tutmasın makineyi onlara da
+Para yazmasın yani
+Makineleri çözdükten sonra aklınızda olsun
+Diğer bir şey de tabi ki kendi terminalinizi de
+Artık hani burada da
+VPN kullandık ya ctrl c yapıp
+Bunu da kapatabilirsiniz ve işte bunlarla ilgili de işlerimiz bitti her şeyi
+Kapatabiliriz
+Umarım faydalı olmuştur arkadaşlar hani üretken yapay zekâ kullanmanın
+Önemini biraz göstermek istedim
+Ectf çözme kendinizi hazır hissettiğinizde aynı böyle yardımı alarak bol bol ctf çözmenizi
+Kesinlikle tavsiye ederim

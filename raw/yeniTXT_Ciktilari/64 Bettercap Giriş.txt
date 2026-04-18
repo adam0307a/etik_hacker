@@ -1,0 +1,120 @@
+Arkadaşlar merhaba. Şimdi biraz önce gördüğümüz farklı farklı saldırıları alıp daha otomatik bir şekilde nasıl yapabiliriz?
+Ve bunun için alternatif ne yollar var? Biraz bundan konuşacağız ve tabii ki uygulamaya dökeceğiz.
+Şimdi bu tabii ki ARP Poisoning olayı ortaya çıktıktan sonra insanlar demiş ki ya bunu bir otomatikleştirelim.
+Yani Wireshark'tan açtığımızda o kullanıcı adı ve parolayı bulmak sadece tek bir işlem olmasına rağmen ne kadar uzun sürdü siz de gördünüz.
+Hani bunları yakalayan bazı araçlar yapalım belki yine hani sadece kullanıcı adı ve parolayı çat diye karşımıza getirmez bir sürü log görürüz ama o kadar da karışık olmaz diye farklı farklı araçlar çıkartmaya başlamışlar.
+Şimdi bunların daha önceki yapılarına bakacak olursak şöyle bir Google.com'a gireyim öncelikle.
+Google.com şimdi bunların ilk ortaya çıkan araçlarından bir tanesi man in the middle framework'tı.
+M-i-t-m-f şu şekilde. M-i-t-m-f zaten bakın bir sürü şey çıkıyor burada Google araması hatta M-i-t-m-f çalışmıyor diye çıkan bir Google araması da var.
+Şimdi birazdan ondan konuşacağız. Sizin bunu yapmanıza gerek yok bu arada tamamen hani tarihini de öğrenin ve açıkçası bilgi sahibi olun diye gösteriyorum.
+Şimdi bu arkadaşımız bite bleeder diye bir hacker zamanında man in the middle framework'u çıkardı ve yaklaşık olarak 8-9 yıl önce olması lazım aynen.
+Bu framework çıktı fakat bu arkadaşımız bir 2-3 yıl bu aracı geliştirdikten sonra açıkçası bıraktı hani saldı ve geliştirmiyor.
+O yüzden de yenilenmedi ve Python 2 ile yazıldı. Şimdi biz artık Python 3'ü kullanıyoruz. Python 2 tabi ki hala kullanan araçlar var.
+Hani bir sakınca yok Python 2'yi de yükleyip kullanabiliyorsunuz. Ama işte güncellemedikçe arkadaşlar maalesef ki kütüphaneler eskiyor sistemlerle uyumlu geçiyor vs.
+Ve çalıştırılamaz hale geliyor belli bir süre sonra.
+Şimdi ilk eğitimi açtığımızda tabi ki bu da hani şu an izlediğiniz etik hacker olma kursu Türkiye'nin ilk online siber güvenlik eğitimi diyebiliriz.
+Hani oldukça eskidi ama tabi ki üstünden en az 10 kere falan baştan çekildi.
+Yani eskidi dediğim ilk çıkma tarihi bayağı bir eskiye dayanıyor.
+O zaman da biz tabi ki man in the middle framework'u kullanıyorduk. O zaman en çok kullanılan buydu.
+Fakat artık dediğim gibi bu kullanılmıyor. Kullanılabilir hala, uğraşılabilir üstünde ama saatlerce uğraştıktan sonra hayal kırıklığıyla da sonuçlanabilir.
+O yüzden burada da man in the middle framework'un kendisinde de söylediği gibi bettercap aracını kullanacağız biz.
+Bettercap aracımız da daha ilk biz kaliyi kurarken hani apti öğrenirken göstermiştim mesela kullanacağımız araçlardan biri diye.
+Genelde artık endüstri standarda olarak bu kullanılıyor.
+Direkt kalenin içinde de yüklü geliyor ama gelmezse de nasıl yüklendiğini göreceğiz.
+Aynı zamanda burada bettercap da tamamen open source hani açık kaynaklı bir proje.
+GitHub da kendisi var. GitHub.com, bettercap, bettercap.
+GitHub hiç kullanmayan varsa git bir versiyon kontrol sistemidir.
+Biz yazılım yaparken hani hangi versiyondayız, ne değişiklikler yaptık,
+işte geri dönme, ileri gitme ve benzeri işlemler için git'i günlük olarak kullanırız.
+GitHub'da bu git projelerimizi paylaştığımız, kodları başka insanlarla paylaştığımız, onların görebildiği ve katkı yapabildiği bir platform.
+Bol bol kullanırız siber güvenlikte de, yazılımda da.
+Eğer GitHub'da bir hesabınız yoksa açmanızı öneririm.
+GitHub.com ücretsiz açabiliyorsunuz zaten.
+Hesabınız olmasa da kodları falan görebiliyorsunuz da.
+Yani bir yazılımcı, siber güvenlikçi vs. olacaksanız,
+GitHub'ınız olsun arkadaşlar, illa işinize yarar.
+Şimdi buradan tabi ki kodları görmek, okumak güzel bir şey.
+Eğer ki yazılımcıysanız bir göz atmanızı mutlaka öneririm.
+Aynı zamanda kullanımıyla ilgili dökümantasyon olarak da,
+GitHub'a gittiğinizde birçok farklı şeyi de görebilirsiniz açıkçası için de.
+Genel olarak çok kullanılan bir araç.
+Şimdi biz de bunu kullanacağız.
+Badercap'in dışında da farklı araçlar mevcut.
+Addercap gibi.
+Bunlara bu eğitimde çok fazla girmeyeceğiz.
+Alternatifleri daha ileri seviye eğitimlerimizle de işliyoruz.
+Ama Badercap'i bilmeniz gerekiyor kısacası.
+A içi saldırılar konusunda fikir edinmek için.
+Şimdi bunu tabi ki GitHub'tan kodları indirip de kurabiliyoruz.
+Ama zaten app içerisinde mevcut olması gerekiyor.
+Eğer ki şunu kapatalım artık.
+Terminalimizi açalım.
+Root terminali açmanız gerekiyor.
+Bunun içerisinde, öncelikle bir klavyemi, sanki bir değişiklik oldu.
+Şöyle yapayım.
+App install.
+Badercap çağırarak kurabilirsiniz.
+Zaten en son versiyonu yüklü oluyor genelde.
+Ama yine de bir çalıştırmakta fayda olabilir.
+Şimdi Badercap kullanımı hem kolay hem de kompleks bir araç.
+Neden kompleks diyorum.
+Çok özelliği var.
+Kullanımı çok kolay aslında.
+Öğrendikten sonra kullanmanız kolay oluyor.
+Öncelikle ifconfig yazıp hangi araüze kullanacağınıza karar vermeniz gerekiyor.
+Eğer ki wireless kablo'nuz daha doğrusu var.
+Daha doğrusu wireless usb kartınız bağlıysa ve onu kullanmak istiyorsanız.
+VLAN 0 ile kullanabiliyorsunuz.
+Eğer net network de deneyecekseniz.
+Şu an yaptığımız gibi et0 da deneyebilirsiniz.
+Şu anda bu arada direkt bu derse geldiyseniz.
+Hem kali linux'um hem de windows'um aynı net network de çalışıyor sanal olarak.
+Şöyle windows'umu da açayım.
+Windows'um da burada.
+Kali linux'um da burada.
+İkisi de net network de aynı ağadalar.
+O yüzden sanki aynı modeme bağlı imişçasına simülasyon yapabiliyoruz.
+O yüzden de şöyle yapacağım.
+BetterCap'i çalıştırmak için.
+Direkt BetterCap yazıp çalıştırabiliyorsunuz.
+Ya da en başından işte interface'i belirtip çalıştırabiliyorsunuz.
+BetterCap help çalıştırırsanız eğer.
+Yani BetterCap tire tire help çalıştırırsanız.
+Zaten hangi parametreleri aldığını gösteriyor.
+Bunlara alışmanız gerekiyor.
+Neden? Mesela şu anda e-face deyip et0'u belirtiyoruz.
+Bazı araçlarda bu tire iyi oluyordu hatırlarsanız.
+Daha önce işte kullandıklarımızda bazılarında.
+İşte tire tire bilmem ne oluyordu falan.
+Hani bunları kafada tutmak zorunda değilsiniz.
+Help çalıştırıp ya ara yüz neydi interface hani bakayım hangisiydi.
+Haa e-face'miş deyip görebilirsiniz.
+O zaman da yarın öbür gün bu araç bunu değiştirebilir.
+Ne bileyim e-face yazıyordu artık iyi yazabilir falan.
+Dökumentasyona bakmak her zaman iyidir.
+O yüzden de BetterCap tire e-face et0 yazarak BetterCap'imi çalıştırıyorum.
+Şimdi BetterCap dediğim gibi kullanımı aslında oldukça kolay.
+Ama bir o kadar da geniş kapsamlı bir araç.
+O yüzden biraz detaylı olarak üstünde durmamız gerekiyor.
+Başladığımızda öncelikle cider notasyonunda yine 10.0.2.0.24 yani bütün ağa taradığını gösteriyor.
+Bizim bir şey yazmamıza gerek kalmıyor.
+Zaten ağa netmaski falan kendisi algılıyor.
+Diyor ki tamam bu sıfırdan 255 hekar olan IP'ler var içerisinde.
+Ben burada işlemi yapacağım diye söylüyor.
+et0 da onu alabiliyor.
+NIF config çalıştırdığımızda gelen bilgiler zaten.
+Ondan sonrasında help yazarsak yani açıldıktan sonra help yazarsak bize bir dökumentasyon gösteriyor.
+Şimdi bir kere BetterCap dediğim gibi çok geniş kapsamlı bir araç ve içerisinde birçok modül barındırıyor.
+Bu modüllerin içerisine bakacak olursak işte mesela Arp Spoof'u görüyoruz.
+Ama Bluetooth bile var şu BLE dediği mesela Bluetooth arama özelliği bile var.
+Çok bizim hani umrumuzda olan durumlar değil şu anda bunlar ama biz en çok ihtiyacımız olacağı modülleri göreceğiz.
+Ama hani geniş kapsamlı bir tool olduğunu, geniş kapsamlı bir araç olduğunu göstermek istiyorum.
+Ne bileyim işte MAC adresini değiştirmek için bir modülü bile var.
+Buraya bakacak olursak işte şu net.prop net.recon falan onları göreceğiz birazdan.
+TCP proksileri varmış UI kullanılabiliyormuş, güncellenebiliyormuş vesaire vesaire.
+Yani geniş kapsamlı bir araç ve burada hangisinin güncel olarak çalışıp çalışmadığını bize gösteriyor.
+Şu anda hiçbir şey çalışmıyor bir tek event çalışıyor yani olan şeyleri bunun içerisinde olan şeyleri takip eden modül çalışıyor.
+Onun dışında da hiçbir şey çalışmıyor açıkçası.
+Şimdi buraya kadar geldiyseniz süper arkadaşlar burada bir duralım.
+Bir sonraki dersimizde hemen mesela net.discover özelliğini ya da nmap'i kullanarak hani nasıl haritalıyorduk MAC ve IP adresi eşleşmelerini alıyorduk.
+Bunu better cap ile nasıl yapabiliriz ve saldırılarımızı nasıl başlatabiliriz onu görelim.

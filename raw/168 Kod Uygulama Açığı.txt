@@ -1,0 +1,60 @@
+Arkadaşlar herkese merhaba. Bir önceki bölümümüzde web siteleri ile alakalı nasıl bilgi toplayabiliriz?
+Bu topladığımız bilgileri aslında hacking için nasıl kullanabiliriz?
+Biraz bunun üstünde konuştuk ve bilgi toplamak için gerekli olan araçları kullandık.
+Aslında şu anda bizim bir hedef web sitemiz varsa,
+işte PHP mi kabul ediyor? Kendi serverinde hangi dili kullanıyor?
+Ben bunu hacklersem PHP ile bir kod yollarsam çalıştıracak mı?
+Python mu kullanmalıyım? Yoksa web sitesinde serverinde Apache mi var? Linux mi var? Ne var?
+gibi soruların cevaplarını aslında artık biliyoruz.
+Şimdi biraz daha tabi ki bunu derin olarak incelememiz gerekecek.
+Tek tek bir web sitesinde ne tarz açıklar bulabiliriz? Bunu nasıl sömürebiliriz?
+Göreceğiz arkadaşlar.
+Öncelikle MetoSploitable'ımızı yine kullanacağız.
+Bunun artık nasıl yapıldığını biliyorsunuz. Direkt Firefox'tan MetoSploitable'ın IP'sini yazarak buraya girebilirsiniz.
+Net Network'ta çalışıyorum. Hem kalide hem MetoSploitable'ımda.
+O yüzden araçlar birbirini görüyor. Birbirine ulaşmada bir sorun yaşamıyorum.
+Siz de aynı setup'ı kurup direkt başlayabilirsiniz.
+Şimdi burada web sitelerimiz var demiştik.
+BIM Motelide ve DVWA içinde çalışmalar yapacağız arkadaşlar.
+Her iki web sitesi ile alakalı da örneklerimiz olacak.
+DVWA'ya girelim öncelikle. Eğer girişte size kullanıcı adı ve şifre sorarsa admin ve password olarak girebiliyorsunuz.
+Bu bir normal web sitesi. Bir web sitesine girdiğinizde ne yaparsınız?
+Gezinirsiniz, menülere tıklarsınız vs.
+Öncelikle burada güvenliğin en alt seviyede olduğundan emin olalım.
+Çünkü daha temelleri öğreniyoruz.
+Ondan sonra kendimizi geliştireceğiz.
+Sol tarafta menülerimizde aslında web sitelerinde görebileceğimiz bazı açıkların ismi yazıyor.
+Command Execution, File Inclusion, SQL Injection gibi.
+Biz de zaten bu örnekleri takip ederek ilerleyeceğiz.
+Fakat sizden beklediğim, burada kendiniz de araştırmalarınızı yapmanız ve bu web sitesinde olabildiğince fazla yeri kurcalayıp ne varmış ne yokmuş görmeniz.
+Ben size bir örnek göstereceğim. Ne demek istediğimi zaten daha iyi anlayacaksınız.
+Command Execution'a geliyorum arkadaşlar. Bir web sitesindeyim ve bir tane form gördüm.
+Zaten her zaman bir form görünce onu karıştırarak bozmaya çalışmanız gerekiyor.
+Burada ne diyor? Sizin için ücretsiz ping servisi yaptık diyor. Bir tane IP girin biz de pingleyelim diyor.
+Örneğin kendi IP mi gireyim 10.0.2.15 ve Submit diyelim bakalım pingleyecek mi? Çalışıyor mu bu?
+Onu görelim. Evet gerçekten de pingledi. Böyle bir sistem mevcut.
+Bu form herhangi bir şey olabilirdi. Sonra başka örnekler de yapacağız da işte fotoğraf upload etmek olabilirdi.
+Bir mesaj yazmak olabilirdi. Aklınıza gelebilecek her şey olabilirdi.
+Biz bunu sömürmeye çalışacağız. Şimdi bir açık var mı ona bakacağız.
+Nasıl bakacağız? Şimdi ben ne yaptım? Bir tane IP adresi verdim. O da şöyle bir komut çalıştırdı değil mi?
+Ping işte google.com gibi. Ping 10.0.2.15 gibi.
+Yani ben buraya bir şey yazdığımda bir kod yazdığımda o bu komutu çalıştırdı.
+Peki acaba ben buraya başka komutlar yazsam da acaba onu da çalıştırabilir miyim bunun serverinde?
+Nasıl yazabilirim? 10.0.2.15 yazdıktan sonra noktalı virgül koyarım ve bir komut yazarım.
+Mesela LS. Noktalı virgül koyduktan sonra başka bir komut yazarsanız o da çalışır arkadaşlar normalde.
+Terminalde ve gördüğünüz gibi pingi yaptı. Pingi yaptıktan sonra LS'i de çalıştırdı.
+LS'i çalıştırdığında bana hali hazırda hangi klasörün içinde bulunuyor ise o klasördeki listeyi getirdi.
+Yani o klasörde görebileceğimiz dosya ve klasör listesini getirdi.
+Şu anda bir açık yakaladık. One-Ear-Built'i böyle bulunur yani açıklar böyle bulunur.
+Denedik gerçekten bu açığı gördük.
+Şimdi gelelim bunu sömürme kısmına.
+Nasıl sömürebiliriz? Tabii ki buraya istediğimiz komutu çalıştırtabiliriz.
+Ve bu komutu örneğin akses kazanmak için erişim kazanmak için bir komut yazabilirsek.
+Eğer onu çalıştırtabiliriz servera ve web sitesinin tüm dosyalarına erişim sağlayabiliriz.
+Bu tabii ki neden kaynaklanıyor?
+Yanlış kurulumdan yanlış ayar yapılmasından adminin yaptığı bir yanlışlıktan kaynaklanıyor.
+Normalde burada işte ping dışında başka bir komutu çalıştıramıyor olmam lazım.
+Fakat bu tarz yapılan yanlışlıklarla bu bize bu olanağı sağladı.
+O yüzden biz de şimdi bu açığı keşfettik.
+Bir sonraki dersimizde de bu açığı sömürerek nasıl web sitesini hackleyebiliriz?
+Onu görelim.

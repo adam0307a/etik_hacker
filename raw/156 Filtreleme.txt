@@ -1,0 +1,59 @@
+Arkadaşlar bir önceki dersi de bahsettiğim gibi şödenle sadece web camleri değil aklınıza gelebilecek bir çok servisi bir çok cihazı bulabiliyoruz.
+Örneğin uyduları bile görebiliyoruz.
+Yani burada web cam yerine reset yazarsam satellite gibi vset tamam mı ve sat şeklinde bunu aratırsam arkadaşlar burada uydularak taglenmiş bazı şeyleri bulacağız.
+Cihazları bulacağız gördüğünüz gibi bir sürü cihaz karşımıza çıktı.
+Şimdi burada işte Brezilya'dan Amerika'dan vesaire farklı farklı sistemler görüyoruz.
+Burada ne yapmamız gerekiyor?
+Burada şu var arkadaşlar yine bir ip'e tıkladığımızda bu ip'nin üstünde çalıştırılan portlar ve o portlardan gelen bazı bilgiler veriliyor.
+Örneğin işte UDP portu çalışıyormuş.
+Burada bakalım daha doğrusu NTP portu çalışıyormuş.
+İşte TCP çalışıyor 443 de ondan gelen bazı cevaplar var.
+Signature'lar vesaire hani M-MAP sonucuna benzetmiştim ya buradan detaylı bilgileri alabiliyoruz.
+Hatta şöyle yapabiliyoruz şimdi filtreleme kısmına gelelim biraz.
+Örneğin uydur servisi tam vset aratıyorum ama port 2.0 üst üste 80 yazıyorum ve bu şekilde aratıyorum.
+Port 80 çalıştıran yani web'e bir şekilde çıkış veren uydur sistemlerini bana getir gibi bir şey bile yapabiliyorum.
+Ve bakın gördüğünüz gibi sonuçlar 30'a düştü ve çoğunda şu şekilde farklı farklı hata mesajları vesaire çıkıyor.
+Yani burada tıkladığımızda bizi nereye götürecek bilmiyorum açıkçası.
+Hepsini deneyebilirsiniz fakat daha önce de gördüğümüz bazı şeyler oldu yani güvensiz uydur sistemleri bile gördük.
+Test amaçlı açık bırakılmış ve kendi ara yüzlerine erişim sağlayan garip uydur sistemleri bile gördük arkadaşlar.
+Tabii ki bakın bazıları direkt şifre soruyor.
+Burada gelip admin password deneyebilirsiniz tabi ama eğer uydunuz varsa bu kadar da güvensiz yapmamışsınızdır diye ümit ediyorum.
+Yapmamışlardır diye ümit ediyorum ama yaptıkları oluyor arkadaşlar.
+Tabii ki bu dediğim gibi yani diğer bölümler gibi hackingi pratik edebileceğimiz veya etmememiz gereken bir bölüm.
+Yasal olarak da o yüzden burada çok fazla oyalanmayacağım.
+Sadece burada göstermek istediğim şuydu.
+Siz bir sadece web camı vesaire değil uyduyu bile aratabiliyorsunuz ve filtreleme yapabiliyorsunuz.
+Filtreleme yapmak şu işe yarıyor arkadaşlar.
+Hem azaltıyor hem de farklı farklı bize kapılar açıyor.
+Ne gibi mesela port 80'i dünya geleninde aratmam çok saçma internet yaşayan bin tane ip çıkacaktır ama port 22 mesela aratabilirim.
+Bakın iki nokta üst üste arada boşluk yok.
+Direkt port 22 yazıyorum ve enter'a basıyorum.
+Port 22 nedir arkadaşlar SSH.
+SSH ile çalışan yani bir sisteme siz gelip terminal üzerinden SSH yazıp oranın ipsini verip bağlanabiliyorsunuz.
+Bazı örneklerini yapmaya çalışmıştık özellikle kendi sunucularımıza vesaire bağlanırken.
+Gördüğünüz gibi SSH çalıştıran binlerce burada milyonlarca hatta sonuç çıkıyor ve bir çoğunda burada key sonuçları da çıkıyor.
+Eğer buraya taglendi ise çok güvenli olmayabilir arkadaşlar.
+Mesela burada çıkan keyleri anahtar kelimeleri kullanarak bu serverlara bağlantı yapmak bile denenebilir.
+Tabii ki denemeyeceğim.
+Yasal olmaz.
+Ama filtreleme özelliği olarak şunu gösterebilirim.
+Mesela port 22 country yazıyorum tamam mı ve country'den sonra iki tane şey koyuyorum.
+Şu şekilde tırnak işareti koyuyorum.
+İkili tırnak işareti arkadaşlar.
+Mesela fare yazıyorum tamam mı?
+Bu bana Fransa'da çalıştırılan SSH servislerini getirecek.
+Yani gördüğünüz gibi websi şu anda Fransa olarak geliyor.
+Türkiye için TR yazmak gerekiyor tabii ki.
+Burada hatta Fransa'daki şeylere bile şehirlere bile girip bakabiliyoruz.
+İşte Paris'te çalıştıranları getir vesaire gibi.
+Onun da aslında şuraya tıklarsanız görürsünüz.
+Buradaki yazılan şeyi city harfi city yani daha doğrusu kelimesi city ve city yazdıktan sonra yine tırnak işareti içerisinde istediğiniz şehrin adını yazabiliyorsunuz.
+Tabii ki bunların hepsi açık bunların hepsi çok kolay hacklenir diye bir şey yok.
+Ama olur da sizin araştırmalarınızda bir şekilde Paris'te port 22 çalıştıran sunucuları bulmak gerekiyorsa işte gördüğünüz gibi bulabiliyorsunuz arkadaşlar.
+Ve bu tabii ki hem hacker'lerin hem de siber güvenlik araştırmacıların çok fazla işine yarayan bir sistem.
+Sadece kötü amaçlı düşünmeyinen burayı hackleyeceğiz falan filan değil.
+Gerçekte araştırma amacıyla veya birçok farklı amaçlarla çok faydalı bir sistem şu an.
+O yüzden bu şekilde biraz kullanmanız ve hazır ücretsiz bir şekilde bunları deneyebiliyorken kendinizi buna alıştırmanız da fayda var.
+Şimdi burada da duralım.
+Ve bir sonraki derste farklı işletim sistemlerine göre veya farklı servis seviyelerine ve servis versiyonlarına göre nasıl arama yapabiliriz.
+Ve gerçekten vulnerable dediğimiz için de açık barındıran sistemleri nasıl bulabiliriz bir de buna bakalım.

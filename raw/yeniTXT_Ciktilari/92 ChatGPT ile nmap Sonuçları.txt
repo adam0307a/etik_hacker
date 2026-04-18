@@ -1,0 +1,360 @@
+Evet arkadaşlar şimdi hem Hectabox hesabınız hazırsa hem de chat gbt hesabınız hazırsa artık yavaştan başlayalım.
+Şimdi bir kere bu makinalara bağlanmak için ne yapmamız gerekiyor Hectabox'ta onu öğreteyim ki böylece diğer makinaları çözerken de siz de aklınızda olur ha nasıl yaparsınız vesaire diye.
+Birincisi Hectabox'a bağlanmak için bir VPN indirmemiz gerekiyor.
+Genelde burada hani ara yüzü değişebilir dediğim gibi ama connecto Hectabox diye bakın connecto hdb diye şurada bir buton çıkıyor.
+Bunun gibi bir buton mutlaka bulursunuz.
+Hani bir yerlerde sizin VPN'nizin olacağı bir yer bir buton olacaktır.
+Daha önce VPN yazıyordu artık connecto hdb yazıyormuş.
+Makinalara tıklıyorum.
+Open VPN indireceğimi söylüyorum.
+Open VPN daha önce VPN bölümünde kullandığımız gibi bir o VPN dosyası indirecek.
+Böylece Hectabox sunucularına bağlanabileceğiz.
+Buradan VPN sunucumuzu seçmemizi istiyor.
+Free olanları seçiyoruz dediğim gibi ücretsiz versiyonu kullanacağız.
+Avrupa olduğu için ben Avrupa'yı seçiyorum hani istediğinizi seçebilirsiniz.
+Buradan da arkadaşlar bakın işte EU free 1 2 3 gibi bir sürü sunucu koyuyorlar ki.
+Hani biri çok kalabalıksa öbürünü seçebilin falan filan diye.
+Protokoller içinde de UDP mi TCP mi seçebiliyorsunuz TCP genelde daha iyi çalışıyor.
+EU free EU free 3 ve TCP seçtim ben siz de buradan biri çalışmazsa öbürünü seçebilirsiniz falan.
+Bunu seçtikten sonra download VPN diyoruz.
+Dedikten sonra buraya kaydediyor.
+Nereye kaydediyor hemen bakalım.
+Download'u içine kaydediyor.
+Şimdi daha önce indirdiğimiz bazı dosyalar varmış.
+Mesela şurada lab atıl samancı oğlu o VPN diye bu herhalde başka bir hesabıma ait.
+Onu sileyim şu an indirdiğim bakın lab samancı oğlu atıl nokta o VPN.
+Sizin de bunun gibi bir dosyanız olacak ve buraya inecek.
+Tek yapmanız gereken arkadaşlar terminali açmak.
+Terminalde işte downloads klasörünüz neredeyse orayı bulmak ve cd downloads deyip gitmek.
+Ama eğer hani hala downloads klasörüne cd ile terminal ile falan gidemiyorsanız bu bölüme hazır değilsiniz demektir.
+Oraları çözmeniz gerekiyor.
+El est dediğimde bakın lab samancı oğlu atıl o VPN burada çıkıyor.
+Open VPN dedikten sonra lab samancı oğlu atıl nokta o VPN diyerek bunu çalıştırabiliyorum.
+Çalıştırdığımda arkadaşlar bu terminali artık kitledik.
+Şimdi bir tab açayım burada çalışıyor bu.
+Bu çalışırken gördüğünüz gibi burası online oluyor ve hani artık şeye bağlandık.
+Lab access var bakın gördüğünüz gibi hekti baksa bağlandım.
+Burayı kapatabilirim.
+Makineye bağlanmak için de join machine derseniz eğer makina size bir ip adresi verecek ve biz bu ip adresine artık istek atabileceğiz.
+Yani makineye bağlanabileceğiz.
+Bakın 10 10 10 245 hemen deneyelim pingleyebiliyor muyuz?
+Şurada yine bir şey olalım root olalım.
+Pink 10 10 10 245 sizde farklı olabilir tabii ki.
+Gördüğünüz gibi pingleyebiliyorum arkadaşlar.
+Control C ile durdurdum.
+Pingleyebiliyorum bir problem yok.
+Çalışıyor şu an bu makineye bağlanabiliyor.
+Şimdi buraya bakacak olursak iki tane mod var arkadaşlar.
+Bir tanesi Adventure mod burada direkt flag'leri alıyoruz.
+Nedir flag'leri almak?
+Şimdi bizim amacımız neydi?
+Bu makineyi hacklemek.
+Makineyi hacklediğimizde iki tane flag verecekmiş bize biri user flag biri root flag.
+Bu flag'lerde normal bir tane yazı yani hani orayı hacklediğimizi bize gösteren bir kanıt yani hani orayı bulabilirsek makineyi hackledik demek onları bulup buraya girmemizi istiyor.
+Ve buraya işte buraya girdiğimizde aferin hackledin diyor bize.
+Adventure mod dediği bu.
+Bir de guided mod var.
+Guided modda da bize yardımcı oluyor.
+Yardımcı oluyor işte şu adımları yaparsam büyük ihtimalle hacklersin diyor.
+Tabii ki olay yine bizde bitiyor ama guided modda gitmek daha iyi özellikle ilk öğrenirken.
+Çünkü bakın ilk adımda mesela ilk bölümde ilk task da bize diyor ki.
+How many TCP ports are open?
+Yani kaç tane açık portu var diyor.
+Şimdi kaç tane açık portu olduğunu nasıl bulabiliriz arkadaşlar bu zamana kadar bildiğiniz bilgilerle.
+Ne yaparız?
+Şimdi diyelim ki aklınıza gelmedi hiçbir şekilde bunu yani başladınız işte şu an makineye bağlanabiliyoruz.
+Ne yapacağız hani nasıl hackleyeceğiz?
+İlk adım aklınıza gelmiyor bir şekilde.
+İşte burada chat gpt'den hemen şey yapabiliriz nedenle ona yardım almaya başlayabiliriz.
+Şimdi arkadaşlar chat gpt ile ilgili şöyle bir durum var.
+Siz de denemiş olabilirsiniz chat gpt İngilizce ve Türkçe promptlara farklı aslında kalitede cevaplar veriyor.
+Türkçe yazarsanız da aynı şeyleri alabilirsiniz aynı çıktılar alabilirsiniz.
+Ama genelde İngilizce daha iyi şey veriyor.
+O yüzden daha iyi çıktılar veriyor.
+O yüzden ben sizin hani kullanırken İngilizce kullanmanızı tavsiye ederim.
+İngilizcem iyi değil diye olabilirsiniz hiç problem değil.
+İşte mesela Türkçe yazabilirsiniz o zaman ya da Türkçe bir Google Translate'a falan yazıp İngilizce'ye çevirip.
+Buraya İngilizce yazabilirsiniz.
+Buradan çıktığı aldıktan sonra chat gpt'ye şey diyebilirsiniz.
+Bunu Türkçe'ye çevir diyebilirsiniz.
+Tamam.
+Şimdi bütün bunları düşündüğümüzde ne yapmamız lazım arkadaşlar?
+İngilizce yazacağım da çok basit şeyler yazacağım zaten.
+Türkçe yazıp da deneyebilirsiniz ya da birebir benim yazdıklarımı yazabilirsiniz.
+Diyeceğim ki I am solving a CTF.
+I want to do, I want to pen test a machine.
+Tamam mı?
+Bakın CTF çözüyorum.
+Capture the flag yarışması çözüyorum.
+Bir makineye pen test yapmak istiyorum.
+Ve bakın çok basit yazıyorum hani yani baya daha net nasıl yazayım.
+Başka bilgi var mı?
+Şimdi şeyi hatırlayalım hackerlığın metodolojisini hatırlayalım.
+Bilgi topluyoruz.
+Pasif bilgi topluyoruz.
+Aktif bilgi topluyoruz.
+Bir açık var mı bakıyoruz.
+Açığı bulup pekliyoruz.
+Hekledikten sonra yetki yükseltme ve raporlama işlemlerini yapıyoruz.
+Pen testing'in adımları.
+O yüzden zaten burada pasif bilgilik çok bir şey yok.
+Ne biliyoruz bu makine ile ilgili?
+Machine info'ya bakabilirim.
+Diyor ki Linux machine'in HTTP server'ı var falan filan diyor.
+Açıkları söylüyor ama bunları normalde bilmiyoruz.
+O yüzden kopya çekmeyelim yani hiçbir şey bilmiyoruz.
+Pasif bilgilik bir şey yok.
+Aktif bilgi toplamaya gideceğim.
+Yani aslında nmap yapmam lazım.
+Ama diyelim ki hiç aklıma gelmedi nmap yapmak bile.
+Chat GPT'ye sormak istiyorum yani.
+Gelip deyim ki.
+What should be my first step?
+İlk olarak ne yapayım diyeyim.
+Hatta şunu yazayım.
+IP address of the machine is 10 10 10 245.
+Makinenin IP adresi 10 10 10 245.
+İlk olarak ne yapayım dedim.
+Bakın ne veriyor bana.
+Cevaplara bakın.
+Diyor ki ilk diyor bir bak bakalım diyor.
+Makineye bağlanabiliyor musun diyor.
+Ping'le diyor.
+Tamam mı?
+Makineye bağlanabiliyoruz.
+Sonra diyor ki makineye bağlayabiliyorsan.
+İkinci adım olarak nmap yap diyor.
+Hatta nmap komutunu veriyor bakın bize.
+Ama nmap komutunu veriyor.
+10 10 245'e bunları şey yapın diyor.
+İşte sj ile default scriptleri çalıştırsın diyor.
+Sv ile servis versiyonlarını bulursun falan diyor.
+İstersen nmap ile full port scan yapabilirsin diyor.
+Bakın bunları gördük değil mi?
+nmap-p-tire.
+Bu şekilde bütün şeylere bakabilirsin diyor.
+Hatta gerekiyorsa UDP scan bile yapabilirsin diyor.
+Sonra ikinci adıma geçiyor.
+Hani port 80 443 açıksa bunları yap diyor.
+21 açıksa bunları yap diyor.
+22 445 açıksa bunları yap diyor.
+Veriyor da veriyor.
+Bakın bütün şeyleri veriyor.
+Açıkları sonra bununla arayın diyor.
+Sonra exploitunu bulun diyor.
+Sonra girin içeri diyor.
+Sonra yetki yükseltmeye kadar.
+Bakın adım adım her şeyi veriyor bana.
+Ne hangi komutları çalıştırmam gerektiğini falan soruyor.
+Şimdi işte adım adım bunu takip ederek şey yapabilirim.
+Devam edebilirim.
+Şimdi ilk olarak söylediğini yapayım.
+Gideyim nmap'i çalıştırayım.
+Tamam dümdüz çalıştıracağım.
+Bakalım hani gerçekten şey oluyor mu?
+Yoksa bütün portlar içinde çalıştırırız gerekirse.
+nmap 10 10 10 245 çalıştırıyorum.
+Çok dümdüz çalıştırdım.
+Bakın 3 tane açık port var.
+21 22 80 tamam mı?
+Zaten şeyi hatırlayın şurada guided modda diyordu ki.
+3 şey kaç tane tcp port açık diyordu.
+Tamam mı?
+İlk bize sorduğun soru buydu.
+3 diyip mesela hakikaten 3 tane mi açık bakalım.
+Bakın doğru diyor.
+İlk task'i doğru yaptınız diyor.
+İkinci task'e geçiriyor beni gördünüz mü?
+Şimdi 2. task'te de yine bir şeyler soruyor.
+Diyor ki security snapshot çalıştırın diyor.
+Tarayıcınız sizi şöyle bir yere yönlendirecek diyor.
+Orası neresi diyor.
+Şimdi biz oralara daha gelmedik.
+Bana bir ipucu veriyor ama daha ben sadece nmap çalıştırdım.
+Şimdi nmap çalıştırdığımda arkadaşlar gelelim.
+21 22 80 açık.
+80 neydi?
+HTTP portu yani bunda bir web sunucusu çalışıyor.
+Normal bir insan olarak ilk yapacağım şey benim browser'a açıp
+80 şeyinde ne var ona bakmak olurdu.
+Tamam mı?
+Açıp 10 10 245'e gidip ne çalıştırıyor?
+Web sitesi var sonuçta neymiş o bir görmek olurdu.
+Yine de şöyle yapacağım.
+Hani isterseniz eğer bunları alıp kopyalayıp chat gpt'ye atabilirsiniz.
+Abi 80 21 22 açık diyebilirsiniz.
+Hatta göstereyim gelelim diyeyim ki.
+Open port 80 21 22 miydi?
+20 21 miydi?
+Neler açıktı ya?
+FTP SSH açıktı herhalde.
+F21 22 FTP SSH HTTP açıkmış.
+Şunu soracağım.
+Şimdi 21 22 açık.
+What should I do next?
+Open ports bunlar dedim 80 21 22 açık.
+Bir sonraki ne yapmalıyım dedim.
+Bakın ne diyor?
+O da diyor ki.
+Kardeş diyor HTTP çalışıyor diyor.
+Aç diyor tarayıcını.
+10 10 245'e git diyor.
+Tamam mı?
+Bir bak bakalım diyor.
+Ne var yani diyor.
+Sonra diyor gerekirse.
+İşte şey yaparsın.
+Director brute forcing yaparsın.
+Bunları web sızma testi bölümünde görüyoruz arkadaşlar.
+İşte farklı klasörler var mı?
+Farklı web sitelerine işte slash bilmem ne diye gidebiliyor muyuz falan.
+İşte nicto kullan diyor bir açık var mı onlara bakarsın diyor.
+Bakın bayağı akıl veriyor bana.
+Bunları da hepsini çalıştırabilirim.
+Ama dediğim gibi.
+İlk yapılacak iş tarayıcıyı açmak.
+Tarayıcıyı açıp 10 10 245'e gitmek arkadaşlar.
+10 10 245'e gittiğimizde.
+Bakın gördüğünüz gibi böyle bir şey çıkıyor.
+Bana ipucu olarak security snapchat diyordu.
+Onlara bakalım.
+Şurada bakın bir dashboard var.
+Security snapchat'a girelim.
+Ne varmış bunun içerisinde görelim.
+Böyle bir kaç tane şey var.
+Data on diye bir şey çıktı burada.
+IP conf'ye bakıyorum.
+IP config.
+IP config gerçekten ipconfig çalıştırıyor.
+Burada veriyor bana.
+Network states'a bakalım bu ne veriyor.
+Bu da gerçekten netstat çalıştırıyor.
+Sonuçlarını veriyor.
+Bunlar önemli değil şuraya girelim.
+Bakın security snapchat içerisinde.
+Burada basit bir şey var.
+10 10 245 slash data slash on diye bir yer var.
+Ve bunun içerisinde işte number of packets number of ip packets falan filan.
+Böyle numaralar çıkan bir şey var.
+Şimdi bunun ipucu neydi arkadaşlar?
+Diyor ki something id diye bir şey var.
+Id o scan'in numarasını temsil eder.
+Id'den önce ne geliyor?
+Id'den önce ne geliyor arkadaşlar?
+Şu tarayıcıda data geliyor.
+Data yazalım bakalım gerçekten doğru mu buluyoruz?
+Doğru yolda mı gidiyoruz?
+Aynen.
+Ve bakın bana diyor ki.
+Diğer kullanıcılarının scan'lerini bulabildiniz mi?
+Diğer kullanıcılarının tarayıcılarını bulabildiniz mi?
+Şimdi bu çok basit bir açık arkadaşlar.
+Web sızma testleri eğitiminde falan da görüyoruz.
+Ve gerçek bir açık.
+Canlı sistemlerde ben en az 10 kere gördüm bu açığı yani.
+Öyle diyeyim size.
+Bu açık şu.
+IDOR açığı diye geçiyor.
+Indirect Object Reference.
+Şimdi data on diyor ya.
+Şimdi benim kullanıcım data on id'sini görmeye yetkisi var.
+Ama mesela data 9 yazabilirim ben buraya elimle.
+Ve enter'a basabilirim değil mi?
+Benim kullanıcımın 9'u görme yetkisi yoksa görmemesi lazım.
+Ama yazılımı yazan arkadaşlar kötü yazdığı için görebiliyor.
+Eğer bu açık varsa tabi.
+Ama diyelim ki ben yine hani şöyle bir takıldım kaldım.
+Buradan devam edemiyorum anlamıyorum.
+Çok yeni başladım siber güvenliğe yani aklıma gelmiyor.
+Gelip bunu sorabilirim.
+Diyebilirim ki chat GPT'ye.
+Diyebilirim ki işte mesela HTTP 10 10 10 245 data 10.
+Şöyle yazabilirim.
+Şöyle en aşağı ineyim bana bir sürü şey vermişti bu arada arkadaşlar.
+Bakın bunların hiçbirini daha denemedik.
+Deneyebiliriz aslında yani.
+I found a URL that looks like this.
+Ama aşağıdaki gibi gözüken bir şey buldum.
+URL'i buldum.
+It shows me a scan result.
+How can I try to see other people's scan?
+Şimdi ipucum var.
+Diğer kullanıcıların scanlerini görmem gerekiyor diyor.
+Tamam mı?
+Ve ben aklıma gelmiyor ya nasıl yapabilirim diye.
+Bakın yazdığım gibi bana ne diyor?
+Insecure direct object reference.
+Aydor açığı olabilir diyor.
+Bakın diyor ki data on bir id gibi duruyor diyor.
+Aynen böyle devam edin diyor.
+Data on bir yap diyor.
+Data on iki yapın diyor.
+Hatta burp suite ile bunu otomatik yapabilirsiniz diyor.
+Arkadaşlar web sızma testi eğitiminde biz bol bol burp suite kullanıyoruz.
+O yüzden hani bu eğitimde görmediniz diye şey yapmayın.
+Ne denir ona aklınıza takılmasın.
+Hepsi işte gördüğünüz gibi her bir şey yani her bir kelime neredeyse bir eğitim çekiyoruz burada.
+Siber güvenlik çok büyük bir konu.
+Ama bu tarz araçlarla işte.
+GPT gibi araçlarla.
+Biraz daha kolay öğrenmenize olanak tanımaya çalışıyoruz bunları.
+Kısacası bana aklı verdi.
+Mesela on bir yapayım gireyim.
+Bakalım bir şey var mı?
+On bir de.
+On bir de bir şey çıkmadı arkadaşlar.
+Diğerlerini deneyelim.
+Data dokuz deneyelim mesela.
+Data dokuz deneyelim.
+Sıfır sıfır sıfır görüyoruz.
+Hani hata vermiyor ama işte paket maket bir şeyler çıkmadı burada.
+Sekize baktım bir şeyler çıktı gerçekten.
+Var gibi hepsine bir bakalım arkadaşlar.
+Yediye bakalım.
+Bulmuşken civanı çıkaralım hepsine bakalım.
+Başka kullanıcıların datalarını görüyoruz büyük ihtimalle şu anda.
+Altıya baktım.
+Bakın yine burada da bir şeyler var.
+Yedi yedi yedi yedi falan diye.
+Sıfıra gideyim.
+Bakayım sıfırda bir şeyler var mı?
+Sıfıra bakalım.
+Sıfırda baya bir şey var arkadaşlar.
+Bakın 72 69 69.
+Ve güzel olan kısmı şu.
+Bunların hepsini indirip deneyebiliriz.
+Mesela download kısmı var burada.
+Ne indireceğini de bilmiyoruz şimdilik.
+Download'a tıklayayım mesela.
+Bakalım ne olacak.
+Bakın indirdi bir şeyleri.
+Pcap dosyası indirdi.
+Nedir Pcap dosyası?
+Kablosuz wire shark dosyaları uğraştık.
+İşte bu günler için.
+Bakın burada bir network'u gözlemleyeceğimiz bir dosya verdi bize.
+Gördünüz mü?
+Buradan bulunan dosyaları inceliyerek anlamaya çalışacağız.
+İşte data1 buraya geldik.
+Sıfır sıfır sıfır.
+Tamam bir şeyler bulduk.
+Burada da ne diyor?
+Başka kullanıcıların scanlerini gördünüz mü?
+Yes diyeyim.
+Gördük kardeşim.
+Başka ne diyor?
+Bir sürü Pcap dosyası var diyor.
+İçinde bir tanesinin bakın sensitive data var diyor.
+Yani muhtemelen birinin şifresi parolası bilmem nesi var.
+Muhtemelen sıfır olan çünkü çok büyüktü o.
+Ama yine de sıfır yazayım bakayım olacak mı?
+Aynen.
+Bakın diyor ki sıfır doğruymuş.
+Yani indirdiğimiz şey doğruymuş.
+Onun içinde diyor ki sensitive dataları bulabileceğiniz.
+Bir de kullanıcının adını parolasını bulabileceğiniz bir protokol var diyor.
+O hangisi diyor.
+Daha oraya bakmadık arkadaşlar.
+Şimdi burada duralım.
+Bir sonraki dersimizde bu indirdiğimiz dosyayı inceleyelim.
+Ve anlamaya çalışalım.

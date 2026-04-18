@@ -1,0 +1,111 @@
+Arkadaşlar şimdi gelelim bir tık da ileri seviye bir exploit yapalım.
+Bir tık da ileri seviye bir ekleme yapalım.
+Aslında hemen hemen aynı şeyleri yapacağız ama burada iyice mantığını kavramak istiyoruz.
+Diyelim ki işte M-Map sorgu muza attık tamam mı? Bir açık da bulamadık.
+İşte ne bileyim M-Map 10.0.2.17 diye attım ben bunu.
+Ve burada işte S-C de çalıştırdım tamam mı?
+Veya S-U da çalıştırdım. S-U-O da çalıştırdım tamam mı?
+Veya S-U-O, S-V vesaire veya S-U'yu da geçtim.
+S-T yani şu bunu çalıştırdım. Her şeyi çalıştırdım.
+Ve bulamadım açığı yani olmuyor bir türlü şey yapamıyorum.
+Hani açık bulamıyorum ekleyemiyorum ya.
+Sonra dedim ki kafayı kırdım ya bütün portlarda.
+Bütün portlarda A'yı çalıştırayım ben dedim. Tamam mı?
+Tamam bütün portlarda bakın. Hem A'yı çalıştırayım hem T-P-P'ye çalıştırayım.
+Bütün portlarda çalıştırayım dedim. Tabii bu sefer T-5 ekleyeceğim buna çünkü çok çok uzun sürer eğer böyle yaparsam.
+Hani A içinde olduğumuz için, aynı A'da olduğumuz için bunu yapabilirim.
+Normalde bunu yapmak çok daha uzun sürecektir. Şimdi yani bir tık daha az kısa sürecektir ama yine baya bir vakit alacak açıkçası.
+Dedim ki ya bütün portları göreyim çünkü belki de göremediğim bir şey vardır burada yani.
+Normalde en çok kullanılan bin port içinde açık olmasına gerek yok yani.
+İllaki arada gözden kaçan bir şey olmuştur diye düşündüm.
+Bu da CTF'lerde özellikle şey bayrak yakalama yarışlarında ya da hekleme yarışmalarında falan karşınıza çıkabilir.
+Adam port numarasını abuk subuk bir yere koyar. Tamam mı?
+Tamam mı? Orada bilmediğiniz bir servis çalışıyordur.
+O servisi hayatınızda hiç duymamış da olabilirsiniz. Belki işte FTP duymuşsunuzdur.
+İşte SSH ne işe yarıyor öğrendiniz. HTTP'yi gördünüz. Web yayını bilmem ne.
+Ama hiç duymadığınız bir şey de koymuş olabilir. O yüzden de bütün portları taratmanız gerekiyor olabilir.
+E tamam o zaman taratalım. Hatta T-RA ile tarattım. Her şeyi alayım diye. Yani EN-C'ler falan da çalışsın.
+Bir dedim iyice içine gireyim. Bundan bir sonrası da artık bir de UDP'leri de eklemek TCP ile beraber.
+Hani SU'yu da koymak vesaire buraya. Ama ona gerek yok. Şimdi çok çok da uzatmayalım.
+Oturup da bir saat beklemeyelim bunu. Bunu bir atalım.
+Buradan çıkacak sonuca göre. Hiç görmediğimiz bir port bulalım ve tanımadığımız bir servis bulalım.
+Onu hacklemeye çalışalım. Çünkü her zaman işte şeyden aratarak Google'dan aratarak bunun modülünü bulduk.
+Module de IP'yi verdik. Hop hackledik. Öyle olmuyor maalesef. Biraz üstünde uğraşmamız gerekebiliyor.
+Hatta ve hatta hiç modül olmayabiliyor. Exploit'ları var belki internette buluyorsunuz.
+Kodlar modlar çıkıyor karşınıza ama o kodlarla ne yapacağınızı bilmiyorsunuz.
+Hani bu durumlara bile bakabiliriz. Bir tık daha ileri seviyeye gitmek için.
+Bu şu anda etiket rolma kursu da işin başı dediğim gibi. Çok cıvığını çıkartmayacağız.
+Ama mesela ileri seviye sızma testleri eğitimi var. Orada hani her türlü şeyi görüyoruz böyle.
+Karşımıza çıkabilecek bütün sorunlarda zorluklarda vesaire nasıl işlem yaparız vesaire her şeyi bakmaya çalışıyoruz.
+Çok daha ileri seviyeye yerlere giriyoruz. Ama temelinde bile bunları bilmeniz gerekiyor.
+Bunlar siber güvenlik mülakatlarında karşınıza çıkabilecek şeyler arkadaşlar.
+Şimdi bakın her şeyi bütün portları taradı. Tamam bütün portları taradı.
+Daha önce görmediğimiz portlar falan da gelmiş olabilir buraya. Yine baştan bir bakıyoruz.
+İşte FTP'yi görmüştük zaten SSH MSSH bunları görmüştük. 80 portunu görmüştük.
+Burada kullanılmayan mesela MySQL'i de görmüştük. İşte bir database çalışıyor eyvallah onları da gördük.
+Ve bak mesela 36.32 diye bir şey çıktı. İçinde dist.ccd diye bir şey çalışıyor ve versiyonu da var. Tamam mı?
+Versiyonu da var. PostgreSQL'i de görmüştük. Ama bu bütün portları taradığımızda ortaya çıktı.
+Şimdi diyorum ki ya acaba bu ne? Hiç duymadığım bir şey. Hayatımda ilk defa dist.cc diye bir şey duyuyorum.
+Şimdi bir kere 36.32 aklımda clear yapacağım. Sadece 36.32'yi taratabilirim. Tamam mı?
+Trep'e dedikten sonra 36.32 yazabilirim ve işte SV falan koyup sonuna versiyonunu da alabilirim bunun.
+Sadece tek bir port için bunu çalıştırabilirim. Bu bir kere aklımızda olsun.
+Yine aynı bilgiyi verecek. Değişik bir şey vermeyecek de. 36.32 açık olduğunu bilmeseydim zaten bunu çalıştıramazdım.
+Çünkü nereden aklıma gelsin yani. Ama bildim gördüm ve sonradan çalıştırdım diyelim.
+Şimdi önce gelelim dist.cc neymiş? Bir onu anlamaya çalışalım. Google'a gidelim. Çok kolay.
+En azından ne servisiyle baş başa olduğumuzu anlamak için dist.ccd diye aratalım mesela.
+Şimdi bir kere bakın bir sürü şey çıkıyor sonuç çıkıyor. Buradan arkadaşlar ben hani servisin ne olduğunu bahsedeyim.
+Bu C ve C++ kodlarını compile etmek için yani derlemek için ve çalıştırılabilir hale getirmek için kullanılan bir araç. Tamam mı?
+Ama bu araçın açıkları varmış. Burada bakın bir tane web sitesi var. Daha önce girmişim ben zaten.
+Bu web sitesi aklınızda olsun. Şu anki bilginizle bu web sitesindeki bilgileri kullanamayabilirsiniz.
+Ama sonraki seviyelerde mesela web sızma testini aldıktan sonra web sızma testleri eğitimini aldıktan sonra ileri seviye sızma testi eğitimini bitirdikten sonra bunu gayet kullanabilirsiniz.
+Bu web sitesi harika. Book.hectrix.xyz tamam mı? İçinde her şey var neredeyse.
+Hectreme ile ilgili aklınıza gelebilecek her şey var. Ve burada da mesela this.cc ile ilgili bir bilgi varmış ki adamlar paylaşmış.
+Hatta bakın meta-supploid içinde şey de varmış bu modülü de varmış. Ama çok önemli değil.
+Şimdi biz modüle falan bakmıyoruz. Aslında şu anda bulduk bile modülü de varmış. Ama bakın scripti de varmış.
+Zaten buradan görmek zorunda değildik bunu. Şimdi this.cc'nin ne olduğunu anladık. Tamam mı? İşte bir compile edilen C code için çalıştırılan bir programmış.
+Peki dedik ki ya acaba bir açık var mı? Bunu gelelim nse scriptlerinden bir bakalım. Daha ekstra bilgi alabilir miyiz?
+Scriptlere tıkladım. Control-F ile this diye arattım. Tamam mı? This.cc. Bakın this.cc'nin bir tane scripti var.
+Giriyorum this.cc scriptinin içine ve ne olduğunu görüyorum. Şimdi burada kullanımına bakıyorum.
+Nmap diyor. P3632 diyor. IP yaz diyor. Zaten bunu yaptık.
+Sonrasında arkadaşlar. This.cc.exec. yaz diyor. Tamam.
+Sonrasında bir de mesela bazı scriptlerde argüman vermek gerekiyormuş.
+This.cc script, this.args deyip argüman yazmak gerekiyormuş.
+Şimdi bu ne demek bilmiyoruz. Tamam mı? Bunu aldık, kopyaladık.
+Birebir aynısını çalıştıracağım ben burada. Buraya yapıştırdım. Kopyaladığım şeyi.
+Tabii IP adresini değiştireceğiz. 10.0.2.17 benim için. Sizde de meta-sploitable ipsi neyse o.
+Ve bunu çalıştırdım. Hop hata verdi bana. Diyor ki ya this.cc.exec diye bir şey yok diyor.
+Öyle bir script bulamadım ben diyor. Doğru yazdığına ünmüşsün diyor.
+Peki. Zaten herhalde bir hata var. Çünkü bakın burada this.cc.exec demesine rağmen.
+Şeyin adı o değil. Script'in adı o değil zaten. Script'in adı this.cc.cv20042687.nse diye bir şey. Tamam mı?
+Yani orada yazanla çok bir alakası yok bunun. Demek ki bunları değiştirmem gerekiyor benim.
+Bir kere onu anladım ben burada. Tamam bir çalıştıralım da sonra mantığını kavrarız.
+Gelelim buraya. Buradan değiştirelim. this.cc.exec yazmayalım.
+Ki bu arada biraz önce bulduğumuz şurada doğrusu yazıyordu büyük ihtimalle.
+Yok burada da yanlış yazıyor. Tamam burada da yanlış yazıyor. Ben buradan doğrusunu bulmaya çalışacağım.
+Şunu this.cc.cv20042687. Bunu yazacağım buraya.
+this.cc.cv20042687. Aynı şekilde burada da argüman kısmında da this.cc.exec değil this.cc.cv20042687 dedim.
+Ve burada bir şey var. .cmd eşittir id diye bir şey var. Daha şunun ne olduğunu konuşmadık.
+Bunu bilmiyoruz. Sadece bu scripti çalıştırabiliyor muyum ona bakacağım. Enter'a basacağım. Tamam mı? Ve çalıştı.
+Şimdi bakalım ne oldu. Birincisi bana vulnerable dedi. Yani bir açık var burada dedi. Bunu buldum.
+İkincisi extra information yani extra bilgi denilen yerde bir id verdi.
+Şimdi bakın arkadaşlar bazı scriptlerin argümanları vardır. Yani scripti tek başına vermek yetmez.
+O scriptin içinde değiştirilmesi gereken bir kod vardır. Kodu da biz manuel değiştirmeyelim diye bunu argüman olarak alırlar.
+Buradaki argüman da şu. Buradaki kodu buradaki programı kullanarak this.cc programını kullanarak sunucu içindeki this.cc programını kullanarak
+Biz aslında komut çalıştırabiliyoruz. .cmd dediği komut istemcisinin id de komutun adı. Hangi komutu çalıştırdığımızı aslında.
+Bakın mesela aynı komutu tekrar çalıştırıyorum. id değil de pwd çalıştırayım mesela. Normal print working directory komutu.
+Enter'a basayım. Ve bakın slash tmp içindeyim diyor. Mesela ls çalıştırayım pwd yerine ls çalıştırayım.
+Ve bakın onun içinde orada bulunan şeyleri bana veriyor. Şimdi bu dakika itibariyle ben zaten sunucuda bir açık buldum.
+Sunucuda komut çalıştırabiliyorum. Daha ne olsun. Bu dakika itibariyle ben zaten hackledim aslında. Yani bunu şey yapabilirim.
+Ne denir ona. Bir bilgi olarak direk hani bir şeyse sızma testi yapıyorsam ya sunucunuzda açık var bak sunucunda komut çalıştırabiliyorum diyebilirim.
+Sonra da öğreneceğimiz netkit gibi komutlarla ben direk sunucuya bağlanabilirim bile. Ama zaten burada da gördüğümüz gibi zaten dışarıdan komut çalıştırabildiğimiz için buna büyük ihtimalle bir modül yazılmıştır.
+Ve meta suploit'ın içinde var. Bakın modülü var. Bunu buradan da aratabilirim. Belki google'dan aratınca çıkmıyordur bilmiyorum.
+Disccd meta suploit exploit diye aratayım mesela. Komut çıkıyor mu? Çıkıyormuş gerçi şuradan rapid 7'dan da bulabilirmişiz.
+Buradan arattığımızda da şey yapabiliyor çıkabiliyor. Ama her zaman çıkmayabilirdi. Bakın burada modülün olduğunu görüyoruz.
+Şöyle de aratabilirdik. Yeni bir tab açayım buraya. Unutmayalım diye orada neler olduğunu. Burada root olacağım.
+MSF konsol çalıştıracağım arkadaşlar her zamanki gibi. MSF konsol çalıştığında çıkacak şeyde hemen use dememize gerek yok.
+MSF içinde de meta suploit içinde de ben bir aratma yapabilirim. Aratma yaptığımda tam şeyi bilmeme gerek yok.
+Açık adını bilmeme gerek yok. Servis adına göre de yapabilirim. Yani mysql ile ilgili bütün modülleri getir diyebilirim.
+Mesela search mysql yazdığımda mysql ile ilgili bütün burada hazır oluşturulmuş modüller karşımıza çıkıyor gördüğünüz gibi.
+Veya search distcc yazdığımda da hop search distcc yazdığımda distcc modülde karşıma çıkıyor.
+Artık bunu burada kullanabilirim. Şimdi burada duralım arkadaşlar. Zaten aslında komut çalıştırdık. Bir nevi hackledik.
+Ama bir sonraki dersimizde hakikaten içeriye girelim.

@@ -1,0 +1,64 @@
+Arkadaşlar Merhaba.
+Bu bölümümüzde hackerların yine güçlü bir saldırısı olan aslında fake ya da sahte bir web sitesi kurarak içine beef enjekte etme javascript koyup nasıl bilgisayarları veya telefonları ele geçirebildiğine bakacağız.
+Bunun için bir tane oyun kuracağız arkadaşlar web sitesine.
+Bu oyunu kullanınca oynarken aslında javascript arka planda beef in enjeksiyon işlemini yapacak.
+Bunu özellikle bir önceki derste belirttiğim gibi gerçek hayatta denememenizi tavsiye ederim.
+Çünkü gerçekten bir zarar verebilirsiniz.
+Fakat bundan kendinizi korumak için de aynı zamanda linüks teki kendi becerilerinizi geliştirmek için web serverlarla nasıl çalışılacağını öğrenmek için çok güzel bir örnek olacak.
+O yüzden yapıyoruz.
+Şimdi bunu yapmak için iki tane yöntem var.
+Aslında birincisi bu zamana kadar yaptığımızdan farklı değil.
+Ne yapabiliriz.
+Kali linüksün içinde direkt bir çalıştırabiliriz.
+Bunu normal lokal ipimizde yani wireless a bağlanarak örneğin 192 168 işte bir nokta bilmem kaçta bir çalıştırabiliriz.
+Aynı şekilde kendi apaçı server mızın içine var html altında kullandığımız web server niçine kendi oyunumuzu kurabiliriz.
+Ve sonrasında public ipimizi kullanarak ve modemimizde bazı yönlendirmeler yaparak kendi public ipimizi aslında web sitesi gibi insanlara yollayabiliriz.
+Ve no ip dediğimiz bir teknoloji var.
+Bu aslında size bir dns gibi çalışıyor.
+Size bir domain name verir gibi çalışıyor.
+Ve aynı zamanda da statik ip dinamik ip farkını ortadan kaldırıyor.
+Ne demek istediğimi sonra anlatacağım bölüm içinde merak etmeyin.
+Bu işlemi yapabiliriz.
+Bununla ilgili de aslında internette birçok kaynak var.
+Fakat internette hiç olmayan ne var onu yapalım en iyisi.
+İnternette hiç olmayan şu tamamen normal bir web sitesi server kurmak bu kurduğumuz web sitesi serverının içinde bifi çalıştırmak ve bunu Ubuntu dediğimiz yine linux'un başka bir versiyonunda yapacağız.
+Ve sonrasında da bu web sitesini kendimize yollayıp test edeceğiz arkadaşlar bakalım başka bir ağıdaki bilgisayarda tamamen dış altyazı yapacağız.
+Burada da çalışıyor mu başka bir telefonda çalışıyor mu yine no ip kullanımını burada da göreceğiz merak etmeyin.
+Eğer bunu yapsaydık ne yapmamız gerekecekti kendi public ip'imizi kullanmamız gerekecekti ki çok da aslında tercih ettiğimiz bir yöntem değil.
+Aynı zamanda şuradan göstereyim.
+Şöyle kendi modemimize girelim arkadaşlar burada gördüğünüz gibi birçok portu yönlendirmek zorunda kalacaktık bunların hiçbirini şu anda yapmayacağız.
+O yüzden hatta şöyle sileyim gördüğünüz gibi 80 portu 3000 portu bfin çalıştığı portlar bfin içindeki meta sploit uygulamaları vs.
+Hepsine ilgili bir yönlendirme yapmamıza gerek kalacaktı artık gerek kalmayacak o yüzden bu modemi kapatıyorum sizin hiç bunlara girmenize gerek yok.
+Biz tamamen dış ağıda çalışacağız tamamen dışarıda yeni bir modem daha doğrusu yeni bir web sitesi kuracağız ve bu kurduğumuz web sitesinin içerisine aslında bif kodlarını koyacağız.
+O yüzden şu an normal makinem açık aynı zamanda kali linüksüm de açık şöyle göstereyim hatta kali linüksümü açayım.
+Kalilinüks şu anda net network ile bağlayayım bir wireless ile bağlanmama gerek yok şöyle bir ifconfig çalıştırırsam göreceksiniz ki et0 dayım.
+Hiç önemli değil internet bağlantısı olsun yeter şimdi nasıl web sitesi kuracağız ve nasıl sahte bir oyun yapacağız.
+Öncelikle oyunla ilgili zaten internette birçok kaynak var.
+Ne gibi kaynaklar örneğin gelip işte internette google'u açalım.
+Google'un içerisine free game web sites github source kod gibi bir şey yazarsam yani ücretsiz oyun source kodu ücretsiz oyun kaynak kodu gibi bir şey aratırsam github da birçok şey çıkacaktır.
+Eurne'in games on github open source clones of popular games bunların içerisinden istediklerinizi bulabilirsiniz.
+Yani ne bileyim buradan aratınca bir sürü oyunun klonu çıkıyor.
+Benim bulduğum oyunlardan bir tanesini göstereyim kendi github'uma koydum.
+Kapatmasın diye linkini zaten sizinle paylaşacağım olur da kendi sahibi bu oyunu silerse diye ben kendi github'uma kopyaladım bunu.
+2048 dediğimiz şu oyunu belki daha önce kendi telefonunuzda veya internette oynamışsınızdır.
+Bunu birebir kendi web sitemize kuracağız ve bu şekilde bir oyun oynatacağız arkadaşlar.
+Tabi ki arka planda aynı zamanda da beef çalışacak.
+Şimdi bütün bunları yapmak için bir tane web sunucusuna ihtiyacımız var.
+Nasıl kaliteli nüksle bizim apache server'ımızı kullanıyorduk.
+Bu sefer tamamen dış farklı bir ip de uzaklarda bir web hosting alacağız ve bu hostingin içerisine bir web sitesi kuracağız.
+Bunun içinde digital ocean dediğimiz bir web sitesini kullanacağız.
+İsmi digitalocean.com
+Bu digital ocean hem web sitesi kurmak için hem development ile ilgili aklınıza gelebilecek birçok işlemi yapabilmek için bize servisler sunan bir cloud şirketi.
+Eğer etik hacker seviye iki kursunu aldıysanız orada da mesela kendi VPN sunucumuzu kullanıyoruz.
+Yine digital ocean kurarak daha doğrusu.
+Tabi ki bunun belli bir ücreti var.
+Bizden örneğin aylık 5 dolardan başlayan fiyatlarla bir servis alınmamızı istiyor.
+Fakat şimdilik en azından digital ocean belli bir linkle kayıt olursak bize ücretsiz bir en azından ilk başta 25 dolarlık ya da zamanına göre 100 dolarlık ücretsiz bir kredi sağlıyor.
+Bu da bizim zaten bunu deneyebilmemiz için oldukça yeterli.
+Ben bunun da linkini paylaşacağım.
+Eğer ki bu sistemi sonlandırmazlarsa siz de bunu ücretsiz bir şekilde kendiniz istediğiniz gibi deneyebileceksiniz.
+Şimdi linki paylaşacağım.
+Direkt dersin kaynaklar kısmından alabilirsiniz arkadaşlar.
+Buradaki linki de koyacağım.
+Bunlara ihtiyacınız var.
+Bunları alın ondan sonra dersimize başlayalım.

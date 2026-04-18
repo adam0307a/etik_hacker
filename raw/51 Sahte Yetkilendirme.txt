@@ -1,0 +1,322 @@
+Evet arkadaşlar şimdi artık weble ilgili son dersimizi de yapalım.
+Dediğim gibi biraz da alıştırma olsun diye yapıyoruz.
+Web aşırı çok kullanılan bir şey değil ama sınavlarda falan da karşınıza çıkabiliyor.
+Şimdi burada ne demiştik?
+IV'leri topluyor ve öyle aslında bu parolayı kırıyor.
+Aircrack enciği yani teorisini anlamıştık.
+Ama bazen de işte mesela çok bağlı bir station yoksa
+ya da varsa ama hiç internete girmiyorlarsa
+Hiç istek oluşturulmadığı için bu sefer IV de oluşturulamayacak.
+O yüzden fake bir şekilde de olsa yani sahte bir şekilde de olsa
+o IV'leri oluşturtmamız lazım bu şeye.
+O yüzden de sahte istekler yollamamız lazım.
+Bunu yapabilmek için bir kere modeme bağlı olmamız lazım.
+Ama modeme bağlı olsak zaten parolayı biliyor oluruz.
+O yüzden bunlarla uğraşmayız.
+Ama şöyle bir yöntem var.
+Fake authentication diye.
+Kendimi sanki burada bağlıymışım gibi gösterebilirim ben.
+Bu bağlıymışım gibi göstermem benim o modemin internetini kullanmamak olanak tanımaz.
+Veya gelen giden parolaları görmemek olanak tanımaz.
+Ama velakin işte farklı bir şekilde istek yapmamak olanak tanıyabilir.
+Bu arada şu anda nedense Kalinüksüm çöktü hemen tekrar açayım.
+Şöyle çalıştıralım arkadaşlar.
+Bu şekilde arkadaşlar istek yaparak bol bol IV ürettirebiliriz.
+Şey diyebilirsiniz gerçekten.
+Ya işte web zaten hani o kadar çok kullanılmıyor.
+Bu gerçekten gerçek hayatta karşımıza çıkabilecek bir şey mi?
+Hiç önemli değil arkadaşlar bu soru.
+Gerçekten ne kadar karşınıza çıkar bilmiyorum.
+Ama burada zaten siber güvenliğin temellerini öğrenmeye çalışıyoruz.
+İşte fake authentication öğreneceğiz mesela kendimizi fake bir şekilde.
+Oraya sanki giriş yapmışız gibi göstermeyi vesaire.
+O sebeple her halükarda burada yaptığımız pratikler sizin için faydalı olacaktır.
+Belki bir sınavda vesaire karşınıza çıkar.
+En kötü ihtimalle diye düşünüyorum.
+Evet terminalimizi bir açalım.
+Şimdi çöken şeyi yeniden açtık.
+Bunu bir kapayalım.
+Ve Türkçe yapayım klavyemi.
+Hemen şuradan biraz önce bulduğumuz dosyayı, daha doğrusu kaydettiğimiz dosyaları tekrar sileceğim.
+Baştan yapacağım.
+Karışmasın diye siliyorum.
+Yani yer tutmasın diye siliyorum bunları arkadaşlar.
+Silmek zorunda değiliz.
+Bunların durması bizim için bir şey değil.
+Böyle dosyalar yani içinde zararlı bir şey yok.
+Ama olsun boşuna yer kaplamasın.
+Silelim bunları.
+Şimdi tabi ki kalem çöktüğü için tekrar kontrol edeyim.
+Ifconfig vlan0 duruyor.
+Airmonng start vlan0 yapalım burada.
+Bunu bir monitor moduna alalım.
+EW config ile kontrol edeyim.
+Monitor moduna geçmiş.
+Clear diyorum.
+Hemen çok kısa bir aerodump çalıştıralım.
+Vlan0mon ile beraber.
+Ki biraz önce ihtiyacımız olan şeyleri alalım.
+Hani görmüştük biraz önce de.
+Şimdi onları kaybettik.
+Academy Club geldi mi geldi.
+Ctrl C deyip durduruyorum burayı.
+Çünkü şu bssid'ye ihtiyacımız var arkadaşlar.
+Bu olmadan diğer işlemleri yapamayız.
+İşte channel'a falan ihtiyacımız var.
+Hemen bu şeyi bir başlatayım.
+Aerodump ng'yi başlatıyorum.
+Bu sefer bssid'yi veriyorum.
+Bssid'im şu.
+Channel'ı veriyorum.
+Channel'ım kaçtı.
+Hemen bakalım 2.
+Bunu write edeceğim.
+Yine dediğim gibi webcrack gibi bir şey diyebilirsiniz.
+Fark etmez.
+Ve şuna göre kendi ara yüz ismi vererek başlatıyorum.
+Biraz önce yaptığımız işlemin aynısı.
+Şimdi aircrack'i çalıştırıp bunu kırmayı deneyebilirim.
+Demin yaptığım gibi.
+Ama diyelim ki hakikaten de şey yok.
+Şunu biraz düzgün göstersin.
+Hakikaten de şey yok diyelim.
+Data yok.
+Hakikaten de şu anda yok.
+Çünkü diğer bilgisayarlarda çok bir şey yapmıyorum.
+Bakın işte 40-45 falan gösteriyor.
+Öyle paketler maketler çok artıp gitmiyor.
+Burada ivi toplamak biraz daha uzun sürebilir.
+O yüzden aircrack çalıştırdığımda belki hani kırar.
+Ama çok daha uzun bir sürede kırabilir.
+O sebeple.
+Birincisi şimdi kendimi buraya şuradaki stationların listesine
+sanki giriş yapmış gibi nasıl gösterebilirim onu göreceğiz.
+Bunun için fake authentication.
+Sahte etkilendirme saldırısını kullanacağız.
+Ve airplay.
+Air replay.
+Şu şekilde airplay şeyini kullanacağız.
+Airplay NGE'yi kullanacağız hatta.
+Airplay NGE'nin içerisinde fake auth.
+Yani fake authentication diye bir modül var.
+Bunu şey yapabiliyorsunuz.
+Hani daha önce de D-auth'ta yaptığımız gibi.
+İşte paket sayısı belirtebiliyorsunuz.
+Sadece bir defa yapacaksak ki sadece bir defa yapmamız
+genelde yeterli oluyor.
+Sıfır yazabiliyoruz arkadaşlar.
+Yani daha önce nasıl D-auth saldırısı yapmıştık.
+DOS saldırısı hani A'dan düşürmüştük insanları.
+Şimdi de fake auth.
+Yani kendimizi buraya girmiş gibi göstereceğiz.
+Bunu mesela WPA'de yapmanın bir anlamı yok.
+Çünkü girmiş gibi göstersek de oraya paket enjeksiyon etsek ne olacak?
+Hani IV toplayamıyoruz.
+IV diye bir şey yok orada.
+Burada IV topluyoruz ki şeyi kırabilelim.
+Şifreyi kırabilelim.
+Fake auth dedim.
+Ondan sonra arkadaşlar fake auth'tan sonra
+bir A deyip yine access point'in MAC adresini yazmam gerekiyor.
+Yani şuradaki MAC adresi.
+O yüzden bunu kopyalıyorum.
+Access point'in yani modemi MAC adresini yazıyorum.
+Sonrasında bir de H deyip,
+Tire H deyip yani kendi işte hangi MAC adresini buraya koymak istiyorsak
+onu yazmamız gerekiyor.
+Kendi MAC adresimiz ne?
+Bilmiyoruz.
+Hemen öğrenelim.
+Yeni bir tab açıyorum bu şeyin içerisinde.
+Mesela ifconfig yapalım.
+VLAN 0 monun içerisinde MAC adresini bir yerlerde göstermesi gerekiyor.
+Sanırsam şu ama çok karışık göstermiş.
+Yani 00, C0, CA, 92, 8, F6E.
+Yani şuraya kadar olan kısım olması gerekiyor.
+Çok da emin değilim.
+Bunun için şöyle bir komut çalıştırabiliriz.
+Şu arka planda çalışmaya devam etsin.
+Şunu bir küçülteyim.
+IP adres gibi.
+Şu şekilde çalıştırabiliriz.
+Tabii böyle çalıştırınca olmadı.
+Şöyle yapmamız lazım.
+IP adres şu şekilde miydi?
+Yok.
+IP adres şöyle miydi?
+Bakalım yok.
+IP ADR olması lazım ama burada çalışmıyor.
+IP boşluk ADDR şeklindeydi sanırsam.
+Evet böyle yapınca oldu.
+Boşluk koymamız gerekiyormuş.
+IP boşluk ADDR.
+Bunun için de arkadaşlar bunun içerisinde biraz karışık geldiğine şöyle tam ekran yapayım.
+Daha rahat görelim.
+VLAN 0 mona bakıyoruz.
+Ve burada bakın.
+Evet 00, C0, CA.
+Şurayı arıyoruz aslında 6E.
+Şunu arıyoruz.
+Biraz önce bunu mu görmüşüz?
+Aynen.
+Biraz önce ifconfig çalıştırdığımızda gördüğümüz şunla aynıymış.
+Ama emin olmak istedim.
+Hani yanlış bir şey almayalım diye.
+Çünkü bunun bakın devamında da bir şeyler var.
+Bize şu ilk altı hanesi gerekiyor.
+Yanlış bir şey koymamak için bir emin oldum.
+Bunu kopyalıyorum.
+Şöyle tekrar küçültelim.
+Çünkü iki tane terminal ile çalışıyoruz şu anda.
+Şunu açalım.
+Bir çalışmaya devam etsin.
+Ve biraz önceki yere gelelim.
+Bunu paste edelim.
+Ve en sonuna yine VLAN 0 mon yazmam gerekiyor.
+Sizde de neyse yazabilirsiniz.
+Yani ne diyorum?
+Fake authentication yapacağım.
+Şu access point'e yapacağım.
+Yani şu modeme yapacağım.
+Ve kendi IP adresimi, kendi MAC adresimi daha doğrusu yazacağım oraya.
+Ve sanki bağlıymışım gibi göstermek isteyeceğim diyorum.
+Entra bastığımda bakın hemen burada belirdim.
+Station olarak bakın.
+Aero dump ng çalışıyor.
+Ve şu anda sanki ben bağlıymışım gibi gözükmeye başladım bile.
+O yüzden de oldukça çalışan bir yöntem bu fake authentication.
+Peki nasıl istek yapacağım?
+Nasıl IV ürettireceğim buraya?
+Onun için de yine Airplane bir özelliğini kullanacağız.
+Hatta yukarı tuşuna basarak aynı şeyi yazabilirsiniz.
+Neredeyse aynı komutu yazacağız.
+Sadece fake authentication yapmayacağız bu sefer.
+Fake authentication siliyorum.
+Yapacağımız şeyin adı ARP.
+ARP şu şekilde replay.
+ARP replay.
+Şimdi ARP ya da ARP artık nasıl okumak istiyorsanız, ARP istekleri ne olduğunu göreceğiz.
+Aslında ARP isteklerimiz, bizim MAC adresi ve IP adreslerini eşleştirmek için içerisinde, A içerisinde kullandığımız istekler.
+Ve bu istekleri bütün bağlı olan herkes atabiliyor.
+İnternete falan giden bir şey değil.
+A içerisinde dönen şeyler.
+Ama sonuç olarak bu da bize IV ürettirecektir.
+Ve bunu çalıştırdığımda, tabii ki bunu yaparken arkadaşlar şöyle bir sıkıntı var.
+Parametreler aynı da, işte bssid'yi söylemem gerekiyor.
+A yerine B dememiz gerekiyor şu şekilde.
+Bu şekilde çalıştırırsam, aynen şu anda yollamaya başladı arkadaşlar.
+Bakın paketleri maketleri yolluyor.
+Süper.
+Burası çalışmaya devam etsin.
+Bir yandan bu tarafa paket yollamaya çalışıyorum.
+Burada dataların vesaire birazdan artması lazım.
+Bir yandan airmon-ng çalışıyor ki, airmon-ng içerisinde bir keplut dosyası var.
+O zaten çalışıyor.
+Şimdi sonuncu kez, yani bir terminal daha açıyorum.
+Burası karıştı ama bakın burası paket yolluyor.
+Burası aero dump ng çalıştırıyor.
+Burası da aircrack-ng çalıştıracak.
+Aircrack-ng hangi şeye karşı çalıştıracağız?
+Yine webcrack-01 cap.
+Şu dosyaya doğru çalıştıracağız arkadaşlar.
+O yüzden şunu alıyorum, kopyalıyorum.
+Aircrack-ng ve webcrack'e karşı bunu çalıştır diyorum.
+Enter'a basıyorum ve bakın şu anda iv'leri toplamaya başladı.
+Biraz daha uzun sürüyor bu sefer.
+Bakın 5000 iv bilmem ne bir şeyler diyor.
+Diğer taraf kadar hızlı olmadı.
+Büyük ihtimalle şu anda ben diğer bilgisayarlardan bağlı olsam da internette bir şey çalıştırmıyorum.
+O yüzden bir istek gelip gitmiyor.
+Bizim ancak kendi şeyimiz kadar.
+Yani kendi yaptığımız paket enjeksiyonu kadar şey yapıyor.
+Nedenir ona paketi çalıştırıyor.
+O yüzden de biraz daha uzun sürebilir arkadaşlar iv'leri toplamak ve crack etmek.
+O yüzden biraz burada bekleyeceğiz.
+Ama şu anda zaten data falan da artıyor.
+O yüzden bunun belli bir yerden sonra olması lazım.
+Bekleyeceğiz o yüzden bakalım ne zaman test edecek.
+5000 iv'de bir sanırsam test etmeye çalışıyor arkadaşlar.
+Şu anda bekliyoruz.
+Eğer bu arada takılırsa yani hiçbir şekilde ilerlemezse,
+ctrl-c yapıp tekrar deneyebilirsiniz.
+Yani ctrl-c yaptığınızda quit edecektir.
+Burayı bırakacaktır.
+Ama buraları çalışmaya devam ettiği sürece bir sıkıntı olmayacaktır.
+Yani ne yaparız?
+Şunları aşağı alırız.
+Bunlar çalışmaya devam eder.
+Bir yandan.
+Bir yandan da burada yeni bir terminal açarız.
+Quit yapmadı.
+Takıldı yani bir şekilde.
+Büyük ihtimalle bug oldu bir şey oldu.
+Close deriz.
+Tekrar yeni bir tane açarız.
+Bunlar arka planda çalışmaya devam ediyor gördüğünüz gibi.
+Tekrar.
+AircrackNG'i CAP dosyasına karşı çalıştırırız.
+Tekrar bu denemeye başlar ve bakın bu sefer hemen buldu.
+Süper.
+Gerekli iv'leri toplayabildi.
+A1,B2,C'yi aldı arkadaşlar.
+Şimdi deneyelim biraz önce hani şunla da olur,
+bununla da olur demiştim.
+Bazen ASCII'yi alamayabilirsiniz demiştim.
+Hiç de deneyemedik.
+O yüzden şunu kopyalıyorum, paste ediyorum.
+Ve aradaki şu şeyleri siliyorum arkadaşlar.
+2 nokta üst üsteleri siliyorum.
+Ve şifremiz buymuş.
+Bunu alıyorum.
+Gerçekten de bağlanmaya çalışacağım.
+Ama şu anda bağlanamam.
+Çünkü monitör moddayım.
+Manage moda gelmem lazım.
+Onun için şunların hepsini bir kapatalım.
+Bütün işlemlerimi her şeyimi durduruyorum.
+Bunun içerisinde.
+Burayı da durduruyorum.
+Control C yapıyorum.
+AirmonNG, Stop, VLAN o mon yapalım.
+Ve bu Manage moda bizi alsın.
+EW config diyorum.
+Manage moda gelmiş mi?
+Gelmiş.
+Service, Network Manager, Restart diyerek.
+Bu bir restartımı da atayım.
+Bu arada bütün bunlara rağmen
+şey yapabilir.
+Nedenir ona bug çıkartabilir.
+Kali Linux'u açıp tekrar kapamı
+tekrar açmak zorunda kalabilirsiniz arkadaşlar.
+Bazen görmüyor çünkü.
+Ama şu anda ben de gördüm.
+Academic Club'a bağlan diyorum.
+Şu şifreyi gireceğim.
+6 1 3 1 6 2 3 2 6 3 şeklinde girdim.
+Koni çok iyi diyelim.
+Bakalım doğru mu gösteriyor?
+Herhalde doğru gösteriyor.
+Connect diyelim hemen deneyelim.
+Ve bakın bağlandı arkadaşlar.
+Academic Club'a bağlandık.
+Şunları kapatıyorum.
+Ve Google'a gitmeye çalışacağım.
+Bakalım gerçekten de
+bağlantımız var mı?
+Eğer varsa web kısmını
+komple bitirmiş oluyoruz.
+Çünkü gördüğünüz gibi
+web şifresini kırmayı başardık.
+Web parolasını kırmayı başardık.
+Ve bunu yaparken birçok araç kullandık.
+Aircrack gibi, Airplay gibi.
+Fake Authentication'ı gördük.
+Paket enjeksiyonunu gördük.
+ERP paketleriyle
+Ivy ürettirdik vs.
+Bütün hepsini başardık.
+Ama esas olayımız
+WPA olacak arkadaşlar.
+O sebeple de burada duruyorum.
+Bir sonraki dersle de onu görelim.

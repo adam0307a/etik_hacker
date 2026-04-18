@@ -1,0 +1,51 @@
+Arkadaşlar merhaba. Şimdi biraz önce gördüğümüz ArpsPoof saldırısını yine yapacağız ama bu sefer direkt olarak karşı tarafın bilgilerini nasıl görebiliriz bir de buna bakacağız.
+Ama orayı geçmeden önce şunu söyleyeceğim. ArpsPoof dediğim gibi bunu yapmanın en manuel yollarından bir tanesi.
+Sonra daha kompleks araçlarda kullanacağız. Badercap gibi.
+Şimdilik sadece şey yapıyoruz pratik yapıyoruz ve bunun amacı zaten hani sağın solun bilgilerini ele geçirmek değil al öğrenmek ve buradaki araçların kullanımını mantığını öğrenmek teoriyi oturtmak demiştim.
+O yüzden wire shark isimli aracı da şimdi öğreneceğiz. Bunun için arkadaşlar öncelikle yine hani bir route olayım route'lu kullanıyorsanız bir şey yapmanıza gerek yok.
+Şunu yapacağız. Apt install wire shark çalıştırıp wire shark'ın yükle olduğundan emin olacağız.
+Wire shark bir araç. Bu araç aslında A içerisindeki paketleri inceleme aracı. Yani bir hacking aracı değil.
+Bu Windows'a da yüklenebiliyor. İşte Linux'e de Mac'e de yüklenebiliyor.
+Ve direkt buradan wire shark diye aratırsanız çıkar zaten karşınıza ama çıkmazsa terminalden de wire shark yazarsanız açılacaktır sizin için.
+Bir network analizcisi bir A analizcisi. Bu sadece insanların anı veya insanların paketlerini bilmem nesini dinleyin diye geliştirilen bir şey değil.
+Mesela ilk açtığınızda ara yüzler çıkar burada işte ete sıfırı görüyoruz şu anda net network ile bağlı olduğumuz için işte ete sıfıra çift tıkladığımda bunu dinlemeye başlar.
+Ben kendi internetimi de dinleyebilirim. Örneğin şu anda ne bileyim google.com'a gidersem buradan google.com'a gittiğimde işte herhangi bir arama yaptığımda ne bileyim atıl samancı ol diye arama yaptığımda falan bunları yaparken arkadaşlar wire shark'a geri döndüğümde yaptığım bütün işlemlerin paketlerinin burada karşıma çıktığını görebilirim.
+Buraya bakacak olursak mesela işte protokolün ne olduğu gösteriliyor.
+İşte TCP bilmem ne DNS'i görebiliyorsunuz.
+Aslında hani konuştuğumuz şey vardı ya ben google'a gitmek istediğimde işte google çözümleniyor hangi sunucudaymış oraya gidiyor geri geliyor bilmem ne vs.
+Bütün o işlemlerin tek tek hangi adımlarla yaptığını buradan görebiliyoruz.
+İşte bu tebrik kısmını yine göreceğiz.
+Ama bakın pratikte bütün istekleri bütün paketleri burada inceleyebiliyorum.
+Mesela bunu şey için kullanabiliyoruz biz bir örnek vereyim bir kod yazıyorduk geçtiğimiz zamanlarda kodda bir şey proxy çalışması lazım çalışıyor mu çalışmıyor mu bilmiyoruz.
+Şimdi çalıştırıyoruz biz de yani yazdığımız kodda her şey doğru bir hata mesajı yok ama emin olmam lazım şimdi proxy üstünden mi gidiyor istek yoksa gitmiyor mu şimdi buraya bakınca her pakete bir numara atıyor.
+En sol tarafta hangi zamanda bunun yapıldığı gösteriliyor ama sol tarafta da source ve destination var yani hangi kaynaktan hangi hedefe gidiyor işte ne bileyim google common ip adresinden benim 10.0.2.15'ime geliyor.
+Destination hedef source kaynak bütün hangi ip adresinden hangi ip adresine gidiyor ve nasıl gidiyor vs.
+Hepsini buradan inceleyebiliyorum o çalıştırdığımız kodda mesela şuna baktık ya benim ip adresimden mi gidiyor yoksa proxy'nin kimden mi gidiyor falan gibisinden incelemeleri yapabiliyorum.
+Yani bu illa bir hacking aracı değil onu demek istiyorum aslında ağı analiz ettiğimiz bir araç ama tabi ki hacklemek için de kullanılabilir bakın bir arp isteği yapıldı niye yapıldı bilmiyorum ama who has 10.0.2.3 çalıştırıldı.
+10.0.2.15'e cevap ver demiş bakın tam olarak yaptığımız işlemi buradan gözetleyebiliyoruz aslında yine bir arp isteğinde 10.0.2.3'ün mac adresi verildi büyük ihtimalle virtual box'ın kendi işlerini halledebilmesi için otomatik atılan arp istekleri bunlar arada sırada bakın geliyor gördüğünüz gibi modem nerede onu sormuş mesela vs.
+Hani duyduğumuz bütün teorik bilgiler işte burada pratiğe dökülüyor burada her şeyi görebiliyorsunuz arkadaşlar ve protokole göre filtreleyebiliyorsunuz dizebiliyorsunuz bilmem ne güzel bir araç wire şark şimdilik var şarkı kapatıyorum.
+Hatta şöyle yapalım kapatalım hakikaten seyretmemize gerek yok bunları seyretip sonradan da kaydedip sonradan da inceleyebiliyoruz.
+Kut without saving diyorum bunu da kapatıyorum bunları kapatalım ki hani açık bir şey kalmasın özellikle firefox'u kapatın işte boşu boşuna istekler gitmesin çok karışık olmasın mesela şimdi şeyi açalım terminal açalım ve hani route terminali de açalım hatta daha doğrusu orada arp spoofing işlemini yapalım mesela arp spoofing yaparken de wire şarkı incelemeyi alabilirsiniz.
+Bu arada şu anda kalinüksü kitlendi bakayım çalışıyor her şey çalışıyor sıkıntı yok demek ki geçici bir kitlenme oluştu şöyle tekrar deneyim.
+Evet şimdi kendine geldi hemen şuradan route terminali açalım bir iki tane çünkü arp spoofları çalıştıracağım şimdi iki tane açalım arkadaşlar çünkü ikisi de gerekli olacak demin gördüğümüz gibi.
+Bakayım üst oka basınca demin çalıştırdığım gözüküyor mu.
+Evet burada gözüküyor neyse burada da yazalım arp spoof yine ete sıfır target 10 nokta sıfır nokta iki nokta altıya o iki nokta bir siz de kendi ip'lerinizle yazabilirsiniz.
+Bakın arp spoof burada yazıyorum arp spoof burada yazıyorum şimdi bunları çalıştıracağım çalıştırmadan önce yine var ya şarkı açacağım sizin açmanıza gerek yok ama hani ne içeridini iyice bir anlayın diye yapıyorum ete sıfırı açıyorum.
+Şimdi geri gelelim route lara buradan entrabastım atmaya başladım entrabastım atmaya başladım bakın istekleri attıkça bu atılan arp paketlerin burada olduğu da karşımıza çıkıyor.
+Bakın hangi adresten hangi adrese gidiyor ve ne atılıyor görebiliyoruz burada bakın ne gösteriyor 10 nokta sıfır nokta iki nokta bir şu mekte diye söylüyor 10 nokta sıfır nokta iki nokta altı şu mekte diye gösteriliyor ve sağ tarafta duplicate use diye hani iki kere kullanılan bir şey var diye tespit edildi diye var şark bana uyarı veriyor.
+Aslında hani bir saldırı olsa var şarkdan da görebilirim zaten network adminleri kullanır var şarkı buradan da saldırıları falan da görebilirler ama hani network admin isiniz değil network yöneticisiniz bir açtığınız bin tane arp isteği var devamlı devamlı devamlı ve sağ tarafta duplicate use yazıyor yani iki kere kullanılan ip var yazıyor zaten hemen anlarsınız evet biri bana men in the middle saldırısı yapıyor ya da a'daki herhangi bir kişi men in the middle saldırısı yapıyor diye.
+Süper şimdi bu devam ederken diyelim ki windows'a döndüğüm şimdi windows da çalıştığımı bir kere buna bakalım cmd yazalım ve hani eğer peyi çalıştıralım emin olalım gerçekten çalıştırdığında eğer bir boşluk tira a çalıştırdığında buradaki modem in mek adresiyle 10 nokta sıfır nokta iki nokta 15 yani kalinüks mek adresi birbirinin aynısı sizin için tabi kalin ip'si neyse onun mek adresiyle.
+Modem in mek adresini kontrol etmeniz gerekiyor ama şu anda ben men in the middle saldırısı altındayım şimdi herhangi bir şeyi açıyorum tarayıcıyı siz de istediğiniz tarayıcıyı açabilirsiniz ve google.com'a gideceğim bu arada eğer ki böyle internet adresi kopuyorsa gidilmiyorsa bir şekilde çalışmıyorsa dediğim gibi mutlaka şeyi çalıştırdığınızdan emin ol tekrar bir açayım ben o sırada şeyi kapatmayacağım.
+Bilgisayarı kapatmış olabilirim tekrar bir bunu çalıştırdığımdan emin olayım ip forwarding çalıştığından emin olmamız gerekiyor arkadaşlar eğer bunu yapmazsak biraz önce gördüğümüz gibi şey kesilebilir hatta bu olduktan sonra tekrar gelmiyorsa buradaki saldırıları bir durdurup kontrol c ile durdurup şu şekilde tekrar sonra başlatmanız gerekli olabilir yani şu anda durdurdum tekrar başlamaz.
+Başlattım burada başlatıyorum burada da başlatıyorum ondan sonra windows'a geri döneceğim.
+Windows bu arada çöktü galiba sıkıntı değil tekrar çalıştıralım eğer ip adresi değişmediyse windows'un o süreç içerisinde bir problem olmayacaktır.
+Şu problem olabilir windows kapandığında o sırada göremezse kali windows'u öyle bir host yok diye bize şey verebilir hata mesajı verebilir ama şu anda bende sıkıntı yok görüyor yani herhalde ki çalıştırıyor.
+Şunu tekrar bir girişini yapayım arp spoof'umu falan çalıştırayım bakayım bir şey var mı arp spoof diyorum arp e'yi mi çalıştırayım bakalım bir sıkıntı var mı yok şu anda kalinüksü şey sanıyor modem sanıyor ve internete girmeye çalışayım.
+Herhangi bir şeyi açayım işte google.com'a girelim mesela sıkıntı yok giriyor arkadaşlar süper şimdi bir web site söyleyeceğim hd tp ile çalışan hd tps ile değil de unicornitems.com
+unicornitems.com bu benim web sitem tamamen test amaçlı oluşturduğum hd tp kullanan hani hd tps değil de hd tp ile bağlanan bir web sitesi o yüzden buraya gelen giden paketler aslında şey değil şifreli değil o yüzden okuyabiliriz.
+Şimdi hesabıma giriyorum my account'a giriyorum buradan ve örneğim bağlanmaya çalışacağım kullanıcı adı test test olsun mesela parolada 123456 olsun bakın test test yazdım kullanıcı adına parolayı da 123456 yazdım ve logine bastım.
+Şimdi tabi ki girmeden böyle bir kullanıcı adı ve parola yok ama ne var şimdi bu yaptığım istek ve bana gelen cevap burada kalinüksün wire şarkı tarafından yakalanmış olması gerekiyor.
+Neden yakalanmış olması gerekiyor arkadaşlar ortadaki adamız bu benim ağımı izliyor ete sıfırı izliyor ve bu paketlerde benim üstümden geliyor gidiyor o yüzden bir şekilde yakalamış olmam gerekiyor bunu şimdi bunu inceleyeceğiz.
+Nasıl inceleyeceğiz birincisi artık şuradaki kırmızı stop capturing paketse basıp durdurabilirim tamam artık yeter yani bin tane paket oldu bunların içerisinde hani geldi mi gelmedi mi buradan bir onu inceleyeceğim.
+İkincisi isterseniz tabi ki hani bir bilgisayarı kasıyorsa falan saldırıyı da kontrol C ile buradan ve buradan durdurabilirsiniz hani saldırıları da durdur peski haline dönebilirsiniz çünkü artık yakalayacağımızı yakaladık yani adam gitti unicorn item'sa bilmem ne oradan bir incelemesini yaptı.
+Şimdi buraya kadar yaptıysanız burada duralım daha da uzatmayalım bu hani var şarkı giriş gibi olsun ikinci bir dersimizde hemen bunun detaylarını buradan inceleyelim.

@@ -1,0 +1,250 @@
+Arkadaşlar merhaba.
+Şimdi hazır burada paraloları şifreleri vesaire nasıl kıracağımızı öğrenirken en çok soru gelen
+bölümlerden bir tanesi olan
+Hani Winzip'im var yani ziplenmiş bir dosyam var. Bunun şifresini unuttum. Nasıl bu şifreyi bulurum.
+Buna da değinmek isteriz. Tabii ki eğer ki ders programından bakıp etiket kralma kursunu hiçbir yerini izlemeden
+Direkt buraya geldiyseniz burada anlatılanları
+Anlamakta zorluk çekebilirsiniz. Öncelikle
+Sırasıyla izlemek her zaman için en iyisidir.
+O sebeple önceki bölümleri de
+İzlemeniz gerekiyor.
+Gelelim
+Doğru düzgün zamanıyla izleyenler için nasıl yapacağımızı.
+Öncelikle bunun için bir tane zip dosyasına ihtiyacımız var.
+Yani şifreli bir zip dosyasına deneyebilmek için
+Ben bu dersin kaynaklarını bu zip dosyasını koyacağım.
+Arkadaşlar siz de Udemy'den direkt indirebilirsiniz.
+Ama Windows'unuzda mesela sanalda veya kendi işletim sisteminiz Windows'u orada
+Winzip'i kullanarak da şifreli bir zip dosyası oluşturabilirsiniz.
+Herhangi bir dosya koyalım içerisine.
+Mesela bir tane text dosyası metin belgesi oluşturalım arkadaşlar.
+Ve adım
+İşte secret olsun çok gizli dosyamız gibi.
+Bunun içerisinde istediğinizi yazabilirsiniz.
+Yani herhangi bir şey yazabilirsiniz arkadaşlar ve bunu kaydedebilirsiniz.
+Fark etmez.
+Bunu kapatıyorum.
+Şimdi önemli olan Winzip'te ne yapacağımız?
+Şimdi Winzip'i açacağım.
+Winzip yoksa eğer indirebilirsiniz.
+Bu işte deneme versiyonu var.
+Bunu ücretsiz olarak kullanabiliyorsunuz.
+Yoksa zaten direkt benim Winzip'imden yani devre doğrusu benim
+kaynaklara koyduğum dosyayı indirip Kali Linux içerisinde deneyebilirsiniz arkadaşlar.
+Burada aslında bir encryption yani şifreleme
+modeli var.
+Bunu eğer etkin hale getirirseniz
+onu yaparsanız
+sonra alıp
+istediğiniz dosyayı bunun içine koyarsanız arkadaşlar
+sizden bir şifre isteyecektir.
+Buraya bir şifre vermeniz gerekiyor.
+Ben şifremizi Secret yani gizli bunun gibi Secret 1 2 3 yapacağım.
+Bunu da Secret
+1 2 3 yapacağım
+ve OK basacağım.
+Artık dosyamız bunun gibi oluşacaktır arkadaşlar.
+Bundan sonra
+işte bunu save edip yani kaydedip
+bir yere kaydedebilirsiniz.
+Ben zaten dökümantısının içerisinde bunu oluşturmuştum.
+Ama yapmanız gereken yani herhangi bir yere masa üstüne vesaire bunu oluşturmanız.
+Ve bunu kullanmanız.
+Artık direkt bunu kullandığınızda yani çift tıkladığınızda
+ve açtığınızda
+bu Secret'ı eğer ki bir yere çıkartmak istiyorsanız
+şunu bir silelim mesela buradan.
+Böyle bir dosyamız yok bunu alıp buraya çıkartmak istiyoruz diyelim.
+Bunu unzip dediğinizde size şifre soracaktır.
+Ve herhangi bir şifre verdiğinizde kabul etmeyecektir arkadaşlar.
+Eğer ki bilmiyorsanız şifreyi.
+Süper.
+Şimdi bunu gördük.
+Benim paylaştığım dosyayı alabilirsiniz.
+Ben şöyle
+dökümantısının içerisine yani belgelerimin içerisine koydum.
+MySecret.zip
+Siz de bunu Udemy'den indirebilirsiniz.
+Windows'unuza değil direkt Kali'nize indirebilirsiniz arkadaşlar.
+Her ikisine de indirebilirsiniz fark etmez.
+Ben bunu Kali'me indirdim şimdi Kali'ye geri dönelim.
+Hemen bir şifremizi vesaire girelim.
+Burada görüntümüz bozulmuş.
+Hemen
+görüntü ayarlarını da yapalım.
+Şuradan herhangi birini şimdilik seçelim.
+Ve düzgün bir hale getirelim süper.
+Şimdi hashcat'te kalmıştık zaten.
+Hashcat'ın nasıl kullandığını görmüştük.
+Şimdi
+Damlots'un içine gireceğim.
+Çünkü Damlots'un içerisine
+indireceksiniz siz de büyük ihtimalle.
+Ben de orayı indirdim.
+Udemy'ye koyduğum yerden.
+LS yaptığımda arkadaşlar
+MySecret.zip dosyamı
+burada görüyorum süper.
+Şimdi bunu
+kırmaya çalışacağız şifresini.
+Bir kere kırarken öncelikle bir hash lazım ki hashcat'le kırabilelim.
+Bunun hash'ini alabilmek için de
+aslında John
+dediğimiz bir
+tool var. John the Ripper.
+Bu Kali'ye yüklü geliyor ama gelmeyede bilir.
+O yüzden apt-get install John
+çalıştırarak
+John'u yükleyebiliyoruz.
+Bu direkt sizin bilgisayarınıza yükleyecektir arkadaşlar.
+Şimdi John'un içerisinde birçok farklı
+araç var.
+Ve dediğim gibi biz
+Ethical Gear Seviye 2 AIçi Saldırılar Eğitiminde
+John'u çok uzun uza diye görüyoruz yani.
+Bütün özelliklerini öğrenmeye çalışıyoruz. Özellikle
+kablosuzağ şifresi kırarken çok işimize yarıyor.
+Fakat burada arkadaşlar
+Zip kırmak için de bir modülü var.
+O da
+Zip2John
+Zip2John
+Şu şekilde yazılıyor.
+Zip2John yazıp Entra basarsanız nasıl kullanacağınız vs. size gösterecektir.
+Tabii ki bunu burada değil
+Download'un içinde yapacağız ki
+yaptığımız işlemin bir anlamı olsun.
+Şimdi Zip2John deyip
+MySecret
+.zip dersek arkadaşlar
+Bunun içerisinden bir hash çıkartıyor bize.
+Gördüğünüz gibi hash
+benim için çıkartıyor.
+Fakat gördüğünüz gibi birazcık uzun bir
+şey veriyor.
+Çıktı veriyor.
+Burada
+tam olarak ihtiyacımız
+olan kısmı almamız gerekiyor.
+Tam olarak ihtiyacımız olan kısım
+şu aslında 2 nokta üst üstelerden sonra gelen kısım yani şurası.
+Şurayı komple almamız gerekiyor.
+Fakat bunu ne zaman göstersem yanlış alındığı için
+hani bir hata yapıldığı için bir komut daha göstereceğim.
+Hani nasıl almanız gerektiği ile ilgili
+şu şekilde yapabilirsiniz.
+Zip2John MySecret.zip dedikten sonra arkadaşlar
+yine
+bir borlama işareti yani piping işareti yapıp
+bunun alt butunu alıp çıktısını alıp
+bu tarafta yazacağımız komuta girdi olarak verebilirsiniz.
+Burada yapacağımız işlem şu kesme işlemi
+cut
+thread D
+yani D deyip
+şu şekilde tırnak işareti açıp
+2 nokta üst üste derseniz eğer
+tırnak işaretine göre
+kesecektir arkadaşlar.
+Şimdi şunu enter yaptığımızda tabii ki burada bitmiyor. Farklı şeyleri de var.
+Özellikleri de var ama buraya kadar olan kısmı not alın diye gösteriyorum.
+Piping yapıyoruz.
+Cut
+thread D
+2 noktaya göre diyorum.
+Ve
+şöyle F dediğimde mesela
+bir dersem eğer
+bir dediğimde bana ne getiriyor arkadaşlar bakalım.
+Bir dediğimde bana
+MySecret.zip.SecretTxt yani
+Şuradaki 2 nokta üst üst eden öncesini getirdi.
+2 dersem ikinciyi getirecektir.
+Yani ihtiyacım olan kısmı getirecektir. Bakın burası.
+Yani şuradan
+şurayı tutup kopyalayabilirsiniz de
+ama yanlış yapma ihtimalinize karşı
+2 nokta üst üsteye göre ayır
+ve ikinci olanları getir anlamına gelen
+bu komutu da yazabilirsiniz.
+Hatta ve hatta
+Şunu bile yapabilirsiniz tekrar çalıştırıyorum.
+Buraya bir büyük tür işareti koyup
+bütün bu çıktığı al şunun vereceği çıktığı al
+bir yere yaz mesela
+işte
+MyZip.Txt'ye yaz.
+Diyebilirsiniz arkadaşlar.
+Şu anda cat
+MyZip.Txt dediğinizde
+bunları almış
+Bulmuş ve MyZip.Txt diye bir dosya oluşturup onun içerisine koymuş bir şekilde karşınıza
+çıkaracaktır.
+Süper.
+Tam olarak istediğimiz şey buydu.
+Bu zipin hashlerini almayı başardık.
+Şimdi eş aldıktan sonrası kolay. Hashcat'i kullanacağız ve MyZip.Txt'ye karşı kullanacağız.
+O yüzden biraz önce yazdığımız komutu aynısını yazacağız aslında. Hashcat.
+Hatta yani
+direkt buradan üst tuşuna basarak
+bunlardan birini de kullanabilirsiniz.
+Ama yapacağımız işlem kolay olduğu için
+çok da gerek yok.
+Hashcat
+Me diyorum.
+Öncelikle hangi meyi, hangi
+buradaki numarayı seçeceğiz.
+Hatırlarsanız
+Hashcat Help
+Grap yapıp
+Zip yazdığımızda
+bakalım geliyor mu zip yazarsak? Gelmiyor.
+Böyle zip büyük yazalım.
+Evet. Windzip'in geldiğini göreceğiz.
+Bu arada eğer ki
+7zip'le ziplendi ise 11600. Windzip'le ziplendi ise 13600'u kullanmamız gerekiyor.
+13600 için de arkadaşlar buraya 13600 yazıyorum.
+Hangi dosya
+karşı yapacağız? MyZip.Txt
+Hangi WordList'i kullanacağız? Ben yine FastTrack'i kullanacağım.
+User
+Share
+WordList
+FastTrack.Txt diyorum.
+Ve sonunda yine
+Podfile Disable diyeceğim. Ben ki daha önceden kırdığım bir şeyse
+gözükmesin diye.
+Entra, daha doğrusu gözüksün diye
+Entra basacağım ve bu benim için
+işlemleri yapmaya başlayacak. Süper.
+Gördüğünüz gibi
+şu anda çalışıyor.
+Yine belli bir süre beklemek durumundayız arkadaşlar.
+Ne kadar olduğu bizim
+Dictionary'imize göre vesaire değişecektir.
+Gördüğünüz gibi hızlıca buldu.
+Ve Secret123
+olarak şifremizi
+bize söyledi.
+Süper.
+Şu anda zip'in şifresini kırmayı başardık.
+Hemen dönüyorum Windows'uma.
+Gerçekten bunu açıp
+içerisinden bunu çekmeye çalışırsam bakalım çalışacak mı?
+MyZip.Txt'yi diyorum ki işte desktop'a.
+Unzip.et
+Benden şifre soruyor.
+Secret123
+diyorum.
+Entra basıyorum ve SecretTxt buraya geldi.
+Süper.
+SecretTxt'yi açarsam
+ben içerisine Hackerman yazmıştım arkadaşlar.
+O mesajı görüyorum. Eğer bu mesajı siz de bulduysanız
+demek ki gayet düzgün bir şekilde
+kırmayı
+başardınız.
+Evet arkadaşlar bu bölümünde sonuna geldik. Umarım faydalı olmuştur.
+Eminim ki bundan sonra siber güvenlik yolunuzda maceralarınızda mutlaka bu bilgileriniz
+sizin için faydalı olacaktır.
+Teşekkürler.

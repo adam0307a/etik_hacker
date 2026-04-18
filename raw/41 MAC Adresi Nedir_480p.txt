@@ -1,0 +1,130 @@
+Arkadaşlar merhaba. Şimdi artık WLAN O'umuz olduğuna göre yani wireless kartımızı bağlayabildiğimize göre onunla ilgili birkaç tane hemen işlem yapalım.
+Şöyle kapatıyorum. Öncelikle MAC adresi nedir onu öğreneceğiz. MAC derken şöyle yazılıyor. MAC ve MacBook'un MAC'i değil bu.
+Media Access Control manasına geliyor. Yani media erişim kontrolü.
+Ve ifconfig yazarsak sildik ama bir daha yazmamız gerekti. Bu arada Bridge Adapter'ı aldığım için bakın artık ETH 0'da şeyden çıkmış.
+10.0.0 bilmem kaçtan çıkmış. Gerçek IP'ye dönmüş. Ama bu yansıtma olarak düşünebiliriz. Bu gerçekten hani şu an kablo suzağımızda olan şey.
+WLAN O'da gördüğümüz şey. Direkt bizim modem'e direkt bağlı olup aldığımız IP adresi.
+Bu arada istediğimiz zaman herhangi birini kapatabiliriz. Yani iki tane ara yüzden de internete bağlanmak ne manası var.
+Hani geleyim buradan kapatayım diyebiliyoruz. İşte disconnect dediğimizde herhangi birini şey yapacaktır kapatacaktır bizim için.
+Ama böyle olmanın da şu an için bir sakıncası yok. Şimdi MAC adresi nedir onu konuşuyorduk.
+Ve zaten bu bölümleri dediğim gibi işte bu tarz temel şeyleri öğrenelim diye yapıyoruz.
+MAC adresidir. Birazdan öğreneceğimiz şeylerdir.
+MAC adresi bizim aslında üreticimizin bize atadığı bir adres. Fiziksel bir adres aslında.
+Ve şurada ETH yazan yerlerde görebilirsiniz. Bakın şu bir MAC adresi. ETH 0'ın içerisindeki.
+Aynı şekilde WLAN 0'da gördüğümüz ETH'de bir MAC adresi.
+Benim alfa wifi kartım için üreticim şöyle bir adres bana tanımlamış.
+E tabi bu adreslerin tanımlanmasının da bir şeyi var. Bir mantığı var. Media erişim kontrolü adresi vesaire diyoruz.
+Şimdi A içinde devamlı bir iletişim var. Ve bu MAC adresleri o iletişimde kullanılıyor.
+Yani işte ben modemden bir, yani internete gideceğim. Modeme diyorum ki ben buraya gideceğim kardeşim.
+O gidiyor internete bir istek alıyor, bir cevap alıyor, onu bana iletiyor.
+Aynı zamanda A içerisinde birbiriyle iletişim kurmaya çalışabilir cihazlar vesaire.
+Bunların hepsinde MAC adresi kullanılıyor.
+Ve o ayrı cihazın, o ayrı işte kullandığımız aracın kendine özgü bir adresi gibi karşımıza çıkıyor.
+Bir yandan da tabi ki bu hoş bir şey mi? Hoş bir şey ama bir yandan da aslında hackerların kendini belli edebileceği bir şey.
+Ha, kimsenin MAC adresini ezbere bilmiyor olabilir.
+Ama iz bırakmak istemeyen hackerlar bazen bunu da değiştirmek istiyor mesela.
+Hani nasıl VPN kullanıp IP adresimizi değiştiriyoruz.
+İşte A içi saldırılarda MAC adresini değiştirmek isteyenler olabiliyor.
+Bu tarz nedenlerden ötürü bu MAC adresi çok önemli bir konsept haline gelebiliyor.
+MAC adresini değiştirmek istersek neler yapabiliriz biraz ondan konuşalım.
+Değiştirmek zorunda değilsiniz bu arada.
+Zaten bunları tamamen kendi bilgisayarlarımız üstünde yasal seminlerde yapacağız ama MAC adresini de değiştirmeyi de öğrenmedik demeyin.
+En azından onu da görmüş olalım.
+Şimdi birinci yapacağımız işlem şu.
+Biz normalde ifconfig çalıştırıyoruz ve o da bize sonuçları veriyor ama...
+...aslında ifconfig sadece bu sonuçları görmek için değil buradaki ara yüzlerimizi.
+Yani ETE 0 gibi VLAN 0 gibi ara yüzlerimizi kontrol etmek için de kullanılıyor.
+Örneğin ifconfig VLAN 0 down yazarsa eğer...
+...enter'a basarsam artık bakın wireless tarafında şeyleri görmüyorum.
+Bağlantıları falan görmüyorum çünkü şu an şu ara yüzü kapattı.
+Down diyerek kapattı.
+İngilizce biliyorsanız up diyerek de açıyoruz zaten.
+Down aşağı demek up yukarı demek.
+Bu şekilde rahatlıkla açabiliyoruz.
+Şimdi bunu kapattıktan sonra MAC adresini değiştirmeye çalışacağım.
+Bunun iki yöntemi var.
+Öncelikle MAC changer denilen bir şey var.
+Ne denir ona? Araç var direktka Linux'de yüklü gelen.
+MAC changer boşluk 2 tane tre help yazarsanız eğer...
+MAC changer'ın kullanım kılavuzunu görebiliyorsunuz.
+Nasıl bir MAC adresi oluşturulabileceğini yeni MAC'leri nasıl tanımlayabileceğinizi görebiliyorsunuz.
+Burada çok kolay bir yöntem var mesela.
+Zaten burada çıkıyor random. Ne demek random? Rastgele.
+Tamamen rastgele bir şekilde MAC adresini değiştirebilirim senin için diyor mesela.
+Çok güzel. Direkt onu yapmaya çalışabiliriz.
+Bunu yapmak için hakikaten de MAC changer...
+MAC changer...
+2 tane tre random.
+Bir de VLAN 0 yazmamız gerekiyor.
+Yani neyin MAC adresini değiştirmediğimizi de yazmamız gerekiyor.
+Ve intira bastığımızda gördüğünüz gibi şöyle bir şey diyor.
+Güncel Mac'in buydu.
+Yeni Mac'in de bu. Bunu kafaya göre değiştirdim diyor.
+Bu noktada hata alırsanız merak etmeyin. Birazdan bir yolunu daha göstereceğim.
+Ama şunu bir önce bitirelim. Şu anda MAC adresini değiştirdi bu araç bizim için.
+Tekrar ifconfig VLAN 0 up yaparsam eğer...
+Bu aslında benim için bu ara yüzümü tekrar hayata geçiriyor.
+ifconfig VLAN 0 up yaptığımda, şu an ifconfig çalıştırdığımda...
+Gördüğünüz gibi artık VLAN 0 burada doğru düzgün gözüküyor.
+Ve MAC adresine bakacak olursanız, ether kısmına bakacak olursanız...
+Gördüğünüz gibi değişmiş MAC olarak karşımıza çıkıyor.
+Şu anda ben yine bunu kullanarak internete falan girebilirim.
+Yani hatta şu an bağlıyim çünkü IP adresim de var.
+Ama olur da bir problemle karşılaşırsanız bunu yaptıktan sonra...
+Çalışmazsa falan şu komudu çalıştırabilirsiniz.
+Onu da göstereyim. Clear diyorum. 0'dan göstereceğim.
+Service Network Manager Restart.
+Şu şekilde.
+Bakın Service Network Manager Restart.
+Eskiden de bu. Yani başka bir versiyon kullanıyorsanız şöyle de olabilirim.
+Restart. Artık bu kullanılmıyor. Direkt şu şekilde kullanılıyor.
+Ama gördüğünüz gibi çok ufak değişiklikler yapılıyor zaten.
+Bunu yaptıktan sonra ifconfig çalıştırdığımda...
+Yine hala her şeyin çalıştığını göreceğim.
+O bizim A bağlantılarımıza bir Restart atıyor.
+Ve gördüğünüz gibi şu anda hiçbir problem yok.
+Çalışmaya devam ediyor. Her şeyi kullanabiliyorum.
+MAC adresim de değişmiş.
+Peki MAC adresi değiştirmenin bir yolu daha var demiştim.
+İlla MAC changer'ı kullanacağız diye bir şey yok.
+Onu da göstereyim. Clear diyorum.
+Biraz önce çalışmadıysa eğer.
+ifconfig vlan 0 down yine yapacağım.
+Bu sefer direkt ifconfig kullanarak değiştireceğim.
+vlan 0 diyorum.
+h ve ether diyorum.
+ether.
+Ne demek h ve hardware aslında?
+Bu hardware yani gerçekten cihazın donanım üreticisinin verdiği bir adres.
+Hardware ile ilgili bir şey değiştirdiğimi söylüyorum.
+Sonra yine random bir şey yazabilirim.
+Ama MAC'in de kuralları var.
+Mesela 00 ile başlayabiliyoruz da 9.9 ile başlayamıyor.
+Öyle bir kendine has kuralları var.
+Ama şunu yazabiliriz.
+0000 1111 0000 uydurdum bunu.
+Enter'a bastım.
+ifconfig vlan 0 up dedim.
+Ve bu kadar.
+Bakın bu arada 1,2,3,4,5,6 hanedan oluşuyor.
+6 tane ikili gösterimden oluşuyor.
+Ve heksa desiml olarak yazılabiliyor bunlar.
+Harfleri de görebiliyorsunuz.
+Heksa desiml nedir bilmiyorsanız ilerleyen bölümlerde göreceğiz.
+Merak etmeyin.
+Şuan ifconfig çalıştırırsam eğer.
+Bakın yine uydurduğum MAC adresini dönmüş oluyor.
+Süper.
+İşte bu şekilde MAC adreslerimizi değiştirebiliyoruz.
+Bunu yapmak dediğim gibi kesinlikle zorunlu değil.
+Ama MAC adresi değiştirmeyi de görmedik.
+Bu kurs ne biçim kursmuş demeyin diye bir göstereyim dedim.
+Kablosuz A veya A2 pentestlerde A2 sızma testlerinde değiştirilebilir.
+Bir problem olmaz.
+Olur da bir hata alıyorsanız çok kafaya takmaya gerek yok.
+Bazı USB WiFi kartlar değiştirilmesini istemiyor.
+Engelliyor.
+Yapacak bir şey yok.
+Çok önemli değil dediğim gibi arkadaşlar.
+Ama bu konsepte de öğrenmiş olduk.
+Burada duralım hemen bir sonraki dersimizde devam edelim.

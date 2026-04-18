@@ -1,0 +1,33 @@
+Evet arkadaşlar şimdi Net Discover çalışmazsa ya da bir şekilde kullanmak istemiyorsanız bu aracı bir alternatif daha var.
+Onun için de ne olduğunu hemen görelim.
+Alternatifimizin adı Nmap.
+Şimdi Nmap Network Mapper yani bu A maplayıcısı, A haritalayıcısı olarak karşımıza çıkıyor ve sadece A içi saldırılar da değil,
+özellikle de A dışı saldırılar da daha çok kullanılıyor.
+Yani herhangi bir sunucunun, bir bilgisayarın IP adresini vererek de tarama yapabiliyoruz.
+Fakat şimdi bunu duydunuz diye hemen gidip Nmap ile sağa sola taramaya başlamayın.
+Nmap hani aktif bir araçtır ve sizin istek attığınız belli olur.
+Nmap'i tek başına yapmak bile suç sayılabilir çünkü bütün açıkları çat diye ortaya koyabilir.
+O sebeple de hani Nmap'in kullanımını göreceğiz ilerleyen bölümlerde biraz kendinizi oraya saklayın diye düşünüyorum.
+Ama A için de tabi ki şu an bizim sanal makinelerimiz içerisinde istediğimiz gibi Nmap'i kullanabiliriz.
+Tek yapmamız gereken Nmap yazıp hangi IP'ye bu isteği atacağımızı söylemek.
+IP'yi yine aynı şekilde yazabilirim. 10.0.2.0.0.24.
+Yani slash 24 gibi saydır gösterimini Nmap'ta anlayacaktır.
+Ve bu range de yani 0'dan 255'e kadar olan bütün IP'lerdeki bütün bilgisayarlara bir istek atacaktır.
+Bunu çalıştırmamız yeterli bu şekilde.
+Sonra Nmap'in diğer farklı parametreleridir, bilmem neleridir onları göreceğiz.
+Şimdi sadece A içindeki saldırılarını atıyoruz.
+Şimdi bakın bunun detaylarını inceleyeceğiz dediğim gibi ilerleyen bölümlerde Nmap için farklı farklı araçlarla yine işlemler yapacağız.
+Ama Nmap sadece IP ve Mac eşleşmesini değil o farklı portları, farklı servisleri bize açık olabilecek her şeyi gösterir.
+O sebeple çok güçlü bir araştır ve mutlaka ve mutlaka öğrenilmesi gereken bir araştır.
+O sebeple burada çalıştırdığımızda da mesela 10.0.2.1 çıkıyor ve diyor ki 53 portu açık.
+10.0.2.2 çıkıyor diyor ki şu portlar açık. Bunların ne olduğu önemli değil bu arada şu anda.
+Çünkü bu portlar VirtualBox'ın iletişim kurmak için açtığı portlar.
+O yüzden çok önemli değil önemli olan şu 10.0.2.6'yı görüyorum Windows olduğunu ve Mac adresini görüyorum.
+Yani aynı şekilde işte Mac adresi ve IP adresi eşleşmesini Nmap ile de alabilirim.
+Burada da gördüğünüz gibi ekstra bilgiler veriyor bana işte mesela bunda da SSH portu açıkmış şeyin içerisinde Windows'un içerisinde ve 256 IP adresini taradım ben diyor.
+Yani 5 tane host buldum diyor. 5 dedi işte biri biz biri Windows.
+3 tanesi de VirtualBox'ın kendi servisleri için çalıştırılan IP'ler servisler vesaire vesaire.
+Ama sonuç olarak benim bir şekilde o A'daki ne cihazlar var ve bu cihazlar içerisindeki IP adresleri ve Mac adresleri nedir bunu öğrenebildim.
+Bu bilgiler işime yarayacak. Nerede işime yarayacak? A içi saldırılar yaparken işime yarayacak.
+Şimdi ben söyleyeceğim. Öncelikle A içi saldırılar nedir? Yani nasıl bir saldırı yapacağız ve niye yapabiliyoruz? Neden yapabiliyoruz? Teorik kısmını anlayacağız.
+Ondan sonra da pratikte hemen bir işlemeye başlayacağız. O yüzden burada duruyorum. Bir ders sonra devam edelim.

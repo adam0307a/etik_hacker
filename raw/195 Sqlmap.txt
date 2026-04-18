@@ -1,0 +1,159 @@
+Herkese Merhaba Arkadaşlar.
+Bu bölümümüzde daha çok yine web sitesindeki açıkları bulmak için kullanabileceğimiz
+frameworklere yani yazılımlara araçlara odaklanacağız.
+Daha öncesinde zaten bu tarz araçlarla çalıştık.
+Ne gibi işte nmap ile çalıştık.
+Bir web sitesinin ip adresini koyduk ve o web sitesindeki o web serverdeki açıkların hepsini bize gösterdi.
+Aynı örneği zaten yaptık.
+Ondan sonra neyi gördük.
+İşte Maltiigo'yu gördük.
+Yine bir web sitesinin ip'sini verdik.
+Hatta sadece domain name'ini de verebiliriz.
+O bize birçok bilgisini getirdi.
+Tabi bu nmap tamamen farklı.
+Orada açıkları vs. detaylı gördük.
+Maltiigo'da bununla ilgili bilgileri topladık.
+Genel geçer bilgileri öğrendik.
+Aslında bu bölme bu iki tool ile bu iki araç ile yeterince uyuyor.
+Fakat zaten bunları yaptığımız için tekrar burada baştan anlatmaya gerek yok.
+İsterseniz geri dönüp izleyebilirsiniz.
+İlk başta SQL map diye bir toolu konuşacağız.
+Bir framework'u konuşacağız arkadaşlar.
+Bu adından da anlayabileceğiniz gibi SQL haritası yani SQL enjeksiyonu yapabileceğimiz bir açık var mı?
+Bunun üzerine odaklanan bir tool.
+Bu framework'u görünce yine meta-supply-table üstünde deneyeceğiz.
+Büyük ihtimalle diyeceksiniz ki ya arkadaş bir bölüm bize anlattın.
+Uzun uzun SQL hatta ondan önce de SQL kodlarını gösterdin.
+20 bölümdür SQL anlatıyorsun.
+Madem bu kadar kolaydı niye anlattın?
+Tabii ki de çok daha iyi öğrenmek için.
+Tabii ki de artık sadece nasıl yapıldığını değil neden yapıldığını arka planda ne olduğunu da öğrenmek için.
+Şimdi Matilidem'i açtım arkadaşlar.
+Her zamanki setup'um çalışıyor.
+İkisi de net network'da meta-supply-table'da kalide.
+Buradan yine user info'ya gidiyorum.
+Bir önceki bölümden hatırlıyorsunuzdur.
+Kullanıcı ismini ve şifresini girdiğimizde bize o kullanıcının verilerini gösteren bir form bu.
+Başka bir şey değil.
+Ve biz şu anda normal bir kullanıcıyız.
+Admin kullanıcı adına sahip değiliz.
+Admin şifresini bilmiyoruz.
+Herhangi bir SQL açığı var mı onu öğrenmek istiyoruz.
+O sebeple ben burada bir admin ve şifre deneyeceğim.
+Tabii ki de tutmayacak.
+Yanlış bir şifre vereceğim.
+Ben bu siteyi hacklemeye çalışacağım.
+O yüzden şöyle bir şey denedim.
+Tabii ki hayır diyecek.
+Authentication error diyecek.
+Benim zaten ihtiyacım neydi biliyor musunuz?
+İhtiyacım bu formu submit ettiğimiz şu.
+URL'ydi.
+Çünkü ben SQL Map'e bir URL vermek zorundayım.
+Hangi URL üzerinde?
+Hangi adres?
+Bu SQL açıklarını deneyeceğini ona söylemek zorundayım.
+Termineli açıyorum.
+URL'i de kopyaladım.
+Web adresini kopyaladım.
+SQL Map yazdım.
+SQL Map yazıp enter'e basınca gördüğünüz gibi yine bana kullanımını gösterdi.
+Yanlış kullandın sen dedi.
+Buradan nasıl kullanıldığını bize gösteriyor.
+Ve opsiyonlarını işte birçok bunun yapabileceği farklı özellikler.
+Onu gösteriyor.
+Fakat ben size direkt göstereyim.
+SQL Map tire U yazıyorum ve URL'imi kopyalıyorum.
+Tek yapmam gereken bu URL'yi buraya kopyalamak ve tırnak işareti içerisine almak.
+Bunu bir string gibi, text gibi, bir metin gibi koymamız gerekiyor.
+Sonra enter'e basacağım.
+Ve şöyle biraz büyüteyim terminalimizi.
+Bu artık web sitesinde SQL açığı var mı yok mu bizim için tek tek denemeye başlayacak.
+Aslında bir önceki bölümde yaptığımız manuel işlemleri hatırlarsanız.
+Yani ne yaptık işte formları bozduk.
+Gittik URL'lere kod yazdık enjekte etmeye çalıştık falan.
+Tek tek onu yapacak bizim için.
+Gördüğünüz gibi deniyor bazılarında başarısız oluyor.
+Diyor ki bunun get parametresi enjekte yapabilecek gibi değil diyor.
+Tamam denesin bekliyoruz.
+Sonunda bize belli bir dakika sonrasında gösterecek.
+Dicek ki öncelikle şunu soruyor.
+Ya bu diyor my SQL herhalde başka çeşit bir SQL değil diyor.
+Okey mi diyor?
+Okey diyorum yes diyorum.
+Ve işte bütün testleri buna göre mi yapayım diyor.
+No derseniz işte ilk soruya no derseniz mesela my SQL mi yoksa postgreSQL mi vesaire birkaç test daha yapacak.
+Daha uzun sürecek.
+Şimdilik yes diyorum ben.
+Ve o da testlerine devam ediyor.
+Biraz daha kısa sürmesi için şu anda yes dedim.
+Siz no deyip de yine bekleyebilirsiniz.
+Diğer testlerinde tamamlanmasını.
+Şimdi en altta bana bir sonuç verdi.
+Bir tane parametre buldum kullanıcı adıyla alakalı.
+Vulnerable diyor yani bir açığı var diyor.
+Başka bir açık bulmak istiyor musun diyor.
+Zaten bulmuşum açığımı no diyeceğim.
+Bu dakikadan sonra ne yapayım başka açığı.
+No diyorum arkadaşlar ve gördüğünüz gibi toolu kapattı.
+Neden kapattı?
+Zaten bu dakikadan sonra bu sistemi kırabileceğimizi biliyor.
+Şimdi çok güzel madem kırabileceğiz.
+Nasıl yapacağız nasıl göreceğiz.
+Yine aslında aynı kodu kullanacağız arkadaşlar.
+Yani aynı kod derken aynı komutu kullanacağız.
+Biraz önce yazdığımız o yüzden yukarı tuşuna basıyorum.
+Fakat sonuna iki tane Tire koyuyorum ve DBS yazıyorum.
+Bu database demek ve gördüğünüz gibi bana bütün veri tabanı isimlerini getirdi.
+Biraz önce o kendimiz uğraştığımız işte Union 1 2 3 4 falan filan.
+Onların hiçbirine gerek kalmadan sadece DBS yazarak veri tabanı isimlerini buldum.
+Ne kadar uğraşmıştık hatırlıyorsanız bu tool ile çok daha kolay bulabiliyoruz.
+Ama unutmayın bir gün çalışır bir gün çalışmaz.
+Güncellemezler bir şey olur.
+Başka framework bulabilirsiniz tabi ki.
+Ama bunlara hakim olmak çok daha önemli.
+Şimdi Current DB diyorum arkadaşlar.
+Current DB ne demek?
+Güncel veri tabanı.
+Bana güncel veri tabanımı gösteriyor.
+Ovasp 10.
+Şu anda diyor Ovasp 10'u kullanıyorlar.
+O yüzden Ovasp 10'a mesela odaklanmayı seçebiliriz.
+Ne diyeyim?
+Table Steam ve büyük D koyarak database yani veri tabanını belirtiyorum.
+Ovasp 10 yazıyorum.
+Gördüğünüz gibi Ovasp 10'in içindeki tüm tables'ları buldum bile.
+Yani account's, credit cards, captured data her şeyi buldum.
+Bunlarla da yine ne kadar uğraşmıştık kaç bölüm kodunu yazmıştık vs.
+Hemen sadece tables yazarak bunu getirebildim.
+Sadece database name'i vermeyi unutmadım.
+Şimdi ne yapacağım?
+Yine aynı koda dönüyorum.
+Bu sefer tables'ı bildiğim columns yazıyorum.
+Ve columns yazdıktan sonra da bu şekilde T yazıp table name'i belirtmem gerekiyor ki
+sadece belli bir şeyin içindeki credit cards'ın içindeki columns'ları getirsin.
+Ve database name'i de belirttim.
+Gördüğünüz gibi buradaki sütun isimlerini de bana getirdi.
+Credit card number varmış.
+CCV varmış falan filan.
+Artık sütun isimlerine kadar her şeyi aldım.
+Gelin bir de tüm data'yı alalım içimiz rahat etsin.
+Ne yapacağız arkadaşlar?
+Columns'ı komple siliyorum.
+Tables'a table duruyor.
+Credit cards.
+Veri tabanı duruyor.
+Ovasp 10.
+2 tane tre koyuyorum.
+Dump diyorum.
+Yani data'yı bana göster diyorum.
+Ve bu tabanın içindeki tüm veriyi bana getiriyor.
+Gördüğünüz gibi bütün credit card numaralarını, son kullanım tarihini ve güvenlik numaralarını
+hepsini ele geçirdim.
+Bu şekilde gördüğünüz gibi SQL map'i kullanarak kolayca SQL enjeksiyonu yapabilir miyiz?
+O web sitesine ortaya çıkarabilir.
+Hatta ortaya çıkardıktan sonra işinizi çok kolay bir şekilde görüp bütün verileri ele geçirebilirsiniz.
+Umarım önceki iki bölümde öğrendiğiniz tüm bilgiler şu anda çok daha güzel kafanızda oturmuştur.
+SQL map help yazarsanız tabi ki yine help menüsünü ve daha fazla kullanım alanlarını gösterecektir.
+Bir de ise bütün komutları gösterdim bu arada ama birkaç komut daha var.
+Bunu da yine boş bir zamanınızda incelemenizi tavsiye ederim.

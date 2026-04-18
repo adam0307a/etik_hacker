@@ -1,0 +1,3 @@
+Arkadaşlar merhaba. Şimdi ne demiştik daha önceden net network ile öğrendiğimiz ama dış ağa da nasıl kullanacağımızı bilmediğimiz bazı saldırı tipleri vardı.
+Örneğin backdoorlar gibi. Şimdi tünel servisleri nedir? Dış ağa da bunları nasıl kullanabiliriz? Hem şu zamana kadar öğrendiklerimizi pratik edip hem de yeni araçları nasıl öğreniriz?
+Hepsini bu bölümde göreceğiz. Zamanı gelecek ve göreceğiz demiştik. İşte şimdi verdiğimiz sözü tutuyoruz. O yüzden hazırsanız hemen başlayalım.

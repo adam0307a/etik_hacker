@@ -1,0 +1,10 @@
+Arkadaşlar merhaba. Şimdi bu bölümümüzde beef dediğimiz bir aracı öğreneceğiz.
+Bir kurban makinenin yani saldırılan makinenin tarayıcısında nasıl JavaScript kodları çalıştırabiliriz.
+Ve bununla kullanıcıları nasıl ekleyebilir, bilgileri nasıl ele geçirebiliriz, bunun üstünde konuşacağız.
+Hakerlerin bu saldırıları nasıl yaptığını ve kendimizi nasıl yine bunlara karşı koruyabildiğimizi göreceğiz.
+Yine tabi ki net network'ta pratik yapacağız.
+İlerleyen bölümlerde bunun üstünden internet üzerinde beef kullanan bir oyun yapmayı göreceğiz mesela.
+Ve kullanıcıların, yani özellikle bilmedikleri sitelere gitmemesi ne kadar doğru bir hareket olduğunu göreceğiz burada.
+O sebeple yine kafanızda bu net network düşündüğünüz kullanılır gibi şeyler kalmasın.
+Merak etmeyin hepsini göreceğiz.
+Ama öncelikle bir temelleri öğrenmemiz gerekiyor. O yüzden de hazırsanız hemen başlayalım.

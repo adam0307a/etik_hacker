@@ -1,0 +1,61 @@
+Arkadaşlar şimdi bu bölümde BEEF dediğimiz BEEF şeklinde yazılan bir aracı inceleyeceğiz.
+Bu araç aslında browser exploitation framework diye geçiyor.
+Yani browserleri sömürme aracı.
+Hackerlar ne yapıyor arkadaşlar?
+Hackerlar bu aracı kullanarak karşıdaki targetin yani karşıdaki saldıracakları bilgisayarın
+browserlarında yani işte Chrome, Dur, Safari, Dur neyse artık browserı.
+Bunun üzerinde JavaScript kodları çalıştırıyor.
+JavaScript kodları çalıştırarak da farklı farklı saldırılar yapılabiliyor ve
+JavaScript kodları hazır bir şekilde BEEF aracın içerisinde gömülü.
+Şimdi bu çok kuvvetli bir araç ve sadece A içinde değil A dışında da kullanılabiliyor.
+Her ikisini de göreceğiz merak etmeyin.
+Şimdi lafı çok uzatmayayım.
+Size yol üstünde anlatmak daha iyi olacaktır.
+Direkt BEEF'imizi açalım ve kullanmaya başlayalım ve ben size nasıl kullandığını ve ne işe yaradığını daha iyi bir şekilde anlatacağım.
+Peki bu BEEF'i nasıl açıyoruz arkadaşlar?
+Bir gelin ona bakalım.
+Buradan gelip BEEF diye aratırsanız uygulamalarınızın içerisinden şu şekilde yazılıyor.
+BEEF şeklinde birkaç tane seçenek göreceksiniz arkadaşlar.
+Belki siz bakarken bir tane de gözükebilir fark etmez.
+Eğer böyle gözüküyorsa start yazana tıklayabilirsiniz.
+Start'a tıkladıktan sonra bakın zoom in yapıyorum.
+İlk defa açıyorsanız diyor ki kullanıcı adı beef diyor ama şifreyi değiştirmeniz lazım diyor.
+Default şifre de beef.
+O yüzden şifre yazıp enter'a basmanız lazım.
+Sizi yazarken yazılmıyor gibi görünecektir ama yazılıyor arkadaşlar.
+Sadece orada gözükmüyor.
+Klaviyenizde yazıp enter'a basarsanız böyle bir ekran göreceksiniz ve biraz daha beklerseniz eğer sizin için şöyle bir adres açacak.
+Bunu kapatalım bu gereksiz.
+Bakın gördüğünüz gibi BEEF'in ara yüzünü size açtı.
+Aslında bu adresi kendiniz de browser'a tıklayarak yazarak daha doğrusu enter'a basarak buraya gelebilirsiniz.
+Şimdi kullanıcı adı beef şifre de seçtiğiniz şifre olarak girdikten sonra beef'in ara yüzüne geliyorsunuz.
+Şimdi ara yüzün üstünden geçeceğim.
+Fakat şu anda çok geçecek bir şey yok.
+Burada saldırılarımızı vesaire göreceğiz arkadaşlar.
+Burada da bizim hedef bilgisayarlarımızı göreceğiz.
+Tabii ki hedefler hacker'ın tuzağına düştükten sonra göreceğiz.
+BEEF'te altaya takmak diye bir tabir vardır.
+Hook etmek.
+Hedefi altaya taktığınızda IP adresleri burada görünür ve siz o zaman o hedefin browser'ında bir kod çalıştırabilirsiniz.
+Bir kere taktıktan sonra eğer hedef onlinesa online browser'lar, offline'sa offline browser'lar içerisinde görebilirsiniz.
+Tabii ki offline'ken bunu çalıştıramazsınız saldırı gerçekleştiremezsiniz ama eğer onlinesa gerçekleştirebilirsiniz.
+Browser böyle ya ara yüz böyle.
+Dediğim gibi eğer bir şekilde bu sizin için açılmazsa ve kaparsanız şu adresi girerek arkadaşlar 127 001 3000 UI panel'ı girerek kendiniz de bu ara yüzü açabilirsiniz.
+Şimdi bunu bir küçülteyim birazdan tekrar geri getireceğim.
+Kapatmadım küçülttüm ve burada çıkan mesajlara bir üstünden geçelim.
+Şöyle açıyorum şimdi bakacak olursanız burada bize şöyle bir şey veriliyor.
+Bakın bir huk diye bir şey veriliyor arkadaşlar ve bir örnek veriliyor.
+İşte buradaki huk kodunu arkadaşlara kullandırtarak hedef bilgisayarımıza bu kodu çalıştırtarak oltaya takabiliyoruz.
+Bu kodu da çalıştırmak için bu kodun çalıştırıldığı bir web sitesine ihtiyacımız var.
+Bu kodun web sitesine tıklayınca bu kodun çalıştırıldığı bir web sitesine tıklayınca hedef artık bizim oltamıza takılmış oluyor.
+Bakın beef'in gücü buradan geliyor tek yapmamız gereken bir web sitesi oluşturmak bu web sitesine bir link oluşturup işte hedef'e yollamak.
+Hedef oraya tıkladığı an bizim oltamıza takılmış oluyor.
+O sebeple bu gayet güçlü bir saldırı arkadaşa.
+Şimdi bu bölümde A içi olarak beef'i nasıl kullanabiliriz göreceğiz ki temellerini anlayabilelim tamam mı.
+Fakat sonraki bölümlerde A dışında nasıl kullanılırız ya ayrı bir bölüm olacak.
+Sahte oyun web sitesi saldırıları diye bir bölüm var.
+Orada beef'i A dışında da kullanabileceğiz.
+Hatta ve hatta dünyada ilk defa benim tarafımdan bu eğitimlerde beef'i sahte bir oyun web sitesi oluşturularak nasıl kullanırız şeklinde bir eğitim çekildi arkadaşlar.
+O yüzden gayet kıymetli ve güzel bir bilgi edineceksiniz.
+Ama önce A içinden nasıl kullanılır onu öğreneceğiz ve o sırada beef'i daha net bir şekilde anlayacağız.
+Şimdi burada duralım bir sonraki dersimizde devam edelim.

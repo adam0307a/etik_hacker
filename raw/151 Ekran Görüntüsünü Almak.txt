@@ -1,0 +1,32 @@
+Evet şimdi işlemlerimizi tamamladık.
+Göçümüzü yaptık.
+Dosyalarımızı çaldık.
+Şimdi biraz daha ekstra işlemlere gelelim.
+Daha önce ortadaki adam saldırılarında da gördüğümüz gibi ekran görüntüsünü çalmak
+ve keylogları yani heklediğimiz kişinin klavye de bastığı tuşları kaydetmek üzerine
+yoğunlaşalım.
+Şu an zaten seşinimiz hazır ve açık bir şekilde karşımızda.
+Tek yapmamız gereken bir tane komut yazmak.
+O komutumuz da keyscan alt çizgi start bunu yazdıktan sonra gördüğünüz gibi
+starting the keystroke sniffer diyor yani şu anda aslında başlattı bu işlemi.
+Gelelim örneğin adam geldi kendi gmail accountuna girecek açtı browser gmail.com yazdı.
+Bundan sonra gmail'a girdi şifresini girecek.
+Saynın dedi şifresini yazıyor arkadaşlar.
+Gördüğünüz gibi yazıyorum ve bu dakikadan itibaren daha önce karşımıza çıkan HSTS'dir
+HTTPS'dir bu tarz sorunlar hiçbir manası kalmıyor.
+Tabii ki yanlış şifre verdim bile bile.
+Çünkü burada tamamen biz keystroke'ları kaydediyoruz.
+Şimdi kaydettik start demiştik şimdi de dump diyorum.
+Keyscan dump dersem gördüğünüz gibi tüm kaydedilen her şeyi buraya getiriyor.
+Gmail.com'a girmiş kendi kullanıcı adını yazmış sonra da şifresini yazmış.
+Böylece gmail'de de Facebook'ta da nerede aklınıza ne geliyorsa şifrelerin hepsini
+çalabilir hale geldiniz.
+Burada diğer bir yapabileceğimiz işlem screenshot'ları almak.
+Ekran görüntülerini almak.
+O daha da kolay arkadaşlar.
+Tek yapmanız gereken screenshot yazmak.
+Enter'a basmak ve böylece gördüğünüz gibi hemen route'un içine ilk screenshot'ımızı
+kaydetti.
+İstediğiniz zaman tekrar ekran görüntüsü alabilirsiniz.
+Açalım bakalım kaydedebilmiş mi doğru düzgün Evet gördüğünüz gibi son ekranında
+kaydetmiş.

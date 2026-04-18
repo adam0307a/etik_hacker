@@ -1,0 +1,105 @@
+Arkadaşlar şimdi modülümüzü bulduk.
+Bunu kullanarak içeri girmeye çalışacağız.
+Nasıl kullanıyorduk? Use yazıp modülün adını yazmamız yeterli.
+Modülün adını şuradan kopyalayabilirim.
+Tamam mı? Copy diyebilirim.
+Ve buraya yapıştırabilirim.
+Ve Entra bastım da artık o modülün içine giriyor.
+Şimdi Show Options diyelim.
+Bize opsiyonları göstersin.
+Entra basalım.
+Bakın öncelikle Host Web Portu yani karşı tarafın IP adresini girmemizi istiyor.
+Set our hosts 10.0.2.17
+Siz de kendi Metasploitable IP'inizi yazabilirsiniz.
+Port zaten 3632.
+Hatırlarsanız zaten onun üstünde çalışıyoruz şu anda yani.
+O yüzden bunu değiştirmeme gerek yok.
+3632 de açık bu.
+El Host bizim şeyimiz kendi IP adresimiz 10.0.2.15
+Doğru benimki öyle değiştirmeme gerek yok.
+El Portu da değiştirmeme gerek yok.
+Kullanmadığımız herhangi bir port.
+4444 bir şekilde daha önce kullandıysanız 5555, 6666 herhangi bir şey yazabilirsiniz buraya.
+Şimdi bir deneyelim bakalım bağlanabilecek miyiz?
+Explode CZ diyorum şu şekilde.
+Tragea, Treze, arka planda çalıştırsın diye.
+Bakın çalışmadı.
+Yani bir denedi ama çalışmadı.
+Sessions L çalıştırarak çalışmadığını şey yapabiliriz, teyit edebiliriz.
+Niye çalışmadı biliyor musunuz?
+Çünkü en başta bize bir, yani çalışa da bilirdi bu arada.
+En başta bize şöyle bir hata verdi.
+No payload, configure defaulting to CMD Unix 5.
+Yani biz bunu çalıştırıyoruz ama bize karşı taraftan gelecek bağlantının nasıl geleceğiyle ilgili bir seçim yapmıyoruz aslında.
+Bunu yapmadığımız için sıkıntı çıkıyor.
+Show payloads deyip bakın show payloads.
+Payloadları göster deyip.
+Şu an içinde bulunduğumuz modülle ilgili olan, bağlantılı olan kullanabileceğimiz bütün yöntemleri görebiliriz.
+Burada arkadaşlar bind dediği bizim bilgisayarımızdan hacklemeye çalıştığımız bilgisayara bir bağlantı gitmesi.
+Reverse dediği hacklemeye çalıştığımız bilgisayardan bize bir bağlantı gelmesi.
+Genelde biz reverse'u tercih ederiz.
+Reverse'ün hiçbiri çalışmazsa bindleri deneriz.
+Çünkü karşı taraftan bize bir bağlantı isteği gelirse bizim için bir problem olmaz.
+Karşı tarafta da algılanmaz.
+Ama biz bir bağlantı isteği yollarsak karşı tarafın firewall'u falan varsa bunu algılayabilir.
+Şimdi burada bize herhalde işte bir tanesini verdi.
+4'ü, 5'i, 6'i, 1'ini verdi tamam mı?
+Default atadı ve o çalışmadı.
+Reverse yazan her şeyi tek tek deneyeceğim arkadaşlar.
+Tamam mı?
+Mesela bize sanırsam şunu vermişti.
+5'i vermişti.
+CMD Unix Reverse diye bir şey vermişti.
+Bir bakalım ne vermiş öncelikle deminki hata mesajından.
+CMD Unix Reverse 5 vermiş.
+Bu kaç numara?
+6 numara.
+Ha, CMD Unix Reverse 5.
+Ben mesela şunu kullanayım.
+Reverse 5 değil de Reverse'u kullanayım.
+Çalışmazsa şunu kullanacağım.
+Çalışmazsa bunu kullanacağım.
+Çalışmazsa bunu kullanacağım.
+Bir bağlamtıyı alabilmek için kullanılan kodlar.
+Bu mesela Perl programlama diliyle yazılmış.
+Bu Ruby ile yazılmış.
+Bu 5 programlama diliyle yazılmış.
+Set payload dedikten sonra bunlardan birini yazabiliriz.
+Hatta bu arada Kopypads yapmanıza da gerek yok.
+Mesela 5'i mi kullanmak istiyorsunuz?
+Set payload 5 yazmanız yeterli.
+Tamam mı? Direkt onu şey yapacaktır.
+Ve bakın şimdi show options diyelim.
+Yine bir problem yok.
+Bütün her şey aynı.
+Şimdi tekrar deneyeceğim Explode.jz.
+Olmazsa arkadaşlar set payload 6, set payload 7 hepsiyle deneyeceğim.
+Ama bakın burada bir şeyler olmaya başladı.
+Sizde olmazsa dediğim gibi başka bir şey deneyebilirsiniz.
+Başka payloadları deneyebilirsiniz.
+Enter'a basıyorum.
+Session açıldığı gibi gözüküyor.
+Sessions El diyorum.
+Session'ın açıldığını görüyorum.
+Sessions 1 diyorum.
+Birinci session idisi olduğu için.
+Bu session'ın içine girdim.
+LS çalıştırayım.
+Hop bir şeyler geldi.
+PWD çalıştırayım.
+TMP'nin içindeyiz.
+Who am I çalıştırayım.
+Daymond Ewey kullanıcı bir servis.
+En sonunda da You name A.
+Uname-A boşlukla çalıştırayım.
+Ve bakın bu komutun Metasploitable'da çalıştığı çok belli.
+Yani ben Metasploitable'u hackleyebilmişim.
+Şu dakikadan itibaren CD-TRA-TRA çalıştırabilirim.
+PWD çalıştırabilirim.
+LS çalıştırabilirim.
+Metasploitable içinde gezinmeye başlayabilirim.
+Ama şu anda Metasploitable'ı yine başka bir servis, başka bir port kullanarak hacklemeyi başardım.
+Exit diyerek veya quit, ctrl-c yaparak yes diyerek buradan çıkabilirsiniz arkadaşlar.
+Yine exit diyerek Metasploitable'in içinden de çıkabilirsiniz.
+Bunu yaptık. Bir de önümüzdeki maaşlara bakalım.
+Burada duralım. Diğer portlara doğru yol açalım.

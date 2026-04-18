@@ -1,0 +1,26 @@
+Arkadaşlar gördüğünüz gibi bu tarz saldırılarla çok kendinden emin bir şekilde girdiğimiz web siteleri bile yani tamamen masum duran web siteleri bile aslında kötü niyetli JavaScript'ler çalıştırabiliyor ve kendi bilgisayarınızı oraya teslim edebiliyorsunuz.
+Sizin bilgisayarınızı ele geçirebilirler.
+Bunun için bir zaten güvendiğimiz web sitelerine gireceğiz.
+Oyun oynayacağız diye bilmediğimiz web sitelerine girmeyeceğiz.
+2. Bunu nasıl kontrol edebilirdik?
+Sonuçta bu JavaScript HTML kodunun içine gömülü bir şey.
+Yani tüm browserlarda artık source kodu görebiliyorsunuz.
+Örneğin Safari'de buradan Show Page Source derseniz veya Google Chrome'da da var, Safari'de de var, Firefox'da da var.
+Kendi bu sayfanın aslında HTML kodlarını görebilirsiniz.
+Örneğin en alta inersek burada zaten Hook.js gördüğünüz gibi ortaya çıkıyordu.
+Hani siz de artık siber güvenlikle ilgili bilgi sahibi olan biri olarak buraya girip bu kodu buradan gördüğünüzde bir bif kodu olduğunu anlardınız.
+Peki adam Hook.js'i değiştiremez mi? Port 3000'i değiştiremez mi? Değiştirir.
+Fark etmez buradaki JavaScript'lerin içeriğine de bakabilirsiniz.
+Hani bu özellikle Hook.js ile, eğer JavaScript biliyorsanız da bilmiyorsanız da veya kodlama ile ilgili hiçbir şey bilmiyor bile olsanız,
+bu JavaScript'i Hook.js'i biraz inceleyerek kendinize birazcık tanıdık hale getirdikten sonra gördüğünüzde anlayabilirsiniz.
+Sonuçta bu kodla esas buradaki kurban beef'teki yere bağlanıyor.
+O yüzden özellikle bunu gördüğünüz bir web sitesine işte Google'a report edebilirsiniz.
+Mesela kapattırabilirsiniz vs.
+Bu tarz yerlere girmemeniz gerekiyor. Görürseniz hemen çıkmanız gerekiyor.
+Ve tabii ki aslında bu JavaScript üstünde çalışan bir kod olduğu için, daha doğrusu browser üstünde çalışan bir JavaScript kod olduğu için bütün beef'in olayı böyle bir şeyle de karşılaşırsanız hemen browser'ı kapatın arkadaşlar.
+Hatta hemen bilgisayarınızı kapatın tekrar açın ve ipinizi değiştirmeye çalışın kendi internet sağlayacağınızı arayarak büyük ihtimalle eğer hemen anlarsanız başınıza çok büyük bir şey gelmemiştir.
+Ama uzun süre bu browser'da sabit kalırsanız ki 2048 oyunu biraz da bunun içinde yani kullanıcı girecek burada vakit geçirecek diye o zaman gerçekten çok şeyle hacker sizi ekleyebilir.
+İşte bağlantı açmaya çalışabilir, şeyle açmaya çalışabilir, trojan yollamaya çalışabilir.
+Çünkü bir açık yer buldu JavaScript çalıştırabiliyor browser'ınız üzerinde o zaman belki bütün bilgisayarı formatlamak zorunda bile kalabilirsiniz.
+Umarım faydalı olmuştur.
+Bir sonraki bölümde görüşmek üzere.

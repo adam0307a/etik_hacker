@@ -1,0 +1,66 @@
+Arkadaşlar şimdi beef de diğer saldırıları biraz görelim. Bakın başka neler yapabiliyoruz.
+Çok kullanılan bir sosyal mühendislik yöntemini göstereceğim.
+Adı Predi Theft.
+Şuraya gelip theft yani hırsızlık yazarsanız arkadaşlar şu şekilde altında çıkacaktır.
+Bu arada buradan aramanıza gerek yok.
+Yani benim size tavsiyem buradaki bütün komutlara bir göz gezdirin.
+Mesela sosyal mühendislik kısmına girerseniz bir sürü şey var tamam mı?
+Ondan sonra mesela fake flash update'i yollamak.
+Fake update ne demek arkadaşlar?
+Sahte update yerine dosya yollayabiliyorsunuz vs.
+Birazdan göreceğiz merak etmeyin.
+En güçlü saldırılardan biri de o.
+Bizim şu an ilgilendiğimiz Predi Theft.
+Tamam mı?
+Predi Theft'e tıklıyorum.
+Bakın bu sosyal medya hesaplarını hackerların çalmak için kullandığı bir yöntem.
+Mesela Facebook'u seçiyorum tamam mı?
+Burada da greys var.
+Daha doğrusu buradan renk seçebiliyorsunuz.
+Ya işte gri ya beyaz tamam mı?
+Şimdilik gri seçili kalsın.
+Burada da logo vermek istiyor musunuz diyor.
+Eğer kendi custom bir logo'nuz bilmem neyiniz varsa verebiliyorsunuz.
+Yoksa burada ne yazıyorsa kalsın arkadaşlar.
+Ne olduğunu göstereceğim.
+Şimdi execute'a basıyorum.
+Karşı tarafta bir şekilde bu.
+Execute edildi bakalım ne oldu.
+Bakın geldiğim gibi şöyle bir şey çıktı karşıma.
+Unicorn item sitesindeyim ama bana burada diyor ki senin Facebook'un süresi doldu diyor.
+Yani Facebook'tan çıkış yaptın diyor.
+Giriş yapsana diyor.
+Ve bu benim Chrome browser'ımdan geliyor.
+Yani bir web sitesiyle alakalı bir durum da değil.
+Şimdi burada gerçekten insanlar ya demek ki benim Facebook'tan çıkış yapmışım deyip
+emailini ve şifresini yazarsa eğer mesela 1 2 3 4 5 6 şifresini vereyim.
+Tamam giriş yapayım derse logine tıklar ve normal hayatına devam eder arkadaşlar.
+Fakat diğer tarafta hacker buraya geldiğinde
+Buraya tıkladığında gördüğünüz gibi verilen cevabı işte kullanıcı adını ve şifreyi burada görebiliyor.
+Yani çok kolay bir yöntem ve sadece Facebook için değil diğerleri için de bunu yapabiliyoruz.
+Mesela YouTube için mesela LinkedIn için tamam mı?
+İşte YouTube için mesela yapalım.
+Execute edelim.
+Gelelim buraya.
+Şuradan bakalım.
+Bakın YouTube için çıktı.
+Logosu doğru düzgün gözükmüyor arkadaşlar.
+Yani Facebook olduğu daha belliydi.
+İşte o yüzden bu logoları biraz önce gördüğünüz yerde kendiniz değiştirebiliyorsunuz.
+İşte Facebook'un logosunu LinkedIn'in logosunu vesaire koyarsanız tabii ki daha inandırıcı bir görünüm elde edersiniz.
+Fakat gördüğünüz gibi bir şey vermeden de saynına tıklatmaya da izin vermiyor.
+O yüzden güzel bir şey.
+Fakat şöyle bir şey var yani diyebilirsiniz ki çok basit.
+İnsanlar buna kanıyor mu?
+Kanıyor arkadaşlar.
+Çok kolay çünkü.
+Yani şüphelenecek bir şey yok.
+Kendi web sitesinde geziyor.
+Başka bir web sitesinde geziyor.
+Demek ki Facebook'tan benim account'um çıkış yapmış giriş yapayım diyebiliyor.
+Ve unutmayın ki ileride sosyal mühendislik daha doğrusu sosyal medya bölümünde Facebook şifrelerini,
+Instagram şifrelerini nasıl çalıyor hackerlar onu da işleyeceğiz ama zaten yine sosyal mühendislikle çalıyorlar.
+Bu bir alt gömleği tabii çok basit bir şey.
+Orada biraz daha zor yöntemleri göreceğiz ama bu gerçekten etkili bir saldırı yöntemi arkadaşlar.
+Şimdi burada da duralım.
+Bir sonraki derste en etkili saldırı yöntemlerinden birini göreceğiz.

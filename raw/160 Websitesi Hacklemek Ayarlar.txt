@@ -1,0 +1,122 @@
+Herkese merhaba arkadaşlar.
+Bu bölümden itibaren
+web sitelerinde açıklar nasıl bulunur
+ve bunları
+nasıl sömürerek hackleyebiliriz.
+Bunun üstünde
+konuşacağız.
+Daha önceki bölümlerde öğrendiğimiz bilgilerimizi de aslında
+burada kullanacağız.
+O sebeple eğer daha önceki bölümleri izlemeden direkt buraya geldiyseniz
+geri dönüp izlemenizi tavsiye ederim.
+Neden diyeceksiniz?
+Çünkü web siteleri de
+herhangi bir bilgisayarda saklanan veri yığını aslında.
+Yani sunucu dediğimiz bilgisayarlarda saklanan web siteleri
+daha önce gördüğümüz gibi
+hem
+bilgisayardaki açıkları kullanarak
+hem de
+kullanıcılara
+saldırarak
+ele geçirebiliriz.
+Çünkü elinde sonunda
+sunucuları da kullanan adminler mevcut.
+Sunucuların da kullandığı teknolojiler mevcut.
+Bunların hepsinde
+bazı sorunları bularak
+hackleyeceğiz.
+Onları sömüreceğiz.
+O sebeple
+önceki bilgilerimiz de
+çok kıymetli
+şu andan itibarı.
+Tabii ki bunun haricinde birçok yeni araç birçok yeni teknikte
+öğreneceğiz ve teknik bilgilerimizi
+bir ileri seviyeye taşımayı başaracağız.
+Bu bölüm boyunca
+hem Kali Linux'ümü kullanacağım
+hem de daha önce oluşturduğumuz
+Metasploitable makinamızı kullanacağım.
+Metasploitable'ı hatırlıyorsunuzdur belki.
+Özellikle sistemdeki açıkları
+kullanırken
+bunu görmüştük.
+Şimdi yine
+aynı şekilde
+açıklarımızı bulacağız. Metasploitable'ın kendi web serverleri vardı hatırlıyorsanız ve bazı web siteleri vardı.
+Yine
+bunları kullanacağız. Bu web siteleri üstünden
+o web sitelerindeki açıkları bulacağız.
+Nasıl hackleyebiliriz?
+Onu göreceğiz.
+O yüzden Metasploitable'ımızı
+bölüm boyunca ihtiyacımız olacak.
+Siz de şimdiden istiyorsanız
+çalıştırabilirsiniz.
+Net Network'ta çalıştırıyorum arkadaşlar.
+Kullanıcı adı MSF Admin. Şifre de yine
+MSF Admin'de hatırlıyorsunuz.
+O şekilde
+giriş
+yapabilirsiniz.
+Ve bunu artık arka planda çalışmaya bırakabilirsiniz.
+IFConfig yazarsanız göreceğiz ki
+Net Network için deyim.
+Benim için IP adresi 10.0.2.5
+Yine aynı şekilde
+Kali
+Machine'imde de
+Net Network'teyim. IFConfig yazarsam göreceksiniz ki IP adresim 10.0.2.15
+İki makinanın birbirini görüyor olmasını
+zaten sağladık. Net Network'teyiz. O yüzden istersem buradan pinglersem
+gördüğünüz gibi cevap alabiliyorum.
+Aynı şekilde
+Kali'yi de buradan pingleyebilirim.
+Aynı şekilde cevap alabilir hale
+gelebilirim.
+Şimdi tüm bunları
+ayarladığımıza göre
+aslında gidip
+Firefox'umuzu ya da herhangi bir browser'ı açıp
+artık Metasploitable
+IP'mizi yazarak Metasploitable'ın web sitelerine
+ulaşabiliriz.
+Neydi IP'miz 10.0.2.5
+Tıklarsanız daha önce bu dashboard'u görmüştük.
+Metasploitable'ın server'ında
+hali hazırda saklı web sitelerine buradan girebiliyoruz.
+İşte DVWA var. Matili de var.
+İkisini de kullanacağız arkadaşlar
+bu bölümlerde.
+Kullanıcı adı admin
+şifre de password
+DVWA için.
+Bu mesela bir tane web sitesi bildiğiniz
+Burada bilgiler var.
+Solda menüler var.
+Bu menüler
+aslında
+burada yazılan
+komut işte komut uygulamaları SQL Injection gibi açıkları
+test etmemiz için geliştirilen menüler.
+Bunu bir web sitesi gibi düşünün.
+Burada security level'ı yani
+güvenlik
+level'ını seçiyoruz.
+Low olarak yani en düşük seviye olarak seçiyorum arkadaşlar güvenlik seviyemizi.
+Çünkü daha temelleri öğreneceğiz.
+Ondan sonra kendiniz araştırarak Medium H'ya da
+geçebilirsiniz.
+Bütün bu ayarları yaptıysanız eğer
+aslında
+şu anda
+bölüme başlamaya hazırsınız.
+Matili de de
+aynı şekilde
+güvenlik seviyesinin düşük olduğunu göreceksiniz.
+Burada
+bölüme başlamaya hazırız dediğim gibi tüm bölüm boyunca bunu kullanmayacağım. Hatta bu ilk bölümde gerçek
+web sitelerini kullanacağım arkadaşlar.
+Çünkü ilk bölüm bilgi toplama üzerine.
+Fakat sonrasında tamamen bu Matili de ve DVWA'ya geri dönüş yapacağız.

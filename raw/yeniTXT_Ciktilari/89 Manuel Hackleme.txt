@@ -1,0 +1,412 @@
+Evet arkadaşlar şimdi gelelim.
+Bir tık daha ileri seviye bir şey yapmaya.
+Şimdi bu bölümleri belki hani izlemekle de yetinebilirsiniz.
+Çünkü Python bilgisi gerekecek burada.
+Eğer Python biliyorsanız çok güzel.
+Bilmiyorsanız da önemli değil arkadaşlar.
+Çünkü zaten Python eğitimi ayrı bir Python eğitimi var benim.
+Siber güvenlik özelinde de var.
+Ama yine de bunları bilmeniz, görmeniz,
+Gerçek bir sızma testinde başımıza neler geliyor onları bilmeniz açısından daha faydalı olacaktır.
+Şimdi neyden bahsediyorum.
+Biz daha önce nmap attığımızda burada Samba'yı görmüştük.
+Nerede Samba?
+Burada.
+Samba'yı görmüştük arkadaşlar ve bunu çok rahat hacklemiştik değil mi?
+Şimdi nasıl hacklemiştik hemen geri dönelim.
+Aynı şeyi bir daha yapmayacağız tabi yani o kadar da değil yani.
+İşte Samba neydi bu?
+Samba SMB 3x, 4x değil mi?
+Samba SMB 3x, 4x exploit diye birileri aratmış zaten.
+Şimdi biz bunu arattığımızda rapid7'da çıkmıştı.
+Ve karşımıza arkadaşlar hemen modül adı çıkmıştı.
+Ve modülümüzle biz bunu hacklemiştik zaten.
+Ama normalde her zaman bu kadar kolay olmuyor işler.
+Burada işte bu modüle girin bunu hackleyin demekle olmuyor.
+Bazen de manuel bir şekilde hacklememiz gerekebiliyor.
+Nasıl manuel?
+Şimdi bakın burada bir sürü alt tarafta sonuç var.
+GitHub'da sonuçlar çıkmış.
+GitHub'da çıkan sonuçlar bir açıdan önemli.
+Neden önemli biliyor musunuz?
+Çünkü burada kodların kendisi var.
+Ve hacklediğimiz kodların kendisi var yani.
+Şimdi bu hacklediğimiz kodların kendisi olmazı demek.
+Demek ki bu kodu kendimiz çalıştıracağız eninde sonunda biz demek.
+Hatta o yüzden direkt exploit github diye aratayım şöyle.
+Şimdi normalde bunu yapmamıza gerek yok zaten.
+Gitab'dan aratmadan da bunları çözdük biz değil mi?
+Hackledik zaten yani modülü var.
+Ama olmasaydı nasıl çalışıyor bir bunu anlayalım diye bu dersi yapıyoruz.
+O yüzden dedim en baştan.
+Hani isterseniz bunu pratik etmeyebilirsiniz.
+Zaten hackledik bunu ama izleyin mutlaka.
+Şimdi bu GitHub'da karşıma çıkan 3-4 tane şey var arkadaşlar tamam mı?
+Bu kodları bir açıyorum.
+Python bilen bir insan evladı olarak bir okuyacağım bakalım.
+Ne şeyi bulabilir miyim diye.
+Kodları bulabilir miyim diye.
+Siz şu an sadece takip edebilirsiniz.
+Sonra şey yaparken, eklerken nasıl, neye göre karar verdiğimi söyleyeceğim.
+Şimdi bu arkadaş bir kod yazmış gayet de güzel gözüküyor.
+Tamam mı?
+Samba ile ilgili.
+Ama bu resmen kendi başına bir araç yazmış.
+Tam exploit kodu değil yani.
+Adam işte pip install ile indiriyorsunuz da bilmem ne de falan filan hani.
+Bu başlı başına burada show yapmış.
+Kendince bu şey yapmış.
+İşte CV'sine eklemiş muhtemelen bunu.
+Başlı başına bir araç yazmış.
+Benim bu kadar kompleks bir şeye ihtiyacım yok.
+Sonuçta exploit dediğimiz şeyde bir açık var.
+Bu açıya bağlanabilmek için bir kod yazılıyor.
+Ve bu kodu çalıştırarak oraya giriş yapabiliyorsunuz.
+Tamam mı?
+Şimdi o kodu o yüzden bunu eliyorum.
+Çok kompleks bu.
+Ama tabi ki onu da kullanabilirdik yani.
+Onunla da bağlantı sağlanabilirdi ama şimdilik onu eleydim.
+Neden olduğunu şimdi göreceğiz.
+Çok basit bir kod arıyoruz biz.
+Burada da aşırı basit bir kod var.
+Yani 3-5 satır bir şey yazmış.
+İşte 5 açmış vs. vs.
+Ama aslında çalışır.
+Sadece burada payload vs. demiş.
+Tam olarak onun ne olduğundan bahsetmemiş.
+Bu kod eksik arkadaşlar.
+O yüzden bunu da kullanmıyorum.
+Tamam mı?
+Sonrasında bu Samba Hunter diye bir şey yazmış.
+Bu da baştan sona bir şey yapmış arkadaşlar.
+Program yazmış.
+Bununla da ilgilenmiyorum.
+Bu en başta gördüğümüz değil mi zaten ya?
+Pardon bakayım.
+Aynen bu en başta gördüklerimizden bir tanesi.
+Devam ediyorum.
+Şurada bir tane bulduk.
+Buna bakalım.
+Arıyorum ben bunları da size daha iyi anlatabilmek için ve zorlukları göstermek için.
+Yoksa ben zaten alırım kodu yazarım, github hesabıma koyarım.
+Oradan indirir hackleriz.
+Tamam mı? Olay o değil.
+Gerçek bir sızma testinde çok uğraşıyorsunuz.
+Saatlerce günlerce araştırma yapmanız gerekebiliyor.
+Biraz o hissiyatı görmeniz için de böyle uğraşıyorum.
+Şimdi bakın bu daha mantıklı.
+Tamam mı?
+Biraz önce gördüğümüz aslında çok kısa bir kod var demiştim ya.
+O kodun düzgün hali bu.
+Burada bir payload oluşturulmuş çünkü.
+Bunun ne olduğuna bakacağız.
+Ve bunu kullanabiliriz.
+Bu kodu kullanabiliriz.
+Şimdi bu kodu tabi ki python biliyorsanız bile anlamayabilirsiniz.
+Ne olduğunu anlamayabilirsiniz arkadaşlar.
+Önemli değil.
+Ben size anlatacağım.
+Şimdilik sadece şunu bilin.
+Açık bulduk.
+Açığını exploitunu github da veya google da arattık.
+Diyelim ki modülü yokmuş.
+Modülü var bunun ama diyelim ki yokmuş.
+Ama kodunu bulduk.
+Bu kodu çalıştırırsak karşı taraftan bir bağlantı alabileceğimizi bize söylüyor.
+E diyelim çalıştıralım ve görelim dedik.
+Alabiliyor muyuz gerçekten diye.
+Tamam mı?
+Süper.
+O zaman bir bunu deneyelim.
+Nasıl yapacağız?
+Şimdi öncelikle bir herhangi bir şey açıyorum arkadaşlar.
+Bu ne buradan çıkalım.
+Herhangi bir terminal açıyorum.
+Ve burada yeni bir dosya oluşturacağım.
+Diyelim ki bu neydi?
+Samba exploit.py
+Tamam mı?
+Samba exploit.py
+Şimdi bu Samba exploit'un içine gireyim.
+Samba exploit.py deyip bunun içerisine gireyim.
+Ve burada gördüğüm kodları alıp yapıştırayım.
+Bu arada tabi ki bu adresi bire bir bulamadıysanız durdura basıp şuradaki adresi yazabilirsiniz arkadaşlar.
+Ama bu adres çok da karışık bir adres.
+En iyisi ben bunu kaynaklar kısmından paylaşayım sizle.
+Siz de uğraşmayın.
+Direkt bunu alıp kullanabilirsiniz.
+Şimdi kodun hepsini alıyorum.
+Şöyle aşağı doğru iniyorum iniyorum iniyorum.
+Ayrıca kodun içinde yorum satırları da var.
+Yorum satırlarında da nasıl kullanılacağı bize yazıyordur diye düşünüyorum.
+Şöyle hepsini seçtim.
+Sağa tıkladım.
+Ve kopyala diyeceğim.
+Ya da ctrl c yapabilirsiniz fark etmez.
+Sonra nano kısmına gelip bunu yapıştıracağız.
+Evet tıkladığımda bir geçti mi geçmedi mi kitlendi mi anlamadım arkadaşlar herhalde.
+O sırada bir şey oldu tekrar bir açayım.
+Control ve yapıyorum ya da sağ tıklayıp yapıştıracağım.
+Ama sağ tıklamamda bir sorun olduğunu düşünüyorum.
+Şöyle şunu bir büyüteyim.
+Şimdi tıklayabiliyorum.
+Sağa tıklayıp selection değil de clipboard diyeyim.
+Aynen yapıştırdı süper.
+Şimdi buraya kadar geldim yani kodu yapıştırdım.
+Control o enter diyorum.
+Control x ile çıkıyorum.
+Bakayım yapıştırmış mı.
+Samba exploit nokta py diyeyim.
+Yapıştırmış tamam.
+Şimdi arkadaşlar bu kodları dediğim gibi eğer şey değilseniz neden onun python'u bilmiyorsanız anlamanız zor.
+Hatta biliyorsanız da zor.
+Neden zor diyorum.
+Çünkü bunun içerisinde payloadlar var ve şey diye yazılmış.
+Şimdi şurayı bir açalım.
+Tıklayabilirsek.
+Şimdi bakın arkadaşlar buraları belki python biliyorsunuz anlarsınız.
+Ama şurada bir buffer görüyorsunuz.
+Bunun nasıl çalıştırıldığını da yazmış bize.
+MSF Venom diye bir araçla oluşturacağımızı söylemiş ki.
+MSF Venom bu eğitim içinde de kullanacağız.
+Kendi backdoor'larımızı oluştururken.
+Şu kod aslında bize karşı taraftan gelecek bağlantının yazıldığı kod tamam mı?
+Bunu ama bu işte exploit şeklinde ve bad karakterlerden arındırılmış bir şekilde yazıyor.
+Benim yine burada bulabileceğiniz python siber güvenlik için python eğitiminde.
+Bu tarz exploit'lar yazmakla ilgili de örneklerimiz var.
+Ama şu an için ben diyelim ki python'u biraz biliyorum.
+Şu koda baktığımda ne görüyorum arkadaşlar?
+Tamam mı onu anlatayım.
+Burada öncelikle kütüphaneler kullanıyor.
+Bu kütüphaneleri kullandığı için burada bizim bilgisayarımızda olmayan kütüphaneler varsa indirmemiz gerekebilir.
+Bir onu biliyorum.
+İkincisi burada işte sistem argümanları alıyor.
+Burada aldığı argüman da ip adresi arkadaşlar.
+Onu host'u zaten vereceğiz ip adresini çalıştırırken.
+Üçüncüsü bir shell kod oluştur diyor ve buraya koy diyor.
+Bu shell kod oluştururken de kendi host'umuz ve port'umuz neyse onu yazacağız.
+Ve çıkan bilgiyi buraya alıp yapıştıracağız arkadaşlar.
+Dördüncüsü de şuraya gelecek olursak da arkadaşlar başka bir şey yapmamıza gerek yok aslında.
+Sadece bir de şu var.
+Buradan çok net anlaşılıyor ki bu python2'de yazılmış.
+Biz artık python3 kullanıyoruz.
+Python2 kullanmayalı yıllar oluyor.
+Ama işte böyle arada karşımıza böyle şeyler çıkabiliyor python2 ile ilgili sürprizler çıkabiliyor arkadaşlar.
+O yüzden de bizim python2'dan python3'e de çevirmemiz gerekiyor bunu.
+Tamam mı?
+Şimdi o da kolay bir şey.
+Sadece python2'yi de bilmeniz gerekiyor.
+Python2'yi kimse artık öğrenmiyor.
+Öğrenmek zorunda değiller.
+Kim napsın yıllar önce kullanılan teknolojiyi.
+Ama işte benim gibi dinazorlar 50 yıldır bu işle uğrajanlar biliyor.
+O yüzden şimdi mesela onu da yapacağım.
+Bilmeseniz de çevirmek çok zor bir şey değil python2-3 arasında dağlar kadar fark yok ama yine de çevrilebiliyor.
+Şimdi onların hepsini göstereceğim.
+O yüzden dedim bu dersi birebir yapmanıza gerek yok diye.
+Tamam mı?
+İşte biraz daha ileri seviye bir şey yapıyoruz.
+Gerçekçi durumlarda neler çıkabiliyor karşınıza ve neden siber güvenlik uzmanı network de bilsin python da bilsin onu da bilsin bunu da bilsin her şeyi bilsin diyorlar.
+Bu yüzden bakın bir ton şeyle uğraşıyoruz.
+Şimdi mesela ben tekrar bir terminal açayım demin tıkandı mı kandı diye kapamıştık.
+Şimdi bu Samba exploit'i buraya indirdik tamam mı?
+Şimdi diyelim ki bunu çalıştırmaya çalışacağım Samba exploit diye çalıştırmaya çalışacağım.
+Şu an şey vermeme argüman vermeme gerek yok herhalde.
+Hop bana hata veriyor.
+Çünkü diyor ki işte print'i yanlış yazmışsın diyor.
+Print'i yanlış yazmışsın demesinin sebebi de.
+Python 2 ile yazılmış olması buradaki print'in.
+Şimdi nano diyorum Samba exploit diyorum hemen bir onu düzelteceğim.
+Tamam mı?
+Nasıl düzelteceğim?
+Buraya geldiğimde tek yapılması gereken print'e bir parantez açmak buraya.
+Sonuna da bir parantez kapatıp bunu bitirmek.
+Control o enter diyorum Control x diyorum.
+Sonra bir daha çalıştırıyorum.
+Daha doğrusu Control x ile çıkayım buradan.
+Python Samba exploit p'ye diyorum.
+Diyor ki bana hostu ver.
+Tamam düzeldi diyorum ya.
+10.0.2.17'i çalıştırıyorum.
+Hop bakalım ne oldu?
+Bir şeyler olmaya başladı arkadaşlar demek ki çalışacak gibi.
+Control c ile durdurayım ben bunu.
+Ama aslında daha tam olmadı.
+Neden olmadı biliyor musunuz?
+Çünkü bu kodu yine göstereyim size.
+Cat Samba exploit p'ye yapayım.
+Burada en başta bazı kütüphaneler kullanılmış.
+Bu kütüphaneler benim bilgisayarımda yüklü olabilir.
+Ama sizinkinde olmayabilir.
+Bir kere bunları kontrol etmem gerekiyordu en baştan.
+Tamam ben yazdım geçtim.
+Burada mesela SMB connection diye bir kütüphane kullanılıyor.
+Acaba bende yüklü mü bu bilmiyorum.
+Şimdi nasıl yükleniyormuş bir ona bakayım.
+Tamam mı?
+Tabii ki Python hiç bilmiyorsanız ya da programlamayla daha önce hiç uğraşmadıysanız kütüphanede ne demek bilmiyor olabilirsiniz.
+Olsun fark etmez arkadaşlar.
+How to install SMB connection library Python falan diye arattım.
+Tamam mı nasıl yükleniyor diye arattım.
+Bakın adı PYSMB'miş.
+PYSMB.
+PYSMB yüklemek için de pip install PYSMB çalıştırmak yeterli oluyormuş.
+Tamam dedim onu da çalıştırayım pip install PYSMB dedim.
+Ve enter'a bastım.
+Benim için bu kütüphaneyi de yükleyecektir hali hazırda yüklülüyor.
+Ama belki de yükle olmayacaktı.
+Tamam.
+O zaman neredeyse bitirdik buradaki şeyi.
+O zaman ne yapalım?
+Bir daha koda geri dönelim.
+Nano Samba exploit PY'ye çalıştıralım.
+Ve bunun için de arkadaşlar alt tarafta shell kodumuzu istiyordu bizden değil mi?
+Bu shell kodu yenileyelim ve kendimize göre oluşturup tekrar koyalım ve bir daha deneyelim bakalım.
+Şimdi o yüzden bunu bir yapalım.
+Zaten çalıştırılacağımız komut da bize verilmiş tamam mı?
+Bu kodu çalıştırın diye.
+Yani bunu yazan kişi sağolsun bizim için uğraşmış.
+Control-X ile bunu kapatıyorum.
+Yeni bir tab açayım burada.
+Bir root olalım.
+Şimdi burada bana verilen komutu yapıştırayım buraya.
+Tabii ki kendimize göre değiştirmemiz gerekiyor.
+Bu neydi? Karşı taraftan bize gelecek olan bağlantının kodu.
+Yine reverse netcat ile geliyor.
+Karşı taraftan bana bir bağlantı gelecek.
+Benim ip adresimde 10.0.2.15 ifconfig çalıştırıp kendi ip adresinizi bulup buraya yazmanız gerekiyor.
+Tabii ki bir zahmet hani.
+Onu atlamayın.
+Kendi ip adresinizi artık almayı biliyorsunuz diye düşünüyorum.
+Burada yazan ip adresinizi buraya girmeniz gerekiyor.
+Port 99.99 kalabilir.
+Eğer çalışmazsa sonra 55.55.4444 denilebilir.
+Format da python.
+Bakın bunu çalıştırdığımda.
+Bana zaten biraz önce gördüğünüz gibi bir kod oluşturacak.
+Bir buffer oluşturacak.
+Onu alıp zaten koyacağız oraya.
+O kodda arkadaşlar.
+Bizim için karşı tarafta, karşı sunucuda çalıştırılacak.
+Bakın bu.
+Burada yazan her şeyi en başındaki buffer yazan yerden itibaren kopyalayıp şu şekilde buraya gelip.
+Yine nano diye bunun içine yapıştırmanız gerekiyor.
+Buraya gelip.
+Tamam mı?
+Şimdilik bunları silmiyorum.
+Buraya yapıştırıyorum.
+Paste selection, paste clipboard diyorum.
+Sonra da bunların hepsini siliyorum.
+Yani üsttekileri siliyorum.
+Çünkü üsttekilerle bir işim yok benim.
+Ben alttakileri kendime özel oluşturdum zaten.
+Ve bakın kodu yavaş yavaş değiştiriyorum.
+Yani işte bunlar.
+Modül bu yüzden var.
+Bunu anlatmak için bu eğitimi çekiyoruz.
+Tamam mı?
+Bu dersi yapıyoruz.
+Modül normalde bu yüzden var.
+Bizim işimizi çok kolaylaştırmak için.
+Modüler olmayaydı.
+Bunlarda işte böyle tek tek uğraşmak zorundaydık.
+Ama şimdi modüller var.
+Rahatsız.
+Burada bu arada bir kopyalarken yanlışlık olmuş olabilir.
+Şuradan tekrar kontrol edelim.
+Ya bir yanlışlık yok gibi gözüküyor ama varsa değiştiririz.
+Şimdi ctrl o yapıyorum.
+Enter'a basıyorum.
+Ctrl x yapıyorum arkadaşlar.
+Buradan çıkıyorum.
+Tekrar bir çalıştırayım bakayım.
+Python Samba exploit bilmem ne falan diye tekrar çalıştırayım.
+Bu sefer alt tarafta başka bir hata verdi bana.
+Çünkü alt tarafta da yine python2 ile yazılmış.
+Şimdi üst taraftaki kodu da geçti.
+Yani her şey geçti.
+Üst tarafta python2 kodunda sıkıntı çıkmıştı.
+Onu değiştirmiştik falan filan.
+Bu sefer burada sıkıntı çıktı arkadaşlar.
+Bunu değiştirmemiz gerekiyor.
+Şimdi çıkan sıkıntının ne olduğunu ben çok iyi biliyorum.
+Çünkü python2'dan python3'e geçerken bu sorunu 50 kere yaşadık.
+O yüzden nasıl değiştireceğimizi biliyorum.
+Nasıl değiştireceğiz biliyor musunuz?
+Yine nano Samba exploit pya'ya giriyorum.
+En altta bana hata verdiği şeyi buluyorum.
+Buradaki buff'ı şu değişkeni.
+.dcode yazıp bir parantez koymamız şöyle yeterli olacaktır.
+Şu .dcode.
+Tamam mı?
+Ctrl o enter.
+Ctrl x yapıyorum.
+Ve son olarak yine deneyeceğim arkadaşlar.
+Yine deneyeceğim.
+Python Samba exploit 10.0.2.17 çalıştıracağım.
+Burada da çalıştı ama başarılı olamadı.
+Assertion error verdi.
+Neden biliyor musunuz?
+Zaten çalıştı şu anda bitirdik işi.
+Daha da meraklanmayın ne zamana kadar bu sürecek diye.
+Bu da şu.
+Şimdi bu bana şuradaki bizim oluşturduğumuz payload'u kullanarak.
+10.0.2.15'e yani Kali'nin şeyine ve 99 portundan bana bir bilgi yollayacak.
+99.99'dan.
+Benim bunu çalıştırmadan önce.
+Yani bu kod sonuçta gidecek Metasploitable'da bana bir bağlantı açılmasını tetikleyecek ya.
+Kendi kalim içinde o bağlantıyı bekliyor olmam lazım.
+Bunun için de Netcat çalıştırabilirsiniz arkadaşlar.
+Netcat, nc diye yazarsanız eğer çalışacaktır da şöyle yapayım.
+Nc help miydi?
+Nc trt help çalıştırırsam.
+Nc trh'miş pardon.
+Netcat'in help'ini görebilirsiniz.
+Netcat muazzam bir araçtır.
+Bağlantı yollamamıza ve bağlantı almamıza olanak tanıyan.
+Çok kolay bir araçtır.
+Çok kullanırız.
+Bir sürü argümanı vardır.
+Biz şunu kullanıyoruz arkadaşlar genelde.
+Nvlp tamam mı?
+Ne?
+IP adresi vereceğimi, DNS vermeyeceğimi, domain vermeyeceğimi söylüyorum.
+Let listen.
+İşte bana 99.99'dan bağlantı gelecek onu dinliyorum demek bu.
+P port.
+99.99 portunu vereceğim.
+Ve de verboz arkadaşlar işte.
+Bütün gelen bağlantıyı bana göster demek.
+Yani mesela 99.99 nc.
+Trnvlp 99.99 yazdığımda.
+Eğer bana bir yerden bir bağlantı gelirse.
+Kali burada o bağlantıyı yakalayacak.
+Bakın şimdi tekrar çalıştırayım biraz önceki şey.
+Exploit'u.
+Bakın bir hata vermedi.
+Buraya geldiğimde arkadaşlar hop bağlantı gelmiş.
+Bu bağlantı bana Metasploitable'dan geliyor.
+Ve şu anda mesela UnameA çalıştırırsam burada Metasploitable için de bunun çalıştığını görüyoruz.
+Arkadaşlar dediğim gibi bakın artık hekledik yine makineyi.
+Burası bir tık daha ileri seviyeydi.
+Bence buna daha hazır değilsiniz.
+Daha buna hazır olmanız için hem bu eğitimi tamamlamanız hem de işte Python eğitimini falan almış olmanız.
+Bir iki CTF çözmüş olmanız gerekiyor.
+Ama biraz da hani gerçekçi şeyleri de göstermek istedim.
+Bu sizi şey yapmak için değil demotiv etmek için değil tam tersi motive etmek için arkadaşlar.
+Bu Udemy'deki eğitimleri falan bitirdiğinizde bunları çok rahat yapabiliyor olacaksınız.
+Onu söyleyebilirim.
+Daha önce de çok yapan var yurt içinde yurt dışında bir iş bulan işte siper güvenlik uzmanı olan,
+terfi eden takım lideri olan,
+CIO olan bile bir sürü arkadaşımız var.
+O yüzden yani binlerce yani onlardan öyle üç beş tane değil yani binlerce,
+on binden fazla arkadaşımız var şu anda belki de.
+Sağda solda bütün şeyle bu eğitimi aldıktan sonra doğru düzgün iş hayatına atılan.
+O yüzden de arkadaşlar bu işin hani uzun vadeli bir şey olduğunu kabul edip bu eğitimleri yine ısrarla izleyerek,
+diğer eğitimleri alarak kendinizi daha da geliştirerek devam etmeniz gerekiyor.
+Şimdi CTRL-C ile burayı durduruyorum.
+Burayı da durduruyorum.
+Dediğim gibi bu bölüm yapamadıysanız sorun değil.
+Sizi demotive etmesin motive etsin diye yapılmış bir bölüm aslında.
+Burada duruyorum arkadaşlar bir sonraki derste görüşmek üzere.

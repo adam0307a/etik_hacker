@@ -1,0 +1,95 @@
+Evet arkadaşlar şimdi IP adresimizde web sitemiz kurulu ve BİF düzgün çalışıyor.
+Her şeyimiz çalışıyor aslında.
+Öncelikle bunu nasıl bir domain name bağlayabiliriz ona bakacağız.
+Fakat domain name bağlamak için bu yatırım yapmanıza gerek yok.
+Yani domain dediğim yıllık 10 dolar bir şey ama gidip bunu alıp buraya bağlamakla uğraşmanıza gerek yok.
+Genelde bu arada hackerlar saldırılarını böyle yapıyor.
+Peki siz ne yapabilirsiniz?
+Öncelikle domain bağlamak isterseydiniz ne yapacaktınız?
+DigitalOcean zaten bununla ilgili size bir kaynak gösteriyor.
+DigitalOcean Domain Connect to Web Server gibi bir arama yapayım.
+Muhtemelen karşıma bir şey çıkacaktır.
+Şöyle aşağı doğru ineyim.
+Bakın zaten how to connect your droplet with domain.
+Kendi web server'ınızı nasıl domain'e bağlayabilirsiniz hemen DigitalOcean içerisinde var.
+Fakat gidip bir yerden işte GoDaddy'den vs domain satın alırsanız yani alan adı satın alırsanız zaten nasıl bağlayacağınızı yazıyor orada.
+Biz bunu yapmayacağız.
+Zaten test amaçlı yapıyoruz ve size yeni bir teknolojiyi de tanıtmak istiyorum.
+O yüzden no IP dediğimiz bir şeyle çalışacağız.
+No IP nokta kom diye bir tane servis var arkadaşlar.
+No IP'ye girerseniz karşınıza çıkacaktır.
+Bu no IP bir DNS servisi.
+Size aynı bir domain servisi gibi çalışıyor.
+Genelde statik ve dinamik IP sorunlarını aşmak için kullanılıyor.
+Şimdi nedir bu sorunlar?
+Siz normal bir ev kullanıcısıysanız IP adresiniz devamlı değişir.
+Modemi resetlediğinizde veya işte internet sağlayıcınız resetlediğinde vs.
+Farklı farklı IP adresleri elde edersiniz.
+Fakat bazen özellikle bir web servisi çalıştırıyorsanız ya da o tarz işlemler yapıyorsanız mesela bir önceki trojan bölümünde olduğu gibi
+Devamlı aynı IP'ye bir bağlantı bekliyorsanız statik bir IP'niz olması gerekiyor.
+Yani sabit değişmeyecek hep sizde olacak bir IP'niz olması gerekiyor.
+Aslında no IP de bu işlemi gidermek için çıkan teknolojilerden bir tanesi.
+Normalde nasıl kullanılıyor no IP?
+Siz buraya kayıt oluyorsunuz kendi server'ınıza veya kali linux'unuza herhangi bir yere linux'un içine bunu kuruyorsunuz.
+Eğer IP'niz değişirse bu kurduğunuz no IP programı gidip buraya haber veriyor.
+Ne diyor?
+Sana diyor bu bağlantıdan sen bu bağlantıya bir şey yönlendiriyordun diyor artık bu bağlantıya yönlendir diyor.
+Yani örneğin ben freegame.com diye bir sita açtım.
+İşte insanlar bu oyunu oynuyor 2048 oyununu ama işte biraz önceki IP'yi verdim.
+Ama o IP değişecek.
+O IP'yi değişecekse sistem otomatik haber veriyor diyor ki artık bu web sitesi bu IP'de.
+Bu yüzden no IP bize statik IP'yi sağlar gibi bir hizmet veriyor.
+Peki biz bunu niye kullanacağız?
+Bizim IP'miz zaten statik hani digital ocean'dan aldık.
+O IP değişmeyecek.
+Burada bizim kullanma amacımız tamamen bir DNS'e daha doğrusu domain'e sahip olmak.
+Ne demek istediğimi göreceğim.
+Şimdi buraya kayıt olmak çok kolay arkadaşlar.
+Sign up deyip direkt kayıt olabiliyorsunuz.
+Sadece size şifre ve kullanıcı adı ve şifre soruyor.
+Benim zaten bir kaydım var.
+O yüzden login olacağım direkt.
+Burada kredi kartı vesaire vermenize gerek yok.
+Size tabi bu arada ücretli servisleri de var.
+Ücretsiz servisleri de var.
+Biz şimdilik ücretsiz servisini kullanacağız.
+Bakın açtım.
+Şimdi sıfır aktif diyor.
+Yeni bir şey oluşturacağım.
+Hostname girip yeni bir domain oluşturacağım.
+Bakın ücretsiz bir sürü seçenek var.
+Örneğin ddnsnet, işte ddnsking, bounceme.net gibi bir sürü seçenek var.
+Bunlardan herhangi birini seçebiliriz.
+Örneğin free 2048 dedim.
+Yeni bir ücretsiz oyun oynatıyormuş gibi.
+.ddns.net, add hostname diyorum.
+Bu zaten alınmış diyor.
+Daha önce biri alınmış demek ki.
+Free 2048 game dedim.
+Add diyorum.
+Evet, ekledi şu anda sanırsam.
+Şöyle açalım bakalım.
+Dinamik dns basarsanız free 2048 game.ddns.net bizim için buraya açıldı.
+Şimdi eğer ki gerçekten bu no IP'yi kendi web server'ınızda veya işte statik dinamik olaylar için kullanıyor olsaydınız.
+Şurada device configuration assistant'a girip burada kendi ayarlarınızı yapıp hatta yapalım beraber.
+Next diyelim.
+İşte nereye bağlayacaksınız?
+Kendi modeme bağlayacağım vs. size bir dosya indirtecekti.
+Şimdi biz bunu yapmayacağız.
+Sadece kendi hostname'imizde kullanacağız.
+O yüzden şu açılan yere tıklıyorum.
+Bana bir tane otomatik IP vermiş.
+Bunu siliyorum.
+Bu verilen IP yerine kendi web sitemin IP'sini gireceğim.
+Neydi web sitemin IP'si 167 99 41 53.
+Buraya onu yapıştırıyorum ve update hostname diyorum.
+Bu kadar şimdi arkadaşlar.
+Bu arada bunun efekte sürmesi bir saati falan bulabiliyor.
+Normalde şu anda biri girip free 2048 game nokta ddns nokta net'e girerse benim biraz önceki web siteme ulaşması gerekiyor.
+Hemen aktif olmayabiliyor dediğim gibi biraz zaman geçebilir.
+Denemekte zarar yok.
+2048 game nokta ddns nokta net diyorum.
+Şu anda bağlanma da herhalde daha aktif olmamış.
+Bunu muhtemelen bir saat sonra denerseniz bağlanacağını görürsünüz.
+Eğer bir kendi ip'inizde ve no ip kuruluğunda bir sorun yoksa ben bekleyeceğim.
+Tekrar size çalıştığını gösterdikten sonra diğer işlemlere ve denemelerimize devam edebiliriz.

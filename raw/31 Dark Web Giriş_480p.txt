@@ -1,0 +1,5 @@
+Arkadaşlar merhaba. Bu bölümde daha önceden belki duymuş olabileceğiniz Dark Web'i işleyeceğiz.
+En çok merak edilen, en çok sorulan konulardan biri bu.
+O sebeple hazır VPN DNS'i görmüşken Tor Browser nedir? Dark Web nedir? Bunları nasıl girilir, nasıl kullanılır?
+Biraz bunların üstünde konuşacağız. Dark Web'de biraz gezineceğiz ve siber güvenlik alanından ne diye Dark Web'e girelim?
+Bu ne işimize yarayabilir? Biraz da bundan bahsedeceğiz. Eğer şimdi hazırsanız hemen başlayalım.

@@ -1,0 +1,1 @@
+Arkadaşlar merhaba. Bu bölümümüzde VPN nedir, DNS nedir? Bunları Linux'ümüz içerisinde nasıl kullanabiliriz? Kendi anonimliğimizi sağlayabilir miyiz? Sağlayabiliyorsak neler yapabiliyoruz? Bütün bunların üstünden konuşacağız. Hem Linux'te biraz pratik yapmış olacağız. Elimiz alışacak hem de yeni şeyler öğreneceğiz. Heyecanlı bir bölüm. Eğer hazırsanız hemen başlayalım.

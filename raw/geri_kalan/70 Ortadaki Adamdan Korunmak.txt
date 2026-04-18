@@ -1,0 +1,34 @@
+Arkadaşlar son olarak bu bölümden çıkarımlarımızdan da bahsetmekte fayda var.
+Özellikle kişisel olarak hani kendimizi bu tarz saldırılardan nasıl koruyabiliriz.
+Bir kere biraz önce gördük.
+Hani HTTP bir site görüyorsak çok güvenli değil.
+HTTPS siteleri kullandığımızdan emin olmamız gerekiyor.
+Özellikle biraz daha hani kişisel siteler, biraz daha böyle amatör sitelerin hepsi
+HTTP kullanmaya devam ediyor.
+O yüzden HTTP bir yerdeyseniz bilgileriniz güvende değil. Bunu biliyoruz artık.
+İkincisi, HTTPS olduğundan emin olduğunuz bir site HTTP'ye düştüyse hemen kullanmayı bırakmanız gerekiyor.
+Gizli bir şeyinizi kesinlikle girmemeniz gerekiyor.
+O sırada internetinizi kopartıp başka bir yerden internete girmek sizin sorunuzu çözecektir.
+Aynı şekilde eğer bir şüpheniz varsa, hani bu işte bir şekilde A'da bana bir saldırı var,
+ortadaki adamım vs. ortadaki adam saldırısı var diye düşünüyorsanız,
+yine Windows'ta gösterdiğimiz gibi hani komut istemcisinden ARP-A çalıştırdığınızda çıkan şeyleri görüp ona göre bakabilirsiniz.
+Eğer ki işte mesela burada 10.0.2.1 ya da 192.168.1 gibi modem adresinizin, gateway adresinizin,
+Mac adresiyle başka bir Mac adrese aynı ise, şu an olduğu gibi, başka IP'deki bir Mac adrese aynı ise,
+demek ki siz burada ortadaki adam saldırısı altındasınız. Yine hemen o internetten çıkmanız gerekiyor.
+Oldu da hiçbir şekilde güvenemediniz ve o interneti kullanmak zorundasınız.
+VPN kullanabilirsiniz arkadaşlar. İlla Kali'deki VPN'den bahsetmiyorum.
+Normal Windows'ta herhangi bir VPN'i indirip kullanabilirsiniz.
+Çünkü VPN kullandığınızda, web sitese, HTTP bile olsa başka bir şey bile olsa,
+o istekler VPN servisi üzerinden gideceği için yine şifrelenecektir.
+Ve karşı taraf o siteye girdiğinizi bilse de yine içeriklerini göremeyecektir.
+O yüzden de böyle hani girdiğiniz mesela bir restorandasınız, kafedesiniz, oranın ağına bağlandınız.
+Ve oranın ağına bağlandığınızda bir sıkıntı olduğunu fark ettiniz.
+Ne bileyim işte HTTP göründü, bir şey göründü falan. Mutlaka bir VPN'i çalıştırın.
+Telefondan da çalıştırabilirsiniz. Telefonla bağlandıysanız buradan da,
+bilgisayardan da çalıştırabilirsiniz. Hepsinde artık VPN uygulamaları var.
+Bir tane ücretsiz bile olsa indirin onu kullanın arkadaşlar.
+Böylelikle şifrelerinizin çalınmasını engellersiniz.
+Tabii ki olabildiğince yine bu kamuya açık ağlardan uzak durmak,
+kendi hotspotunuzu, kendi telefonunuzun internetini kullanmak,
+en doğrusu olacaktır bu tarz riskleri sıfıra indirmek için.
+Süper. Şimdi burada duralım. Hemen bir sonraki dersle devam edelim.

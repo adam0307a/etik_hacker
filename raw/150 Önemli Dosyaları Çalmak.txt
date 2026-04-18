@@ -1,0 +1,113 @@
+Evet arkadaşlar şimdi sistemimizi güvenli bir şekilde başka bir prosese göç ettirdikten sonra
+muhtemelen birini hackledikten sonra yapacağımız işlem dosyaları gezinmektir.
+Dosyalar içinde istediğimiz bilgileri bulup
+download edip
+kendimize saklamaktır.
+O yüzden ilk olarak siz info çalıştırmak çok mantıklı olur.
+Neden?
+Çünkü işte Windows mu Linux mu neyi hackledik onu
+görmek ve ona göre işlem yapmak en doğrusu.
+PVD yaparsak PWD yaparsak şu an nerede olduğumuzu görürüz.
+System32'nin içindeymişiz.
+LS dersek tabi ki
+bu bize System32 klasörünün içindeki
+dosyaları
+getirecektir.
+Büyük ihtimalle
+Bunlar bir işimize yaramayacak. Bunlar her Windows'ta olan
+işte sistem dosyaları bir sürü dosya var gördüğünüz gibi
+biraz da uzun bir liste
+getirmiş olduk.
+LS yazarak.
+Fakat
+biz birinden bir dosya bir şey çalmaya çalışıyorsak
+şu anda çok da bizim için faydalı dosyalar değildir bunlar.
+Windows'ta ne var?
+Biliyoruz ki
+User klasörü var.
+Onun içinde Downloads var, Documents var, Desktop var falan filan.
+O yüzden oraya doğru gitmeye çalışalım.
+Ne yapıyoruz? CD nokta nokta diyoruz.
+Bir geri gittik.
+Tekrar CD nokta nokta dersem C klasörüne geleceğim.
+Ve LS diyeyim.
+C'nin içinde
+neler var bakayım. Users var. Çok güzel kullanıcılara girdim.
+LS dedim.
+Kullanıcılarımı
+göreyim burada.
+All users var.
+EA user var. Default var.
+Şu IE user'a bir bakayım.
+LS diyeyim. Ne varmış IE user'ın içinde göreyim.
+Şu anda ulaştım aslında verilerine.
+Documents'a girelim bakalım.
+Downloads'a girelim. Bir şey var mı?
+Downloads'a girersek gördüğünüz gibi
+bizim
+daha önce koyduğumuz işte Payload, Exe'ler vs. her şey
+mevcut.
+Aslında şu anda istesem ben buraya Upload, Backdoor nokta Exe diyerek
+yeni bir
+Backdoor yükleyebilirim. Yeni bir dosya
+koyabilirim adamın bilgisayarına.
+Upload yapmama gerek yok.
+Şu ana kadar zaten eğer
+hacklediysem
+hacklemişimdir.
+O yüzden
+Download'a odaklanalım. Yani bilgileri çalmaya
+odaklanalım.
+İstiyorsanız gelin.
+Hedef bilgisayara gidelim.
+Bir tane örnek dosya
+yaratalım ve bunu nasıl
+çalabiliriz görelim.
+Örneğin Downloads'u açıyorum.
+İçinde bulunduğumuz klasörü.
+Bir tane text documentu yaratayım.
+Diyeyim ki işte benim My Secret Passwords.
+Burada kendimce bir dosya oluşturdum.
+Güya işte kendi
+şifrelerini sakladığı bir tane
+text dosyası bulmuşum gibi.
+İçine koyayım 1, 2, 3, 4, 5 vs diye.
+Bu şu an size çok hayali gelebilir.
+Ama hacklediğimiz
+bilgisayar bir web server olsaydı gerçekten şifrelerin saklandığı, kredi kartların saklandığı
+dosyalar olacaktı ve biz de onları çalabilecektik.
+Şimdi LS yaptım.
+My Secret Passwords'u gördüm.
+Cat diyerek direk içeriğini
+alabiliyorum arkadaşlar.
+Şu şekilde tam bütün dosyayı yazmamız lazım.
+Cat ne yapıyordu?
+İçeriği buraya yazdırıyordu.
+İçeriğini gördüm şu anda şifrelerin falan.
+Tabii ki
+istersem ya çok uzun bir dosya ise download da edebilirim.
+Yine aynı şekilde
+download yazdıktan sonra dosyanın tamamının adını yazmamız
+yeterli.
+Direk alıp bizim root klasörümüze
+bu dosyayı
+indiriyor.
+Buradan gelip
+açıp
+şu şekilde
+files'dan
+indirdiğimiz dosyaları
+burada görebiliriz. İşte burada gördüğünüz gibi
+dosyayı
+indirmiş.
+Bu dosyayı açarak
+işlemlerimizi yapabiliriz. Ben şimdi sileceğim.
+Gördüğünüz gibi arkadaşlar, hackledikten sonra ilk
+migration'ımı yaptım. Şimdi de dosyaları gezdim, gördüm.
+İşimi bitirdikten sonra
+artık
+burada durabilirim.
+Hat'li diğer
+opsyonlarım nedir ona bakabilirim.
+Yeni komutlar çalıştırabilirim.
+Bunu da bir sonraki derste yapalım.

@@ -1,0 +1,11 @@
+Arkadaşlar merhaba. Şimdi bu bölümde sosyal mühendislik, social engineering dediğimiz kavramı biraz konuşacağız.
+Bir önceki bölümde yaptığımız gibi aslında backdoor'ları da burada kullanacağız.
+Ama bir kullanıcıya bu backdoor'u trojan hali nasıl getirebiliriz, işte nasıl görsel gibi gösterebiliriz.
+Nasıl kullanıcılar hakkında bilgi toplamalıyız, biraz bunun üstünden geçeceğiz.
+Bu bölümde kullandığımız Malt Ego gibi araçlar olacak.
+Bu araçlar aslında tamamen gerçekten araç. Hani onlara çok bağlı kalmanıza gerek yok.
+Sosyal mühendisliği özellikle. Ne olduğunu, hani kullanıcılar hakkında nasıl bilgi toplayabileceğinizi, nasıl notlar alabileceğinizi kendiniz kafanızda otursanız yeterli olacaktır.
+Malt Ego dediğimiz harici kullanmayı öğreneceğiz ama onun yerine açıp not defterine elinizle not bile alsanız aynı görevi görecektir.
+Araçlara takılmıyoruz, kavrama öğreniyoruz burada ve bu kavramla beraber bir önceki bölümlerde yaptığımız backdoor'ı nasıl işte daha trojan bir hale daha kullanıcının inanabileceği bir hale çevirebiliriz.
+Onu göreceğiz ve tabii ki işte akarlar bunları nasıl yapıyor kendimizi nasıl koruruz, bunlar üstünde de konuşacağız.
+Eğer hazırsanız hemen başlayalım.

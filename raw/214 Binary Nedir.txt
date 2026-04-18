@@ -1,0 +1,95 @@
+Arkadaşlar şimdi IP adreslerini detayla incelememiz, detayıyla öğrenmemiz gerekiyor.
+En önemli konumuz şu anda bu.
+Şimdi IP adreslerini daha önce gördük.
+İşte 192.168.10.0.2 gibi farklı farklı IP adreslerimiz olabiliyor.
+Kalinix'te sizin bunu yapmanıza gerek yok.
+Eğer kaliniz kapalıysa sırf bunun için hiç açmanıza gerek yok arkadaşlar.
+Kalinix'te daha önce bunu görmüştük.
+Ne yapmıştık? Terminali bizi açtığımızda, yani oldukça fazla görmüştük hatta.
+Şurada bir bug oluştu.
+Tekrar çift tıklayalım üstüne.
+Kalinix'te Terminali açıp ifconfig çalıştırdığımızda arkadaşlar IP adresimizi alabilmiştik.
+Hatta IP adreslerinin farklılığını da konuşmuştuk.
+Bir public IP adresimizin olduğundan bahsetmiştik.
+Bir de private yani A için de kullandığımız lokal IP adreslerinden bahsetmiştik arkadaşlar.
+Şimdi tekrar bir bunun üstünden tekrar tekrar geçmeye gerek yok.
+Hani zaten public IP işte Google'a girip bulmayı biliyorsunuz.
+Burada private IP, özel IP, lokal IP buradan bakıp bulmayı biliyorsunuz.
+Biz daha fazla detaya gireceğiz şimdi.
+Evet Terminalim de sonunda açıldı.
+Şurada ifconfig yazıyorum arkadaşlar ve burada gördüğünüz gibi bir IP adresi çıkıyor.
+Bundan bahsetmiştik fakat diğer taraflarına çok fazla girmedik.
+Ne gibi diğer tarafları mesela burada bir netmask var.
+Bunun ne olduğundan konuşmadık.
+Efendim iNet 6'ı var.
+Bu da IP adresi aslında.
+Bundan da konuşmadık.
+Biz neden konuştuk?
+Buradaki iNet'ten konuştuk ve aynı zamanda ether'den yani MAC adresimizden konuştuk.
+MAC adresiyle ilgili tekrar detaylara girmeyeceğim.
+Hani burada ARP spoofinginden tutun.
+ARP işte sorgularının vesaire nasıl yapıldığını IP ile MAC'in nasıl eşleştirildiğini vesaire konuştuk.
+Özellikle ortadaki adam bölümünde.
+Fakat bunun layer 2'de olduğunu bilmiyordunuz belki onu öğrendiniz.
+Layer 3'de IP'lerin olduğunu konuştuk.
+Şimdi layer 3'deki IP'lerin çok daha fazla detayına gireceğiz.
+Ve buradaki bütün network termilerine daha fazlasıyla ziyadesiyle hakim olacağınızın garantisini vereceğiz.
+Şimdi buradaki IP adresimizi gördük.
+Ve genelde net networklerde virtualbox için oluşturduğumuz networklerde 10 ile başlayan bir IP olduğunu.
+Genelde de bir routerdan veya kendi modemimizden vesaire bir IP adresi aldığımızda 192 ile başlayan bir IP adresi olduğundan bahsetmiyoruz.
+Şimdi bu IP adreslerinin 192'nin 10'un farkını da göreceğiz.
+Netmaski de göreceğiz.
+IP adresleri nasıl oluşuyor ve bit olarak nasıl saklanıyor onu da göreceğiz.
+Onun için aslında IP adreslerinin 8 bitten oluşan bir gösterme sahip olduğunu bilmemiz gerekiyor.
+Fakat 8 bit nedir ve şu şekilde binary yani 1 ve 0'larla gösterilen bir gösterim ne anlama gelmektedir?
+Buradaki 1100 yazan şey nasıl olur da 192 olarak karşımıza çıkmaktadır bunları öğrenmemiz gerekiyor.
+Ve bunun için biraz geriye sarmamız gerekiyor.
+Buraya gelmeden şöyle geri gidiyorum.
+Bazı önemli konseptleri anlamamız gerekiyor.
+Bu önemli konseptler şunlar arkadaşlar.
+Aslında bilgisayarlarımız bitlerle çalışıyor.
+Bu bitler 1 ve 0 değerlerini alabiliyor.
+Bunu zaten belki duymuşsunuzdur.
+Fakat çok fazla üstünde düşünmediğiniz şey programlama dillerinin buraya nasıl çevrildiği olabilir.
+Programlama dilleri yani high level language dediğimiz işte Java, Python, Swift, Kotlin aklınıza gelebilecek programlama dilleri arkadaşlar.
+High level language yani üst seviye dil olarak geçiyor.
+Bu gerçekten insanların okuyabildiği anlayabildiği yazabildiği programlama dilleri.
+Fakat bu program bilgisayarda çalışırken assembly dediğimiz bir ara forma dönüştürülüyor gibi düşünebilirsiniz.
+Özellikle Xe dosyalarında veya aslında bu direkt mobil uygulamalar içinde geçerli.
+IOS'de bir uygulama yazıyorsanız sonuçta iPhone cihazı da bir bilgisayar ve orada da bir assembly koduna dönüştürebiliyoruz bunu.
+Ve sonrasında bu assembly kodu da machine language yani makinenin bunu algılayacağı şekilde 1 ve sıfırlara dönüştürülüyor arkadaşlar.
+Biz tabii ki bunları görmüyoruz.
+Arka planda oluyor fakat görmek mümkün hatta ve hatta mobil etiket uygulaması şeklinde bir eğitimim var ve orada bunu çok daha detaylı tersine mühendislik şeklinde görebiliyoruz.
+Burada ama kısaca bahsetmek gerekirse şu mesela Java kodu A eşittir B artı C çok basit B ve C'yi topla A'ya eşitlediyoruz.
+Halbuki o assembly de şu şekilde yazılıyor.
+R2, R3 ve R4'ü topla R2 denilen bir registre yaz halbuki binary'de de bu şekilde gözüküyor arkadaşlar.
+1 sıfır sıfır sıfır sıfır sıfır sıfır gibi hani şu şekilde program yazamayacağımızı anlamışsınızdır.
+Yani hiçbir insan bununla uğraşmaz.
+Fakat bu şekilde assembly kodlarıyla daha önce tabii ki bu programlama dilleri gelişmeden yazılıyordu.
+Hani gerçekten insanlar programları o zaman bu şekilde yazıyordu ama tabii ki o zamanki programların kalitesini düşünürseniz ne kadar zor olduğunu anlarsınız.
+Şimdi ise çok daha anlaşılabilir bir dille bunu yazıyoruz diyebiliriz.
+Burada önemli olan binary kısmı 1 ve sıfır kısmı zaten buna odaklanmak istiyorduk.
+Şimdi binary'ye yani 1 ve sıfıra ikilik sisteme geçmeden önce öncelikle onluk sistemi günlük hayatımızda kullandığımız sayı sistemini anlamamız gerekiyor.
+Neden bunu anlayacağız arkadaşlar.
+Çünkü aslında ikilik sistemde binary dediğimiz veya hexadecimal dediğimiz 16'lık sistemde günlük hayatta kullandığımız onluk sistemle aynı şekilde çalışıyor.
+Ne demek istiyorum.
+Bu tarz bir uygulamayı yaptıysanız artık lisede mi ne zaman yaptırılıyorsa bu hatırlıyorsunuzdur mesela 215'i nasıl yazabiliriz arkadaşlar.
+5 yani 1'ler basama çarpı 10 üzeri sıfır o neden çünkü ondalık sayılarla çalışıyoruz.
+Artı 1 ondalık sayıdaki onlar basama çarpı 10 üzeri 1 artı 2 çarpı yüzler basama 10 üzeri 2 arkadaşlar hani bunu bu şekilde verebiliyoruz.
+Aynı şekilde 514 5 çarpı 10 üzeri 2 artı 1 çarpı 10 üzeri 1 4'ü de 4 çarpı 10 üzeri sıfır şeklinde gösterebiliyoruz ve bunları toplarsak gerçekten de 514 ediyor.
+Tabii ki bu çok ortada hani niye anlatıyorsun kardeşim matematik dersine çevirdin diyebilirsiniz.
+Halbuki binary'de yani ikilik sistemde sadece iki tane rakamımız var sıfır ve bir tamam mı burada nasıl 9 10 rakamız var sıfır 1 2 3 4 5 6 7 8 9 ikilik sistemde de iki rakamız var sıfır ve bir.
+Ama birebir aynı şeyi burada da yapabiliriz yani sıfır 1 2 3 4 5 6 7 şeklinde düşünürseniz burası 200 0 200 1 200 2 200 3 200 4 200 5 ve 200 6 olarak adlandırılabilir.
+Yani 1 çarpı 2 üzeri 6 1 çarpı 2 üzeri 5 sıfır çarpı 2 üzeri 4 bu şekilde toplarsanız arkadaşlar mesela 109 rakamının 1101 101 şeklinde yazılabildiğini görürsünüz.
+Burada 1 2 3 4 5 6 7 rakam olduğu için 7 bitlik bir veriden bahsediyoruz ve bu veri seti içerisinde eğer 10'luk sayıya çevirmek istediğimiz bir durum olursa.
+Aynen bu şekilde çevirip 109 sayısını elde edebiliyoruz.
+Aynısı hexade simul içinde geçerli yani 16'lık sayı sistemi içinde geçerli.
+Burada da arkadaşlar 16 tane rakamımız mevcut aynı sıfır bir dokuz hepsi var 10 tane bir de 5 tane harf var arkadaşlar o da 10 11 12 13 14 ve 15'i bize veriyor.
+Bunu aslında bize gösteriyor ve buraya gelecek olursak örneğin a4 f6 şeklinde yazılan bir heksade simulu yine aynı mantıkla 6 çarpı 16 üzeri 0 16 üzeri 1 işte 4 çarpı 16 üzeri 2 a da 10'u 10 çarpı 16 üzeri 3 gibi toplarsak.
+42 230'u a4 f6 şeklinde yazmamız aynı buradaki 109 u 11 01 01 şeklinde yazmamızla eş değer.
+Şimdi bunları anladıysanız artık ip adresi anlayabilirsiniz.
+IP adresi aslında 4 byte'dan yani 8 bit'ten 8 bit 1 byte'a eşit 8 bit'ten 4 kere oluşan bir gösterime sahip.
+Örneğin 168 01 11 0000 1010 1100 gibi yazılıyor.
+Eğer ki biraz önce gösterdiğim metodu kullanarak 200'e 0 çarpı 0 200 üzeri 1 çarpı 0 gibi bunları toplarsanız arkadaşlar 168'i bulursunuz aynı şekilde bunu toplarsanız 192'yi bulursunuz.
+Bu gösterim aslında buna belalet süper buraya kadar geldiyseniz burada duralım daha da burada aklınızı kurcalamayalım.
+Bir sonraki da ise yine ip adresi üzerine dönüp buradaki işlemleri detayıyla inceleyelim.

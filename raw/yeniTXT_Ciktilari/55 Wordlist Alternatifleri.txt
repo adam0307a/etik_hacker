@@ -1,0 +1,98 @@
+Evet arkadaşlar bende işlem tamamlandı hatta başlarında tamamlandı çünkü başlarına denk geldi sonuna kadar da beklemek durumunda kalabilirdim.
+xxxyy123 olan parola mı buldum. Şimdi olur da 10 dakika beklediniz tamamlandı veya işte kaç dakika ise artık kendi oluşturduğunuz word list ve parolanız neyse ona göre beklediniz tamamlandı ve bulamadınız.
+Ve eminsiniz yani hani sonuçta parolayı siz belirlediniz test yapıyorsunuz ve parolada word list'in içerisinde var o zaman arkadaşlar handshake dosyanızla ilgili bir sıkıntı olabilir.
+Yapmanız gereken şey işte handshake'i nereye kaydettiyseniz onu bulup silmek sildikten sonra tekrar bizim yaptığımız gibi ilk başta yaptığımız gibi şu şeyi aerodump ng'yi kendi mac adresinize karşı tekrar çalıştırmak ve bir daha handshake'in yakalandığından emin olmak.
+Bazen dediğim gibi tam olarak o handshake dosyaları yakalanamayabiliyor. Birine de-auth yapıp düşürüp tekrar sokup yakalandığından emin olmanız gerekiyor. Eğer bir defa yaptığınızda olmazsa mutlaka bir silin ondan sonra tekrar yapın bu sefer olacaktır.
+Eğer parolanın olduğundan eminseniz yani bu süreçte bir sıkıntı yok. Eğer bulamıyorsa yani parolanın olduğundan eminseniz içeride ve buralamıyorsa handshake dosyasında problem vardır.
+Silip tekrar yakalamanız gerekecektir. Bir önceki dersi de bir daha izleyebilirsiniz. Ama esas soru şu ya xxx yy 123 olduğunu zaten biliyorduk biz ve ona göre seçtik.
+Ya bilmeseydik ne yapacaktık? Crunch'da tek tek deneyecek miydik? Sadece xyy'yi 123'ü koyarak bile 10 dakika bekledik. Belki de işte abc olacak belki başka şeyler olacak. Ne yapmamız gerekiyor?
+Birincisi eğer gerçekten karşı tarafta yani kırmaya çalıştığınız parola da geçen harflerden eminseniz dediğim gibi hani biraz önce örnek vermiştik işte atıl restoran atl bunların geçeceğinden eminseniz crunch'ı ona göre çalıştırabilirsiniz.
+Ama ne kadar fazla tutarsınız crunch'ı o kadar yer kaplayacaktır. Bir de üstüne o kadar bekleyeceksiniz. Bunun için bir kere gerçekten handshake'den eminseniz hazır araçları kullanabilirsiniz.
+Yani mesela bütün işlemi kendimiz burada yapıyoruz ve saatlerce günlerce bekliyoruz. Mesela bu hizmeti satanlar var. İnternette cloud üstünden bluetooth üstünden yapıyorlar ve çok daha hızlı yapıyorlar GPU kullanıldığı için.
+Örneğin şöyle bir şey göstereyim bir örnek göstereyim ben size google.com'a gideyim. Yani bunu denemenize gerek yok sadece genel kültür olarak gösteriyorum.
+GPU hash diye GPU hash cracking diye aratırsanız eğer şu şekilde karşımıza GPU hash nokta mi diye bir site olacaktı aynen. Mesela adam online wpa kırıcısı yapmış tamam mı?
+Beta da çalıştırıyor. Ne yapıyorsunuz? İşte wpa şifresi kıracağım buraya işte yeni bir task ekliyorsunuz. Sizden şey istiyor hani ne tarz bir şey kıracağını istiyor işte wpa 2 kıracağım kardeşim handshake'i vereceğim diyorsunuz.
+İşte issid ve bsid istiyor sizden yine adını ve mac adresini yazmanızı istiyor ve cap dosyasını buraya atmanızı istiyor bunu attıktan sonra kendi kırıyor sizin için size cevabı veriyor.
+Hani çok basit bir site şu anda ücretsiz de deneyebiliyorsunuz bunu ama sizin işte ileride bunu büyük ihtimalle ücretli yapacaklar ve çok daha hızlı çalıştırması için işte ücret isteyecekler vesaire.
+Ama sonuçta bu adam da parolayı bilmiyor yani bir şeyle deneyip buluyor. Neyle deniyor? İşte hazır word listlerle deniyor illa crunch ile deneyecek diye bir şey yok.
+Hazır word listler var. Dünyada en çok kullanılan parolaları derleyip mesela word listler oluşturabiliyorlar hatta kalin hüküsün içerisinde de var bunlardan.
+Hemen onları göstereyim. File sistemimi açıyorum. Buradan ya bilgisayarımdan ya da direkt file sistemi seçerek usr klasörünü bulmanız gerekiyor.
+User buna giriyoruz. Altında share diye bir klasör var. Share klasörün içerisinde de en altlarda word list diye bir klasör olması gerekiyor.
+Bakın şurada ilerleyen bölümlerde parola kırma ile ilgili apayrı bir encryption bölümü yapacağız. Hashcat vesaire denilen araçları kullanacağız.
+Orada tekrar buralara değineceğiz. Ama şu anda bilmenizde fayda var. Mesela bakın bunun içinde fasttrack.txt diye bir dosya var.
+Bunun içinde en çok kullanılan 100-200 tane çok az bir şey bu rakamda. 100-200 tane parola var.
+Yazmışlar password. Böyle yapınca millet güvende olacağını sanıyor. Halbuki en çok kullanılan parolalardan bir tanesi yok.
+Welcome 123, network, test test, bilmem ne, password, password 2. Bunların en çok bilinenlerini almışlar.
+Mesela bunu koyup deneyebilirim. Word list olarak veya işte rak.utxt diye bir dosya var bunun içerisinde. Zipli gözüküyor şu anda.
+Tıklayıp zipten çıkartmaya çalışabiliriz. Şöyle çıkartalım bakalım burada gözükecek mi aynen.
+Bakın çok büyük bir dosya. 133 megabyte. Bunu alıp direkt buraya atabilirim. Ve rak.utxt kullanarak işlemlerimi yapabilirim.
+Rak.utxt içerisinde bir ton parolayı barındıran bir dosya. Çift tıklarsam şimdi açılacak mı bilmiyorum. Çok büyük çünkü.
+O sebeple açılmayabilir. Leafpad ile açmaya çalışayım ama cat ile açarız en kötü.
+Ya içinde bir ton hazır parola var. Mesela buna karşı da deneyebilirim. Yine crunch ile oluşturmaktan daha mantıklı.
+Çünkü orada çok garip grup şeyler çıkıyor karşımıza. Ama bakın burada işte açıldı şu anda rak.utxt. Bir ton hani Batman'inden bilmem neye ne kadar bir ton parola var.
+En çok insanların kullandığı parola bunlar. Bunlara göre de deneyebilirsiniz. Tabii ki yapmanız gereken şey ne olacaktır.
+Şimdi rak.utxt çok büyük daha küçük bir dosyayla yapayım. Mesela fast rake txt. Ne bileyim bu 2 kilobaytlık.
+Bunu kopyalayabilirim ve biraz önce işte şeyleri nereye koyduysam handshake'i nereye koyduysam routun altına koymuştum herhalde. Sizde her nereye koyduysanız.
+Onun yanına bunu yapıştırabilirim. Artık işte test wordlist yerine handshake kepimi fast rake nokta txt'ye göre çalıştırabilirim.
+Yani ne demek istiyorum şu an ben bunu buraya kopyaladığım için şöyle şunu da aşağıya indireyim karışmasın burası şöyle büyüteyim.
+El est dediğimde hem handshake file'ı mı görebiliyorum hem de fast rake txt'i mi görebiliyorum. Yani aircrack'i nasıl çalıştırmıştım ben.
+Aircrack ng handshake file wordlist olarak da test wordlist'i vermiştim. İstediğimi verebilirim buraya yani fast rake nokta txt'yi verebilirim mesela.
+Ona göre çalışacaktır. Bakın 140 tane parola varmış içinde. İçinde de bizimki yokmuş çok hızlı bir şekilde denedi ve buldu.
+Eğer olsaydı bizimki bulacaktı. Yani buraya kendiniz başka bir şey de oluşturup onu da verebilirsiniz.
+Ama rake txt'de işte 130 megabyte içinde milyonlarca password var. Çok daha uzun sürecekti bu işlem.
+Ama belki de onların içinden çıkacaktı. Tabii bunlar güzel şeyler ve gerçekten bu ctf dediğimiz işte hackerların capture the flag bayrak yakalama yarışları oluyor.
+Bundan da bahsedeceğiz eğitim içerisinde örneklerini yapacağız beraber.
+Buralarda bu rake txt'dir fast rake txt'dir bunlar bol bol kullanılır. Yani özellikle bir sınava bir yarışmaya giriyorsanız zaten crunch vs kullanmazsınız.
+O biraz daha genel kültür olarak size verdiğim bir örnek olacaktır diye düşünüyorum. Bir de tabii ki arkadaşlarımızdan şu soru gelebiliyor.
+Ya çok güzel şeyler gösteriyorsun ama ben Türkçe word list nereden bulurum? Çünkü işte Türkler gidip de oraya yabancı kelimeyle şey koymayabilir.
+İşte parola yaz, password yazmaz adam parola 1-2-3 yazar. Onu nereden bulabilirim? Onu da internette güzel bir kaynak buldum arkadaşlar.
+Onu da paylaşayım. Kendi github'un içerisine koydum. Sizin de bu linki paylaşacağım birazdan. Yani bu dersin kaynaklar bölümünde bulabilirsiniz.
+Sizin şu an yaptığım gibi böyle gitmenize gerek yok. İnternette bulup forkladığım bir şey şu şekilde araştırayım bakayım.
+Bakayım bakayım word list diye çıkacaktır karşıma. Türkçe word list. Şimdi github.com atılsamancıoğlu Türkçe tre word list.
+Tabii ki işte İngilizce karakterler kullanarak. Utku Şen diye bir arkadaşımız gayet güzel bir word list çalışması yapmış.
+Ben de ondan alıp kendi githubuma koydum. Hemen kendisine de kredisini vereyim. Ne yapmış arkadaşımız?
+En çok paroları, Türkçe kullanılan parolaları bulmuş ve onunla birlikte bir word list tasarlamış.
+Mesela bunu indirip bunu da kullanabiliriz. Bu tarz parola kırmaya çalıştığımızda. Ve içinde binlerce işte kaç megabyte bu?
+Herhalde 50-60 megabyte bir şey olması lazım. Devamında güncelliyor. Binlerce yüz binlerce parola var.
+En çok kullanılan Türkçe parolalar. Ben olsam burada kendi parolarım burada var mı diye kontrol etmeye de çalışırım. Varsa değiştiririm.
+Nasıl yapacağız? Şimdi bir kere size verdiğim linke girmeniz gerekiyor. İki yolu var. Birincisi direkt kod kısmına basıp buradan download edebiliyorsunuz hepsini.
+İkincisi kod kısmına bastığınızda size şöyle bir URL veriyor. Onu kopyalayabilirsiniz.
+GitHub bizim hani yazdığımız kodları paylaştığımız bir sistem. Aynı zamanda versiyon kontrolü yapmamıza olanak tanıyor.
+Yazılımda bol bol kullanırız. O yüzden git komutları aynı zamanda kalenin içerisinde de çalışıyor. Direkt git yazarsanız mesela kullanım kılavuzu karşınıza çıkacaktır.
+Git klon yazıp biraz önce kopyaladığınız şeyi buraya yapıştırabilirsiniz. Aslında adres bu. Yani videoyu durdurup buradan da yazabilirsiniz.
+Gizli
+Git klon dediğinizde bunu klonluyor. Bilgisayarınıza indiriyor yani bastığınızda indirmeye başlıyor. Tabii ki hani yüzlerce megabayt şey indiği için biraz uzun sürebilir.
+Ama internet hızınıza bağlı olarak internetten bunları indirecektir. Eğer ki internetiniz kesildiyse hani monitör moda falan aldık şu an ben net network ile bağlı olduğum için herhalde çalışıyor.
+Tekrar bir işte menaj moda geçip tekrar bağlanıp işte service network menjir restart bilmem ne onları çalıştırmak zorunda kalabilirsiniz.
+Biraz uzun sürecektir bunun indirilmesi bunu indirdikten sonra hani sadece bu işte WPA kırmak için değil bundan sonra ilerleyen bölümlerde devamlı parıla kırmakla ilgili bir şeyler karşımıza çıkacak.
+Burada da kullanabilirsiniz. Mis gibi Türkçe kaynak yapmış adam. Türkçe parolaları en çok kullanılan Türkçe parolaları buraya koymuş.
+Bununla ilgili şimdi hemen bir insin biraz bekleyelim. Ondan sonra mesela aynısını burada da deneyelim. Çok büyük olduğu için muhtemelen beklemeyiz o kadar ama en azından nasıl yapılıyor onu görmüş oluruz git komutunu da görmüş olduk böylece.
+Bu arada çoğu da indi yüzde 90'ı şu anda indi o yüzden hızlıca yapacağız. Videoyu durdurup tekrar başlatmama gerek kalmadı.
+Bu arada bakın ben hep aynı klasör içerisinde yaptım bunları yani şu anda cap dosyalarım da bunun içerisinde. Eğer başka klasörlere indiriyorsanız mutlaka ona dikkat etmeniz gerekiyor.
+Şu anda burası indi. Ben hemen klasörümü açayım. Open folder diyeyim. Routen içerisinde bakın Türkçe wordlist klasör olarak indi. Benim hand shake dosyam burada klasör burada klasör'e çift tıklıyorum.
+Mesela bu wordlist'i mi kullanacağım. Sağa tıklayıp kesip buraya geri dönüp buraya yapıştırabilirim. Artık bu wordlist kullanabilir hale geldim.
+Biraz önce test wordlist ile ya da fast track txt ile yaptığım şeyi yine wordlist ile burada çalıştırabilirim. Direkt buradan demin çalıştırdığım şeyi bulayım.
+Aircrack ng hand shake fil falan filan fast track txt değil işte indirdiğim wordlist nokta txt'ye göre çalıştırabilirim.
+Ve bakın bunun içerisinde de ne kadar çok şey var 34 dakikalık bir şey veriyor bana. Bu oldukça uzun sürecektir o yüzden denemeyeceğim.
+Bakın denediği paralolara bakarsanız işte içerisinde Türkçe karakterler geçiyor. Yusuf gördüm Mahmut gördüm bir şeyler gördüm yüksel gördüm.
+O yüzden de hani gerçekten Türkçeler üstünden alınmış. Şimdi şöyle yapayım hatta bunu da bir durdurayım.
+Yeni bir tab açalım bu tabi de kapatalım bunu durdurunca nedense bug oluyor. Kapatalım bunu.
+Mesela wordlist'i şu an görebiliyor muyuz? Görebiliyoruz indirdiğimiz Türkçeyi. Mesela cat wordlist nokta txt derseniz bütün içeriğini gerçekten görebilirsiniz zaten.
+Bu uzun sürecektir biraz ama işte paralolar neymiş en çok Türkçe kullanılanlar buradan bakabilirsiniz. Oldukça içerisinde detaylı olarak görülüyor.
+Bu arada şunu da söyleyeyim mesela kendi en çok kullandığınız parolayı nasıl kıyaslayacaksınız ve burada varsa nasıl değiştireceksiniz.
+İşte mesela bakın Ömer Asaf şifrelerim şifrem çok kolay diye adam şifre kullanıyormuş yani rezalet. Nasıl yapacaksınız?
+Şöyle mesela cat wordlist dediniz ya piping diye bir olay var alt ve tre işaretine basarak bu piping boru demek borulama işareti bunun adı.
+Alt ve tre basarak ya da artık kendi klavyenizde Mac'te option tre kendi klavyenizde nerede bulmanız gerekebilir.
+Bunun çıktısını şurada yapacağım işleme yolla demek bu burada yaz demek değil. Grab derseniz bunu grab de tut yakala manasındaki grab.
+Grab'den geliyor yani. Wordlist'in içerisinde örneğin mesela benim en çok kullandığım şifre atıl diyelim tamam mı?
+Atıl diye bir şey var mı? Onu bul bana getir diyor. Şu şekilde çalıştırabilirsiniz ve bakın hakikaten de atıllı bir sürü şey çıktı.
+Ama sadece onlar çıktı. Yani geri kalan her şey çıkmadı ama mesela satılık yazıyor içinde atil geçiyor o yüzden o da çıkıyor.
+Yani kendi parolanız neyse ona göre bunu çalıştırabilirsiniz tekrar göstereyim mesela atıl değil de atıl samancı ol olsun veya atıl sam olsun tamam mı?
+Öyle bir şey yokmuş. Ben böyle parola kullanıyorum diye öyle bir şey yokmuş. Ama gerçekten işte şifrem falan diye bir şey kullansaydım.
+Bakın şifrem çok kolay burada çıktı gördüğünüz gibi. O sebeple arkadaşlar Türkçe karakterli olarak da bu şekilde kullanabilirsiniz diye düşünüyorum.
+Umarım bu bölüm sizin için faydalı olmuştur. Dediğim gibi hani sağın solun wifi adresini kırmaktan öte bu işte parola saldırıları, dictionary saldırıları, wordlist saldırıları vs.
+Bunların hepsini daha iyi anlayabilmek ve pratik edebilmek için yaptığımız bir bölümdü. Monitor modu anlamak, manager modu anlamak.
+Şimdi burada paralo yere geçirdik ve kablosuzağa girdik. Kablosuzağa dağlı olan diğer kişilere nasıl saldırı yapıyor hackerlar?
+Nasıl paralolarını çalıyorlar? Nasıl işte kullanıcı adlarını çalıyorlar vs. onu göreceğiz bir sonraki bölümde de.
+Bir sonraki bölümde artık net network ile de bunu simüle edebileceğimiz için usb wifi kartınızın olmasına gerek kalmayacak.
+O sebeple burada duruyorum. Bir sonraki bölümde devam edelim diyorum.

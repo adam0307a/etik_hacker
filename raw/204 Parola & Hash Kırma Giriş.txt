@@ -1,0 +1,7 @@
+Herkese merhaba. Arkadaşlar şimdi geldik neredeyse eğitimin sonlarına.
+Parola ve hash kırma üstüne bir bölüm yapmamız gerekiyor ki
+hem öğrendiklerimizi pratik edelim hem Linux ile ilgili bilgilerimizi geliştirelim
+hem de eksik kaldığımız yönleri tamamlayalım.
+Şimdi bu bölümde zip dosyasının parolasının kırılmasından tutun da
+genel olarak hashlerin belirlenmesine ve bunların kırılmasına kadar birçok bölümü, birçok bilgiyi göreceğiz ve konuşacağız.
+O yüzden hazırsanız hemen başlayalım.

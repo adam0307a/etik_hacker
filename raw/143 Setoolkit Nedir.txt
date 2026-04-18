@@ -1,0 +1,134 @@
+Arkadaşlar merhaba. Şimdi tünel servislerini öğrendik. Sosyal mühendislikle ilgili birçok şey gördük.
+Kullanıcıların nasıl backdoorlar, trojanlar vs. o tarz saldırılar yapıyor, hackerlar öğrendik.
+Fakat bununla ilgili tabi ki bir çok araç var. Zaten eğitim boyunca da söyledim hani burada araçlarla çalışıyoruz.
+Araçların biri çalışır, öbürü çalışmaz. Bir çok farklı şey denemek durumunda kalabilirsiniz.
+Hiç çalışmayan bir araç varsa zaten eğitimden çıkartıp yerine çalışanları koyuyoruz.
+Ama sistemlere vesaire de bağlı olduğu için bazen problem çıkartanlar olabiliyor.
+Ve ne kadar fazla alternatif bilirsek o kadar işimize geliyor açıkçası.
+Bununla ilgili bugün de bir yeni bir araç göreceğiz.
+S Toolkit adı ya da Social Engineering Toolkit diye de geçiyor. Şimdi göstereceğim ne olduğunu.
+Bu neden görüyoruz? Birincisi popüler bir araç. Özellikle şu Mr. Robot da çok kullanılıyordu.
+O diziyi izleyen arkadaşlarımızdan da devamlı hani bu aracı nasıl kullanırız vs diye istek geliyordu açıkçası.
+O yüzden bu aracın da bir üstünden geçmek istedim. Hem sosyal mühendislik açısından hem de şimdi tünel servislerini de görmüşken pratik edebilmek açısından.
+Bir aratayım S Toolkit diye ne olduğunu görün. Social Engineer Toolkit adı.
+Yani sosyal mühendisinin araç seti gibi düşünebilirsiniz. Set diye de kısaltıyorlar.
+Bu kali içinde yüklü geliyor zaten. Ama olur da hani kendiniz yüklemek isterseniz veya kalinizdeki çalışmıyorsa.
+Yine benim arattığım gibi S Toolkit diye aratarak github'dan bunu yükleyebiliyorsunuz.
+Daha önceki bölümlerde zaten bununla ilgili aslında hani yüklemeler, müklemeler nasıl yapılıyor daha gördük.
+O yüzden çok üstünde durmayacağım. Sadece çok kısa göstereceğim. Hani olur da S Toolkit'iniz çalışmazsa diye.
+Ne yapmanız gerekiyor onu göstereceğim. Ama şunu da aklınızda çıkarın.
+Özellikle bu bölümde gördüğümüz şu an göreceğimiz şeyler eğer izniniz yoksa kesinlikle uygulamamanız gereken yasa dışı olabilecek olan konular.
+Hani gidip de insanlara sosyal mühendislikle bir parolasını çalmak olsun. İşte efendime söyleyeyim bir trojan yollamak olsun.
+Yani şu gördüğünüz dersleri pratik etmeseniz de olur arkadaşlar ve mutlaka hani başka birinin üstünde denememeye, kendi üstünüzde denemeye dikkat etmeniz gerekiyor.
+Şu an bu gösterdiğimi yapmanıza gerek yok. Kalinix de çalışacaktır zaten.
+Sadece şunu göstermek istiyorum. Bu açık kaynak kodlu bir şey.
+Normalde ben koda geldiğimde buradan git tarafını kopyalarsam eğer bunu kendi kalinin üstümün içerisine istediğim yere indirebilirim açıkçası.
+Şöyle bir terminal açayım mesela. Herhangi bir yere gideyim. CD Opt içerisine gideyim.
+Mesela bu CD Opt'a gitmemin sebebi yani Opt klasörüne gitmemin sebebi.
+Bu opsiyonel şeyleri genelde buraya kaydederiz. Ama herhangi bir yere de kaydedilebilir.
+Git klon yazıp bu biraz önce kopyaladığım şeyi buraya yapıştırırsam sağa tıklayıp git klon işte neyse o social engineering toolkit'i bana indir demek aslında.
+Daha önce galiba indirmişim bakalım zaten varmış herhalde.
+Evet ben daha önce indirmişim ama sizde böyle bir şey olduğunu düşünmüyorum.
+Ben bunu sileyim. RM social engineer toolkit yaparsam silecektir ya da şöyle RM RF social engineer toolkit yaparsam onu silecektir.
+Tekrar aynı komutu çalıştırırsam git klon şeklinde şu şekilde çalıştırırsam indirecektir onu.
+Dedim ki bunu yapmanıza gerek yok sadece hani olur da kodları indirmek isterseniz işte yarın öbür gün benden python eğitimini alırsınız.
+Bu python ile yazılmış bir araç. Buradan kodları incelemek isterseniz vesaire.
+Nasıl yapıldığını tekrar bir üstünden geçelim dedim. Şimdi bu yine dursun normalde nasıl yapacağız arkadaşlar normalde şöyle.
+Yeni bir tab açayım ben burada terminalimde.
+Normalde tek yapmamız gereken setoolkit yazmak şu şekilde setoolkit yazıp enter'a basmak.
+Bizim için zaten setoolkit başlayacaktır.
+Gördüğünüz gibi çalışıyor ve kullanımı da şu zamanda gördüğümüz araçların içinde hepsinin aynı şeyi yani şu an her gördüklerimizle neredeyse aynı.
+O yüzden hani rahatlıkla hiç bunu izlemeseniz bile kullanabileceğinizi düşünüyorum.
+Eğer İngilizce'nin yetiyorsa çünkü çok kolay bir şekilde açıklanıyor.
+Burası inmeye devam ediyor bir insin hani olur da setoolkit yazınca çalışmıyorsa ne yapıldığını da bir yandan gösteririm.
+Ama şimdi şurada bir aracı tanıtayım. Birincisi aracımız sosyal mühendislik aracı.
+İşte siteleri klondama, insanlara o klonlanmış siteler üstünde kullanacağı ve parolasını girecek şekilde sayfa oluşturma, backdoor oluşturma, zararlı yazılım oluşturma gibi işleri yapıyor bu araç.
+Ve bunu yaparken de Kali Linux'un içerisindeki bir çok farklı uygulamadan faydalanıyor.
+O yüzden de hani Kali Linux içinde kullanmanız tavsiye edilir. Başka bir işletim sisteminde sıkıntı çıkabilir.
+İlk açtığınızda bir menü çıkıyor. Bu menüler tabii ki değişiyor zamanla. Devamlı güncelleniyor bu arada. Bu aracı güzel güncelliyorlar.
+O yüzden hani benim yaptığımda şu an işte sosyal mühendislik birinci sırada gözüküyor. Sizde iki de gözükebilir.
+Ama hani yıllardır da birinci sırada değişeceğini sanmıyorum da hani bir iki tane bir şey eklenir, sıra değişir falan.
+Kafanız karışmasın diye diyorum. Devamlı güncelleniyor çünkü bu araç.
+Bunu ilk açtığınızda işte mesela update diyor. Hani güncelleme vesaire yapmak isterseniz.
+Kali Linux'unuz çok eskiyse. İşte 4'e basıp enter'e bastığınızda sizin için zaten güncelleyecektir.
+İşte bu kadar. Ne yapmanız gerektiği çok belli.
+Biz daha çok sosyal mühendislik tarafıyla ilgileneceğiz. Ama diğerlerinde ufaktan bir açıklayım başlamadan önce.
+İşte güncelleme bilmem ne dışında. 3. party modülleri de destekliyor.
+Yani bir kişi gelip şey diyebiliyor. Ben C Toolkit için modül yazdım onu kullandım diyebiliyor.
+Öyle bir şey kullanabiliyorsunuz.
+İkincisi de bazı sızma testi araçları var. Ne gibi mesela ikiye basıp oraya gidebiliriz.
+Şöyle iki yaptım enter'a bastım. Gördüğünüz gibi farklı farklı araçlar var.
+Burada mesela SQL Brouter, SQL'e kullanıcı adı ve parola şeklinde saldırılar yapabiliyor.
+Bu PowerShell Injection vesaire var.
+Daha burada hani web tarafına geçmedik. Web sızma testlerini göreceğiz birazdan.
+Orada işte SQL'ler bilmem neler daha fazla kafanızda oturacaktır.
+Açıkçası bu aracın benim gözümde esas amacı bu değil.
+İşte buradaki araçları kullanmak değil.
+Bunları başka türlü araçlarla da yapabiliyoruz.
+İleride ileri seviye sızma testleri eğitimi var.
+Sonra belki alırsınız orada da birçok farklı araç görüyoruz.
+O yüzden bu ikinci modülü çok fazla değil de biz birinci modülü kullanacağız.
+Ama yine de hani bir göstermek istedim.
+99'lu ana menüye dönebilirsiniz diyor.
+99 yapıp enter'a basıyorum ve esas kullanacağımız sosyal mühendislik tarafına gideceğim.
+Bir yapıp enter'a basıyorum ve sosyal mühendislikte neler yapabileceğimiz karşımıza çıkıyor.
+Bu esas burayı kullanacağız.
+Olur da eğer bir şekilde işte çalışmıyorsa ve bu şeyi internetten, gitaptan indirmek zorunda kaldıysanız.
+Zaten LS yaptığınızda size klasör olarak bunun indirildiğini göreceksiniz.
+CD, Social Engineer Toolkit yazdıktan sonra enter'a basarsanız ve tekrar LS çalıştırırsanız.
+İlgili dosyaların burada geldiğini göreceksiniz.
+Burada tek yapılması gereken şey aslında dökümantasyonu okumak ve tek tek burayı takip etmek.
+Dökümantasyon bize ne diyor?
+İşte PPC install çalıştırıp gerekli şeyleri yüklemeniz gerekiyor diyor.
+Zaten Kalinux'ta bunların hepsi yüklüdür diye düşünüyorum ama yine de göstereyim.
+Requirements.txt diye bir dosya geliyor arkadaşlar.
+Bunun içinde Python'un hangi modülleri olması gerektiği yazıyor.
+Onu da yüklemek için PPC install, Rrequirements.txt yazmanız yeterli oluyor şu şekilde.
+O Python 3'ün gerekli kütüphanelerini size yüklüyor.
+Zaten gördüğünüz gibi hepsi bende yüklüyormuş.
+Ve sonrasında direkt Python 3 veya Python artık Python 3 defaultsı sizde nasıl şey yapıyorsanız.
+Python 3 setup.py'yi çalıştırırsanız sizin için araç çalışacaktır.
+Gördüğünüz gibi çalışıyor.
+Ve saytoolkit yaparsanız artık çalışır diyor daha doğrusu.
+Zaten bizde çalışıyordu.
+Yine de bir problem olmaması açısından bunu da göstermek istedim.
+Şimdi son olarak ben şunu bir Ctrl-X ile kapatacağım.
+Ki kapanmadı.
+Şöyle 99 yapayım.
+99 yapayım.
+Tekrar bir baştan çalıştıracağım ki şimdi oraları bozduk falan.
+Hani bir sıkıntı çıkmasın diye.
+Ve bir yapıp yine buraya geleceğim.
+Burada arkadaşlar görüyorsun sosyal mühendislikle ilgili birçok farklı şey karşımıza çıkıyor.
+Yani Arduino'ya saldırılar bile var.
+Hani Arduino'yu kullananlar vardır belki derslerinde.
+Wireless saldırıları var.
+Hani biz zaten kablosuz ağlara biton saldırı gördük.
+O yüzden hani bunlara girmemize gerek yok.
+İşte QR Code Generator saldırıları varmış.
+İlginç bir şey.
+Hani muhtemelen zararlı yazılımla QR Code üretiyor.
+Mesela bakalım daha önce kullanmadım.
+8 diyorum.
+Enter'a giriyorum.
+İşte burada işte gördüğünüz gibi diyor ki sizin için bir tane QR Code oluşturacağım diyor.
+İstediğiniz URL'i içine koyacağım diyor.
+E bu da ma...ma...şöyle şeyler yapılabilir mi?
+Mesela ne bileyim işte biraz önce şeyleri gördük.
+İşte sahte oyun web sitesi nasıl yapılıyor vesaire hani.
+Hackerlar bunu yapıyor diye gördük.
+Adam onun QR Code'unu yapsa.
+İşte sağa sola onu yapıştırsa, posterler assa bir işte üniversitede bir sempozyumda bilmem ne.
+Veya mail olarak yollasa işte millet oraya girer.
+Onu kullanarak gibi gibi.
+İlginç modülleri de var böyle.
+99 yazıp geri dönüyorum.
+Şimdi bizim burada daha çok ilgilendiğimiz modüller ilk beşi olacak.
+Bunlardan bazılarını bahsedeceğim.
+Bazıları iyi çalışıyor bazıları kötü çalışıyor.
+Hepsinin ne olduğunu size anlatacağım.
+Ondan sonra da bir tane örnek yapacağız.
+Bu dersi çok uzatmayalım.
+Burada duralım.
+Bir sonraki de devam edelim arkadaşlar.
+Hoşça kalın.

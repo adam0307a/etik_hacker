@@ -1,0 +1,94 @@
+Evet şimdi AeroDump çalıştırdık arkadaşlar ve hedefimizin ne olduğunu biliyoruz.
+Yani şuradaki academic labı kırmak.
+Bu.
+Siz de tabi ki kendi şeyiniz neyse onu.
+BSSID'i biliyoruz, kanalı biliyoruz.
+Ben tabi burada değiştirdikçe kanallar falan değişiyor.
+Sizde de belki öyledir.
+O yüzden son bilgilerimle buraya yine AeroDump'ı çalıştırıyorum.
+Niye çalıştırıyorum?
+Direkt o A'ı özel çalıştıracağım dediğim gibi.
+Neden öyle yaptığımı da konuşacağız.
+Şimdi BSSID'sini yazayım.
+Bir her şeyi yazayım.
+Ondan sonra konuşalım.
+Zaten daha önce yapmıştık bunları.
+BSSID'sini yazıyorum.
+Sonra channel'ını yazacağım.
+Channel kaçmış?
+Channel 6'daymış şu anda.
+Yine write yazacağım.
+Bu sefer WPA decrypt falan hani bir şey yazabiliriz adına.
+Ne olduğu çok önemli değil.
+Bu önemli ama hani bir şey yazmamız lazım.
+Bir dosya çıkartmamız lazım.
+Çünkü handshake yakalayacağız dedik ya el sıkışması.
+İşte bunun içerisine yazılacak bu.
+Hatta adını direkt handshake olarak da koyabilirsiniz.
+Sonuçta bir tane caplet file yani cap file çıkacak size.
+O yüzden ne bileyim işte handshake file da koyabilirsiniz adını.
+Fark etmez hani daha önce yaptıklarınızla karışmasın diye.
+Bakayım benim daha önceki şeyler duruyor mu?
+Burada yine duruyor.
+Bunları ben bir sileyim arkadaşlar.
+Daha önce yaptıklarımızla karışmasın.
+Bunları bir daha kullanmayacağım için gerek yok yani.
+Handshake file diye yazıyorum.
+Bir de tabi ki işte monitor moddaki ara yüzümün adını yazacağım ve enter'a basacağım.
+Şimdi bakın bu çalışmaya başlıyor.
+Handshake yakalanınca şurada çıkacak ve bakın handshake yakalandı.
+Neden yakalandı bu arada?
+Çünkü ben bunu başlattığımda birileri geldi bu ağ bağlandı.
+Tamam mı?
+Tamam mı?
+Ama bu ağ bağlanmaya da bilirdi.
+Bu arada yani mesela anlık kopuşlar çok küçük anlık hani ağdan koptu bir daha bağlandı falan onların hepsi sayılıyor.
+O yüzden de zaten hani çok büyük ihtimalle bu aerodump'u çalıştırınca zaten handshake'i bulacaktır sizin için bir şekilde.
+Ama velakin bulmaya da bilir değil mi?
+Yani kimse bağlanmayabilir.
+Burada oturup bekleyecek miyiz biri ağdan düşsün falan diye?
+Hiç gerek yok ağdan düşmesini beklemeye.
+Yani şurada handshake'i görene kadar şunu yapabiliriz.
+Mesela bir terminal daha açarız tamam mı?
+Bir terminal daha açarız ne yaparız?
+Diod saldırısı yaparız yani dos saldırısı.
+Bir tanesini çok küçük bir süre de olsa buradan düşürürüz.
+Düşürdüğümüzde tekrar girecektir ağdan ve girdiğinde yani o kişi anlamayacaktır bile düştüğünü ağdan.
+Hemen düşüp bağlanacaktır handshake'i verecektir bize.
+Şu an dediğim gibi aldık zaten ama şansını aldık.
+Yani Airplay,NG,Diod yazıp diode saldırımı yapabilirim.
+Daha önce mesela buna 10.000 paket demiştim ve demiştim ki çok küçük paketlerle de çalışacağız ileride göreceğiz.
+İşte burada mesela 5 tane yollayayım çok küçük yani karşıdaki anlamayacak bile düştüğünü ama düşecek.
+Nasıl düşecek?
+Bir A yazıyorduk,access point'in MAC adresini yani modemimizin MAC adresini şuradaki BHS ID'yi.
+Bunu kopyalıyorum buraya yapıştırıyorum.
+Bir de arkadaşlar C yazıyorduk yani hangi client'ı düşüreceğimiz hangi adresi bunlardan herhangi birini fark etmez.
+Yani ne bileyim bunu düşürelim mesela.
+Biri düşmezse öbürlerini de deneyebilirsiniz bu arada.
+Sizin için kaç tane bağlıysa o kadar seçenek var sonuçta.
+Bunun MAC adresini kopyalıyorum ve buraya yapıştırıyorum.
+Sonuna da boşluk VLAN 0.0 yani kendi ara yüzüm neyse onu yazıyorum.
+Bunu çalıştırdığımda çok küçük bunu atacaktır ve hemen bakın yine düştü geldi adam buradan.
+Bu yapıldığında eğer daha önce almadıysanız bu sefer sağ üstte şöyle şöyle büyüteyim bunu.
+Şurada sağ üstte Handshake'in alındığını göreceksiniz.
+Bu Handshake'i aldınız ama hani ne işe yarayacak buradaki şeyleri görüyorsunuz.
+Hani burada bir adres var MAC adresi gibi bu bir işinize yaramayacak.
+Bunun dosyası önemli.
+O sebeple bunu CTRL-C ile durduruyorum artık.
+Burası okey biz istediğimizi aldık burada.
+Artık bundan sonra hatta bunu da kapatabilirim tek bir terminal üstünden devam edebilirim.
+Bundan sonra bu aldığım Handshake dosyasına karşı biraz önce de bahsettiğim gibi bir Wordless saldırısı bir Dictionary saldırısı sözlük saldırısı yani içerisinde parolalar olacak.
+Olabilecek olan parolalar ve ben onunla birlikte bunu kıyaslayacağım.
+Ve bir kreki kullanarak ama onu yapmadan önce de şeyi düşünmek lazım.
+Parolaları ne yapacağız?
+Açacağız yazacağız mı?
+A B C tahmin mi edeceğiz?
+Nasıl yapacağız?
+Onu göreceğiz.
+Handshake'i yakaladıysanız süper.
+Şimdi yakaladığınız için şey kesinlikle silmeyin nereye kaydettiyseniz.
+İşte benim root klasöründe şurada Handshake File Cap diye duruyor.
+Bunu silmeyin arkadaşlar.
+Şimdi işte bunu kullanarak kreke edeceğiz.
+Burada duralım bir sonraki derste birlikte yapalım.
+Altyazı M.K.

@@ -1,0 +1,181 @@
+Arkadaşlar merhaba şimdi biraz önce söylediğim sorunu çözmek için yine farklı bir araç göstereceğim size.
+Direkt Windows içinden de yapabiliriz bunu Kali içinden de yapabiliriz.
+Şimdi son hali Windows'ta hani bunu Kali'ye yollamak için ya bir ziplayıp bir yere yükleyip Kali'den indirmemiz falan gerekebilir.
+O sebeple çok o işe girmek istemiyorum bunun içinden göstermek istiyorum arkadaşlar.
+Onun için ne yapacağız bir Google'a gideceğiz.
+Şimdi Google'u açalım arkadaşlar ve şöyle bir aratma yapacağız.
+Left to right character override diye aratalım.
+Tamam bakın bir sürü kişi aratmış zaten.
+Right to left de olur fark etmez.
+Right to left yani sağdan sola öyle aratayım herhalde daha doğru olacak.
+Right to left character override.
+Evet ne demek bu göstereceğim sağdan sola karakterleri üstüne yazmak diye aratalım bakalım.
+Bununla ilgili bir sürü web sitesi karşımıza çıkıyor arkadaşlar.
+Benim burada daha çok kullandığım Unicode Explorer.com diye bir web sitesi.
+Bunu direkt online olarak yapabiliyorsunuz aslında burada.
+Şimdi right to left override nasıl çalışıyor?
+Bunu kopyalayalım arkadaşlar şuradan kopya kısmına basalım.
+Sonrasında gelelim Android 2.exe'ye rename yapalım bunu.
+Ve Android 2.exe'de şöyle .exe'yi seçelim ve arasında şöyle bir şey yapalım.
+Şu Android kısmını andro yazıyorum ve jpg'yi tersten yazacağım.
+Şöyle gpg yazacağım aslında şimdilik hiçbir şey yapmadım sadece andro gpg.exe diye bir şey oluşturdum.
+Bir exe ismini değiştirdim yani bir şey yapmadım.
+Sonra tekrar rename diyorum ve bakın gpg.exe'yi seçiyorum.
+Gpg.exe'yi seçiyorum.
+Eğer sağa tıklayıp paste dersem buraya olmadı nedense tekrar deneyelim.
+Tamam oldu ama tam olmadığınız oldu göstereceğim.
+Şimdi bakın gpg.exe yazacağım buraya.
+Gpg.exe yazmama rağmen ve enter'a basmama rağmen burada andro exe.jpg olarak gözüktü.
+Yani aslında yapılan işlem şu.
+Şu şeyi içerisinde göstereyim yine.
+Bu yine açılmıyor da fark etmez yine deneyim arkadaşlar bu gördüğünüz gibi tekstlerde biraz sıkıntı çıkıyor.
+Şimdi benim şeyimin adı neydi diyelim ki andro gpg.exe.
+Right to left over right dediğimiz şey şurayı sağdan sola değiştiriyor.
+Yani tam tersini alıyor.
+E'yi şuraya alıyor.
+Android'ın itibaren e'yi buraya aldı.
+X'i buraya aldı.
+E'yi buraya aldı.
+Nokta burada kaldı.
+J'yi buraya aldı.
+P'yi buraya aldı.
+G'yi buraya aldı.
+Aslında uzantı değişmiyor.
+Yani uzantı exe kalıyor.
+Aslında bu hala bir uygulama.
+Yani bir şey yapmadık.
+Uygulamanın uzantısını değiştirmedik.
+Sadece uzantı değiştirmiş gibi gösteriyoruz.
+Bu hala bir uygulama yani.
+Bunu kaydetmeyeceğim.
+Tabii ki burayı bozmayacağım.
+Ama gördüğünüz gibi andro exe nokta gpg yani burası.
+Ve bunu yolladığınızı düşünün.
+Tamam mı?
+Kullanıcı indirdi.
+Virüse yakalanmadı ve bu şekilde indi.
+Burada gözüküyor.
+Sonu jpeg nokta gpg.
+O da gözüküyor.
+Ve siz kali'de dinleme yapıyorsunuz.
+Kali tabii o arada şey olmuş.
+Bozulmuş birazcık.
+Clear diyelim şuraya.
+Ve show options diyelim.
+Bakayım hala aynı mı şeylerimiz.
+Yok pardon options dememiz yeterli.
+Aynen hala duruyor.
+Exploit nokta jz.
+Exploit boşluk jz diyorum arkadaşlar.
+Yani bunu geldiğimizde kullanıcı bunu indirdi.
+Çift tıkladı.
+Çift tıkladığında bakın açılıp gözüküyor.
+Yani burası hala hazırda gözüküyor.
+Ama bakın bağlantı buraya düştü.
+Yani ben bunu hacklemeyi başardım aslında.
+Yani kullanıcının hiç bundan haberi yok gördüğünüz gibi.
+Tamamen çift tıkladı.
+Jpeg açıldı.
+Jpeg görüntüledi kapadı.
+Ben arka planda hala bağlantıyı aldım ve devam edebiliyorum.
+Ve gördüğünüz gibi tamamen uzantısı değişik gözüküyor.
+Tamamen çift tıklayınca görseli açıyor.
+Bunu pdf ile de yapabilirdim.
+PDF ile yapmak istesem tek yapacağım şey.
+Hani şunu yine açmak yine hata verecek ama açılacak herhalde.
+Burada android cpg yerine işte android pdf koymak yerine.
+Ve bu yine birleştiriyor yani.
+Sonra da şey ismini değiştirirken mesela android işte pdf'i tersten yazacaktım bu sefer arkadaşlar.
+PDF değil de fdp.exe yazacaktım.
+Ve bunu değiştirdiğimde yine android.exe.pdf haline gelecekti bu.
+PDF gibi gözükecekti.
+PDF dosyası açılacaktı çift tıklayınca.
+Yine hani bir trojan oluşturmuş oluyorum.
+Jpeg gibi gözüken veya PDF gibi gözüken tıklayınca açılan.
+Bakın açılıyor sıkıntı yok.
+Arka planda yolluyor bağlantıyı falan filan.
+Tek yapmam gereken backdoor'un kalitesinden emin olmak.
+Burada da arkadaşlar yollama kısmında buraya kadar geldiniz.
+Hani arka planda yakalanmayan fatratla metratla ya da artık msf venom ile bir şey oluşturduğunuz.
+Bunu her halükarda zipleyip yollamak mantıklı.
+Yani compress to zip file deyip sağa tıklayıp bunu kompres edebilirsiniz.
+Burada ediyor mu bilmiyorum hani bu şey olduğu için winzip, winrar bir şeyi yüklüyor.
+Winrar bir şeyi yüklü değil hatalar verebiliyor böyle gördüğünüz gibi.
+Hani belki normal bir şeyde denersiniz böyle garip grup şeyler yazıyor bana gördüğünüzde.
+O yüzden de yani sıkıntı çıkartabiliyor.
+Zipledikten sonra arkadaşlar winzip ile winrar ile bunu gelip bir yere yüklemek kalıyor yani.
+Herhangi bir dosyaya herhangi bir şeye yükleyebilirsiniz.
+File upload diye aratırsanız eğer.
+Bin tane seçenek var.
+File IO, vtransfer, file mail, fast upload IO, easy upload IO, file bin nokta net.
+Bunlardan herhangi birini ücretsiz olarak yükleyebilirsiniz.
+Ve karşı tarafı bunun işte linkini al buradan indir diye yollayabilirsiniz.
+Tabii sosyal mühendislik mantığıyla düşünürsek arkadaşlar bu linki yolladığınız diye kimse indirip bunu çalıştırmaz.
+İşte biraz önce konuştuğumuz gibi yani.
+Diyelim ki atıl samancı oluyası saldırıyı düzenliyoruz.
+Bu linki oluşturduk ya da bu şeyi oluşturduk.
+Ne denir ona?
+EGZ'yi oluşturduk.
+İşte Udemy'den mail geliyormuş gibi işte Udemy destek ekibinden artıyoruz.
+Bu şeyi işte ne bileyim kurs görselinde bir sorun var.
+Bir indirip bakıp bunu teyit edebilir misin falan gibi.
+Bir şekilde inandırıcı bir şekilde atmamız gerekiyor bunun.
+Tabii o noktada şeyler gelebiliyor aklınıza ya.
+İşte maili acaba başkasıymış gibi atabilir miyiz falan diye.
+Onu yapan web siteleri de var arkadaşlar.
+Bir sonraki derste online ve ücretsiz olanlardan bulacağım.
+Tabii ki de ücretli olanlar daha iyi çalışıyor ama.
+Biz eğitimde olabildiğince ücretsizler üstünden gitmeye çalışıyoruz.
+Onu da bulacağız.
+Kısacası arkadaşlar çalışan ve bir antivirusa yakalanmayan bir backdoor oluşturduktan sonrası.
+Tamamen sınırsız kolay yani.
+Esas onu deneyip bulma işi uzun sürüyor diyebilirim burada.
+O yüzden burada duracağız arkadaşlar.
+Artık burada işimiz bitti.
+İşte email'lar nasıl değiştirilebiliyor nasıl yapılıyor vesaire.
+Önümüzdeki ders ufak bir ona bakacağız.
+Yani aslında backdoorlar trojanlar falan filanla ilgili aklınızda bir tek şey kalmış olması lazım şu anda.
+Yani bunu dış ağa da nasıl kullanırız biz.
+Backdoor yaptık şu anda iç ağadan bağlanıyor işte.
+IP adreslerine şey verdik nedeni ona lokal ip'lerimizi verdik falan.
+Bunu daha mantıklı bir şekilde nasıl yapardık dış ağadaki bilgisayarı hekleyemez miydik?
+Tabii ki heklerdik arkadaşlar.
+O kadar da değil yani hani iç ağ eğitimi değil bu.
+İç ağlarla ilgili saldırıları gördük artık bundan sonrası ve bundan öncesi de o enmepler falan da hepsi dış ağada da çalışıyor yani.
+Onu da göreceğiz ayrı bir bölümde göreceğiz arkadaşlar.
+Tünel servislerini daha detaylı inceleyeceğimiz Engrock falan filan onlara da bakacağız.
+Örneklerini yapacağız.
+Bir de mail atmayı gördük mü sosyal mühendislikle ilgili aslında işte link oluşturmayı falan da gördük.
+Birçok şeyi halletmiş oluyoruz.
+O yüzden isterseniz burada duralım bir sonraki derste devam edelim.
+Son olarak aklınızda olsun bu Unicode Explorer olayına sadece Windows'tan değil Kali'den filan da ulaşabilirsiniz.
+Tabii ki hani Kali'ye gittiğinizde de aynı şekilde Unicode Explorer içerisinde Kali'yi açayım mesela.
+Şöyle şurayı kapatayım arkadaşlar.
+İşte Unicode Explorer diye aratayım burada.
+Google'a geleyim.
+Unicode Explorer diye aratayım mesela.
+Buraya buradan da ulaşabiliyorsunuz yani.
+Buraya da geldiğinizde işte right to left filan dediğinizde buradan da bulabilirsiniz.
+Right to left override'ı ve bir şekilde yapabilirsiniz.
+Böyle aratınca bu arada burada çıkmıyor.
+Şöyle aratsanız daha iyi.
+Right to left override diye.
+Direkt o şeye gidip işte u artı 202 emine oradan kopyalayıp bunun içinde de yapabiliyorsunuz yani.
+Çok küçük bir örnek göstermek gerekirse.
+Home var.
+WWW HTML'in altına ben bir test olsun diye şey koymuştum.
+Android gpg.exe mesela tamam mı?
+İşte rename deyip buraya.
+Tabii bunu root olarak açmamız lazım.
+Başka türlü olmuyor.
+Rename diye buraya arkadaşlar.
+Mesela gpg.exe kısmını gelip sağ tıklayıp paste derseniz yine olmadı.
+Ama gpg.exe yazarsam bakın.
+Ege.jpg olarak gözüküyor yani aslında yapıyor hakikaten o işi.
+O yüzden kal içinden de yapılabiliyor kısacası bunları.
+İlla Windows'tan yapmanıza gerek yok.
+Biz oto iti Windows'ta kullandık diye üşendim ben hani buraya tekrar aktarmaya.
+Bir de aktarmaya gerek yok.
+Zaten online yaptığımız bir şey yani her yerden yapılabilir.
+Aklınızda olsun diye göstereyim dedim.
+Süper. Burada durum bir sonraki dersle devam edelim.

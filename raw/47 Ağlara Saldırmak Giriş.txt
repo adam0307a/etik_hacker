@@ -1,0 +1,4 @@
+Arkadaşlar merhaba. Bu bölümümüzde bilgi topladığımız, daha önceki bölümlerde bilgi topladığımız A'ların paralolarını nasıl kırarız gayet artık bunları göreceğiz.
+Paraloları nasıl kırıyor, hackerlar, A'ları nasıl bağlanıyor, bütün bunların üstünden konuşacağız.
+Farklı farklı paralola listelerini inceleyeceğiz ve kendimiz güvende miyiz ve kendi A'larımızı nasıl daha güvenli hale getiririz bunun üstünden konuşacağız.
+O yüzden hazırsanız hemen başlayalım.

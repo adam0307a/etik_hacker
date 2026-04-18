@@ -1,0 +1,132 @@
+Evet arkadaşlar şimdi biraz önce bahsettiğim strateji ile bir saldırı gerçekleştireceğiz.
+Bir tane görsel lazım bize.
+Bu yani bir egze ile bir görseli birleştirebilmek için arkadaşlar.
+Bir ton yöntem var ama bunların yine çoğu çalışıyor çalışmıyor falan filan o yüzden ben kendi çalıştırdığım ve kodlarına değiştirdiğim bir aracı kendi kitabıma koydum.
+Onu kullanacağız hep beraber.
+Bu arada görseli de bir bakayım şimdi download'u indirdik Android JPEG tamam.
+Fakat Android JPEG'in yanında bir de ikon lazım bize.
+Sadece tek bir JPEG değil bir de bunun ikon hali lazım.
+Çünkü JPEG şu an mesela şu bir JPEG ve ikonu da şu bir ikon ya ikonu da kendisi gibi gözüküyor ya.
+O yüzden şuna benzeyen yani şunun aynısı olan bir ikon da lazım bize.
+Onlara o tarz şeyleri çok kolay yapabiliyoruz.
+Zaten mesela Google'a giderseniz işte JPEG to ICO yazarsanız mesela bakın JPEG to Icon Convert Online yani online bir şekilde ikon üreten herhangi bir web sitesinden yapabiliriz bunu.
+Ücretsiz bir şey olsun mesela şu neymiş bakalım yapıyor mu?
+Convertio Convertio.co diye bir şeymiş web sitesi.
+Bunu da deneyim mesela JPEG'i versem Android JPEG'i versem bakalım geriye bana ikon verecek mi?
+Convert diyeyim illa veren bir tane buluruz bu olmasa bile yani.
+Converting diyor dönüştürüyor şimdi aslında küçültecek yani belli bir boyuta getirecek.
+Uzantısında ICO yapacak herhangi bir şeyle yapabiliriz aslında ama olsun deneyelim bakalım bununla oluyor mu?
+Android ICO diye indirdi bakın gördüğünüz gibi bu da ikon dosyası şu an burada açılmıyor da nokta ICO dosyası ve şey bu görselin aynısına sahip.
+O yüzden bunu bulduk yani herhangi bir web sitesinden bunu da böyle yapabilirsiniz.
+Bize bir ikon bir tane de şey lazım dediğim gibi görsel lazım kendi backdoorlarımızı bu tarz bir şey dönüştürebilmek için.
+Bir de backdoor lazım tabi hani her şeyden önce ama backdoor'u ya işte Fat Red'le ya da MSF Venom'la oluşturduğunuz herhangi bir backdoor'u kullanabilirsiniz arkadaşlar.
+Şimdi geçtiğimiz bölümde zaten backdoor oluşturma ile ilgili bazı şeyler yaptık nedenir ona işte MSF Venom kullanarak mesela şuradaki gibi Windows Meterpreter Reverse HTTPS.
+El hostumuzu yazmıştık hatırlıyorsanız kendi IP adresimizi el portumuzu yazdık işte formatı verdik nasıl çıktı olacağını verdik falan hani böyle bir şey oluşturmamız gerekiyor yine.
+Bununla Fat Red'le vesaire neyle yaptıysanız neyle çalıştırabildiyseniz fark etmez arkadaşlar.
+Bir tane ikon oluşturmanız daha doğrusu şey backdoor oluşturmanız gerekiyor yani.
+Ben yine aynısını kullanacağım Reverse HTTPS 192.168 dur bakayım IP adresim falan değişmiş mi o sırada?
+Yok değişmemiş doğru sizde işte 10.0 bilmem ne gözüküyorsa onu koyabilirsiniz vesaire hani IP adresinizi buraya yazdığınızda emin olun.
+Bir önceki bölümü izlemeden bir şekilde buraya geldiyseniz mutlaka izlemeniz gerekiyor.
+Portu 4545 falan şeyimi de oluşturdum.
+Şimdi bunların hepsini şu an neyim var arkadaşlar bir homekalinin içerisinde nerede şeyimizi bir açalım.
+Bunun içerisinde MyHTPS.exe var.
+Bunu alalım buradan bir keselim şimdilik download klasörüne gelelim yapıştıralım.
+Şimdi MyHTPS.exe var Android JPEG var Android ICO var şu üçünü alıp birleştirmek istiyorum ben arkadaşlar.
+Şunu katlayacağım üçünü birlikte ve şey alacağım yine var www.html.backdoor diye bir klasör açmıştık ya.
+Buradakileri sileyim karışmasın yine hiçbir şey yapamıyorum.
+Sağa tıklayıp root olarak açayım bu klasör rootsuz çalışmamıza izin vermiyor herhalde arkadaşlar.
+Buradakileri sileyim tam karışıklık olmasın.
+Dili ettim ve buraya biraz önce kestiklerimi yapıştırayım.
+HTTPS.exe var bunu JPEG ile birleştirip yani çift tıkladığında JPEG açılsın istiyorum.
+Ama aynı zamanda bu da çalışsın istiyorum.
+Bir de ikonum da bununla aynı olsun istiyorum.
+Bunu yapabilmek için arkadaşlar bir tane araç lazım bize.
+Aracı da göstereceğim ama aracı burada kullanmayacağız arkadaşlar aslında şeyde kullanacağız.
+Windows da kullanacağız neden olduğunu da göstereyim.
+Eğer github.com atılsamancaoğlu adresine giderseniz arkadaşlar bir araç var ben kendi githubuma koydum.
+Bu arada ben hani bütün eğitimlerde ve tabii ki diğer kendi hobby olarak yazdığım ve aslında private olarak yazdığımda bütün kodları githubda paylaşıyorum.
+Tabii private'leri görüntüleyemiyorsunuz ama diğerlerini görüntüleyebilirsiniz.
+O yüzden isterseniz github adresiniz varsa beni buradan takip edebilirsiniz.
+Bu repository'leri gelip repository'lerin içerisine gelip Trojan diye aratırsanız arkadaşlar Trojan Factory diye bir rap olduğunu görürsünüz.
+Şimdi bu Trojan ne demek?
+Trojan hani bir at ve içinde askerlerle direk şehrin içine sokuyorlar ya o hikayeden geliyor o termoğrudan geliyor yani.
+Aslında zararsız görünen ama zararlı olan içerisinde zararlı yazılımlar barındıran bir araç yapıyoruz aslında burada.
+Yani jpeg gibi görünen veya pdf gibi görünen herhangi bir şey gibi görünen ama aslında bektor olan bir aracı yapıyoruz.
+İşte buna biz Trojan diyoruz arkadaşlar.
+Bu Trojan içerisinde arkadaşlar.
+Bir Trojan Factory dediğimiz bir program var.
+Devamlı güncelliyorlar bunu hani 7 yıldır ben eğitimlerde kullanıyorum.
+Son zamanlarda da güncellediler.
+Yine de bazı sorunlar çıkartıyor.
+Eskiden direk bunu kullanıyorduk ama şimdi çok basit bir txt koydum ben bu txt ile yapacağız arkadaşlar bu işi.
+Sadece bu txt'yi de internetten buldum yani.
+Bu txt kullanmak için bir aslında oto it dediğimiz bir egze ihtiyacımız var.
+Egze olduğu için de Windows da daha iyi çalışıyor.
+Yani burada da çalıştırabiliriz de.
+Wine dediğimiz bir program yüklememiz gerekiyor.
+O da bazen problemler çıkartabiliyor.
+O yüzden Windows da yapacağız.
+Yani şu an yaptığımız işlem aslında demin dediğim gibi şu üçünü birleştirme işlemi olacak.
+Yani aslında bu egze jpeg gibi görünecek ve ikonu da bu olacak.
+Fakat bunu yapmak için Windows'u kullanacağız arkadaşlar.
+Zaten bunu biz service apache 2 start diyerek Windows'a aktarabiliyoruz.
+Yani bunu kurban makinada değil biz şimdi normalde buradaki Windows'u da kurban makine olarak kullanıyoruz değil mi?
+Ama kurban makine değil kendi Windows'unuzda yapacaksınız bunu.
+Kendi Windows'unuzda yaptıktan sonra diyelim ki kurbanı yollayacaksınız artık.
+Öyle düşünebilirsiniz hani ya bunu da mı kurbanın bilgisayarında yapacağız diye.
+Hayır arkadaşlar bunu kendi bilgisayarınızda normal Windows'ta olur.
+Ama sanal Windows'ta yapmak daha iyi.
+Çünkü neden? Çünkü şey yok neden Ronan? Bir riski yok sonuçta.
+Zararlı bir yazılım çalıştırıyoruz.
+Riski olmadığı için de kendi Windows'unuzu açmanız gerekiyor.
+Kendi Windows'unuzu açtıktan sonra arkadaşlar auto it download diye aratabilirsiniz.
+Hatta auto it şu şekilde yazılıyor ama birleşik yazılıyor.
+Şöyle biraz zoomlayayım daha iyi görürsünüz.
+Auto it download diye aratırsanız eğer auto it script.com karşınıza bu çıkacaktır.
+Ve bunların downloadları çıkacaktır. Bu auto it script.com görüyorsunuz.
+Burada arkadaşlar direkt Windows için indiriliyor.
+Yani bu Linux'te çalışan bir program değil.
+Download auto it butonunu bulduktan sonra bunu indirebilirsiniz bilgisayarınıza.
+Bunu indirince arkadaşlar bakın zip olarak geliyor.
+Sağa tıklayıp extract all derseniz ve extract derseniz sizin için zip'ten çıkaracaktır.
+Ya da işte WinZip WinRar artık ne kullanıyorsanız öyle bir şey kullanabilirsiniz.
+Bunu yüklemek çok kolay.
+Çift tıklıyorsunuz ve size izinler mi izinler soruyorsa evet diyorsunuz.
+Ve başka default hiçbir şey değiştirmeden bilgisayarınıza yükleyebiliyorsunuz.
+Yani kendi bilgisayarınıza da yükleyebilirsiniz.
+Daha önce yüklemişim ben de bir öncekini sileyim mi diyor sil diyorum fark etmez yeni yüklesin baştan yüklesin.
+Hiçbir şey değiştirmiyorum arkadaşlar default olarak çıkan ne varsa her şeyi yükliyorum burada hiçbir ayarı değiştirmeden.
+Bu bizim bilgisayarımıza bir çok farklı şeyi yükleyecek ve finish dediğimizde açılacak arkadaşlar şöyle kapatalım.
+Şimdi ne yükledi bu hemen bir search kısmına gelip oto it diye aratırsanız ve apps kısmına gelirsiniz arkadaşlar.
+Bakın oto it ile ilgili bir sürü şey yüklendi.
+Biz bunları aramıyoruz bu arada başka bir şey yine oto itin yüklediği başka bir şey çalıştıracağız.
+Ama yüklendiğini gördük.
+Şimdi kullanabilmek için iki şey yapacağız bir gitaba gideceğiz arkadaşlar gitap.com atılsamancıoğlu.trojanfaktörü burayı bulacağız.
+Ve bunun içerisinden txt dosyasını bulacağız arkadaşlar bu txt dosyasını alıp kullanacağız.
+Dediğim gibi bu internetten bulduğum bir şey bütün trojan faktörü indirmemize kurmamıza falan gerek kalmıyor.
+Sadece bu metinle işimizi görebiliyoruz aslında.
+Ya bunu kopyalayıp bir txt dosyasını yapıştırabilirsiniz ya kod kısmına tıklayıp download zip deyip zip olarak komple bütün kodları indirebilirsiniz.
+Ve indirdiğinizde yine zipten tabi ki çıkartmanız gerekecek bunu sağa tıklayıp extract ol deyip bunu çıkartabilirsiniz arkadaşlar.
+Çıkarttığınızda içindeki şu oto it downloadan execute bize bu lazım.
+İsterseniz bunu şeyini falan değiştirebilirsiniz tabi ki adını madını değiştirebilirsiniz fark etmez buradaki seçenekleri vesaire kullanabilirsiniz.
+Örneğin ben bunu make trojan trojan yap gibi bir isim koyuyorum ve bunu gelip masa üstüme koyuyorum.
+Tamam biz bunu kullanacağız bu script kullanacağız.
+Şimdi bu scripte bakacak olursak çok basit bir script zaten nedense açmıyor büyük ihtimalle şey olduğu için nedeni ona deneme sürümü bilmem ne kullanıyoruz ya şeyde nedeni ona windows da böyle sıkıntılar çıkartabiliyor neyse ki açtı.
+Bunun içerisine arkadaşlar url'leri veriyoruz yani dosyalarımızı veriyoruz o da alıp birleştiriyor çok basit bir script aslında.
+Bu scripti çalıştıran şey ise program ise oto it'in kendisi o yüzden oto it o yüzden lazımdı bize bunun için de tek değiştirmemiz gereken yer url1 url2 kısmı.
+Onda nasıl yapıyorsunuz açıyorsunuz kendi ip adresinizi yazıyorsunuz buraya işte 10 nokta sıfır mıdır 192 nokta 168 nokta bilmem ne midir nedir onu yazıp daha önce yaptığımız gibi bektor klasörüne gidiyorsunuz.
+Eğer çalışmıyorsa zaten daha önce görmüştük kalinux içerisinde mutlaka şunları kapatayım terminalinizden arkadaşlar rootken tam rootken service apache 2 start çalıştırmanız yeterli olacaktır.
+Şu an ben çalıştırmıyorum zaten çalıştığı için ve tabii ki de var www html'in altında olması gerekiyor bunların html'in altında biz bektor klasörü açmıştık bir önceki bölümde hala oraya koyuyorum ben bunları kullanacağız.
+Şimdi my htps egzeyi ve jpeg'i indirmemize bile gerek yok bir tek ikonu indirsek yeter bunu tıklayıp sağa tıklayıp kaydet diyorum ve bunu download klasörün içerisine kaydediyorum arkadaşlar diğerlerinin adresini biliyor olmamız yeterli bizim için.
+Şimdi nasıl yapacağız bir şunu bir kapatayım gelelim buraya ure l1 yazan yere öncelikle adres yazıyorum işte mesela htp 2 nokta üst üste sılaç sılaç 192 168 64 8 falan neyse artık adresinizi yazıyorsunuz.
+Birinciye arkadaşlar mesela android nokta jpg yazıyorum ikinciye de virgül var arada virgülü silmiyorum 192 168 kendi adresiniz neyse onu yazacaksınız buraya 10 nokta sıfırlarda olur ne görüyorsanız onu yazacaksınız yani my htps nokta egze diye bu iki tane adresi yazmam yeterli bunu yaptıktan sonra kayıt ediyorum save diyorum ya da kontrol say.
+Bu kadar tek değiştirmemiz gereken kısım burası siz de ne görüyorsanız birebir adreslerinizi yazmanız gerekiyor sonrasında arkadaşlar arama yerine gelip kompil yazıyorum şu şekilde yazılıyor bakın sağda kompil kompil script to egze yani script egzeye çevir diye bir app var bu app arkadaşlar oto it tarafından yükleniyor bilgisayarınızda tıkladığınızda şu şekilde açılıyor.
+Burada source yani kaynak yazan yere arkadaşlar tıklayıp masa üstüne koymuştum ben masa üstüne geliyorum ve şu mektrojan dediğim ya da adını başka bir şey yaptıysanız neyse onu seçmeniz lazım gözükmüyorsa alt taraftan olfilesi seçebilirsiniz sağ alttan mektrojanı buradan seçiyorum iki dosyanın ne olduğunu orada veriyor.
+İkincisi egze çıktısını nereye koyacağım diyor masa üstüne koyabilir sıkıntı değil.
+Üçüncüsü de ikon kovacak mı diyor olsun ikon ikonumuzu da indirmiştik zaten onu seçelim downloads kısmında android ikonu olacağını söylüyoruz ve convert diyoruz.
+Converte basınca arkadaşlar o yazdığınız kod çalışıyor ve burada derleniyor ve bakın gördüğünüz gibi mektrojan diye bir dosya oluştu burada tabiki ismini değiştirebilirsiniz.
+Sağa tıklayıp rename diyebilirsiniz.
+Sallıyorum android yapabilirsiniz ismini bakın tamamen jpeg gibi duruyor şu anda ikonu da öyle çift tıklayınca da jpeg olarak açılacak zaten.
+Ama aslında bu bir backdoor.
+Bunda teyit etmek için bir sonraki derste bunu çalıştıracağız ve kaliteli nükste karşı tarafta bu bağlantıyı alıyor muyuz göreceğiz.
+Burada duruyorum bir sonraki derste buluşalım.

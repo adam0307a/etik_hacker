@@ -1,0 +1,20 @@
+Herkese Merhaba. Bu bölümümüzde DVWA içerisinde yine açıklar arayıp onları sömürüp hacklemeye devam edeceğiz.
+Bir önceki bölümde de aslında bunu yapmıştık arkadaşlar. Eğer bir önceki bölümü izlemediyseniz mutlaka izlemenizi tavsiye ederim.
+Zaten kısa bir bölüm ama bu bölüm aslında bir önceki devamın iteliğinde fakat XSS kendi başına ayrı bir konu olduğu için ve çok büyük çok önemli bir konu olduğu için kendi bölümünü hak ediyor.
+O yüzden ayrı bir bölümde inceliyoruz diyebilirim.
+Bir önceki bölümde ne yaptık? Burada command execution yani işte kod uygulamaları dosya yükleme uygulamaları ondan sonra dosya barındırma açıkları gibi konuları bulduk ve bu konuları nasıl sömürebiliriz bunları kullanarak web siteleri nasıl hackleyebiliriz bunu inceledik.
+Aynı şekilde yine bu açıklar gibi XSS dediğimiz bir açığı inceleyeceğiz bu bölümde de ve bunu nasıl kullanırız nasıl kullanıcılara ve web sitesine zararlı aktivitelerde bulunabiliriz ona bakacağız.
+Öncelikle belirtmek isterim ki metasploitable mesinim yani virtual mesindeki sanal makinadaki metasploitable makinam çalışıyor.
+Bir yandan net network de çalışıyor aynı şekilde kali mesinimde yani kali makinamda aynı şekilde net network de çalışıyor.
+Bu setup'ım her zamankinin aynısı yani.
+Eğer hatırlarsanız metasploitable ip'sini alıp kendi kali bilgisayarınızda bir browserda yazarsanız metasploitable dashboarduna girebilir ve dvweye buradan bağlanabilirsiniz.
+Bunlar zaten normal setup'umuz arkadaşlar şimdi gelelim XSS'e.
+Nedir XSS cross site scripting demek ve bu açık bize o web sitesine javascript kodu koyma şansı veriyor.
+Neydi javascript kodları daha önce bununla ilgili çok aslında örnek yaptık javascript bir programlama dili ama hatırlayalım bu kod serverda çalıştırılmıyor.
+Daha çok kullanıcının browserında çalıştırılıyor yani siz bir javascript kodu enjekte ettiğiniz zaman o siteye giren tüm kullanıcılara ulaşabiliyorsunuz.
+Böylece bir anda bir web sitesine bu saldırıyı yaptığınızda binlerce kişiye saldırabilir binlerce kişiye etkileyebilir hale gelebilirsiniz.
+O yüzden XSS açıkları çok tehlikelidir çok güçlüdür.
+O yüzden bunların olmasının nasıl engelleriz kısmında da kendimizi nasıl koruruz kısmında da bir bölümümüz olacak.
+Şimdi bilmemiz gereken bu XSS'i kullanarak nasıl kodlarımızı enjekte edebiliriz bunu kullanarak ne gibi farklı yöntemlerle insanları hackleyebiliriz.
+Ne gibi kodlar çalıştırmayı deneyebiliriz bunlara odaklanacağız.
+Eğer hazırsanız burada duralım ve bir sonraki bölümümüzde ilk örneğimizle başlayalım.

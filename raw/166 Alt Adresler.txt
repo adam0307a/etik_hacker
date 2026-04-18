@@ -1,0 +1,94 @@
+Bir önceki dersimizde gizli dosyaları, gizli klasörleri, gizli url'leri nasıl buluruz?
+Onun üstünde biraz çalışmıştık arkadaşlar.
+Derp denilen bir framework kullanmıştık.
+Bu sefer subdomainleri bulacağız.
+Yani domainimizin altına kayıtlı subdomainleri bulacağız.
+Ve bunun için de yine bir framework kullanacağız.
+GitHub'tan indireceğimiz ismi de subdomain bruteforcer.
+Şimdi subdomain nedir konusuna gelecek olursak?
+Örneğin mail.google.com bir subdomaindir.
+Google'ın alt domaini yani.
+Aynı şekilde işte maps.google.com yine bir Google'ın alt adresi.
+Bunları bulmayı öğreneceğiz arkadaşlar.
+Ne işimize yarayacak derseniz,
+Biz birçok web sitesi testlerini yeni geliştirmelerini bu subdomainler üstünde yapıyor.
+O yüzden web sitesinde bulamadığımız bazı açıkları bazen subdomainler üzerinde bulabiliyoruz.
+Web sitesinde kurdukları güvenlik sistemlerini subdomainlere kurmuyor bazen web siteleri.
+Çünkü zaten bir erişim vermiyorlar.
+Yani kimsenin farkında olmadığı alt domainler yaratıyorlar.
+Ama biz bunu ele geçirebilirsek o zaman gerçekten de belki o web sitesini hackleyebiliriz.
+Aslında zamanında sanırsam 2 sene önceydi.
+Aynen Facebook yeni geliştirdiği bir teknolojiyi denerken bir test web sitesi açmıştı kendine.
+Test.facebook.com gibi.
+Adamın biri de gerçekten bu tarz bir framework kurarak bunu buldu.
+Ve Facebook'ta birçok kullanıcının hesabını ele geçirmeyi başarmıştı.
+O yüzden hiç olmayacak şeyler değil.
+Facebook'un bile başına geliyorsa tüm web siteleri için kullanabilecek legitimate bir yöntemden bahsediyorum.
+O yüzden bunun nasıl kullanıldığını nasıl yapıldığını bilmemiz kritik.
+Dediğim gibi ismi Subbrute framework'ümüzün.
+Eğer Google'a gidip direkt aratırsanız karşınıza çıkacaktır.
+İsterseniz direkt buradan da yazabilirsiniz.
+The Rook tarafından yazılmış bir framework.
+Şimdi ne yapıyoruz? Terminalimizi açıyoruz.
+Hatırlarsanız CD Opt'un içine kaydediyordum.
+Ben daha doğrusu Opt klasörün içine kaydediyordum.
+Bu tarz framework'leri yine oraya yapacağım.
+Ne diyeceğim? Git klom diyeceğim.
+Ve buradan kopyalayacağım.
+Buraya gelip yapıştıracağım.
+Enter'a bastığımda benim için klonlamaya başlayacak.
+Tüm gerekli dosyaları benim klasörüme indirecektir.
+Ondan sonra direkt kullanımı hazır bir şekilde aslında gelecek.
+Ve kullanım klausunu bu web sitesi içinden okuyabiliriz.
+Şimdi LS diyelim. Subbrute inmiş mi?
+Bir klasörün içine girelim.
+Subbrute'e giriyorum. LS diyorum.
+Ve gördüğünüz gibi Subbrute.py diye bir fight-on dosyası hala hazırda burada bulunuyor.
+Zaten bu fight-on dosyasını çalıştırarak kullanacağımız bir framework'ten bahsediyoruz.
+Şimdi biraz aşağı inelim ve nasıl kullanıldığı kısmına gelelim.
+Ne diyor? Subbrute.py'yi çalıştırın diyor.
+Bunu çalıştırmadan hemen bir boşluk bırakın.
+Ve hangi web sitesi üstüne bu saldırıyı yapmak istiyorsanız onu yazmanız yeterli diyor.
+Sizin terminalinizde bu şekilde nokta ve slash ile çalıştırmayı deneyebilirsiniz.
+Ben de fight-on 3 olarak çalışacak.
+Nokta ve slash yapmakla aynı şey.
+Bu sadece neyi kullanarak çalıştıracağını söylüyorum.
+Sonrası aynı Subbrute.py'yi çalıştır diyorum.
+O yüzden Subbrute.py yazıyorum.
+Bir boşluk bırakıyorum.
+Hangi site üzerine çalıştıracağımı yazıyorum.
+Yine TravelersGifts.com'u kullanıyorum.
+Ve enter'a basıyorum.
+Buna bastıktan sonra alt adresleri tek tek bize liste halinde getirecek.
+Biraz uzun sürebilir.
+Sonuçta deneyecek bulacak.
+Gördüğünüz gibi başladı sanırsam.
+Sadece TravelersGifts.com'u çıkardı.
+Başka bir sonuç daha görmedik.
+Evet görmeye başladık sonuçları şu anda.
+TCP.TravelersGifts.com çıktı.
+Otodiscover diye bir şey çıktı.
+Biraz daha sonuç alacak demektir.
+Alacağız herhalde biraz daha beklersek.
+Gediğim gibi bunu yapmamızın amacı.
+Burada çıkan subdomainlere karşı da bir şansımızı denemek.
+Direkt web sitesi üstünden gidip bakmayı deneyebiliriz.
+Neymiş bu diye.
+Admin.TravelersGifts.com'u çıkmış.
+Demek ki orada bir admin kullanıcı yeri var.
+Oraya girip SQL injection deneyebiliriz.
+SQL injection ne bilmiyorsanız çok normal.
+Daha öğrenmedik.
+Son bölümde öğreneceğiz.
+Buradan çıkan sonuçlara direkt mmap çalıştırmayı deneyebiliriz.
+Aynı serverden bakabiliriz.
+Birçok şeyi yapabiliriz.
+Sonuç olarak bu da bir yöntem.
+Belki şansınız az olduğunu düşünebilirsiniz.
+Ama denemeye değer.
+Kolay da bir yöntem.
+Subdomainleri ortaya çıkarmak her zaman için faydalıdır.
+Bunları kontrol etmeniz gerekiyor.
+Özellikle bir müşteri için pen testing yapıyorsanız mutlaka bunu atlamadan da dahil etmeniz gerekiyor.
+Check listinizi.
+Altyazı M.K.
